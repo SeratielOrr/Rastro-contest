@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b48eeb07804c373ad22267bd3902c0be0aee8334517ee8a940fd70ae8448cfbf",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-09465",
+ "ids": [
+  "MIN-0419-09465"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "66658f3f6f41a66676df987dca175be822fbd961b25dcf38aba08bdeac1d09cd",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:13.972Z",
+   "segundos": 4.082,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 225,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 118
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 658,
+  "completion_tokens": 225,
+  "total_tokens": 883,
+  "reasoning_tokens": 118,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Escéptica ante el «ahorro garantizado»: valora privacidad, autonomía y explicaciones breves, y el anuncio no detalla cómo maneja sus datos ni muestra el presupuesto de ejemplo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-09465\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Escéptica ante el «ahorro garantizado»: valora privacidad, autonomía y explicaciones breves, y el anuncio no detalla cómo maneja sus datos ni muestra el presupuesto de ejemplo.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ibai_axlpzy",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 658,
+  "completion_tokens": 225,
+  "total_tokens": 883,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 118
+  }
+ }
+}

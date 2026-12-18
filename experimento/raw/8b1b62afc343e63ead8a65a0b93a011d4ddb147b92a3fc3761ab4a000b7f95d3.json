@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "8b1b62afc343e63ead8a65a0b93a011d4ddb147b92a3fc3761ab4a000b7f95d3",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-09815",
+ "ids": [
+  "MIN-0419-09815"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "ab212dfd862e06ef37459eb13ceb1c2382bc34e75d707c25324957d5bb428250",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:20.815Z",
+   "segundos": 6.973,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 371,
+    "total_tokens": 1060,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 282
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 689,
+  "completion_tokens": 371,
+  "total_tokens": 1060,
+  "reasoning_tokens": 282,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Escéptica y con poca curiosidad; el mensaje no da ejemplos concretos ni detalles que pueda evaluar como facilitadora."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-09815\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.12, \"reason\": \"Escéptica y con poca curiosidad; el mensaje no da ejemplos concretos ni detalles que pueda evaluar como facilitadora.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5iisv_wopfi2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 689,
+  "completion_tokens": 371,
+  "total_tokens": 1060,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 282
+  }
+ }
+}

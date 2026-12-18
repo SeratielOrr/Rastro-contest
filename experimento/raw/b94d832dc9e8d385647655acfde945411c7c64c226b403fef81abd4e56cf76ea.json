@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b94d832dc9e8d385647655acfde945411c7c64c226b403fef81abd4e56cf76ea",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-09042",
+ "ids": [
+  "MIN-0419-09042"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "254ebf30fac28cfd9e798a54c85e0ad74be5eee7e83740e8056026dc85c66a1a",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:44.252Z",
+   "segundos": 6.946,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 545,
+    "total_tokens": 1233,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 462
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 688,
+  "completion_tokens": 545,
+  "total_tokens": 1233,
+  "reasoning_tokens": 462,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Escéptico y cauteloso; el mensaje ya duda de la app y no muestra ejemplos concretos que justifiquen 149 MXN."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09042\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Escéptico y cauteloso; el mensaje ya duda de la app y no muestra ejemplos concretos que justifiquen 149 MXN.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5j0v3_alk1ze",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 688,
+  "completion_tokens": 545,
+  "total_tokens": 1233,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 462
+  }
+ }
+}

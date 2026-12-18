@@ -1,0 +1,373 @@
+{
+ "cambios_propuesta": [
+  {
+   "cambio": "promesa_honesta",
+   "min_ids": [
+    "MIN-0419-00176",
+    "MIN-0419-09017"
+   ],
+   "por_que": "Es el cambio más pedido: sustituir el «ahorro garantizado» por una promesa realista y verificable."
+  },
+  {
+   "cambio": "prueba_sin_tarjeta",
+   "min_ids": [
+    "MIN-0419-09857",
+    "MIN-0419-05615"
+   ],
+   "por_que": "Muchos no quieren dar datos de tarjeta antes de confiar; piden probar primero."
+  },
+  {
+   "cambio": "mas_simple",
+   "min_ids": [
+    "MIN-0419-06880",
+    "MIN-0419-01260"
+   ],
+   "por_que": "El mensaje y el producto deben ser más simples y rápidos para quien tiene poco tiempo."
+  },
+  {
+   "cambio": "mas_barato",
+   "min_ids": [
+    "MIN-0419-08535",
+    "MIN-0419-07981"
+   ],
+   "por_que": "El precio de 149 MXN es una barrera para varios perfiles de ingreso bajo."
+  },
+  {
+   "cambio": "pago_efectivo",
+   "min_ids": [
+    "MIN-0419-08744",
+    "MIN-0419-06990"
+   ],
+   "por_que": "Hay Mins sin tarjeta o con desconfianza digital que piden pagar en efectivo."
+  }
+ ],
+ "huecos_generales": [
+  {
+   "hueco": "promesa_exagerada",
+   "min_ids": [
+    "MIN-0419-00176",
+    "MIN-0419-09017"
+   ],
+   "parte": 0.3
+  },
+  {
+   "hueco": "precio",
+   "min_ids": [
+    "MIN-0419-06083",
+    "MIN-0419-01213"
+   ],
+   "parte": 0.25
+  },
+  {
+   "hueco": "sin_tiempo",
+   "min_ids": [
+    "MIN-0419-09089",
+    "MIN-0419-06880"
+   ],
+   "parte": 0.15
+  },
+  {
+   "hueco": "desconfianza_fraude",
+   "min_ids": [
+    "MIN-0419-05615",
+    "MIN-0419-00613"
+   ],
+   "parte": 0.14
+  },
+  {
+   "hueco": "sin_tarjeta_efectivo",
+   "min_ids": [
+    "MIN-0419-03537",
+    "MIN-0419-05735"
+   ],
+   "parte": 0.08
+  }
+ ],
+ "mas_alcance_red": [
+  "S26 (quintil Q1): 0.34",
+  "S34 (rural): 0.31",
+  "S33 (ciudad_chica): 0.30"
+ ],
+ "segmentos": [
+  {
+   "adopcion": 0.28,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S01: sector = Industrias manufactureras"
+  },
+  {
+   "adopcion": 0.26,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S02: sector = Comercio al por menor"
+  },
+  {
+   "adopcion": 0.24,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S03: sector = Agricultura, ganadería, forestal, pesca y caza"
+  },
+  {
+   "adopcion": 0.29,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S04: sector = Otros servicios (excepto gobierno)"
+  },
+  {
+   "adopcion": 0.27,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S05: sector = Construcción"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S06: sector = Hospedaje y preparación de alimentos"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S07: sector = Transportes, correos y almacenamiento"
+  },
+  {
+   "adopcion": 0.38,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S08: sector = Servicios educativos"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S09: sector = Actividades gubernamentales"
+  },
+  {
+   "adopcion": 0.24,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S10: sector = Servicios profesionales, científicos y técnicos"
+  },
+  {
+   "adopcion": 0.28,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S11: division = Comerciantes, empleados en ventas y agentes de ventas"
+  },
+  {
+   "adopcion": 0.32,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S12: division = Funcionarios, directores y jefes"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S13: division = Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte"
+  },
+  {
+   "adopcion": 0.26,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S14: division = Profesionistas y técnicos"
+  },
+  {
+   "adopcion": 0.28,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S15: division = Trabajadores artesanales, en la construcción y otros oficios"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S16: division = Trabajadores auxiliares en actividades administrativas"
+  },
+  {
+   "adopcion": 0.24,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S17: division = Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca"
+  },
+  {
+   "adopcion": 0.25,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S18: division = Trabajadores en actividades elementales y de apoyo"
+  },
+  {
+   "adopcion": 0.26,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S19: division = Trabajadores en servicios personales y de vigilancia"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S20: posicion = asalariado"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_barato",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S21: posicion = desocupado"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S22: posicion = empleador (dueño)"
+  },
+  {
+   "adopcion": 0.38,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S23: posicion = no trabaja por pago"
+  },
+  {
+   "adopcion": 0.27,
+   "cambio_principal": "mas_barato",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S24: posicion = por su cuenta"
+  },
+  {
+   "adopcion": 0.32,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S25: posicion = sin pago"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_barato",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S26: quintil de ingreso = Q1"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S27: quintil de ingreso = Q2"
+  },
+  {
+   "adopcion": 0.29,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S28: quintil de ingreso = Q3"
+  },
+  {
+   "adopcion": 0.26,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S29: quintil de ingreso = Q4"
+  },
+  {
+   "adopcion": 0.24,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S30: quintil de ingreso = Q5"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S31: lugar = cdmx"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S32: lugar = ciudad_grande"
+  },
+  {
+   "adopcion": 0.29,
+   "cambio_principal": "mas_barato",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S33: lugar = ciudad_chica"
+  },
+  {
+   "adopcion": 0.28,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S34: lugar = rural"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S35: colonia = segura"
+  },
+  {
+   "adopcion": 0.26,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "desconfianza_fraude",
+   "seg": "S36: colonia = insegura"
+  },
+  {
+   "adopcion": 0.2,
+   "cambio_principal": "prueba_sin_tarjeta",
+   "confianza": "media",
+   "hueco_principal": "desconfianza_fraude",
+   "seg": "S37: compra_linea = dejó de comprar en línea"
+  },
+  {
+   "adopcion": 0.35,
+   "cambio_principal": "promesa_honesta",
+   "confianza": "media",
+   "hueco_principal": "promesa_exagerada",
+   "seg": "S38: compra_linea = compra en línea sin miedo"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_barato",
+   "confianza": "media",
+   "hueco_principal": "precio",
+   "seg": "S39: hogar = unipersonal"
+  },
+  {
+   "adopcion": 0.3,
+   "cambio_principal": "mas_simple",
+   "confianza": "media",
+   "hueco_principal": "sin_tiempo",
+   "seg": "S40: hogar = nuclear con menores"
+  }
+ ]
+}

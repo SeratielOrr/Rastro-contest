@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "1ef6fa326c2411e5793c50ec7f985ad8e94430af0539658ea5112da0d5de02eb",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-04857",
+ "ids": [
+  "MIN-0419-04857"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "c6b9e0582b1a9b653c97f6534930a113d4f844528ec37434a53fe7c618a14a30",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:37.401Z",
+   "segundos": 6.422,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 423,
+    "total_tokens": 1090,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 330
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 667,
+  "completion_tokens": 423,
+  "total_tokens": 1090,
+  "reasoning_tokens": 330,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Escéptico y poco curioso: el mensaje vago no trae detalles comprobables, y su presupuesto disponible es bajo para otra app de pago."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-04857\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.08, \"reason\": \"Escéptico y poco curioso: el mensaje vago no trae detalles comprobables, y su presupuesto disponible es bajo para otra app de pago.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5k5h0_edfff7",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 667,
+  "completion_tokens": 423,
+  "total_tokens": 1090,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 330
+  }
+ }
+}

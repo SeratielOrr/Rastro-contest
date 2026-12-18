@@ -1,0 +1,730 @@
+Lectura a ciegas · 236-F4
+
+Cuatro formas (P, Q, R, S) reaccionaron ante los mismos mensajes de Bolsillo, con los mismos Mins elegidos al azar (no por si publican). Cada línea: reacción y texto; «(no publica)» quiere decir que ignoró o leyó sin escribir.
+Juzga, sin saber qué forma es cuál: (1) si el texto es coherente con la reacción, (2) si suena a una persona distinta o a plantilla, (3) si contradice lo que se sabe del Min. Responde con una tabla por letra y una preferencia final.
+
+## Mensaje m1_hb17
+
+MIN-0419-00383
+  P: comment_support: Le atraen los ejemplos concretos para practicar; el presupuesto de ejemplo encaja, aunque su bajo ingreso y alta sensibilidad al precio frenan una compra.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-00428
+  P: comment_critique: Le interesa aprender, pero desconfía del precio y quiere comprobar detalles antes de probar.
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: comment_support: Estudio y a mis 23 me late probar el presupuesto de ejemplo; ojalá me ayude a ordenar mis gastos.
+
+MIN-0419-00995
+  P: comment_support: Le interesa el ejemplo de presupuesto por ser aprendiz activa; no comparte por su cautela con la privacidad.
+  Q: read_silent: (no publica)
+  R: comment_support: Busca aprender hábitos y tiene buena afinidad. Comentaría con interés, aunque sin compartir todavía.
+  S: ignore: (no publica)
+
+MIN-0419-01434
+  P: comment_support: Le atrae aprender con ejemplos concretos y desconfía poco; quizá comente con interés, pero el precio moderado lo frena antes de pagar.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-01616
+  P: comment_critique: Le interesa el ahorro, pero el mensaje no explica nada y su alto escepticismo lo hace dudar; pediría más detalles antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le interesa ahorrar, pero su escepticismo alto lo frena. Preguntaría qué incluye el presupuesto de ejemplo.
+  S: comment_critique: Para mis viajes quiero ahorrar, pero no le creo a otra app; ¿de verdad sirve el plan de ejemplo?
+
+MIN-0419-01681
+  P: comment_critique: Le interesa aprender hábitos, pero el mensaje no da detalles; prefiere comprobar claridad y privacidad antes de probar.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-02478
+  P: comment_critique: Escéptica y detallista: pediría más información sobre privacidad y cifras antes de probar; el ejemplo le interesa.
+  Q: read_silent: (no publica)
+  R: comment_critique: Alta afinidad, pero su escepticismo la hace dudar y pedir detalles antes de probar.
+  S: comment_critique: Para ahorrar sí, pero 149 pesos se me hace caro; con un hijo a cargo lo pienso dos veces.
+
+MIN-0419-02628
+  P: comment_support: Le interesa aprender y ahorrar; el precio es asequible, pero prefiere comprobar detalles antes de probar. No comparte sin verificarlo.
+  Q: read_silent: (no publica)
+  R: comment_support: Le interesa aprender a ahorrar, aunque el precio le hace ser prudente.
+  S: read_silent: (no publica)
+
+MIN-0419-02759
+  P: comment_support: Le interesa aprender y el ejemplo gratuito encaja con su búsqueda de claridad; el precio le hace ser prudente antes de pagar.
+  Q: read_silent: (no publica)
+  R: comment_support: Baja desconfianza y le gustan los detalles; comenta a favor, aunque el precio y el ingreso lo limitan.
+  S: read_silent: (no publica)
+
+MIN-0419-02786
+  P: comment_support: Le interesa aprender y ahorrar; el ejemplo concreto le atrae y el precio le alcanza. Valora su privacidad, así que comenta pero no comparte.
+  Q: read_silent: (no publica)
+  R: comment_support: Le sirven ejemplos concretos y la propuesta encaja con su interés de aprendizaje; probablemente comente a favor.
+  S: share: Trabajo y me interesa la educación financiera; comparto esto por si a alguien le sirve.
+
+MIN-0419-02795
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-03007
+  P: comment_critique: Le interesa el ahorro, pero el mensaje no explica qué incluye la prueba; con escepticismo y sensibilidad al precio, pide claridad antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le atrae aprender ahorro, pero con alta sensibilidad al precio y escepticismo cuestionaría si 149 MXN se justifican antes de probar.
+  S: read_silent: (no publica)
+
+MIN-0419-03554
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-03660
+  P: comment_support: Le interesa aprender y el precio no le preocupa; probablemente comente pidiendo detalles antes de probar.
+  Q: read_silent: (no publica)
+  R: share: Alta afinidad, busca practicar hábitos y casi no le pesa el precio; comparte el ejemplo por lo útil.
+  S: read_silent: (no publica)
+
+MIN-0419-03735
+  P: null: (no publica)
+  Q: read_silent: (no publica)
+  R: share: Busca aprender y su curiosidad es alta; con bajo escepticismo, compartiría el ejemplo con contactos para practicar un presupuesto.
+  S: comment_support: Me interesa probar el presupuesto de ejemplo; con el hogar y un hijo, ver números claros me ayudaría.
+
+MIN-0419-04383
+  P: comment_support: Le interesa el ahorro y valora la simplicidad; el presupuesto de ejemplo es un primer paso útil, aunque su alta sensibilidad al precio la haría comprobar detalles antes de pagar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Abierta pero sensible al precio; duda del costo 149 MXN y quiere comprobar antes qué aporta realmente.
+  S: ignore: (no publica)
+
+MIN-0419-04627
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-04676
+  P: comment_support: Le interesa aprender y probar algo simple; con curiosidad alta, pediría detalles antes de pagar por su escepticismo y sensibilidad al precio.
+  Q: read_silent: (no publica)
+  R: comment_critique: Curiosidad alta, pero su bajo disponible y sensibilidad al precio lo hacen dudar.
+  S: ignore: (no publica)
+
+MIN-0419-04770
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Curioso y poco escéptico, preguntaría por la prueba gratuita; su presupuesto ajustado frena la compra.
+  S: read_silent: (no publica)
+
+MIN-0419-05637
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Curioso y abierto; el presupuesto de ejemplo le permite comprobar detalles sin pagar, aunque el precio lo frena.
+  S: share: Comparto esto porque me interesa el ahorro: probar un presupuesto de ejemplo me parece buen inicio para ordenarme.
+
+MIN-0419-06076
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-06099
+  P: comment_support: Le atrae el ejemplo concreto y el precio accesible; comenta con interés, pero no comparte sin más detalles.
+  Q: ignore: (no publica)
+  R: ignore: (no publica)
+  S: share: Probar un presupuesto de ejemplo suena bien; ordenar gastos me serviría para planear mis viajes.
+
+MIN-0419-06328
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-06870
+  P: comment_support: Curioso y con dinero disponible, le interesa probar el presupuesto de ejemplo, aunque prefiere revisar detalles antes de pagar.
+  Q: read_silent: (no publica)
+  R: comment_support: Muy curioso y abierto, poco sensible al precio; probaría el presupuesto de ejemplo antes de decidir.
+  S: comment_critique: Tengo una persona a mi cargo y 149 pesos se me hace caro; no me alcanza.
+
+MIN-0419-06876
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-07059
+  P: comment_support: Le intriga el enlace por curiosidad y presión social; el precio es accesible, pero quiere una explicación breve antes de probar.
+  Q: read_silent: (no publica)
+  R: share: Alta curiosidad y presión social, con poca desconfianza; ve el ejemplo como un primer paso sencillo.
+  S: comment_support: A mis 19, sin nadie a cargo, me interesa probar un presupuesto de ejemplo y aprender a ahorrar.
+
+MIN-0419-07106
+  P: comment_critique: Le interesa el ejemplo gratis, pero desconfía por precio y privacidad; quizá pregunte qué datos piden.
+  Q: read_silent: (no publica)
+  R: comment_critique: Escepticismo muy alto y sensibilidad al precio elevada; desconfía de la app y del cobro de 149 MXN.
+  S: read_silent: (no publica)
+
+MIN-0419-07374
+  P: comment_critique: Le interesa el primer paso, pero su escepticismo alto lo lleva a pedir detalles antes de probar; el precio no es barrera.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le atrae aprender, pero el escepticismo y lo vago del mensaje lo frenan; pediría más detalles.
+  S: read_silent: (no publica)
+
+MIN-0419-07456
+  P: ignore: (no publica)
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-07539
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: El mensaje no explica qué es la app; con su escepticismo, probablemente dude antes que probar.
+  S: read_silent: (no publica)
+
+MIN-0419-07876
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Le pica la curiosidad, aunque su baja apertura lo mantiene cauteloso ante la oferta.
+  S: read_silent: (no publica)
+
+MIN-0419-08356
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-08883
+  P: comment_critique: Le atrae la idea pero desconfía del valor; pregunta qué aporta antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le interesa aprender, pero la afinidad baja y la alta sensibilidad al precio la hacen dudar de pagar 149 MXN; pediría detalles.
+  S: ignore: (no publica)
+
+MIN-0419-08899
+  P: comment_critique: Le picó la curiosidad, pero es muy escéptico y prefiere comprobar detalles antes de recomendar; el mensaje solo muestra una frase sin explicar qué aporta.
+  Q: read_silent: (no publica)
+  R: comment_critique: Alta curiosidad, pero su escepticismo y baja afinidad lo llevan a pedir detalles antes de confiar.
+  S: read_silent: (no publica)
+
+MIN-0419-09042
+  P: comment_critique: Muy escéptico y sensible al precio; el mensaje es vago y no muestra qué aporta la app ni su valor real.
+  Q: read_silent: (no publica)
+  R: comment_critique: Como facilitador ve poca afinidad y desconfía; cuestionaría el valor real de la app.
+  S: read_silent: (no publica)
+
+MIN-0419-09209
+  P: comment_support: Le atrae el ejemplo concreto y suele evaluar herramientas; el precio es bajo para su ingreso, pero su alta sensibilidad al precio y baja curiosidad frenan una prueba inmediata.
+  Q: comment_support: Le sirven los ejemplos concretos y probar el presupuesto gratis encaja con su autonomía y su gusto por la simplicidad; el precio de 149 MXN le resulta asequible.
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-09358
+  P: comment_critique: Le interesa el ejemplo, pero el precio supera su disponible y el mensaje no da claridad; probablemente dude antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_support: Le sirven los ejemplos concretos y muestra poca desconfianza; la afinidad y el presupuesto limitan su compra.
+  S: read_silent: (no publica)
+
+MIN-0419-09446
+  P: comment_critique: Le atrae probar el presupuesto de ejemplo, pero desconfía: pediría detalles de privacidad y del precio antes de comprometerse.
+  Q: read_silent: (no publica)
+  R: comment_critique: Prefiere comprobar detalles y es muy escéptico. El precio y la falta de explicación concreta lo frenan.
+  S: comment_critique: No tengo tiempo para practicar presupuestos; mi trabajo me consume y esto se me hace demasiado.
+
+MIN-0419-09459
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-09837
+  P: comment_critique: Le interesa evaluar herramientas, pero es muy escéptico y sensible al precio; el mensaje es vago y no muestra un aporte claro.
+  Q: read_silent: (no publica)
+  R: comment_critique: Escéptico y muy sensible al precio; la publicación no explica qué aporta la herramienta.
+  S: share: Comparto esto: a los 71 sigo soñando con viajar y un plan de ahorro semanal me ayudaría a planearlo.
+
+## Mensaje m2_anuncioA
+
+MIN-0419-00072
+  P: comment_support: Aprende practicando: le atrae probar el presupuesto de ejemplo, pero prefiere comprobar los detalles antes de pagar.
+  Q: ignore: (no publica)
+  R: share: Le atrae ordenar gastos y ahorrar; con baja desconfianza, comparte la app con su red.
+  S: comment_support: Me gusta aprender cosas nuevas; probar un presupuesto de ejemplo suena buena idea para entender cómo funciona.
+
+MIN-0419-00261
+  P: comment_critique: Le interesa el ahorro, pero desconfía de la promesa de «ahorro garantizado» y el anuncio no explica nada; preferiría una explicación breve y probar el presupuesto antes.
+  Q: read_silent: (no publica)
+  R: comment_critique: Poca apertura y alta desconfianza; además de la promesa, le preocuparía compartir datos personales.
+  S: comment_critique: Tengo una persona a mi cargo y registrar cada gasto me parece un esfuerzo extra que no sé si sostendría.
+
+MIN-0419-00428
+  P: comment_critique: Desconfía del «ahorro garantizado» y prefiere comprobar detalles; la curiosidad lo inclina a revisar el presupuesto de ejemplo.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-00441
+  P: comment_critique: Le interesa el ahorro, pero «ahorro garantizado» le genera desconfianza: quiere una explicación breve y concreta, no promesas.
+  Q: read_silent: (no publica)
+  R: comment_critique: Escepticismo alto y curiosidad baja; la promesa de ahorro garantizado le suena exagerada y poco clara.
+  S: read_silent: (no publica)
+
+MIN-0419-00459
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-00917
+  P: comment_critique: Le interesa practicar, pero «ahorro garantizado» le genera desconfianza; pediría una explicación breve antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le atrae ahorrar, pero desconfía de la promesa 'garantizada' y del precio. Pediría detalles antes de probar o recomendar.
+  S: comment_support: A mis 38, me late practicar con un presupuesto de ejemplo antes de comprometerme; se agradece ese paso.
+
+MIN-0419-00995
+  P: comment_critique: Desconfía del «ahorro garantizado» y valora su autonomía; el anuncio no muestra un ejemplo concreto.
+  Q: read_silent: (no publica)
+  R: comment_support: Le interesa practicar un presupuesto de ejemplo antes de pagar; pide más concreción.
+  S: comment_critique: Trabajo por mi cuenta y ya ando cansado; llevar gastos semanales me pide más energía de la que tengo.
+
+MIN-0419-01616
+  P: comment_critique: Le interesa practicar ahorro, pero «ahorro garantizado» choca con su alto escepticismo; pediría una explicación breve y concreta.
+  Q: read_silent: (no publica)
+  R: comment_critique: Abierto a probar, pero muy escéptico: 'ahorro garantizado' sin explicación le hace desconfiar; pediría ver el presupuesto de ejemplo.
+  S: comment_critique: Me interesa el ahorro, pero eso de «ahorro garantizado» me suena a promesa riesgosa; mejor ver cómo calculan todo.
+
+MIN-0419-01681
+  P: comment_critique: Le atrae aprender a ahorrar, pero «ahorro garantizado» le suena vago; valora claridad y privacidad y prefiere ver detalles antes de probar.
+  Q: comment_support: Busca aprender y practicar hábitos de ahorro; la opción de probar un presupuesto de ejemplo antes de pagar encaja con su interés y su preferencia por comprobar detalles.
+  R: comment_critique: Con ingreso ajustado y escepticismo, duda del 'ahorro garantizado'; 149 MXN pesa y el anuncio no muestra el presupuesto de ejemplo.
+  S: read_silent: (no publica)
+
+MIN-0419-01949
+  P: comment_support: Le interesa aprender y practicar; valora claridad y puede probar el presupuesto antes de pagar. El 'ahorro garantizado' le genera alguna duda por precio.
+  Q: share: Como aprendiz activa valora la simplicidad y claridad; su alta presión social la impulsa a compartir una herramienta útil para practicar ahorro.
+  R: share: Alta presión social y curiosidad; comparte rápido lo que le parece útil, aunque la sensibilidad al precio la frena de comprar de inmediato.
+  S: share: Tengo dos a mi cargo y me late ordenar gastos; comparto el presupuesto de ejemplo, se ve útil.
+
+MIN-0419-02002
+  P: comment_critique: Muy escéptico y poco curioso: «ahorro garantizado» le suena a exageración; pediría una explicación concreta antes de probar nada.
+  Q: read_silent: (no publica)
+  R: comment_critique: Es muy escéptico y el «ahorro garantizado» le suena a promesa exagerada.
+  S: ignore: (no publica)
+
+MIN-0419-02041
+  P: comment_critique: Le interesa practicar ahorro, pero desconfía del 'ahorro garantizado'; preferiría comprobar detalles antes de pagar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le interesa aprender, pero el mensaje promete ahorro garantizado sin detalles; preferiría comprobar el presupuesto de ejemplo.
+  S: read_silent: (no publica)
+
+MIN-0419-02052
+  P: comment_critique: Le interesa aprender a ahorrar, pero desconfía del «ahorro garantizado» y prefiere comprobar detalles antes de pagar.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-02478
+  P: comment_critique: Le interesa practicar un presupuesto, pero «ahorro garantizado» le suena a promesa inflada; con su escepticismo alto quiere ver los detalles antes de confiar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Ahorro le interesa, pero es muy escéptica y el anuncio no muestra detalles.
+  S: comment_critique: Aunque trabajo, 149 pesos por una app se me hace caro; no me alcanza para probarla.
+
+MIN-0419-02568
+  P: comment_critique: Valora la claridad y desconfía del «ahorro garantizado»; el precio casi agota su disponible mensual y espera ejemplos concretos antes de probar.
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-02795
+  P: comment_support: Le interesa ahorrar y la oferta encaja; el precio es manejable, aunque el mensaje promete de más y valora más explicación.
+  Q: read_silent: (no publica)
+  R: comment_support: Quiere aprender a ahorrar, pero con ingreso bajo el precio y la garantía le dejan dudas.
+  S: ignore: (no publica)
+
+MIN-0419-03522
+  P: comment_critique: Le atrae practicar un presupuesto, pero «ahorro garantizado» le suena a promesa exagerada y falta explicación; desconfía.
+  Q: read_silent: (no publica)
+  R: comment_critique: Desconfía de la promesa de ahorro garantizado y quiere una explicación breve y clara.
+  S: read_silent: (no publica)
+
+MIN-0419-03554
+  P: comment_critique: Le interesa ahorrar, pero «ahorro garantizado» le genera desconfianza; prefiere comprobar detalles antes de probar.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-03692
+  P: comment_critique: Escéptico ante «ahorro garantizado»; valora ejemplos concretos, pero 149 MXN pesa mucho con su bajo disponible y alta sensibilidad al precio.
+  Q: ignore: (no publica)
+  R: comment_critique: Escepticismo total y fuerte sensibilidad al precio; la frase 'ahorro garantizado' le parece una exageración publicitaria.
+  S: comment_critique: Desconfío de «ahorro garantizado»: a los 28 ya vi muchas promesas así sonar igual.
+
+MIN-0419-03983
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Le interesa el ahorro y la oferta encaja; pediría ver el presupuesto de ejemplo antes de decidir.
+  S: ignore: (no publica)
+
+MIN-0419-04306
+  P: ignore: (no publica)
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-04627
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-04676
+  P: comment_critique: Le interesa el tema pero desconfía del «ahorro garantizado»; prefiere ver detalles y el precio le pesa frente a su disponible.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le atrae la curiosidad, pero desconfía del “ahorro garantizado” y del precio sin detalles.
+  S: comment_critique: 149 pesos por una app para aprender finanzas: se me hace caro, mejor busco tutoriales gratis.
+
+MIN-0419-04857
+  P: comment_critique: Desconfía de «ahorro garantizado»; prefiere comprobar detalles y, con baja curiosidad, no probaría sin revisar antes el presupuesto de ejemplo.
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptico, curioso bajo y afinidad media: duda de la promesa y de que valga 149 MXN.
+  S: read_silent: (no publica)
+
+MIN-0419-05637
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Le interesa ahorrar, pero es extremadamente sensible al precio y el anuncio no detalla qué incluye; desconfía de la garantía.
+  S: share: Me interesa el ahorro: esto de practicar un presupuesto semanal se ve útil, lo comparto con mis contactos.
+
+MIN-0419-06286
+  P: comment_critique: Desconfía del «ahorro garantizado» y le pesa el precio frente a su presupuesto; probar el ejemplo gratis sí le interesa.
+  Q: read_silent: (no publica)
+  R: comment_critique: Le interesa ahorrar, pero el precio y la promesa garantizada le hacen dudar.
+  S: read_silent: (no publica)
+
+MIN-0419-06881
+  P: comment_critique: Desconfía del 'ahorro garantizado' y del mensaje genérico; prefiere comprobar detalles antes de decidir.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-07100
+  P: comment_critique: Desconfía de la promesa de 'ahorro garantizado' y, con ingreso bajo, prefiere una explicación breve antes de pagar; el anuncio no la da.
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptica y con poco margen de gasto; desconfía de la garantía y del precio. Necesitaría una explicación breve y clara.
+  S: comment_critique: 149 pesos se me hace caro, justo ando juntando para un viaje; mejor lo pruebo gratis primero.
+
+MIN-0419-07436
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Le parece útil para ordenar gastos; probaría el presupuesto de ejemplo, aunque no lo comparte aún.
+  S: read_silent: (no publica)
+
+MIN-0419-07467
+  P: comment_critique: Desconfía del «ahorro garantizado»; prefiere comprobar detalles y probar el presupuesto gratuito antes de pagar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Alta desconfianza y precio sensible: cuestionaría 'garantizado' y si 149 MXN valen la pena.
+  S: ignore: (no publica)
+
+MIN-0419-08194
+  P: comment_critique: Escéptico ante «ahorro garantizado»: promesa hueca, sin ejemplo concreto, y 149 MXN pesa frente a sus 433 MXN disponibles.
+  Q: read_silent: (no publica)
+  R: comment_critique: Curioso, pero con afinidad baja y precio sensible: dudaría de 'garantizado' y del costo para su ingreso.
+  S: read_silent: (no publica)
+
+MIN-0419-08356
+  P: comment_critique: Desconfía de 'ahorro garantizado' y del precio; con su cautela pediría una explicación breve antes de probar.
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-08883
+  P: comment_critique: Le llama el tema pero desconfía de «ahorro garantizado»; prefiere comprobar detalles y el precio le pesa pese a tener margen.
+  Q: read_silent: (no publica)
+  R: comment_critique: Sensible al precio y escéptica; el 'ahorro garantizado' sin detalles no le convence, aunque valora que se pueda probar el presupuesto.
+  S: comment_critique: «Ahorro garantizado» no me convence: tengo tres a cargo y necesito saber quién respalda eso.
+
+MIN-0419-08899
+  P: comment_critique: Escéptico y cauteloso: «ahorro garantizado» suena exagerado. Prefiere comprobar detalles antes de pagar 149 MXN con presupuesto justo.
+  Q: read_silent: (no publica)
+  R: comment_critique: Cauteloso y muy escéptico; 'ahorro garantizado' le suena a promesa vacía. Exigiría comprobar detalles antes de usar o recomendar.
+  S: ignore: (no publica)
+
+MIN-0419-08942
+  P: comment_critique: Desconfía de «ahorro garantizado»; valora privacidad y prefiere comprobar detalles antes de recomendar una app financiera.
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-09209
+  P: comment_critique: Muy sensible al precio y crítica con la promesa de «ahorro garantizado»; prefiere ver el ejemplo concreto antes de recomendar nada.
+  Q: ignore: (no publica)
+  R: comment_critique: Como facilitadora, cuestiona qué aporta: falta un ejemplo concreto y el precio le pesa.
+  S: ignore: (no publica)
+
+MIN-0419-09303
+  P: comment_critique: Muy escéptica ante el «ahorro garantizado»; prefiere comprobar detalles antes de confiar y el anuncio no los muestra.
+  Q: read_silent: (no publica)
+  R: comment_critique: Escéptica y cautelosa; la promesa de 'ahorro garantizado' sin detalles le resta credibilidad. Revisaría la app antes de recomendarla.
+  S: read_silent: (no publica)
+
+MIN-0419-09317
+  P: comment_critique: Escéptico y cuidadoso: «ahorro garantizado» suena exagerado. Valora claridad, así que pediría el ejemplo concreto antes de confiar; el precio le pesa.
+  Q: read_silent: (no publica)
+  R: comment_critique: Alta desconfianza y baja afinidad: 'ahorro garantizado' suena a promesa; pediría pruebas y precio claro.
+  S: read_silent: (no publica)
+
+MIN-0419-09465
+  P: comment_critique: Escéptica ante el «ahorro garantizado»: valora privacidad, autonomía y explicaciones breves, y el anuncio no detalla cómo maneja sus datos ni muestra el presupuesto de ejemplo.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-09837
+  P: comment_critique: Es escéptico ante el «ahorro garantizado» y muy sensible al precio; el anuncio no le muestra valor suficiente.
+  Q: ignore: (no publica)
+  R: ignore: (no publica)
+  S: comment_support: A mis 71, me gustaría entender mejor mis gastos; el presupuesto de ejemplo me parece buen punto de partida.
+
+## Mensaje m3_a22
+
+MIN-0419-00072
+  P: comment_support: Aprendiz activo con alta afinidad y bajo escepticismo; le interesa probar el presupuesto de ejemplo antes de pagar, aunque prefiere comprobar detalles.
+  Q: ignore: (no publica)
+  R: comment_support: Abierto y con poca desconfianza: le parece útil practicar un presupuesto de ejemplo antes de pagar y lo comenta con interés.
+  S: read_silent: (no publica)
+
+MIN-0419-00383
+  P: comment_support: Le sirven los ejemplos concretos y puede probar el presupuesto gratis; el precio cabe en su disponible, aunque el tono dubitativo del mensaje la frena un poco.
+  Q: read_silent: (no publica)
+  R: comment_support: Muy abierta y buscadora de hábitos; le atrae practicar, pero su alta sensibilidad al precio la frena.
+  S: ignore: (no publica)
+
+MIN-0419-00427
+  P: comment_support: Busca aprender practicando y valora probar el presupuesto de ejemplo antes de pagar; el escepticismo del autor no le frena, prefiere comprobar detalles.
+  Q: read_silent: (no publica)
+  R: share: Le parece útil y de bajo riesgo probar antes de pagar; lo comparte con su red.
+  S: comment_support: Los hábitos me importan; a mis 30 años probaría un presupuesto de ejemplo para ordenar mis gastos.
+
+MIN-0419-00917
+  P: comment_support: Busca practicar hábitos de ahorro; le interesa probar el presupuesto de ejemplo antes de pagar, aunque duda del precio y pide explicación breve.
+  Q: read_silent: (no publica)
+  R: comment_support: Curioso y activo en su red: comparte lo que le ayuda a practicar hábitos, aunque pide explicación breve y claridad de precio.
+  S: comment_support: Me interesa lo del ahorro semanal; probaría el presupuesto de ejemplo antes de decidir.
+
+MIN-0419-00995
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: comment_critique: Sostener hábitos así exige más energía de la que traigo; se me haría pesado.
+
+MIN-0419-01045
+  P: comment_critique: Le llama la atención pero prefiere verificar detalles antes de confiar; con alta sensibilidad al precio duda que valga 149 MXN sin saber qué incluye.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-01331
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: ignore: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-01616
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptico: coincide con la duda y comenta que le falta información concreta.
+  S: comment_critique: No le creo mucho a estas apps; prefiero no arriesgar mis datos de ahorro.
+
+MIN-0419-01681
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-01949
+  P: comment_support: Aprende activamente y valora la claridad; probar un presupuesto de ejemplo le resulta útil, aunque el precio de 149 MXN la hace cautelosa.
+  Q: share: Aprendiz activa y curiosa, valora la claridad y la simplicidad de la app; su alta presión social la lleva a compartir un recurso útil con sus contactos.
+  R: share: Muy influida por su entorno y con baja desconfianza: le gusta la idea de practicar un plan de ahorro y lo comparte.
+  S: comment_support: Un plan de ahorro semanal me interesa; a mis 46 años ordenar los gastos de la casa me vendría bien.
+
+MIN-0419-02002
+  P: comment_critique: Su alta desconfianza y baja curiosidad lo llevan a sumarse a la duda del contacto; el precio no le pesa, pero la propuesta no lo convence.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: comment_critique: No le creo a una app que promete ordenar mis gastos; se me hace riesgosa, aunque aprender me interese.
+
+MIN-0419-02375
+  P: comment_support: Le interesan los hábitos y el ahorro; con curiosidad alta pediría detalles del presupuesto de ejemplo antes de decidir, sin compartir aún.
+  Q: read_silent: (no publica)
+  R: comment_support: Le interesan hábitos y ahorro, y probar el presupuesto de ejemplo encaja con su forma de comprobar detalles antes.
+  S: comment_critique: Me interesan los hábitos, pero registrar gastos cada semana me suena a demasiado esfuerzo para mi energía.
+
+MIN-0419-02786
+  P: comment_support: Le interesa aprender y ahorrar; el presupuesto de ejemplo le da práctica concreta sin pagar, aunque no comparte por privacidad.
+  Q: read_silent: (no publica)
+  R: share: Le parecen útiles los ejemplos concretos y la idea de practicar ahorro; lo comparte con su red.
+  S: comment_support: Suena bien para aprender a registrar gastos; me gustaría ver ese presupuesto de ejemplo.
+
+MIN-0419-03006
+  P: comment_support: Le interesa practicar hábitos de ahorro y pediría un ejemplo concreto; el precio le frena un poco, pero valora la prueba gratuita.
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-03660
+  P: comment_support: Aprendiz activa y con alta afinidad: le interesa practicar; prefiere probar el presupuesto de ejemplo antes de decidir.
+  Q: read_silent: (no publica)
+  R: comment_support: Le interesa aprender hábitos y ahorro; baja desconfianza y poco peso del precio. Querría ver el presupuesto de ejemplo antes de decidir.
+  S: read_silent: (no publica)
+
+MIN-0419-03696
+  P: comment_support: Busca practicar hábitos y ahorro; valora probar el presupuesto de ejemplo antes de pagar y el precio cabe en su disponible.
+  Q: read_silent: (no publica)
+  R: comment_support: Aprendiz activo interesado en ahorro y hábitos; la afinidad es alta y el precio bajo, aunque su curiosidad es moderada.
+  S: read_silent: (no publica)
+
+MIN-0419-04033
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Principiante con poco escepticismo y precio holgado: le interesa el primer paso sencillo y probar el ejemplo.
+  S: read_silent: (no publica)
+
+MIN-0419-04265
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Curiosa y clara: pregunta por el ejemplo concreto y el costo antes de decidir.
+  S: read_silent: (no publica)
+
+MIN-0419-04740
+  P: comment_critique: Su curiosidad la lleva a mirar, pero su escepticismo y baja apertura la hacen dudar; prefiere comprobar detalles antes de pagar.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: comment_support: Dos personas a cargo y aún así me late probar el presupuesto de ejemplo; soñar con viajar me anima.
+
+MIN-0419-04770
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-05637
+  P: comment_support: Curioso y abierto; el precio es bajo frente a su ingreso y le atrae probar el presupuesto de ejemplo, aunque quiere verificar privacidad y detalles antes de decidir.
+  Q: read_silent: (no publica)
+  R: comment_support: Le atrae practicar ahorro y probar el ejemplo, pero el precio lo hace desconfiar.
+  S: comment_support: Qué bueno que dejen probar un presupuesto de ejemplo; se ve útil para el ahorro.
+
+MIN-0419-06286
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Le atrae ahorrar para viajar, pero es escéptico y sensible al precio: duda de que valga la pena sin ver resultados claros.
+  S: read_silent: (no publica)
+
+MIN-0419-06305
+  P: comment_critique: Le interesa aprender y el precio es accesible, pero su alto escepticismo la hace dudar; pediría detalles antes de probar.
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptica y desconfiada; duda de que la app aporte algo real más allá de lo que ya puede hacer gratis.
+  S: read_silent: (no publica)
+
+MIN-0419-06701
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_support: Curiosa, con poca desconfianza y paciencia; valora poder practicar con un ejemplo concreto antes de pagar.
+  S: ignore: (no publica)
+
+MIN-0419-06876
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-07100
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptica y sensible al precio; el mensaje poco convincente refuerza su desconfianza.
+  S: comment_critique: 149 pesos ya es caro para mí; con lo que me queda no alcanza.
+
+MIN-0419-07374
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Principiante escéptico: quiere comprobar detalles y coincide en que la propuesta no convence del todo.
+  S: read_silent: (no publica)
+
+MIN-0419-07467
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-07566
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-07876
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-07984
+  P: read_silent: (no publica)
+  Q: ignore: (no publica)
+  R: read_silent: (no publica)
+  S: ignore: (no publica)
+
+MIN-0419-08626
+  P: comment_critique: Escéptico y afín a verificar detalles; la oferta le atrae poco y coincide con la duda del mensaje.
+  Q: read_silent: (no publica)
+  R: read_silent: (no publica)
+  S: read_silent: (no publica)
+
+MIN-0419-08883
+  P: comment_critique: Revisa herramientas con ojo crítico: quiere comprobar detalles y le pesa el precio antes de recomendarla; probaría el presupuesto de ejemplo gratis, sin compartir aún.
+  Q: comment_critique: Escéptica y muy sensible al precio: 149 MXN le parece alto sin ver detalles; prefiere comprobar el valor real antes de recomendarla.
+  R: comment_critique: Muy sensible al precio: 149 MXN le parece caro frente al presupuesto disponible, duda de la app.
+  S: ignore: (no publica)
+
+MIN-0419-09090
+  P: comment_critique: Le interesa evaluar herramientas, pero la oferta le genera poca afinidad; coincide con la duda y pide una explicación breve y clara.
+  Q: read_silent: (no publica)
+  R: comment_support: Precio poco relevante para él y cierta apertura; comenta con interés buscando una explicación breve.
+  S: comment_support: Nadie depende de mí y eso me da chance de aprender a armar mi presupuesto; se ve buena para empezar.
+
+MIN-0419-09209
+  P: read_silent: (no publica)
+  Q: read_silent: (no publica)
+  R: comment_critique: Como facilitadora duda del valor: afinidad baja y precio alto para lo que ofrece.
+  S: ignore: (no publica)
+
+MIN-0419-09326
+  P: comment_critique: Valora claridad y ejemplos concretos; el mensaje no los muestra y solo repite una descripción, así que duda antes de recomendarla.
+  Q: read_silent: (no publica)
+  R: ignore: (no publica)
+  S: comment_critique: A los 70 ya me cansa andar registrando cada gasto; pide demasiada energía.
+
+MIN-0419-09446
+  P: comment_critique: Escéptico y detallista: preguntaría por privacidad de datos y qué aporta de más; el precio le pesa frente a su presupuesto.
+  Q: read_silent: (no publica)
+  R: comment_critique: Muy escéptico y curioso: exige detalles, privacidad y precio antes de confiar.
+  S: comment_critique: Registrar gastos cada semana me pediría tiempo que no tengo; por eso dudo.
+
+MIN-0419-09465
+  P: comment_critique: Escéptica y celosa de su privacidad; antes de probar querría saber cómo tratan sus datos y si puede exportarlos.
+  Q: read_silent: (no publica)
+  R: comment_critique: Facilitadora exigente: revisa qué aporta la herramienta y el mensaje tibio no le da razones ni detalles claros.
+  S: read_silent: (no publica)
+
+MIN-0419-09815
+  P: comment_critique: Muy escéptica y con poca curiosidad; el mensaje no muestra prueba concreta y 149 MXN pesa frente a su disponible de 1274 MXN.
+  Q: ignore: (no publica)
+  R: comment_critique: Como facilitadora revisa qué aporta la herramienta; el mensaje es vago y sin ejemplos concretos, así que pide más antes de recomendarla.
+  S: comment_critique: Tengo empleo, pero no le creo: ¿quién ve mis gastos si los registro ahí? Me suena riesgoso.
+
+MIN-0419-09837
+  P: comment_critique: Escéptico y muy sensible al precio: coincide con la duda del contacto y pediría una explicación breve antes de probar nada.
+  Q: read_silent: (no publica)
+  R: comment_critique: Poca afinidad y precio alto: cuestiona si 149 MXN se justifican frente a la prueba.
+  S: share: Lo comparto con quienes cuidan a alguien: vale la pena practicar un plan de ahorro.

@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "c98ee5fb235ce03c46e117dacf837833a4ea439b57dcd45ae085185eca8bd932",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-02795",
+ "ids": [
+  "MIN-0419-02795"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "0ca17402000d1d5e0664a14d17c35c3c475a8cbb8edf409411c6bfdeeabfb43c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:44.914Z",
+   "segundos": 13.135,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 1018,
+    "total_tokens": 1674,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 936
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 656,
+  "completion_tokens": 1018,
+  "total_tokens": 1674,
+  "reasoning_tokens": 936,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le interesa ahorrar y la oferta encaja; el precio es manejable, aunque el mensaje promete de más y valora más explicación."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa ahorrar y la oferta encaja; el precio es manejable, aunque el mensaje promete de más y valora más explicación.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5j65f_ew49yz",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 656,
+  "completion_tokens": 1018,
+  "total_tokens": 1674,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 936
+  }
+ }
+}

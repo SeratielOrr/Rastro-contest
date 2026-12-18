@@ -1,0 +1,42 @@
+{
+  "version": "nimbo-auditoria-1",
+  "rules": "0.1",
+  "run": "n419-498d5f02f39e58d4",
+  "seed": 419,
+  "population": 10000,
+  "headlines": {
+    "A": "Las fotos de tu grupo, incluso sin internet.",
+    "B": "Guarda sin internet. Comparte al reconectarte."
+  },
+  "question": "¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?",
+  "worldSha256": "a67f7c9c44f1109f053287854f5c1c7e76d3ea150c1ee7be97f096fb635ef45b",
+  "eventsSha256": {
+    "A": "bed1154977d25bc33af858f894ef03d1b3e10f6687b7bd359d1df33e2052729c",
+    "B": "ef7ed0f3b6e9cebae86dcfb1013357bb89a56b4d6fd83834e62d581aa7879abe"
+  },
+  "A": {
+    "headline": "Las fotos de tu grupo, incluso sin internet.",
+    "messages": 554,
+    "threads": 497,
+    "initial": 6000,
+    "impressions": 7282,
+    "reach": 6528,
+    "social": 1282,
+    "firstSocial": 528,
+    "firstCross": 15
+  },
+  "B": {
+    "headline": "Guarda sin internet. Comparte al reconectarte.",
+    "messages": 551,
+    "threads": 495,
+    "initial": 6000,
+    "impressions": 7275,
+    "reach": 6523,
+    "social": 1275,
+    "firstSocial": 523,
+    "firstCross": 15
+  },
+  "chars": 153296,
+  "bytes": 158205,
+  "promptSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb"
+}

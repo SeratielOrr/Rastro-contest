@@ -1,0 +1,33 @@
+{
+ "tipo": "receta",
+ "id": "barrio-con-dinero",
+ "base": "bolsillo-10000",
+ "descripcion": "Las familias con más ingreso se juntan casi siempre entre ellas, y ganan 50 % más.",
+ "cambios": [
+  {
+   "fijar": "grupos.homofilia",
+   "valor": 0.95
+  },
+  {
+   "factor_ingreso": 1.5,
+   "filtro": {
+    "campo": "genotipo.u_ingreso",
+    "mayor_o_igual": 0.8
+   }
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "sube la parte de contactos de grupo del mismo estrato",
+   "compara": "variante_vs_base",
+   "mide": "grupos.mismo_estrato_pct",
+   "signo": "+"
+  },
+  {
+   "nombre": "sube el dinero medio del 20 % con más suerte de ingreso",
+   "compara": "variante_vs_base",
+   "mide": "media(fenotipo.dinero | genotipo.u_ingreso >= 0.8)",
+   "signo": "+"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07100",
+ "ids": [
+  "MIN-0419-07100"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "e0029f52727211b746265ac6152b312a28286e0d8ab1741b1438e41933140eff",
+ "bytes_prompt": 2128,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 6.784,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 85,
+    "reasoning": 109,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00017850000000000003,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-07100\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.14, \"reason\": \"Escéptica y con poco dinero disponible; duda que la app ayude y le pesa el precio, aunque el ahorro le interesa.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 14.629,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 85,
+    "reasoning": 707,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00047789999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-07100\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptica ante un mensaje que solo repite el llamado sin explicar qué hace la app; además el precio casi agota su disponible.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07100",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptica ante un mensaje que solo repite el llamado sin explicar qué hace la app; además el precio casi agota su disponible."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

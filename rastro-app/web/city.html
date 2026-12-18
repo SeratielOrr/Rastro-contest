@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#faf9f2">
+ <title>Rastro · Ciudad de Mins</title>
+ <link rel="icon" href="/art/rastro.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="/shell.css">
+ <link rel="stylesheet" href="/city.css">
+</head>
+<body>
+ <header class="c-bar">
+  <a class="c-id" href="/" aria-label="Rastro, volver al parque"><img src="/art/rastro.svg" alt="">Rastro</a>
+  <label class="c-field">Caso
+   <select id="case" aria-label="Población del caso"></select>
+  </label>
+  <div class="c-arms" role="group" aria-label="Variante">
+   <button data-arm="A" aria-pressed="false">A</button><button data-arm="B" aria-pressed="true">B</button>
+  </div>
+  <label class="c-field">Capa
+   <select id="layer" aria-label="Capa del mapa"></select>
+  </label>
+  <label class="c-field">Segmento
+   <select id="segment" aria-label="Filtrar por segmento"></select>
+  </label>
+  <label class="c-field" id="placeField" hidden>Lugar
+   <select id="place" aria-label="Filtrar por lugar de México"></select>
+  </label>
+  <label class="c-field" id="roleField" hidden>Papel
+   <select id="role" aria-label="Filtrar por papel en el hogar"></select>
+  </label>
+  <form id="searchForm" class="c-search" role="search">
+   <label for="search" class="c-sr">Buscar Min por código o nombre</label>
+   <input id="search" type="search" placeholder="MIN-0419-03975 o nombre" autocomplete="off">
+   <button type="submit">Buscar</button>
+  </form>
+  <button id="tour" class="c-tour">Recorrido hb17</button>
+ </header>
+ <main class="c-main">
+  <section class="c-stage" aria-label="Mapa de la ciudad">
+   <canvas id="map" tabindex="0" role="application" aria-roledescription="mapa" aria-label="Mapa isométrico de la ciudad" aria-describedby="mapHelp"></canvas>
+   <p id="mapHelp" class="c-sr">Flechas: mover. Más y menos: acercar y alejar. Cero: ciudad completa. Intro o espacio: seleccionar lo del centro. Escape o retroceso: volver. Lo seleccionado se describe en el panel de detalle.</p>
+   <div class="c-hud c-where" id="where" aria-live="polite"></div>
+   <div class="c-hud c-zoom" role="group" aria-label="Cámara">
+    <button data-zoom="ciudad" title="Ver la ciudad completa">Ciudad</button>
+    <button data-zoom="barrio" title="Encuadrar el barrio">Barrio</button>
+    <button data-zoom="manzana" title="Encuadrar la manzana">Manzana</button>
+    <button data-act="out" aria-label="Alejar">−</button>
+    <button data-act="in" aria-label="Acercar">+</button>
+    <button data-act="back" id="back" aria-label="Volver al punto anterior" disabled>Volver</button>
+   </div>
+   <div class="c-hud c-legend" id="legend"></div>
+   <div class="c-hud c-time" role="group" aria-label="Reproducción">
+    <button data-time="start" aria-label="Primer día">⏮</button>
+    <button data-time="prev" aria-label="Día anterior">◀</button>
+    <button data-time="play" id="play" aria-label="Reproducir">▶</button>
+    <button data-time="next" aria-label="Día siguiente">▶▶</button>
+    <input id="day" type="range" min="1" max="14" value="14" aria-label="Día">
+    <span id="clock" aria-live="polite"></span>
+    <span class="c-steps" id="steps" hidden>
+     <button data-step="-1" aria-label="Salto anterior del hilo">Salto −</button>
+     <button data-step="1" aria-label="Salto siguiente del hilo">Salto +</button>
+    </span>
+   </div>
+  </section>
+  <aside class="c-panel" aria-label="Detalle">
+   <nav class="c-tabs" role="tablist" aria-label="Detalle">
+    <button role="tab" id="tab-place" data-tab="place" aria-selected="true" aria-controls="detail" tabindex="0">Lugar</button>
+    <button role="tab" id="tab-min" data-tab="min" aria-selected="false" aria-controls="detail" tabindex="-1">Min</button>
+    <button role="tab" id="tab-thread" data-tab="thread" aria-selected="false" aria-controls="detail" tabindex="-1">Hilo</button>
+    <button role="tab" id="tab-route" data-tab="route" aria-selected="false" aria-controls="detail" tabindex="-1">Ruta</button>
+    <button role="tab" id="tab-market" data-tab="market" aria-selected="false" aria-controls="detail" tabindex="-1">Mercado</button>
+   </nav>
+   <div id="detail" class="c-detail" role="tabpanel" tabindex="-1" aria-labelledby="tab-place"></div>
+  </aside>
+ </main>
+ <div id="status" class="c-status" role="status" hidden></div>
+ <noscript>Activa JavaScript para explorar la ciudad.</noscript>
+ <script type="module" src="/shell.js"></script>
+ <script type="module" src="/city.js"></script>
+</body>
+</html>

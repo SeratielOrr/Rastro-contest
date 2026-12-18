@@ -1,0 +1,6 @@
+https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/microdatos/enigh2024_ns_concentradohogar_csv.zip sha256=f5a36e6703ff9d0fb62f6205232c5f48253f1f263b38a47503d1fd52625513a0
+tabla: enigh2024_margen_dentro_de_decil.csv (script datos/mexico/scripts/margen2024.py; usa enigh2024.py para leer y para los deciles)
+margen_h = (ingreso monetario - gasto monetario) / ingreso corriente del hogar; deciles de hogares dentro del lugar por ingreso corriente, ponderados con factor
+hogares con ingreso corriente <= 0 (sin margen, fuera de los cuantiles): 6
+comprobacion: % de hogares con gasto monetario > ingreso monetario, por lugar (aqui / enigh2024_ingreso_hogar_por_lugar.csv): cdmx 29.28 / 29.28; ciudad_grande 25.59 / 25.59; ciudad_chica 29.78 / 29.78; rural 35.08 / 35.08; nacional 29.06 / 29.06; diferencia maxima 0.004 pp
+comprobacion: n de muestra por lugar y decil = enigh2024_deciles_dentro_de_lugar.csv: ok

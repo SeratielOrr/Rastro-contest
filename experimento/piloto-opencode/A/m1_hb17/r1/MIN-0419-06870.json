@@ -1,0 +1,83 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-06870",
+ "ids": [
+  "MIN-0419-06870"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4021b04ea7fb3adcdba15688039ccf6397fafa6281260770c435ce7cdbcf50f6",
+ "bytes_prompt": 2129,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 55.389,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797123018624,\"sessionID\":\"ses_d931f9c02ffeSOA7tnzd8fOV9K\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 2,
+   "segundos": 10.727,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1138,
+    "output": 94,
+    "reasoning": 672,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00049936,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-06870\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.6, \"reason\": \"Curioso y ahorrador; el presupuesto de ejemplo gratuito encaja con su primer paso sencillo. Comenta con interés, pero su escepticismo lo frena de compartir.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 23.775,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1136,
+    "output": 79,
+    "reasoning": 560,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00043566000000000004,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-06870\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Le interesa el ahorro, pero su escepticismo y su costumbre de revisar detalles lo llevan a dudar antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 2,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06870",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le interesa el ahorro, pero su escepticismo y su costumbre de revisar detalles lo llevan a dudar antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

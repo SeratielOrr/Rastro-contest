@@ -1,0 +1,737 @@
+{
+ "version": "proposal-1",
+ "project": {
+  "id": "r10-plausible",
+  "files": [
+   {
+    "name": "README.md",
+    "lines": 143,
+    "bytes": 12690,
+    "sha256": "48cb983fc85b3fbd91d9cdeaba6864b13d35de5a1e7cd160ab6764b9318ae69f"
+   },
+   {
+    "name": "data-policy.html",
+    "lines": 272,
+    "bytes": 9078,
+    "sha256": "ae8e30cce26a6a8c0ee510fd6ac2219c49589d2d2a090ca2bfb440fc65163e37",
+    "converted": "html-to-text"
+   },
+   {
+    "name": "landing.html",
+    "lines": 380,
+    "bytes": 8950,
+    "sha256": "aeba1f1263f57012d7f170efbb23fdfb7ae691d29012895530840fcf1f437101",
+    "converted": "html-to-text"
+   },
+   {
+    "name": "privacy-focused.html",
+    "lines": 257,
+    "bytes": 9670,
+    "sha256": "f9c634d2e49a0ce97c34e4b41592dd106c9b1234a71ee6bf41b664af32ed8f0f",
+    "converted": "html-to-text"
+   },
+   {
+    "name": "self-hosted.html",
+    "lines": 235,
+    "bytes": 10112,
+    "sha256": "56296d331b4de92f33c7dd3a2e7bd14e126b7c9c6a0ca35d34e33395ab0e372c",
+    "converted": "html-to-text"
+   }
+  ],
+  "skipped": [],
+  "tokens_estimate": 16207
+ },
+ "reader": {
+  "endpoint": "https://api.subq.ai/v1",
+  "request_hash": "326cdb353e03ef1508c7937c98177decfb3dcdd958e24e8972c6c4b6a5df241a",
+  "response_hash": "d8e049bc16b9136e517381b1d1d8a22ab2363965c44a0a625e8d39625374869a",
+  "usage": {
+   "input": 16049,
+   "output": 17627
+  },
+  "invalid": null,
+  "mode": "replay",
+  "model": "subq-savant-1.4",
+  "read": "full",
+  "left_out": [],
+  "thin": false
+ },
+ "card": {
+  "name": {
+   "text": "Plausible Analytics",
+   "evidence": {
+    "file": "README.md",
+    "line": 16,
+    "quote": "[Plausible Analytics](https://plausible.io/) is an open source, privacy-first web analytics tool."
+   }
+  },
+  "promise": {
+   "text": "Easy to use, privacy-friendly Google Analytics alternative with no cookies and EU hosting.",
+   "evidence": {
+    "file": "landing.html",
+    "line": 72,
+    "quote": "Easy to use and privacy-friendly Google Analytics alternative"
+   }
+  },
+  "price": {
+   "text": "Starter $9/month, Growth $14/month, Business $19/month, Enterprise custom; 30-day free trial.",
+   "amount": 9,
+   "currency": "USD",
+   "evidence": {
+    "file": "landing.html",
+    "line": 174,
+    "quote": "$9 /month"
+   }
+  },
+  "asks": {
+   "money": {
+    "text": "A recurring subscription for the managed cloud service; self-hosting avoids Plausible fees but you pay for your own infrastructure.",
+    "evidence": {
+     "file": "README.md",
+     "line": 69,
+     "quote": "We charge a subscription to sustainably develop, maintain and improve the product over the long term."
+    }
+   },
+   "time": {
+    "text": "About two minutes to set up on the cloud; self-hosting adds ongoing maintenance time.",
+    "evidence": {
+     "file": "README.md",
+     "line": 86,
+     "quote": "Takes ~2 minutes to set up"
+    }
+   },
+   "data": {
+    "text": "A script tag on your site that sends page URLs, referrers, events and any custom properties you configure.",
+    "evidence": {
+     "file": "privacy-focused.html",
+     "line": 144,
+     "quote": "Add a single script tag to your site and you’re collecting data."
+    }
+   },
+   "risk": {
+    "text": "If you self-host, you take on uptime, backups, security and upgrades yourself.",
+    "evidence": {
+     "file": "self-hosted.html",
+     "line": 106,
+     "quote": "When you self-host, the work we do for cloud customers becomes your work."
+    }
+   }
+  },
+  "audience": [
+   {
+    "text": "Ecommerce, SaaS, agencies, creators and publishers, public sector, white-label analytics and enterprise teams.",
+    "evidence": {
+     "file": "landing.html",
+     "line": 17,
+     "quote": "Who it's for"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "text": "Social channels: X, Bluesky, LinkedIn and Mastodon, plus GitHub and the Plausible blog.",
+    "evidence": {
+     "file": "README.md",
+     "line": 135,
+     "quote": "follow us on [X (formerly Twitter)](https://twitter.com/plausiblehq), [Bluesky](https://bsky.app/profile/plausible.io), [LinkedIn](https://www.linkedin.com/company/plausible-analytics/) and [Mastodon](https://fosstodon.org/@plausible)."
+    }
+   }
+  ],
+  "messages": {
+   "A": {
+    "text": "Easy to use and privacy-friendly Google Analytics alternative.",
+    "evidence": {
+     "file": "landing.html",
+     "line": 72,
+     "quote": "Easy to use and privacy-friendly Google Analytics alternative"
+    }
+   },
+   "B": {
+    "text": "Ready to ditch Google Analytics?",
+    "evidence": {
+     "file": "landing.html",
+     "line": 270,
+     "quote": "Ready to ditch Google Analytics?"
+    }
+   }
+  }
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "claim": "The product is open source and publicly auditable.",
+   "file": "privacy-focused.html",
+   "line": 106,
+   "quote": "Plausible Analytics is open source software ."
+  },
+  {
+   "id": "c02",
+   "claim": "It uses no cookies or persistent visitor identifiers.",
+   "file": "data-policy.html",
+   "line": 95,
+   "quote": "We don’t use cookies or generate persistent visitor identifiers."
+  },
+  {
+   "id": "c03",
+   "claim": "No cookie banner is required.",
+   "file": "privacy-focused.html",
+   "line": 130,
+   "quote": "No cookie banner required."
+  },
+  {
+   "id": "c04",
+   "claim": "It is GDPR, CCPA and PECR compliant.",
+   "file": "README.md",
+   "line": 19,
+   "quote": "GDPR, CCPA, PECR compliant"
+  },
+  {
+   "id": "c05",
+   "claim": "Website data never leaves the EU.",
+   "file": "README.md",
+   "line": 90,
+   "quote": "Your website data never leaves the EU."
+  },
+  {
+   "id": "c06",
+   "claim": "The script is 2.5KB gzipped versus GA4's 135KB.",
+   "file": "privacy-focused.html",
+   "line": 121,
+   "quote": "Our script is 2.5KB gzipped versus GA4’s 135KB"
+  },
+  {
+   "id": "c07",
+   "claim": "The script is 54 times smaller than Google Analytics.",
+   "file": "landing.html",
+   "line": 153,
+   "quote": "Our script is 54 times smaller than Google Analytics."
+  },
+  {
+   "id": "c08",
+   "claim": "There is a 30-day free trial with no credit card required.",
+   "file": "landing.html",
+   "line": 162,
+   "quote": "Sign up for 30-day free trial. No credit card required."
+  },
+  {
+   "id": "c09",
+   "claim": "The Starter plan costs $9/month.",
+   "file": "landing.html",
+   "line": 174,
+   "quote": "$9 /month"
+  },
+  {
+   "id": "c10",
+   "claim": "The Growth plan costs $14/month.",
+   "file": "landing.html",
+   "line": 200,
+   "quote": "$14 /month"
+  },
+  {
+   "id": "c11",
+   "claim": "The Business plan costs $19/month.",
+   "file": "landing.html",
+   "line": 224,
+   "quote": "$19 /month"
+  },
+  {
+   "id": "c12",
+   "claim": "Enterprise pricing is custom, by contact.",
+   "file": "landing.html",
+   "line": 251,
+   "quote": "Contact us"
+  },
+  {
+   "id": "c13",
+   "claim": "It is trusted by thousands of organizations including Stripe, Mozilla, MongoDB, Harvard and Sentry.",
+   "file": "landing.html",
+   "line": 105,
+   "quote": "From small sites to hundreds of millions of monthly visitors, Plausible is trusted by thousands of organizations, including Stripe, Mozilla, MongoDB, Harvard University and Sentry."
+  },
+  {
+   "id": "c14",
+   "claim": "It has over 23,000 paying customers.",
+   "file": "landing.html",
+   "line": 149,
+   "quote": "over 23,000 paying customers"
+  },
+  {
+   "id": "c17",
+   "claim": "Self-hosted Community Edition users pay no fees to Plausible.",
+   "file": "README.md",
+   "line": 107,
+   "quote": "You never have to pay any fees to us."
+  },
+  {
+   "id": "c18",
+   "claim": "Community Edition is licensed under AGPLv3 or later.",
+   "file": "README.md",
+   "line": 139,
+   "quote": "Plausible CE is open source under the GNU Affero General Public License Version 3 (AGPLv3) or any later version."
+  },
+  {
+   "id": "c19",
+   "claim": "Cloud setup takes about two minutes.",
+   "file": "README.md",
+   "line": 86,
+   "quote": "Takes ~2 minutes to set up"
+  },
+  {
+   "id": "c20",
+   "claim": "No personal data or IP addresses are stored, and no cookies or persistent identifiers are used.",
+   "file": "README.md",
+   "line": 34,
+   "quote": "No personal data or IP addresses are stored, and no cookies or persistent identifiers are used."
+  },
+  {
+   "id": "c21",
+   "claim": "The daily salt is rotated and deleted every 24 hours.",
+   "file": "data-policy.html",
+   "line": 119,
+   "quote": "The salt is rotated and deleted every 24 hours."
+  },
+  {
+   "id": "c22",
+   "claim": "Customers can delete their account and site data at any time.",
+   "file": "data-policy.html",
+   "line": 150,
+   "quote": "You can delete your account and your site data at any time."
+  },
+  {
+   "id": "c23",
+   "claim": "Data is not sold and is only shared with service providers needed to run the service.",
+   "file": "data-policy.html",
+   "line": 148,
+   "quote": "We do not sell your data and only share it with trusted service providers where necessary to operate and provide the service."
+  },
+  {
+   "id": "c24",
+   "claim": "Data is not used for advertising, profiling or monetization.",
+   "file": "data-policy.html",
+   "line": 149,
+   "quote": "Your data is not used for advertising, profiling or monetization."
+  },
+  {
+   "id": "c25",
+   "claim": "Google Search Console integration brings keyword data into the dashboard.",
+   "file": "README.md",
+   "line": 50,
+   "quote": "Integrate with Google Search Console to get accurate keyword data directly in your dashboard."
+  },
+  {
+   "id": "c26",
+   "claim": "Funnels and actual user journeys are available.",
+   "file": "landing.html",
+   "line": 99,
+   "quote": "Measure drop-off across a fixed sequence of steps. Or explore the paths visitors actually take to discover flows you didn't predict."
+  },
+  {
+   "id": "c27",
+   "claim": "It tracks traffic coming from AI tools.",
+   "file": "landing.html",
+   "line": 83,
+   "quote": "Track AI traffic"
+  },
+  {
+   "id": "c28",
+   "claim": "An AI assistant can query stats through MCP.",
+   "file": "landing.html",
+   "line": 92,
+   "quote": "Ask your AI assistant about your stats"
+  },
+  {
+   "id": "c29",
+   "claim": "Bot filtering is built in.",
+   "file": "landing.html",
+   "line": 101,
+   "quote": "Built-in bot filtering"
+  },
+  {
+   "id": "c30",
+   "claim": "Cloud bot filtering excludes about 32K data-center IP ranges by default.",
+   "file": "README.md",
+   "line": 103,
+   "quote": "We exclude ~32K data center IP ranges (i.e. a lot of bot IP addresses) by default."
+  },
+  {
+   "id": "c31",
+   "claim": "Community Edition is community supported only.",
+   "file": "self-hosted.html",
+   "line": 102,
+   "quote": "Self-hosting is community supported only."
+  },
+  {
+   "id": "c32",
+   "claim": "Community Edition is a long-term release published twice per year.",
+   "file": "self-hosted.html",
+   "line": 97,
+   "quote": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+  },
+  {
+   "id": "c33",
+   "claim": "Marketing funnels, user journeys, ecommerce revenue goals, SSO and sites API are not available in Community Edition.",
+   "file": "self-hosted.html",
+   "line": 98,
+   "quote": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+  },
+  {
+   "id": "c34",
+   "claim": "The company is independent, self-funded and a team of 11.",
+   "file": "landing.html",
+   "line": 159,
+   "quote": "We're a completely independent, self-funded, bootstrapped and profitable team of 11, running since 2018."
+  },
+  {
+   "id": "c35",
+   "claim": "The legal entity is incorporated in Estonia.",
+   "file": "data-policy.html",
+   "line": 141,
+   "quote": "The legal entity is incorporated in Estonia."
+  },
+  {
+   "id": "c36",
+   "claim": "Main servers run on renewable energy in Falkenstein, Germany, owned by Hetzner.",
+   "file": "privacy-focused.html",
+   "line": 111,
+   "quote": "Our main servers are powered by renewable energy in Falkenstein, Germany, and owned by Hetzner, a European company."
+  },
+  {
+   "id": "c37",
+   "claim": "Cloud users see only aggregated stats in the dashboard.",
+   "file": "README.md",
+   "line": 105,
+   "quote": "You can only see the stats aggregated in the dashboard."
+  },
+  {
+   "id": "c38",
+   "claim": "Cloud customers get support from the people who build and maintain Plausible.",
+   "file": "README.md",
+   "line": 106,
+   "quote": "Real support delivered by real human beings who build and maintain Plausible."
+  }
+ ],
+ "contradictions": [
+  {
+   "id": "x01",
+   "a": {
+    "file": "README.md",
+    "line": 103,
+    "quote": "We exclude ~32K data center IP ranges (i.e. a lot of bot IP addresses) by default."
+   },
+   "b": {
+    "file": "self-hosted.html",
+    "line": 99,
+    "quote": "We exclude ~40,800 data center IP ranges (i.e. a lot of bot IP addresses) by default."
+   },
+   "why": "Both describe the same advanced bot filtering on Plausible Cloud, but the number of excluded data-center IP ranges differs by roughly 8,800."
+  },
+  {
+   "id": "x02",
+   "a": {
+    "file": "privacy-focused.html",
+    "line": 127,
+    "quote": "We generate a random string of letters and numbers to calculate unique visitors on a given day and reset this string daily."
+   },
+   "b": {
+    "file": "data-policy.html",
+    "line": 117,
+    "quote": "hash(daily_salt + website_domain + ip_address + user_agent)"
+   },
+   "why": "One page says the daily visitor identifier is a random string, while the data policy says it is a deterministic hash of the IP address and User-Agent; a random string is not derived from those inputs."
+  }
+ ],
+ "objections": [
+  {
+   "id": "o01",
+   "label": "Not free like GA",
+   "why": "Teams already get Google Analytics for free, so a recurring subscription is a hard sell before value is proven.",
+   "origin": "model",
+   "evidence": {
+    "file": "README.md",
+    "line": 69,
+    "quote": "We charge a subscription to sustainably develop, maintain and improve the product over the long term."
+   }
+  },
+  {
+   "id": "o02",
+   "label": "Self-hosting is real work",
+   "why": "Self-hosters inherit backups, uptime, capacity, security and upgrades.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 106,
+    "quote": "When you self-host, the work we do for cloud customers becomes your work."
+   }
+  },
+  {
+   "id": "o03",
+   "label": "CE lacks key features",
+   "why": "Funnels, user journeys, revenue goals, SSO and sites API are missing from the free edition.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 98,
+    "quote": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+   }
+  },
+  {
+   "id": "o04",
+   "label": "No official CE support",
+   "why": "A team whose self-hosted instance breaks has no official support channel.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 102,
+    "quote": "Self-hosting is community supported only."
+   }
+  },
+  {
+   "id": "o05",
+   "label": "Twice-yearly CE releases",
+   "why": "Self-hosters may wait up to six months for new features and fixes.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 97,
+    "quote": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+   }
+  },
+  {
+   "id": "o06",
+   "label": "No raw data in cloud",
+   "why": "Data teams that want event-level access cannot get it from the cloud dashboard.",
+   "origin": "model",
+   "evidence": {
+    "file": "README.md",
+    "line": 105,
+    "quote": "You can only see the stats aggregated in the dashboard."
+   }
+  },
+  {
+   "id": "o07",
+   "label": "Still records city",
+   "why": "Privacy-sensitive buyers may balk that location is stored down to city level.",
+   "origin": "model",
+   "evidence": {
+    "file": "data-policy.html",
+    "line": 110,
+    "quote": "Location is recorded only as country, region and city, never as an exact location."
+   }
+  },
+  {
+   "id": "o08",
+   "label": "IPs are still processed",
+   "why": "The cookie-free identifier is built from IP address and User-Agent, which some visitors distrust even if raw values are not stored.",
+   "origin": "model",
+   "evidence": {
+    "file": "data-policy.html",
+    "line": 119,
+    "quote": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+   }
+  },
+  {
+   "id": "o09",
+   "label": "Too few bells and whistles",
+   "why": "Power users may find the single-page dashboard too limited compared with GA4.",
+   "origin": "model",
+   "evidence": {
+    "file": "landing.html",
+    "line": 133,
+    "quote": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+   }
+  },
+  {
+   "id": "o10",
+   "label": "SSO only on Enterprise",
+   "why": "Growing teams that need single sign-on must jump to the custom-priced Enterprise plan.",
+   "origin": "model",
+   "evidence": {
+    "file": "landing.html",
+    "line": 260,
+    "quote": "Single Sign-On (SSO)"
+   }
+  },
+  {
+   "id": "o11",
+   "label": "Security fixes lag self-hosted",
+   "why": "On a self-hosted instance, a security fix protects you only after you apply it yourself.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 108,
+    "quote": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+   }
+  },
+  {
+   "id": "no-need",
+   "label": "Does not need it",
+   "why": "The person does not have the problem this project solves.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "none",
+   "label": "None",
+   "why": "The person has no objection.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "changes": [
+  {
+   "id": "k01",
+   "label": "Add a free entry tier",
+   "why": "A small free plan or longer trial would let cost-sensitive teams prove value before subscribing.",
+   "origin": "model",
+   "evidence": {
+    "file": "landing.html",
+    "line": 174,
+    "quote": "$9 /month"
+   }
+  },
+  {
+   "id": "k02",
+   "label": "Offer managed self-hosting",
+   "why": "A paid managed option for self-hosters would remove the infrastructure burden.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 106,
+    "quote": "When you self-host, the work we do for cloud customers becomes your work."
+   }
+  },
+  {
+   "id": "k03",
+   "label": "Unlock CE premium features",
+   "why": "Making funnels, journeys, revenue goals and SSO available in CE would close the feature gap.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 98,
+    "quote": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+   }
+  },
+  {
+   "id": "k04",
+   "label": "Paid CE support plan",
+   "why": "An official support subscription would give self-hosters a safety net.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 102,
+    "quote": "Self-hosting is community supported only."
+   }
+  },
+  {
+   "id": "k05",
+   "label": "Ship CE more often",
+   "why": "More frequent releases would narrow the feature and security gap.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 97,
+    "quote": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+   }
+  },
+  {
+   "id": "k06",
+   "label": "Raw event export on cloud",
+   "why": "Offering scheduled raw data exports below Enterprise would satisfy data teams.",
+   "origin": "model",
+   "evidence": {
+    "file": "README.md",
+    "line": 105,
+    "quote": "You can only see the stats aggregated in the dashboard."
+   }
+  },
+  {
+   "id": "k07",
+   "label": "Drop city-level location",
+   "why": "Storing only country or region would strengthen the privacy claim.",
+   "origin": "model",
+   "evidence": {
+    "file": "data-policy.html",
+    "line": 110,
+    "quote": "Location is recorded only as country, region and city, never as an exact location."
+   }
+  },
+  {
+   "id": "k08",
+   "label": "Publish the identifier audit",
+   "why": "An independent explanation of the daily hash would answer IP-processing doubts.",
+   "origin": "model",
+   "evidence": {
+    "file": "data-policy.html",
+    "line": 119,
+    "quote": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+   }
+  },
+  {
+   "id": "k09",
+   "label": "Show advanced features first",
+   "why": "Leading with funnels, AI traffic, MCP and custom properties would counter the 'too simple' perception.",
+   "origin": "model",
+   "evidence": {
+    "file": "landing.html",
+    "line": 133,
+    "quote": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+   }
+  },
+  {
+   "id": "k10",
+   "label": "SSO in Business tier",
+   "why": "Including SSO below Enterprise would keep growing teams from leaving.",
+   "origin": "model",
+   "evidence": {
+    "file": "landing.html",
+    "line": 260,
+    "quote": "Single Sign-On (SSO)"
+   }
+  },
+  {
+   "id": "k11",
+   "label": "Security release alerts",
+   "why": "Fast, clear security advisories and an update path would shrink the self-hosted gap.",
+   "origin": "model",
+   "evidence": {
+    "file": "self-hosted.html",
+    "line": 108,
+    "quote": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+   }
+  },
+  {
+   "id": "no-change",
+   "label": "No change would help",
+   "why": "Nothing in the offer would make the person try it.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "as-is",
+   "label": "Would try it as it is",
+   "why": "The person would try it without any change.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "verification": {
+  "checked": 75,
+  "verified": 73,
+  "dropped": [
+   {
+    "kind": "claim",
+    "id": "c15",
+    "reason": "quote shorter than 8 characters"
+   },
+   {
+    "kind": "claim",
+    "id": "c16",
+    "reason": "quote shorter than 8 characters"
+   }
+  ],
+  "normalisation": "Whitespace only: every run of whitespace (spaces, tabs, line breaks, no-break spaces) counts as one space, and leading and trailing whitespace is ignored. Letters, case, punctuation and quote marks must match byte for byte. A quote must start on the cited line and may run on for at most 4 more lines."
+ },
+ "warnings": [
+  "2 of 75 quotes did not match the file and their items were dropped."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07059",
+ "ids": [
+  "MIN-0419-07059"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "1878ebc24becdb65ee637abfb6a6ac7119fe4c2cde130bd1d27515a6b0b60400",
+ "bytes_prompt": 2134,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 59.879,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 748,
+    "output": 73,
+    "reasoning": 519,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003772,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.62,\"reason\":\"Le intriga probar un presupuesto de ejemplo sin pagar; encaja con su curiosidad y su necesidad de un primer paso claro.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Le intriga probar un presupuesto de ejemplo sin pagar; encaja con su curiosidad y su necesidad de un primer paso claro."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

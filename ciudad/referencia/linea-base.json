@@ -1,0 +1,531 @@
+{
+ "version": "ciudad-referencia-1",
+ "rules": "0.1",
+ "node": "v24.12.0",
+ "configuration": {
+  "sha256": "d8c8d5f5b06272225c7f039ece49b8fc912b53e962186b1cb93b4755b5a833ae",
+  "file": "rastro-app/evidence/campaign/configuration.json"
+ },
+ "bolsillo": {
+  "run": "c419-5e5ee60de5053065",
+  "population": 10000,
+  "hashes": {
+   "A": "bddcf1655f6e01eaa4872d3f6aa06f255145b59653b236d85824f65018d437b4",
+   "B": "adf0678769a07d00e742314e0e7d3f3559f251dc4fe448f33f2b461553ca4e26"
+  },
+  "events": {
+   "A": 21598,
+   "B": 22096
+  },
+  "cuts": {
+   "A": [
+    {
+     "day": 1,
+     "events": 1243,
+     "hash": "01e7eb345e09d7096c621e29479e6c1ea9a828bd03c6b82007b97b0fa7822bf7",
+     "impressions": 429,
+     "unique_exposed": 429,
+     "first_social": 0,
+     "never_public": 361,
+     "distinct_public_authors": 48,
+     "public_messages": 48,
+     "intents": 1,
+     "read_headline": 221
+    },
+    {
+     "day": 2,
+     "events": 2762,
+     "hash": "6924530ea26d9a79110924528df201a93f20a2ea50aa859e227afe545c0c52f6",
+     "impressions": 932,
+     "unique_exposed": 924,
+     "first_social": 66,
+     "never_public": 756,
+     "distinct_public_authors": 117,
+     "public_messages": 117,
+     "intents": 3,
+     "read_headline": 482
+    },
+    {
+     "day": 3,
+     "events": 4287,
+     "hash": "6bf2a5f949ddd2563394d792460f7af5cb92980c1acc3400149b43042be459b0",
+     "impressions": 1454,
+     "unique_exposed": 1427,
+     "first_social": 140,
+     "never_public": 1174,
+     "distinct_public_authors": 175,
+     "public_messages": 175,
+     "intents": 4,
+     "read_headline": 755
+    },
+    {
+     "day": 4,
+     "events": 5827,
+     "hash": "4b0591b54ded3ab86f21817e4e10776c56cb189cfef38565f1fa07ffcd26e244",
+     "impressions": 1971,
+     "unique_exposed": 1925,
+     "first_social": 209,
+     "never_public": 1581,
+     "distinct_public_authors": 245,
+     "public_messages": 245,
+     "intents": 6,
+     "read_headline": 1038
+    },
+    {
+     "day": 5,
+     "events": 7389,
+     "hash": "ed106448934afcde9cda437a9c3d0ddd16c4cc5a161893f535427d429476c632",
+     "impressions": 2505,
+     "unique_exposed": 2423,
+     "first_social": 278,
+     "never_public": 2000,
+     "distinct_public_authors": 301,
+     "public_messages": 301,
+     "intents": 9,
+     "read_headline": 1308
+    },
+    {
+     "day": 6,
+     "events": 8927,
+     "hash": "944a0a357fe7ff2488879881e3b1668884c55f2b641fa4ab075a7c49a316d8dd",
+     "impressions": 3034,
+     "unique_exposed": 2914,
+     "first_social": 340,
+     "never_public": 2405,
+     "distinct_public_authors": 366,
+     "public_messages": 366,
+     "intents": 9,
+     "read_headline": 1571
+    },
+    {
+     "day": 7,
+     "events": 10468,
+     "hash": "ad21a21799fcdbd6e0e7054521aacb5946f5e5174e7b0a517688526d5b8aa91c",
+     "impressions": 3571,
+     "unique_exposed": 3406,
+     "first_social": 403,
+     "never_public": 2810,
+     "distinct_public_authors": 428,
+     "public_messages": 428,
+     "intents": 11,
+     "read_headline": 1831
+    },
+    {
+     "day": 8,
+     "events": 12082,
+     "hash": "6ee9b57d9fa7b0b2e581a7e3e3e7cc4045bb29e8af90b84f01dd6c40db919df6",
+     "impressions": 4122,
+     "unique_exposed": 3903,
+     "first_social": 471,
+     "never_public": 3209,
+     "distinct_public_authors": 493,
+     "public_messages": 493,
+     "intents": 12,
+     "read_headline": 2107
+    },
+    {
+     "day": 9,
+     "events": 13607,
+     "hash": "f3746e6fcd58b684605fbd3c2d42712aa31da23bef83e84a7bb67b32c554c09a",
+     "impressions": 4665,
+     "unique_exposed": 4384,
+     "first_social": 524,
+     "never_public": 3612,
+     "distinct_public_authors": 553,
+     "public_messages": 553,
+     "intents": 12,
+     "read_headline": 2361
+    },
+    {
+     "day": 10,
+     "events": 15159,
+     "hash": "daaa187a3f9df1183c5862e55fa12dcf6debe2d47ca8dae325144f28505939fc",
+     "impressions": 5239,
+     "unique_exposed": 4871,
+     "first_social": 583,
+     "never_public": 4040,
+     "distinct_public_authors": 592,
+     "public_messages": 592,
+     "intents": 12,
+     "read_headline": 2611
+    },
+    {
+     "day": 11,
+     "events": 16638,
+     "hash": "bc20611c09cbdfb486196ab645b88b5674fdeefc1f9cc6001f1cd2046cbbbbb9",
+     "impressions": 5746,
+     "unique_exposed": 5330,
+     "first_social": 614,
+     "never_public": 4421,
+     "distinct_public_authors": 650,
+     "public_messages": 650,
+     "intents": 12,
+     "read_headline": 2866
+    },
+    {
+     "day": 12,
+     "events": 18229,
+     "hash": "46988f95b0890c52362644d2896a5da90f35523f3a5a15f5e5b5c68d9dfea5d1",
+     "impressions": 6303,
+     "unique_exposed": 5806,
+     "first_social": 662,
+     "never_public": 4803,
+     "distinct_public_authors": 721,
+     "public_messages": 721,
+     "intents": 12,
+     "read_headline": 3126
+    },
+    {
+     "day": 13,
+     "events": 19935,
+     "hash": "09ec355038d38ceead469843a2f591030e5230dd915f51f75031af8f5d12bd55",
+     "impressions": 6910,
+     "unique_exposed": 6307,
+     "first_social": 735,
+     "never_public": 5217,
+     "distinct_public_authors": 780,
+     "public_messages": 780,
+     "intents": 13,
+     "read_headline": 3396
+    },
+    {
+     "day": 14,
+     "events": 21598,
+     "hash": "bddcf1655f6e01eaa4872d3f6aa06f255145b59653b236d85824f65018d437b4",
+     "impressions": 7509,
+     "unique_exposed": 6789,
+     "first_social": 789,
+     "never_public": 5622,
+     "distinct_public_authors": 837,
+     "public_messages": 837,
+     "intents": 13,
+     "read_headline": 3657
+    }
+   ],
+   "B": [
+    {
+     "day": 1,
+     "events": 1329,
+     "hash": "b229e5363ee78f9df9dba0f551adc63f3f3f80dc4696f88df208cbf47cdc1f13",
+     "impressions": 429,
+     "unique_exposed": 429,
+     "first_social": 0,
+     "never_public": 382,
+     "distinct_public_authors": 24,
+     "public_messages": 24,
+     "intents": 10,
+     "read_headline": 226
+    },
+    {
+     "day": 2,
+     "events": 2862,
+     "hash": "06d623629b368a33beb5989f2a49dd191b59c30f400a5e0f66645f2229caa73f",
+     "impressions": 894,
+     "unique_exposed": 889,
+     "first_social": 31,
+     "never_public": 760,
+     "distinct_public_authors": 68,
+     "public_messages": 68,
+     "intents": 28,
+     "read_headline": 477
+    },
+    {
+     "day": 3,
+     "events": 4400,
+     "hash": "8aac02f693b2cfd438096050661629717b8d75e61b3cf48005fa447acf8d999d",
+     "impressions": 1378,
+     "unique_exposed": 1367,
+     "first_social": 80,
+     "never_public": 1171,
+     "distinct_public_authors": 112,
+     "public_messages": 112,
+     "intents": 39,
+     "read_headline": 732
+    },
+    {
+     "day": 4,
+     "events": 6016,
+     "hash": "77acdd572c51c9da764830efc98aac581fc71f7ef3c746fa4e6e20de37a8c6a2",
+     "impressions": 1880,
+     "unique_exposed": 1857,
+     "first_social": 141,
+     "never_public": 1585,
+     "distinct_public_authors": 161,
+     "public_messages": 161,
+     "intents": 47,
+     "read_headline": 1018
+    },
+    {
+     "day": 5,
+     "events": 7602,
+     "hash": "d628aead489117de3ca547fabf18db375179112791107f8be9113987e7e22582",
+     "impressions": 2389,
+     "unique_exposed": 2338,
+     "first_social": 193,
+     "never_public": 2000,
+     "distinct_public_authors": 197,
+     "public_messages": 197,
+     "intents": 53,
+     "read_headline": 1283
+    },
+    {
+     "day": 6,
+     "events": 9158,
+     "hash": "ed18fc8fa07693861e459851d63426d6536f199e5c1ac22558924b58eeeb134b",
+     "impressions": 2882,
+     "unique_exposed": 2801,
+     "first_social": 227,
+     "never_public": 2393,
+     "distinct_public_authors": 244,
+     "public_messages": 244,
+     "intents": 56,
+     "read_headline": 1539
+    },
+    {
+     "day": 7,
+     "events": 10741,
+     "hash": "7d46fde27d4b04f323d3f204d12c10f5be360bdc19cc1760c7b07a6a2b3678ce",
+     "impressions": 3397,
+     "unique_exposed": 3281,
+     "first_social": 278,
+     "never_public": 2799,
+     "distinct_public_authors": 292,
+     "public_messages": 292,
+     "intents": 65,
+     "read_headline": 1796
+    },
+    {
+     "day": 8,
+     "events": 12375,
+     "hash": "d2c50bf4234760dbd6707f9c6a62b1ef1d22542bafc1d3e62057238916a19f98",
+     "impressions": 3920,
+     "unique_exposed": 3761,
+     "first_social": 329,
+     "never_public": 3203,
+     "distinct_public_authors": 336,
+     "public_messages": 336,
+     "intents": 72,
+     "read_headline": 2064
+    },
+    {
+     "day": 9,
+     "events": 13913,
+     "hash": "8e56854c37f3a5e7c221b22fc0102fbc275af73d4a12c61d5be3b23c15d0d022",
+     "impressions": 4428,
+     "unique_exposed": 4229,
+     "first_social": 369,
+     "never_public": 3611,
+     "distinct_public_authors": 375,
+     "public_messages": 375,
+     "intents": 78,
+     "read_headline": 2318
+    },
+    {
+     "day": 10,
+     "events": 15447,
+     "hash": "5c06d1ba40cee2718ce9869cf0e85f7f5e180e810c15ce5022bdc226e9a04a75",
+     "impressions": 4949,
+     "unique_exposed": 4697,
+     "first_social": 409,
+     "never_public": 4019,
+     "distinct_public_authors": 408,
+     "public_messages": 408,
+     "intents": 84,
+     "read_headline": 2572
+    },
+    {
+     "day": 11,
+     "events": 17021,
+     "hash": "18cd95d3a68d802462bb9f630df0ddf32a305e182ece4dfda421da375f4e2ee1",
+     "impressions": 5444,
+     "unique_exposed": 5151,
+     "first_social": 435,
+     "never_public": 4398,
+     "distinct_public_authors": 452,
+     "public_messages": 452,
+     "intents": 94,
+     "read_headline": 2829
+    },
+    {
+     "day": 12,
+     "events": 18662,
+     "hash": "3ce6cd936ce843b423f84683d4b28813471bdcb32b2526a8f9ce25b98cd75268",
+     "impressions": 5975,
+     "unique_exposed": 5614,
+     "first_social": 470,
+     "never_public": 4784,
+     "distinct_public_authors": 502,
+     "public_messages": 502,
+     "intents": 103,
+     "read_headline": 3088
+    },
+    {
+     "day": 13,
+     "events": 20404,
+     "hash": "63be5536310bc099776336146a85b6511783739dc164ddd0cb026ab623e2f286",
+     "impressions": 6538,
+     "unique_exposed": 6107,
+     "first_social": 535,
+     "never_public": 5197,
+     "distinct_public_authors": 551,
+     "public_messages": 551,
+     "intents": 118,
+     "read_headline": 3359
+    },
+    {
+     "day": 14,
+     "events": 22096,
+     "hash": "adf0678769a07d00e742314e0e7d3f3559f251dc4fe448f33f2b461553ca4e26",
+     "impressions": 7103,
+     "unique_exposed": 6583,
+     "first_social": 583,
+     "never_public": 5598,
+     "distinct_public_authors": 607,
+     "public_messages": 607,
+     "intents": 124,
+     "read_headline": 3620
+    }
+   ]
+  },
+  "measured": {
+   "ms_build": 6356,
+   "heap_delta_mb": 162.3,
+   "response_bytes": 29749931
+  }
+ },
+ "mesa": {
+  "run": "mesa419",
+  "population": 6,
+  "hashes": {
+   "A": "dd1a84fcd20f4627d4022df32af3776997b0921753255463648988b21dccdbae",
+   "B": "4abdbfebc77f08160e35d15f3fd576f861a801545e6db31abe83b107bdab358a"
+  },
+  "events": {
+   "A": 20,
+   "B": 20
+  },
+  "cuts": {
+   "A": [
+    {
+     "day": 1,
+     "events": 10,
+     "hash": "8db3bf7b77bb66a02521a9e9dea77aa3a7a921f99f1cb03ca7305a6a08c1a91f",
+     "impressions": 4,
+     "unique_exposed": 4,
+     "first_social": 0,
+     "never_public": 3,
+     "distinct_public_authors": 1,
+     "public_messages": 1,
+     "intents": 0,
+     "read_headline": 2
+    },
+    {
+     "day": 2,
+     "events": 13,
+     "hash": "f6b6c0890edbd197413c6bf153a270361b3354b945f2f161509759d9164d8fd7",
+     "impressions": 5,
+     "unique_exposed": 5,
+     "first_social": 1,
+     "never_public": 3,
+     "distinct_public_authors": 2,
+     "public_messages": 2,
+     "intents": 0,
+     "read_headline": 3
+    },
+    {
+     "day": 3,
+     "events": 18,
+     "hash": "29d6440129c3e394ca5cf9443b394d8c140ba4be64663dcab672155f98c8af48",
+     "impressions": 6,
+     "unique_exposed": 6,
+     "first_social": 2,
+     "never_public": 3,
+     "distinct_public_authors": 3,
+     "public_messages": 3,
+     "intents": 0,
+     "read_headline": 4
+    },
+    {
+     "day": 4,
+     "events": 20,
+     "hash": "dd1a84fcd20f4627d4022df32af3776997b0921753255463648988b21dccdbae",
+     "impressions": 7,
+     "unique_exposed": 6,
+     "first_social": 2,
+     "never_public": 3,
+     "distinct_public_authors": 3,
+     "public_messages": 3,
+     "intents": 0,
+     "read_headline": 4
+    }
+   ],
+   "B": [
+    {
+     "day": 1,
+     "events": 10,
+     "hash": "897c280fc623b2a0da217fd506aefbab83388054d82cb568948c23042d13fa00",
+     "impressions": 4,
+     "unique_exposed": 4,
+     "first_social": 0,
+     "never_public": 3,
+     "distinct_public_authors": 1,
+     "public_messages": 1,
+     "intents": 0,
+     "read_headline": 2
+    },
+    {
+     "day": 2,
+     "events": 13,
+     "hash": "101ccb28137688913d75de09ebb56a7c86cd5eaf47efe2416418d3383d37a82b",
+     "impressions": 5,
+     "unique_exposed": 5,
+     "first_social": 1,
+     "never_public": 3,
+     "distinct_public_authors": 2,
+     "public_messages": 2,
+     "intents": 0,
+     "read_headline": 3
+    },
+    {
+     "day": 3,
+     "events": 18,
+     "hash": "ab138f228fe57cb03911f6007c978ae6f8b1140f260d1a811c4a24d2e501926c",
+     "impressions": 6,
+     "unique_exposed": 6,
+     "first_social": 2,
+     "never_public": 3,
+     "distinct_public_authors": 3,
+     "public_messages": 3,
+     "intents": 0,
+     "read_headline": 4
+    },
+    {
+     "day": 4,
+     "events": 20,
+     "hash": "4abdbfebc77f08160e35d15f3fd576f861a801545e6db31abe83b107bdab358a",
+     "impressions": 7,
+     "unique_exposed": 6,
+     "first_social": 2,
+     "never_public": 3,
+     "distinct_public_authors": 3,
+     "public_messages": 3,
+     "intents": 0,
+     "read_headline": 4
+    }
+   ]
+  },
+  "measured": {
+   "ms_build": 20,
+   "heap_delta_mb": 0.8,
+   "response_bytes": 17781
+  }
+ },
+ "aa": {
+  "run": "c419-4f5b7b427df5e84a",
+  "equal": true,
+  "hash": "adf0678769a07d00e742314e0e7d3f3559f251dc4fe448f33f2b461553ca4e26",
+  "events": 22096
+ },
+ "commit": "d977730",
+ "date": "2026-12-13"
+}

@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "03030bc9cdeafb06837dd7512d2a4d8f9eadc3b4d8ae5cf7e821d29fe1dd6501",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-02759",
+ "ids": [
+  "MIN-0419-02759"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "ba3e6fec9e0777af9eee575cb5652db34059710fe9d2a62d7f6d513ffa1e4569",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:43.844Z",
+   "segundos": 9.984,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 531,
+    "total_tokens": 1225,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 446
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 694,
+  "completion_tokens": 531,
+  "total_tokens": 1225,
+  "reasoning_tokens": 446,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.42,
+   "reason": "Le interesa aprender y la app parece clara, pero el mensaje escéptico y su alta sensibilidad al precio lo frenan; probablemente solo lo lee."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.42,\"reason\":\"Le interesa aprender y la app parece clara, pero el mensaje escéptico y su alta sensibilidad al precio lo frenan; probablemente solo lo lee.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5lnhm_akdiwb",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 694,
+  "completion_tokens": 531,
+  "total_tokens": 1225,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 446
+  }
+ }
+}

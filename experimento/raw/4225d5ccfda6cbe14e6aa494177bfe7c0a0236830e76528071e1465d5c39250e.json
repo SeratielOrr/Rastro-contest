@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "4225d5ccfda6cbe14e6aa494177bfe7c0a0236830e76528071e1465d5c39250e",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-03183",
+ "ids": [
+  "MIN-0419-03183"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "5f4309554405e5453b196ad3f6b264996a3a484c91f1ee19921cadda41c555b8",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "afdf0c311053097d5d5edaba906f89e48e32db9c9ae1282a1f46c8b3ac605649",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:15.564Z",
+   "segundos": 1.965,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 125,
+    "total_tokens": 731,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 53
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 606,
+  "completion_tokens": 125,
+  "total_tokens": 731,
+  "reasoning_tokens": 53,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa el ahorro y la curiosidad es alta, pero su escepticismo (0.93) la frena: lee la propuesta sin comentar, esperando una explicación breve y concreta antes de actuar.",
+ "texto": "{\"min_id\": \"MIN-0419-03183\", \"reason\": \"Le interesa el ahorro y la curiosidad es alta, pero su escepticismo (0.93) la frena: lee la propuesta sin comentar, esperando una explicación breve y concreta antes de actuar.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5z0r6_w27m7e",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 606,
+  "completion_tokens": 125,
+  "total_tokens": 731,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 53
+  }
+ }
+}

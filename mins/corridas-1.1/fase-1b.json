@@ -1,0 +1,953 @@
+{
+ "triangulo": [
+  {
+   "tramo": "joven 18-29",
+   "mins": 1993,
+   "t02": 0.686,
+   "t03": 0.655,
+   "d02": 0.273,
+   "d03": 0.492,
+   "e02": 0.867,
+   "e03": 0.849,
+   "disp02": 383,
+   "disp03": 1028
+  },
+  {
+   "tramo": "adulto 30-59",
+   "mins": 5207,
+   "t02": 0.274,
+   "t03": 0.225,
+   "d02": 0.454,
+   "d03": 0.567,
+   "e02": 0.611,
+   "e03": 0.565,
+   "disp02": 775,
+   "disp03": 1567
+  },
+  {
+   "tramo": "mayor 60+",
+   "mins": 2800,
+   "t02": 0.724,
+   "t03": 0.724,
+   "d02": 0.446,
+   "d03": 0.522,
+   "e02": 0.359,
+   "e03": 0.298,
+   "disp02": 750,
+   "disp03": 1142
+  }
+ ],
+ "transferencias": [
+  {
+   "estrato": 1,
+   "jovenes": 175,
+   "pct_con_apoyo": 5.1,
+   "apoyo_medio_MXN": 36,
+   "dinero_antes": 0.11,
+   "dinero_despues": 0.241,
+   "bloq_bolsillo_antes": 32.6,
+   "bloq_bolsillo_despues": 43.4,
+   "intencion_ahorra_tiempo_despues": 0.154
+  },
+  {
+   "estrato": 2,
+   "jovenes": 193,
+   "pct_con_apoyo": 9.3,
+   "apoyo_medio_MXN": 56,
+   "dinero_antes": 0.171,
+   "dinero_despues": 0.507,
+   "bloq_bolsillo_antes": 24.4,
+   "bloq_bolsillo_despues": 14,
+   "intencion_ahorra_tiempo_despues": 0.33
+  },
+  {
+   "estrato": 3,
+   "jovenes": 102,
+   "pct_con_apoyo": 4.9,
+   "apoyo_medio_MXN": 29,
+   "dinero_antes": 0.253,
+   "dinero_despues": 0.664,
+   "bloq_bolsillo_antes": 10.8,
+   "bloq_bolsillo_despues": 7.8,
+   "intencion_ahorra_tiempo_despues": 0.391
+  },
+  {
+   "estrato": 4,
+   "jovenes": 111,
+   "pct_con_apoyo": 0.9,
+   "apoyo_medio_MXN": 4,
+   "dinero_antes": 0.361,
+   "dinero_despues": 0.834,
+   "bloq_bolsillo_antes": 0.9,
+   "bloq_bolsillo_despues": 0,
+   "intencion_ahorra_tiempo_despues": 0.464
+  },
+  {
+   "estrato": 5,
+   "jovenes": 145,
+   "pct_con_apoyo": 2.1,
+   "apoyo_medio_MXN": 9,
+   "dinero_antes": 0.458,
+   "dinero_despues": 0.93,
+   "bloq_bolsillo_antes": 0,
+   "bloq_bolsillo_despues": 0,
+   "intencion_ahorra_tiempo_despues": 0.504
+  }
+ ],
+ "salud_grave_por_estrato": [
+  {
+   "estrato": 1,
+   "graves": 67,
+   "sin_atencion_pct": 85.1
+  },
+  {
+   "estrato": 2,
+   "graves": 91,
+   "sin_atencion_pct": 49.5
+  },
+  {
+   "estrato": 3,
+   "graves": 81,
+   "sin_atencion_pct": 27.2
+  },
+  {
+   "estrato": 4,
+   "graves": 104,
+   "sin_atencion_pct": 10.6
+  },
+  {
+   "estrato": 5,
+   "graves": 79,
+   "sin_atencion_pct": 3.8
+  }
+ ],
+ "salud_efecto": {
+  "sano": {
+   "n": 7272,
+   "tiempo": 0.427,
+   "energia": 0.618,
+   "dinero": 0.546
+  },
+  "leve": {
+   "n": 2306,
+   "tiempo": 0.497,
+   "energia": 0.388,
+   "dinero": 0.529
+  },
+  "grave_atendido": {
+   "n": 284,
+   "tiempo": 0.663,
+   "energia": 0.214,
+   "dinero": 0.731
+  },
+  "grave_sin_atencion": {
+   "n": 138,
+   "tiempo": 0.464,
+   "energia": 0.117,
+   "dinero": 0
+  },
+  "cuidadores": {
+   "n": 353,
+   "tiempo": 0.436,
+   "energia": 0.418,
+   "dinero": 0.559
+  }
+ },
+ "grupos": {
+  "0": {
+   "grupos": 645,
+   "aristas": 39829,
+   "mismo_estrato_pct": 25,
+   "corr_dinero": 0.036
+  },
+  "1": {
+   "grupos": 645,
+   "aristas": 39874,
+   "mismo_estrato_pct": 100,
+   "corr_dinero": 0.471
+  },
+  "0.5": {
+   "grupos": 645,
+   "aristas": 39877,
+   "mismo_estrato_pct": 31.9,
+   "corr_dinero": 0.079
+  },
+  "0.8": {
+   "grupos": 645,
+   "aristas": 39883,
+   "mismo_estrato_pct": 65,
+   "corr_dinero": 0.255
+  }
+ },
+ "contactos": {
+  "mundo_10000": 6,
+  "hogar": 1.243,
+  "grupo": 3.988
+ },
+ "sensibilidad": [
+  {
+   "prueba": "Ingreso de los padres ×2 → sube el apoyo al joven",
+   "casos": 515,
+   "en_sentido": 48,
+   "sin_cambio": 467,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Ingreso de los padres ×0.4 → baja el apoyo al joven",
+   "casos": 515,
+   "en_sentido": 59,
+   "sin_cambio": 455,
+   "al_reves": 1
+  },
+  {
+   "prueba": "Avaricia de los padres +30 → baja el apoyo al joven",
+   "casos": 515,
+   "en_sentido": 33,
+   "sin_cambio": 482,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Generosidad de los padres +30 → sube el apoyo al joven",
+   "casos": 515,
+   "en_sentido": 32,
+   "sin_cambio": 483,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Sin transferencias → baja la intención en Bolsillo del joven que recibe",
+   "casos": 63,
+   "en_sentido": 60,
+   "sin_cambio": 3,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Sin transferencias → baja el dinero del joven que recibe",
+   "casos": 63,
+   "en_sentido": 60,
+   "sin_cambio": 3,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Ingreso de los padres ×2 → baja el temor al riesgo del joven",
+   "casos": 515,
+   "en_sentido": 165,
+   "sin_cambio": 350,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Enfermedad grave → baja la energía del enfermo",
+   "casos": 2000,
+   "en_sentido": 1917,
+   "sin_cambio": 83,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Enfermedad grave → sube lo que le vale ahorrar esfuerzo",
+   "casos": 2000,
+   "en_sentido": 1917,
+   "sin_cambio": 83,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Enfermedad grave → baja el tiempo de los demás del hogar",
+   "casos": 2000,
+   "en_sentido": 1855,
+   "sin_cambio": 144,
+   "al_reves": 1
+  },
+  {
+   "prueba": "Grave sin cobertura → baja su dinero",
+   "casos": 2000,
+   "en_sentido": 1926,
+   "sin_cambio": 74,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Un menor más → sube a_cargo del adulto (tope 3)",
+   "casos": 1949,
+   "en_sentido": 1505,
+   "sin_cambio": 444,
+   "al_reves": 0
+  },
+  {
+   "prueba": "Homofilia 0.5 → 0.8 → 1 → sube la parte del mismo estrato",
+   "casos": "global",
+   "en_sentido": "31.9 → 65 → 100",
+   "sin_cambio": "",
+   "al_reves": 0
+  }
+ ],
+ "familias_tipo": [
+  {
+   "estrato": 1,
+   "hogar": "h-p00076",
+   "integrantes": "hijo 22 (empleo), hijo 23 (empleo), adulto 55 (sin_empleo), adulto 56 (patron) + 2 menor(es)",
+   "variantes": [
+    {
+     "variante": "familia tal cual",
+     "joven_recibe": 0,
+     "joven_disponible": 1183,
+     "joven_dinero": 0.579,
+     "intencion_bolsillo": 0.483,
+     "intencion_399": 0.429
+    },
+    {
+     "variante": "padres con dinero (×2.5)",
+     "joven_recibe": 0,
+     "joven_disponible": 1183,
+     "joven_dinero": 0.579,
+     "intencion_bolsillo": 0.483,
+     "intencion_399": 0.429
+    },
+    {
+     "variante": "padres sin dinero (×0.4)",
+     "joven_recibe": 0,
+     "joven_disponible": 1183,
+     "joven_dinero": 0.579,
+     "intencion_bolsillo": 0.483,
+     "intencion_399": 0.429
+    },
+    {
+     "variante": "padres avaros (+30)",
+     "joven_recibe": 0,
+     "joven_disponible": 1183,
+     "joven_dinero": 0.579,
+     "intencion_bolsillo": 0.483,
+     "intencion_399": 0.429
+    },
+    {
+     "variante": "un padre enfermo grave sin cobertura",
+     "joven_recibe": 0,
+     "joven_disponible": 1183,
+     "joven_dinero": 0.579,
+     "intencion_bolsillo": 0.483,
+     "intencion_399": 0.429
+    }
+   ]
+  },
+  {
+   "estrato": 3,
+   "hogar": "h-p00042",
+   "integrantes": "hijo 19 (hogar), adulto 52 (empleo), hijo 21 (estudia), hijo 21 (hogar), adulto 52 (empleo) + 2 menor(es)",
+   "variantes": [
+    {
+     "variante": "familia tal cual",
+     "joven_recibe": 0,
+     "joven_disponible": 1393,
+     "joven_dinero": 0.626,
+     "intencion_bolsillo": 0.479,
+     "intencion_399": 0.539
+    },
+    {
+     "variante": "padres con dinero (×2.5)",
+     "joven_recibe": 0,
+     "joven_disponible": 1393,
+     "joven_dinero": 0.626,
+     "intencion_bolsillo": 0.479,
+     "intencion_399": 0.539
+    },
+    {
+     "variante": "padres sin dinero (×0.4)",
+     "joven_recibe": 0,
+     "joven_disponible": 1393,
+     "joven_dinero": 0.626,
+     "intencion_bolsillo": 0.476,
+     "intencion_399": 0.536
+    },
+    {
+     "variante": "padres avaros (+30)",
+     "joven_recibe": 0,
+     "joven_disponible": 1393,
+     "joven_dinero": 0.626,
+     "intencion_bolsillo": 0.479,
+     "intencion_399": 0.539
+    },
+    {
+     "variante": "un padre enfermo grave sin cobertura",
+     "joven_recibe": 0,
+     "joven_disponible": 1393,
+     "joven_dinero": 0.626,
+     "intencion_bolsillo": 0.479,
+     "intencion_399": 0.539
+    }
+   ]
+  },
+  {
+   "estrato": 5,
+   "hogar": "h-p00051",
+   "integrantes": "hijo 22 (empleo), adulto 53 (empleo), adulto 54 (empleo) + 3 menor(es)",
+   "variantes": [
+    {
+     "variante": "familia tal cual",
+     "joven_recibe": 0,
+     "joven_disponible": 4435,
+     "joven_dinero": 0.96,
+     "intencion_bolsillo": 0.421,
+     "intencion_399": 0.628
+    },
+    {
+     "variante": "padres con dinero (×2.5)",
+     "joven_recibe": 0,
+     "joven_disponible": 4435,
+     "joven_dinero": 0.96,
+     "intencion_bolsillo": 0.421,
+     "intencion_399": 0.628
+    },
+    {
+     "variante": "padres sin dinero (×0.4)",
+     "joven_recibe": 0,
+     "joven_disponible": 4435,
+     "joven_dinero": 0.96,
+     "intencion_bolsillo": 0.421,
+     "intencion_399": 0.628
+    },
+    {
+     "variante": "padres avaros (+30)",
+     "joven_recibe": 0,
+     "joven_disponible": 4435,
+     "joven_dinero": 0.96,
+     "intencion_bolsillo": 0.421,
+     "intencion_399": 0.628
+    },
+    {
+     "variante": "un padre enfermo grave sin cobertura",
+     "joven_recibe": 0,
+     "joven_disponible": 4435,
+     "joven_dinero": 0.96,
+     "intencion_bolsillo": 0.4,
+     "intencion_399": 0.672
+    }
+   ]
+  }
+ ],
+ "comparacion": [
+  {
+   "seccion": "§1",
+   "nombre": "hogares",
+   "construido": 5144,
+   "prototipo": 5410,
+   "dif": -266,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares unipersonal",
+   "construido": 708,
+   "prototipo": 836,
+   "dif": -128,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores unipersonal",
+   "construido": 0,
+   "prototipo": 0,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares pareja",
+   "construido": 642,
+   "prototipo": 556,
+   "dif": 86,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores pareja",
+   "construido": 0,
+   "prototipo": 0,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares nuclear",
+   "construido": 2271,
+   "prototipo": 2258,
+   "dif": 13,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores nuclear",
+   "construido": 4466,
+   "prototipo": 3542,
+   "dif": 924,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares monoparental",
+   "construido": 866,
+   "prototipo": 1104,
+   "dif": -238,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores monoparental",
+   "construido": 1463,
+   "prototipo": 1576,
+   "dif": -113,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares extendido",
+   "construido": 577,
+   "prototipo": 577,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores extendido",
+   "construido": 972,
+   "prototipo": 489,
+   "dif": 483,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "hogares companeros",
+   "construido": 80,
+   "prototipo": 79,
+   "dif": 1,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "menores companeros",
+   "construido": 0,
+   "prototipo": 0,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "tamaño medio",
+   "construido": 3.286,
+   "prototipo": 2.885,
+   "dif": 0.401,
+   "dentro": false
+  },
+  {
+   "seccion": "§1",
+   "nombre": "jóvenes con sus padres",
+   "construido": 726,
+   "prototipo": 726,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§1",
+   "nombre": "mujeres",
+   "construido": 5267,
+   "prototipo": 5158,
+   "dif": 109,
+   "dentro": false
+  },
+  {
+   "seccion": "§2",
+   "nombre": "joven 18-29 t03",
+   "construido": 0.655,
+   "prototipo": 0.671,
+   "dif": -0.016,
+   "dentro": true
+  },
+  {
+   "seccion": "§2",
+   "nombre": "joven 18-29 d03",
+   "construido": 0.492,
+   "prototipo": 0.286,
+   "dif": 0.206,
+   "dentro": false
+  },
+  {
+   "seccion": "§2",
+   "nombre": "joven 18-29 e03",
+   "construido": 0.849,
+   "prototipo": 0.853,
+   "dif": -0.004,
+   "dentro": true
+  },
+  {
+   "seccion": "§2",
+   "nombre": "adulto 30-59 t03",
+   "construido": 0.225,
+   "prototipo": 0.246,
+   "dif": -0.021,
+   "dentro": false
+  },
+  {
+   "seccion": "§2",
+   "nombre": "adulto 30-59 d03",
+   "construido": 0.567,
+   "prototipo": 0.434,
+   "dif": 0.133,
+   "dentro": false
+  },
+  {
+   "seccion": "§2",
+   "nombre": "adulto 30-59 e03",
+   "construido": 0.565,
+   "prototipo": 0.574,
+   "dif": -0.009,
+   "dentro": true
+  },
+  {
+   "seccion": "§2",
+   "nombre": "mayor 60+ t03",
+   "construido": 0.724,
+   "prototipo": 0.704,
+   "dif": 0.02,
+   "dentro": true
+  },
+  {
+   "seccion": "§2",
+   "nombre": "mayor 60+ d03",
+   "construido": 0.522,
+   "prototipo": 0.418,
+   "dif": 0.104,
+   "dentro": false
+  },
+  {
+   "seccion": "§2",
+   "nombre": "mayor 60+ e03",
+   "construido": 0.298,
+   "prototipo": 0.297,
+   "dif": 0.001,
+   "dentro": true
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 1 jóvenes",
+   "construido": 175,
+   "prototipo": 171,
+   "dif": 4,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 1 dinero después",
+   "construido": 0.241,
+   "prototipo": 0.056,
+   "dif": 0.185,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 1 apoyo medio MXN",
+   "construido": 36,
+   "prototipo": 1,
+   "dif": 35,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 2 jóvenes",
+   "construido": 193,
+   "prototipo": 134,
+   "dif": 59,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 2 dinero después",
+   "construido": 0.507,
+   "prototipo": 0.14,
+   "dif": 0.367,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 2 apoyo medio MXN",
+   "construido": 56,
+   "prototipo": 22,
+   "dif": 34,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 3 jóvenes",
+   "construido": 102,
+   "prototipo": 129,
+   "dif": -27,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 3 dinero después",
+   "construido": 0.664,
+   "prototipo": 0.306,
+   "dif": 0.358,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 3 apoyo medio MXN",
+   "construido": 29,
+   "prototipo": 82,
+   "dif": -53,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 4 jóvenes",
+   "construido": 111,
+   "prototipo": 148,
+   "dif": -37,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 4 dinero después",
+   "construido": 0.834,
+   "prototipo": 0.437,
+   "dif": 0.397,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 4 apoyo medio MXN",
+   "construido": 4,
+   "prototipo": 134,
+   "dif": -130,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 5 jóvenes",
+   "construido": 145,
+   "prototipo": 144,
+   "dif": 1,
+   "dentro": true
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 5 dinero después",
+   "construido": 0.93,
+   "prototipo": 0.547,
+   "dif": 0.383,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "estrato 5 apoyo medio MXN",
+   "construido": 9,
+   "prototipo": 139,
+   "dif": -130,
+   "dentro": false
+  },
+  {
+   "seccion": "§3",
+   "nombre": "jóvenes que aportan a sus padres",
+   "construido": 68,
+   "prototipo": 38,
+   "dif": 30,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "sano n",
+   "construido": 7272,
+   "prototipo": 7272,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "sano energía",
+   "construido": 0.618,
+   "prototipo": 0.624,
+   "dif": -0.006,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "sano tiempo",
+   "construido": 0.427,
+   "prototipo": 0.439,
+   "dif": -0.012,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "sano dinero",
+   "construido": 0.546,
+   "prototipo": 0.406,
+   "dif": 0.14,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "leve n",
+   "construido": 2306,
+   "prototipo": 2306,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "leve energía",
+   "construido": 0.388,
+   "prototipo": 0.391,
+   "dif": -0.003,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "leve tiempo",
+   "construido": 0.497,
+   "prototipo": 0.492,
+   "dif": 0.005,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "leve dinero",
+   "construido": 0.529,
+   "prototipo": 0.403,
+   "dif": 0.126,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_atendido n",
+   "construido": 284,
+   "prototipo": 333,
+   "dif": -49,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_atendido energía",
+   "construido": 0.214,
+   "prototipo": 0.206,
+   "dif": 0.008,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_atendido tiempo",
+   "construido": 0.663,
+   "prototipo": 0.667,
+   "dif": -0.004,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_atendido dinero",
+   "construido": 0.731,
+   "prototipo": 0.36,
+   "dif": 0.371,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_sin_atencion n",
+   "construido": 138,
+   "prototipo": 89,
+   "dif": 49,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_sin_atencion energía",
+   "construido": 0.117,
+   "prototipo": 0.149,
+   "dif": -0.032,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_sin_atencion tiempo",
+   "construido": 0.464,
+   "prototipo": 0.453,
+   "dif": 0.011,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "grave_sin_atencion dinero",
+   "construido": 0,
+   "prototipo": 0,
+   "dif": 0,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "cuidadores n",
+   "construido": 353,
+   "prototipo": 335,
+   "dif": 18,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "cuidadores energía",
+   "construido": 0.418,
+   "prototipo": 0.423,
+   "dif": -0.005,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "cuidadores tiempo",
+   "construido": 0.436,
+   "prototipo": 0.422,
+   "dif": 0.014,
+   "dentro": true
+  },
+  {
+   "seccion": "§5",
+   "nombre": "cuidadores dinero",
+   "construido": 0.559,
+   "prototipo": 0.397,
+   "dif": 0.162,
+   "dentro": false
+  },
+  {
+   "seccion": "§5",
+   "nombre": "graves solos sin cuidador",
+   "construido": 67,
+   "prototipo": 87,
+   "dif": -20,
+   "dentro": false
+  },
+  {
+   "seccion": "§6",
+   "nombre": "homofilia 0 mismo estrato %",
+   "construido": 25,
+   "prototipo": 24.5,
+   "dif": 0.5,
+   "dentro": true
+  },
+  {
+   "seccion": "§6",
+   "nombre": "homofilia 0.5 mismo estrato %",
+   "construido": 31.9,
+   "prototipo": 31.6,
+   "dif": 0.3,
+   "dentro": true
+  },
+  {
+   "seccion": "§6",
+   "nombre": "homofilia 0.8 mismo estrato %",
+   "construido": 65,
+   "prototipo": 65.2,
+   "dif": -0.2,
+   "dentro": true
+  },
+  {
+   "seccion": "§6",
+   "nombre": "homofilia 1 mismo estrato %",
+   "construido": 100,
+   "prototipo": 100,
+   "dif": 0,
+   "dentro": true
+  }
+ ]
+}

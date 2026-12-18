@@ -1,0 +1,81 @@
+query total_tareas() {
+  match { $t: Task }
+  return { count($t) as total }
+}
+query total_eventos() {
+  match { $e: Event }
+  return { count($e) as total }
+}
+query agenda() {
+  match { $t: Task  $t assignedTo $w  $t produces $d  $r reviews $t }
+  return { $t.slug as tarea, $t.title as titulo, $t.state as estado, $w.label as responsable, $d.area as salida, $r.proof as evidencia, $t.ticket as ficha }
+  order { tarea asc }
+}
+query disponibles() {
+  match { $t: Task { state: "lista" }  $t assignedTo $w }
+  return { $t.slug as tarea, $w.label as responsable, $t.goal as objetivo, $t.ticket as ficha }
+  order { tarea asc }
+}
+query dependencias() {
+  match { $t: Task  $t dependsOn $a }
+  return { $t.slug as tarea, $a.slug as requiere, $a.state as estado }
+  order { tarea asc, requiere asc }
+}
+query desbloquea($clave: String) {
+  match { $a: Task { slug: $clave }  $t dependsOn $a }
+  return { $t.slug as siguiente, $t.state as estado }
+  order { siguiente asc }
+}
+query decisiones() {
+  match { $d: Decision  $d governs $c  $c enforces $r }
+  return { $d.slug as decision, $d.rationale as motivo, $c.label as componente, $r.criterion as regla, $d.source as origen }
+  order { decision asc }
+}
+query escalas() {
+  match { $s: Scale }
+  return { $s.level as nivel, $s.label as escala, $s.minPx as altura, $s.example as caso, $s.visible as figuras, $s.asset as recurso }
+  order { nivel asc }
+}
+query verificar_regla($regla: String) {
+  match { $r: Rule { slug: $regla }  $r covers $s  $c enforces $r  $t implements $c  $v reviews $t }
+  return { $s.label as escala, $c.label as componente, $t.slug as tarea, $v.state as revision, $v.proof as prueba }
+  order { tarea asc, escala asc }
+}
+query mundos() {
+  match { $e: Event  $e inWorld $w  $w variantOf $x }
+  return { $x.slug as corrida, $w.variant as variante, count($e) as eventos }
+  order { variante asc }
+}
+query cronologia($mundo: String) {
+  match { $w: World { slug: $mundo }  $e inWorld $w  $e byPerson $p  $e located $c }
+  return { $e.ordinal as secuencia, $e.slug as evento, $e.turn as ronda, $p.slug as persona, $c.slug as barrio, $e.action as accion, $e.reason as motivo, $e.posted as publicado }
+  order { secuencia asc }
+}
+query voces($mundo: String) {
+  match { $w: World { slug: $mundo }  $e: Event { posted: true }  $e inWorld $w  $e byPerson $p  $e inThread $h  $e located $c }
+  return { $e.slug as evento, $e.turn as ronda, $h.slug as hilo, $p.slug as persona, $c.label as parque, $e.body as mensaje }
+  order { ronda asc, evento asc }
+}
+query relaciones($mundo: String) {
+  match { $w: World { slug: $mundo }  $e inWorld $w  $e parent $a  $a inWorld $w }
+  return { $e.slug as evento, $a.slug as padre, $e.action as accion, $e.turn as ronda }
+  order { evento asc }
+}
+query rectificaciones() {
+  match { $e: Event { action: "shift" }  $e byPerson $p  $e inWorld $w  $e parent $a }
+  return { $w.variant as variante, $e.slug as evento, $p.slug as persona, $e.turn as ronda, $a.slug as referencia, $e.stance as postura, $e.posted as publicado }
+}
+query ficha($clave: String) {
+  match { $p: Person { slug: $clave }  $p home $c }
+  return { $p.slug as persona, $p.alias as nombre, $c.label as comunidad, $p.names as nombres, $p.traits as rasgos, $p.budget as presupuesto }
+}
+query evidencia() {
+  match { $h: Finding  $h checksFact $f  $h cites $e  $h counters $c }
+  return { $h.slug as hallazgo, $h.origin as origen, $f.body as hecho, $e.slug as cita, $c.slug as objecion }
+  order { cita asc }
+}
+query pruebas() {
+  match { $v: Review  $v testsRun $x  $v reviews $t }
+  return { $t.slug as tarea, $x.slug as caso, $v.state as revision, $v.proof as archivo }
+  order { tarea asc }
+}

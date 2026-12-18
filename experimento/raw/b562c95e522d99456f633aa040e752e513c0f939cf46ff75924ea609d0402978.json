@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b562c95e522d99456f633aa040e752e513c0f939cf46ff75924ea609d0402978",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-07876",
+ "ids": [
+  "MIN-0419-07876"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "baafe8e6cc6eed0e0e72682037b0625ace7c964c22105c5b21ac13dba895f660",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:26.374Z",
+   "segundos": 13.587,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 955,
+    "total_tokens": 1644,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 875
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 689,
+  "completion_tokens": 955,
+  "total_tokens": 1644,
+  "reasoning_tokens": 875,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro y la curiosidad lo hace leer, pero la falta de explicación y su cautela lo llevan a no actuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-07876\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa el ahorro y la curiosidad lo hace leer, pero la falta de explicación y su cautela lo llevan a no actuar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hhwc_67mrbu",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 689,
+  "completion_tokens": 955,
+  "total_tokens": 1644,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 875
+  }
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "formato": "calibracion-1",
+ "id": "mx-inegi-2024-roles",
+ "pais": "México",
+ "es_ejemplo": true,
+ "nota": "Bloque de extensión «roles_pareja» del paquete de país mx-inegi-2024 (formato calibracion-1). Lo lee solo el modo «mx» de las reglas 1.1mx (propuesta T18, no oficial). Cifras de la ENIGH 2024 (INEGI), parejas jefe(a)–cónyuge de distinto sexo, ella menor de 60. Generado por mins/propuestas-mx/roles-1.1mx/construir.mjs; no se edita a mano.",
+ "lugares": [
+  "cdmx",
+  "ciudad_grande",
+  "ciudad_chica",
+  "rural"
+ ],
+ "roles_pareja": {
+  "arreglos": {
+   "cdmx": {
+    "todas": {
+     "los_dos": {
+      "p": 0.557,
+      "aporte_ella": 0.411,
+      "horas_pagadas_ella": 38.3,
+      "horas_pagadas_el": 47.6,
+      "horas_no_pagadas_ella": 20.6,
+      "horas_no_pagadas_el": 6.8,
+      "n_muestra": 564
+     },
+     "solo_el": {
+      "p": 0.348,
+      "aporte_ella": 0.041,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 48.9,
+      "horas_no_pagadas_ella": 36.3,
+      "horas_no_pagadas_el": 6.8,
+      "n_muestra": 378
+     },
+     "solo_ella": {
+      "p": 0.051,
+      "aporte_ella": 0.665,
+      "horas_pagadas_ella": 35.4,
+      "horas_pagadas_el": 4.5,
+      "horas_no_pagadas_ella": 22.2,
+      "horas_no_pagadas_el": 14.1,
+      "n_muestra": 50
+     },
+     "ninguno": {
+      "p": 0.044,
+      "aporte_ella": 0.303,
+      "horas_pagadas_ella": 3.6,
+      "horas_pagadas_el": 1.1,
+      "horas_no_pagadas_ella": 36.2,
+      "horas_no_pagadas_el": 13.6,
+      "n_muestra": 34
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.5115,
+      "aporte_ella": 0.38,
+      "horas_pagadas_ella": 36.5,
+      "horas_pagadas_el": 48.2,
+      "horas_no_pagadas_ella": 28,
+      "horas_no_pagadas_el": 9.3,
+      "n_muestra": 241
+     },
+     "solo_el": {
+      "p": 0.4316,
+      "aporte_ella": 0.024,
+      "horas_pagadas_ella": 0.3,
+      "horas_pagadas_el": 49.6,
+      "horas_no_pagadas_ella": 42.8,
+      "horas_no_pagadas_el": 7.8,
+      "n_muestra": 200
+     },
+     "solo_ella": {
+      "p": 0.038,
+      "aporte_ella": 0.709,
+      "horas_pagadas_ella": 39.6,
+      "horas_pagadas_el": 1.9,
+      "horas_no_pagadas_ella": 17.4,
+      "horas_no_pagadas_el": 23.7,
+      "n_muestra": 18
+     },
+     "ninguno": {
+      "p": 0.019,
+      "aporte_ella": 0.346,
+      "horas_pagadas_ella": 7.3,
+      "horas_pagadas_el": 0,
+      "horas_no_pagadas_ella": 45.4,
+      "horas_no_pagadas_el": 14.6,
+      "n_muestra": 6
+     }
+    }
+   },
+   "ciudad_grande": {
+    "todas": {
+     "los_dos": {
+      "p": 0.522,
+      "aporte_ella": 0.394,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 48,
+      "horas_no_pagadas_ella": 25.2,
+      "horas_no_pagadas_el": 8.7,
+      "n_muestra": 8096
+     },
+     "solo_el": {
+      "p": 0.402,
+      "aporte_ella": 0.031,
+      "horas_pagadas_ella": 1,
+      "horas_pagadas_el": 48.3,
+      "horas_no_pagadas_ella": 42,
+      "horas_no_pagadas_el": 7.1,
+      "n_muestra": 5867
+     },
+     "solo_ella": {
+      "p": 0.036,
+      "aporte_ella": 0.639,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 3.3,
+      "horas_no_pagadas_ella": 22.5,
+      "horas_no_pagadas_el": 16.4,
+      "n_muestra": 588
+     },
+     "ninguno": {
+      "p": 0.04,
+      "aporte_ella": 0.154,
+      "horas_pagadas_ella": 0.6,
+      "horas_pagadas_el": 3.1,
+      "horas_no_pagadas_ella": 37.4,
+      "horas_no_pagadas_el": 12.2,
+      "n_muestra": 607
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.503,
+      "aporte_ella": 0.378,
+      "horas_pagadas_ella": 35.9,
+      "horas_pagadas_el": 48.5,
+      "horas_no_pagadas_ella": 32.1,
+      "horas_no_pagadas_el": 11.5,
+      "n_muestra": 3915
+     },
+     "solo_el": {
+      "p": 0.448,
+      "aporte_ella": 0.024,
+      "horas_pagadas_ella": 1,
+      "horas_pagadas_el": 49.7,
+      "horas_no_pagadas_ella": 49.1,
+      "horas_no_pagadas_el": 9,
+      "n_muestra": 3263
+     },
+     "solo_ella": {
+      "p": 0.026,
+      "aporte_ella": 0.698,
+      "horas_pagadas_ella": 39.9,
+      "horas_pagadas_el": 4.6,
+      "horas_no_pagadas_ella": 26.7,
+      "horas_no_pagadas_el": 21.3,
+      "n_muestra": 213
+     },
+     "ninguno": {
+      "p": 0.023,
+      "aporte_ella": 0.117,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 7,
+      "horas_no_pagadas_ella": 45.5,
+      "horas_no_pagadas_el": 13.4,
+      "n_muestra": 180
+     }
+    }
+   },
+   "ciudad_chica": {
+    "todas": {
+     "los_dos": {
+      "p": 0.5205,
+      "aporte_ella": 0.368,
+      "horas_pagadas_ella": 35.2,
+      "horas_pagadas_el": 48.2,
+      "horas_no_pagadas_ella": 29.8,
+      "horas_no_pagadas_el": 8.3,
+      "n_muestra": 5684
+     },
+     "solo_el": {
+      "p": 0.4176,
+      "aporte_ella": 0.033,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 48.6,
+      "horas_no_pagadas_ella": 45.6,
+      "horas_no_pagadas_el": 7.4,
+      "n_muestra": 4316
+     },
+     "solo_ella": {
+      "p": 0.029,
+      "aporte_ella": 0.665,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 4,
+      "horas_no_pagadas_ella": 26.3,
+      "horas_no_pagadas_el": 16.3,
+      "n_muestra": 335
+     },
+     "ninguno": {
+      "p": 0.033,
+      "aporte_ella": 0.128,
+      "horas_pagadas_ella": 0.5,
+      "horas_pagadas_el": 3.4,
+      "horas_no_pagadas_ella": 38.1,
+      "horas_no_pagadas_el": 11.7,
+      "n_muestra": 353
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.499,
+      "aporte_ella": 0.355,
+      "horas_pagadas_ella": 34,
+      "horas_pagadas_el": 48.9,
+      "horas_no_pagadas_ella": 35.7,
+      "horas_no_pagadas_el": 10.5,
+      "n_muestra": 3024
+     },
+     "solo_el": {
+      "p": 0.464,
+      "aporte_ella": 0.031,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 49.6,
+      "horas_no_pagadas_ella": 50.9,
+      "horas_no_pagadas_el": 8.9,
+      "n_muestra": 2651
+     },
+     "solo_ella": {
+      "p": 0.02,
+      "aporte_ella": 0.692,
+      "horas_pagadas_ella": 34.7,
+      "horas_pagadas_el": 4.2,
+      "horas_no_pagadas_ella": 33.6,
+      "horas_no_pagadas_el": 20.6,
+      "n_muestra": 131
+     },
+     "ninguno": {
+      "p": 0.017,
+      "aporte_ella": 0.077,
+      "horas_pagadas_ella": 0.3,
+      "horas_pagadas_el": 4.3,
+      "horas_no_pagadas_ella": 50.6,
+      "horas_no_pagadas_el": 14.5,
+      "n_muestra": 102
+     }
+    }
+   },
+   "rural": {
+    "todas": {
+     "los_dos": {
+      "p": 0.494,
+      "aporte_ella": 0.307,
+      "horas_pagadas_ella": 27.1,
+      "horas_pagadas_el": 45.2,
+      "horas_no_pagadas_ella": 34.2,
+      "horas_no_pagadas_el": 6.9,
+      "n_muestra": 8540
+     },
+     "solo_el": {
+      "p": 0.456,
+      "aporte_ella": 0.057,
+      "horas_pagadas_ella": 0.8,
+      "horas_pagadas_el": 45.3,
+      "horas_no_pagadas_ella": 46.3,
+      "horas_no_pagadas_el": 6.3,
+      "n_muestra": 8900
+     },
+     "solo_ella": {
+      "p": 0.025,
+      "aporte_ella": 0.632,
+      "horas_pagadas_ella": 30.5,
+      "horas_pagadas_el": 4.2,
+      "horas_no_pagadas_ella": 30.1,
+      "horas_no_pagadas_el": 13.1,
+      "n_muestra": 466
+     },
+     "ninguno": {
+      "p": 0.025,
+      "aporte_ella": 0.189,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 4.5,
+      "horas_no_pagadas_ella": 39.8,
+      "horas_no_pagadas_el": 9.7,
+      "n_muestra": 522
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.4825,
+      "aporte_ella": 0.288,
+      "horas_pagadas_ella": 25.6,
+      "horas_pagadas_el": 46,
+      "horas_no_pagadas_ella": 39.1,
+      "horas_no_pagadas_el": 8.3,
+      "n_muestra": 4907
+     },
+     "solo_el": {
+      "p": 0.4845,
+      "aporte_ella": 0.056,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 46.1,
+      "horas_no_pagadas_ella": 50.9,
+      "horas_no_pagadas_el": 7.5,
+      "n_muestra": 5632
+     },
+     "solo_ella": {
+      "p": 0.018,
+      "aporte_ella": 0.667,
+      "horas_pagadas_ella": 32.3,
+      "horas_pagadas_el": 5.8,
+      "horas_no_pagadas_ella": 34.8,
+      "horas_no_pagadas_el": 17.6,
+      "n_muestra": 179
+     },
+     "ninguno": {
+      "p": 0.015,
+      "aporte_ella": 0.224,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 7,
+      "horas_no_pagadas_ella": 44.7,
+      "horas_no_pagadas_el": 13.3,
+      "n_muestra": 201
+     }
+    }
+   }
+  },
+  "arreglos_nota": "p: los_dos, solo_el, solo_ella, ninguno suman 1 (pct_parejas renormalizado). aporte_ella: parte del ingreso propio de la pareja que aporta ella. Horas por semana. n_muestra: parejas en la muestra (sin ponderar). Fuente: genero2024_arreglos_pareja.csv.",
+  "decil_con_menores": [
+   {
+    "los_dos": 0.415,
+    "solo_el": 0.545,
+    "solo_ella": 0.016,
+    "ninguno": 0.024
+   },
+   {
+    "los_dos": 0.383,
+    "solo_el": 0.59,
+    "solo_ella": 0.011,
+    "ninguno": 0.016
+   },
+   {
+    "los_dos": 0.37,
+    "solo_el": 0.6,
+    "solo_ella": 0.019,
+    "ninguno": 0.012
+   },
+   {
+    "los_dos": 0.413,
+    "solo_el": 0.543,
+    "solo_ella": 0.02,
+    "ninguno": 0.024
+   },
+   {
+    "los_dos": 0.444,
+    "solo_el": 0.52,
+    "solo_ella": 0.017,
+    "ninguno": 0.018
+   },
+   {
+    "los_dos": 0.517,
+    "solo_el": 0.438,
+    "solo_ella": 0.029,
+    "ninguno": 0.016
+   },
+   {
+    "los_dos": 0.543,
+    "solo_el": 0.409,
+    "solo_ella": 0.03,
+    "ninguno": 0.018
+   },
+   {
+    "los_dos": 0.57,
+    "solo_el": 0.388,
+    "solo_ella": 0.023,
+    "ninguno": 0.019
+   },
+   {
+    "los_dos": 0.632,
+    "solo_el": 0.315,
+    "solo_ella": 0.029,
+    "ninguno": 0.023
+   },
+   {
+    "los_dos": 0.661,
+    "solo_el": 0.295,
+    "solo_ella": 0.027,
+    "ninguno": 0.018
+   }
+  ],
+  "decil_nota": "Parejas con menores de 12, por decil nacional de hogares (genero2024_arreglos_por_decil.csv).",
+  "empleo_mujer_por_menores_6": {
+   "cdmx": {
+    "0": 0.674,
+    "1": 0.515,
+    "2+": 0.609
+   },
+   "ciudad_grande": {
+    "0": 0.638,
+    "1": 0.517,
+    "2+": 0.449
+   },
+   "ciudad_chica": {
+    "0": 0.615,
+    "1": 0.49,
+    "2+": 0.404
+   },
+   "rural": {
+    "0": 0.57,
+    "1": 0.457,
+    "2+": 0.429
+   }
+  },
+  "empleo_nota": "Parte de las mujeres en pareja que trabaja, por número de menores de 6 (genero2024_empleo_y_menores_de_6.csv). El módulo solo lo usa si el hogar trae menores_6; los hogares de 1.1 no lo traen.",
+  "cubre_por_lugar": {
+   "cdmx": {
+    "I-III": {
+     "otro_adulto": 0.423,
+     "pagado": 0,
+     "nadie": 0.577,
+     "n_muestra": 25
+    },
+    "IV-VII": {
+     "otro_adulto": 0.224,
+     "pagado": 0,
+     "nadie": 0.775,
+     "n_muestra": 102
+    },
+    "VIII-X": {
+     "otro_adulto": 0.157,
+     "pagado": 0.216,
+     "nadie": 0.627,
+     "n_muestra": 114
+    }
+   },
+   "ciudad_grande": {
+    "I-III": {
+     "otro_adulto": 0.092,
+     "pagado": 0.008,
+     "nadie": 0.9,
+     "n_muestra": 231
+    },
+    "IV-VII": {
+     "otro_adulto": 0.15,
+     "pagado": 0.03,
+     "nadie": 0.819,
+     "n_muestra": 1450
+    },
+    "VIII-X": {
+     "otro_adulto": 0.183,
+     "pagado": 0.124,
+     "nadie": 0.692,
+     "n_muestra": 2234
+    }
+   },
+   "ciudad_chica": {
+    "I-III": {
+     "otro_adulto": 0.118,
+     "pagado": 0.01,
+     "nadie": 0.871,
+     "n_muestra": 594
+    },
+    "IV-VII": {
+     "otro_adulto": 0.169,
+     "pagado": 0.031,
+     "nadie": 0.8,
+     "n_muestra": 1397
+    },
+    "VIII-X": {
+     "otro_adulto": 0.181,
+     "pagado": 0.141,
+     "nadie": 0.678,
+     "n_muestra": 1033
+    }
+   },
+   "rural": {
+    "I-III": {
+     "otro_adulto": 0.131,
+     "pagado": 0.005,
+     "nadie": 0.863,
+     "n_muestra": 1787
+    },
+    "IV-VII": {
+     "otro_adulto": 0.198,
+     "pagado": 0.021,
+     "nadie": 0.781,
+     "n_muestra": 2113
+    },
+    "VIII-X": {
+     "otro_adulto": 0.242,
+     "pagado": 0.099,
+     "nadie": 0.659,
+     "n_muestra": 1007
+    }
+   }
+  },
+  "cubre_nota": "Quién cubre el cuidado cuando los dos trabajan y hay menores de 12, por lugar y grupo de deciles (genero2024_quien_cuida_si_los_dos_trabajan.csv). otro_adulto = otra mujer u otro hombre adulto sin empleo; pagado = trabajadora del hogar o guardería; nadie = solo un adolescente de 15-17 o nadie en casa. En cdmx I-III hay 25 casos y IV-VII 102: dato frágil.",
+  "gasto_cuidado_mes_por_decil": [
+   387,
+   700,
+   600,
+   500,
+   1006,
+   968,
+   1161,
+   1355,
+   1548,
+   2419
+  ],
+  "gasto_nota": "Mediana mensual del gasto en trabajo doméstico pagado, por decil nacional, pesos de 2024-08 (genero2024_trabajo_domestico_pagado_por_decil.csv). Se lleva a pesos de hoy con factor_precios.",
+  "factor_precios": 1.0894,
+  "factor_precios_nota": "Copiado de calibracion.json → precios.factor (INPC 2024-08 → 2026-11)."
+ },
+ "fuentes": {
+  "encuesta": "INEGI, ENIGH 2024, nueva serie, microdatos (https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/microdatos/)",
+  "script": "datos/mexico/scripts/genero2024.py",
+  "contraste": "ENUT 2024 solo para contraste (no entra al cálculo)"
+ },
+ "fuentes_sha256": {
+  "genero2024_arreglos_pareja.csv": "6fcbe6bd0f91279932a5dc853a73a679cf6493df8ccb23c1c41de7f5776cff7c",
+  "genero2024_arreglos_por_decil.csv": "5b04708a9d29515af482b40e7f525fb216655211c1cde074bdbb88d5dcdd54ef",
+  "genero2024_quien_cuida_si_los_dos_trabajan.csv": "01c64c190cfe9e46070db6a90c7b31d4c76d685ed9273f60936bd942691151a7",
+  "genero2024_empleo_y_menores_de_6.csv": "16fec0c9153d280cac278a9b67898f0791b77d4576b0a9950c5392470083039e",
+  "genero2024_trabajo_domestico_pagado_por_decil.csv": "457306312d3d09e60ba957aa47b72ee47ea403b7f7418b9162c885c9d67342b3"
+ },
+ "fuentes_sha256_nota": "sha256 del texto con fin de línea LF (igual en un clon con o sin autocrlf)."
+}

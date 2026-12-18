@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03006",
+ "ids": [
+  "MIN-0419-03006"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "ca5c233705dad4d05efe49932de1a75fe27cd72115c50cd30d9c373d779487fc",
+ "bytes_prompt": 2130,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 37.809,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 78,
+    "reasoning": 1084,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0006629,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-03006\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"El ejemplo concreto le atrae, pero su baja apertura, alta sensibilidad al precio y preferencia por la privacidad lo dejan solo leyendo.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03006",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "El ejemplo concreto le atrae, pero su baja apertura, alta sensibilidad al precio y preferencia por la privacidad lo dejan solo leyendo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

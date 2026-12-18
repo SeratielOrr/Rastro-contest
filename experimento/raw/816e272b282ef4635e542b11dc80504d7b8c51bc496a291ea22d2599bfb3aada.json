@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "816e272b282ef4635e542b11dc80504d7b8c51bc496a291ea22d2599bfb3aada",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 3,
+ "llamada": "g09",
+ "ids": [
+  "MIN-0419-05598",
+  "MIN-0419-00129",
+  "MIN-0419-09042",
+  "MIN-0419-07467",
+  "MIN-0419-01682",
+  "MIN-0419-00427",
+  "MIN-0419-08194",
+  "MIN-0419-02628",
+  "MIN-0419-00459",
+  "MIN-0419-09209"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "d21bd068024c51fa0d58a18cad560a5bd7e3f7e140d15dba819b3274adbf3607",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:26.373Z",
+   "segundos": 12.757,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2504,
+    "completion_tokens": 1618,
+    "total_tokens": 4122,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 893
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 1618,
+  "total_tokens": 4122,
+  "reasoning_tokens": 893,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le atrae aprender ahorro, pero su escepticismo altísimo la hace dudar del anuncio vago de Hugo sin detalles ni enlace."
+  },
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Busca practicar y le interesa el ahorro, pero su curiosidad baja y la sensibilidad al precio la frenan a probar sin más datos."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Revisa herramientas con dureza: baja afinidad, escepticismo alto y precio elevado le hacen desconfiar de esta app."
+  },
+  {
+   "min_id": "MIN-0419-07467",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Quiere ver detalles antes de confiar; con escepticismo alto y presupuesto ajustado, el mensaje sin información no la convence."
+  },
+  {
+   "min_id": "MIN-0419-01682",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "La curiosidad alta y su interés en hábitos de ahorro la motivan, aunque su ingreso bajo y el precio la vuelven prudente."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "comment_support",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Aprendiz activa, curiosa y abierta, con poca sensibilidad al precio: probablemente comparte y anima a probar el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curiosidad máxima pero afinidad mínima y mucha sensibilidad al precio; lo leerá sin moverse a probar nada."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Afinidad alta y escepticismo bajo; le interesa el ahorro, aunque el precio y su ingreso medio lo mantienen cauto."
+  },
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curiosidad y apertura casi nulas: el mensaje de Hugo no capta su atención aunque no le moleste el precio."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Abierta y poco escéptica, pero la afinidad baja y su alta sensibilidad al precio la dejan solo leyendo sin actuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-05598\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le atrae aprender ahorro, pero su escepticismo altísimo la hace dudar del anuncio vago de Hugo sin detalles ni enlace.\"},{\"min_id\":\"MIN-0419-00129\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Busca practicar y le interesa el ahorro, pero su curiosidad baja y la sensibilidad al precio la frenan a probar sin más datos.\"},{\"min_id\":\"MIN-0419-09042\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Revisa herramientas con dureza: baja afinidad, escepticismo alto y precio elevado le hacen desconfiar de esta app.\"},{\"min_id\":\"MIN-0419-07467\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Quiere ver detalles antes de confiar; con escepticismo alto y presupuesto ajustado, el mensaje sin información no la convence.\"},{\"min_id\":\"MIN-0419-01682\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"La curiosidad alta y su interés en hábitos de ahorro la motivan, aunque su ingreso bajo y el precio la vuelven prudente.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"comment_support\",\"would_share\":true,\"sentiment\":1,\"intent\":0.65,\"reason\":\"Aprendiz activa, curiosa y abierta, con poca sensibilidad al precio: probablemente comparte y anima a probar el presupuesto de ejemplo.\"},{\"min_id\":\"MIN-0419-08194\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curiosidad máxima pero afinidad mínima y mucha sensibilidad al precio; lo leerá sin moverse a probar nada.\"},{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Afinidad alta y escepticismo bajo; le interesa el ahorro, aunque el precio y su ingreso medio lo mantienen cauto.\"},{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Curiosidad y apertura casi nulas: el mensaje de Hugo no capta su atención aunque no le moleste el precio.\"},{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Abierta y poco escéptica, pero la afinidad baja y su alta sensibilidad al precio la dejan solo leyendo sin actuar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hh98_l5i1m6",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 1618,
+  "total_tokens": 4122,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 893
+  }
+ }
+}

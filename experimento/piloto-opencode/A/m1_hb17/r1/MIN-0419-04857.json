@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-04857",
+ "ids": [
+  "MIN-0419-04857"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "35347600753cc0a5aee92b105131c1331b213f2789520178311ab334672cc2fb",
+ "bytes_prompt": 2122,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 27.03,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 74,
+    "reasoning": 1226,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0007321000000000001,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-04857\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Desconfía de la propuesta y tiene poco interés; prefiere revisar detalles antes de probar y el precio lo frena.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Desconfía de la propuesta y tiene poco interés; prefiere revisar detalles antes de probar y el precio lo frena."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

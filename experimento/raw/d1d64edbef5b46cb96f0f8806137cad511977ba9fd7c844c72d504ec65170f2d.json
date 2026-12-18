@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "d1d64edbef5b46cb96f0f8806137cad511977ba9fd7c844c72d504ec65170f2d",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-03554",
+ "ids": [
+  "MIN-0419-03554"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "a8a3b862d0227fba4afddf0038ee7c9c724f9d8a7cf2c3b355dc933ee9d96417",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:36.815Z",
+   "segundos": 3.236,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 347,
+    "total_tokens": 1037,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 244
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 690,
+  "completion_tokens": 347,
+  "total_tokens": 1037,
+  "reasoning_tokens": 244,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa el ahorro y la afinidad es alta, pero el tono dubitativo del contacto y su baja curiosidad lo frenan; probaría gratis el presupuesto antes de pagar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-03554\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Le interesa el ahorro y la afinidad es alta, pero el tono dubitativo del contacto y su baja curiosidad lo frenan; probaría gratis el presupuesto antes de pagar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mn5l_9m9ihn",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 690,
+  "completion_tokens": 347,
+  "total_tokens": 1037,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 244
+  }
+ }
+}

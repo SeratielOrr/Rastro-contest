@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "7b7a1dc3181016cd5101305752fb4182a3b13a92c12b4f5d432b3e9efc427217",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-02786",
+ "ids": [
+  "MIN-0419-02786"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "9638f41d1886fc9cb7d6d5d4c56f8b6000928da9f5cc54724862d6eea2fb4095",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:47.914Z",
+   "segundos": 8.103,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 915,
+    "total_tokens": 1605,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 817
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 690,
+  "completion_tokens": 915,
+  "total_tokens": 1605,
+  "reasoning_tokens": 817,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.72,
+   "reason": "Le interesan el aprendizaje y el ahorro; el presupuesto de ejemplo y el precio accesible le resultan útiles, aunque su baja apertura lo frena un poco."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-02786\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.72, \"reason\": \"Le interesan el aprendizaje y el ahorro; el presupuesto de ejemplo y el precio accesible le resultan útiles, aunque su baja apertura lo frena un poco.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hua9_ha9n9c",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 690,
+  "completion_tokens": 915,
+  "total_tokens": 1605,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 817
+  }
+ }
+}

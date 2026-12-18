@@ -1,0 +1,38 @@
+[
+  {
+    "job": "pulse",
+    "model": "subq/subq-savant-1.4",
+    "via": "OpenCode 2.5.1",
+    "result": "web/pulse.js",
+    "sha256": "57e4a59cbb4e0dfc4baec2acf9d4b9310f5ddb967746aabc1e3a208cb07c1d2d",
+    "tokens": {
+      "input": 10599,
+      "output": 512,
+      "reasoning": 2649,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    },
+    "seconds": 30.0,
+    "estimated_usd": 0.00264296
+  },
+  {
+    "job": "contrast",
+    "model": "subq/subq-savant-1.4",
+    "via": "OpenCode 2.5.1",
+    "result": "web/contrast.js",
+    "sha256": "6daea3a1d6f89111a25438b4876665a0a65e5609246ce207652e872ec0847491",
+    "tokens": {
+      "input": 10666,
+      "output": 513,
+      "reasoning": 5012,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    },
+    "seconds": 94.8,
+    "estimated_usd": 0.00383166
+  }
+]

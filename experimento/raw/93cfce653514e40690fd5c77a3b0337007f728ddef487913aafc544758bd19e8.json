@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "93cfce653514e40690fd5c77a3b0337007f728ddef487913aafc544758bd19e8",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-08942",
+ "ids": [
+  "MIN-0419-08942"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "893fa0eb03ff8ac764fc5be2ad857fbf0ee1a4bca88ab058f139df384e3e3771",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:26.339Z",
+   "segundos": 10.055,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 944,
+    "total_tokens": 1598,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 862
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 654,
+  "completion_tokens": 944,
+  "total_tokens": 1598,
+  "reasoning_tokens": 862,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.22,
+   "reason": "Desconfía de «ahorro garantizado»; valora privacidad y prefiere comprobar detalles antes de recomendar una app financiera."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-08942\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.22,\"reason\":\"Desconfía de «ahorro garantizado»; valora privacidad y prefiere comprobar detalles antes de recomendar una app financiera.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hf59_paimsi",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 654,
+  "completion_tokens": 944,
+  "total_tokens": 1598,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 862
+  }
+ }
+}

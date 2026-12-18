@@ -1,0 +1,668 @@
+{
+ "schema": "rastro-rights/1",
+ "generated": "2026-12-13",
+ "by": "T04",
+ "statuses": {
+  "keep": "redistribute as is",
+  "keep-attribute": "redistribute with the attribution in RIGHTS.md §2",
+  "keep-redact": "redistribute after the listed redaction (T15 applies)",
+  "decide-D4": "rights unknown; default = replace before publishing (Alan, D4)",
+  "exclude": "leave out of the public export",
+  "release-archive": "leave out of git; ship as a release archive with sha256"
+ },
+ "checked_roots": [
+  "Rastro-Parque-Central/recursos/",
+  "Rastro-Parque-Central/visual/",
+  "Rastro-Parque-Central/*.png",
+  "Rastro-Parque-Central/*.pdf",
+  "demo/",
+  "rastro-app/web/art/",
+  "ciudad/capturas/",
+  "docs/auditoria/**/*.png",
+  "datos/",
+  "mins/datos-pais/"
+ ],
+ "rows": [
+  {
+   "id": "sprite-brote",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/brote/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs (brote family: round body, big eyes, own head ornament)",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "app park, market and campaign views (/sprites/); docs/contest/characters-preview.svg",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-nube",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/nube/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs (nube family: round body, big eyes, own head ornament)",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "app park, market and campaign views (/sprites/); docs/contest/characters-preview.svg",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-chispa",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/chispa/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs (chispa family: round body, big eyes, own head ornament)",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "app park, market and campaign views (/sprites/); docs/contest/characters-preview.svg",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-luna",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/luna/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs (luna family: round body, big eyes, own head ornament)",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "app park, market and campaign views (/sprites/); docs/contest/characters-preview.svg",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-teo",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/teo/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs; keeps the owner's silhouette and palette idea (gold body, cream face, three-bump crown) redrawn kawaii. Plays 'Teo' in rastro-app/src/server/data.ts",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "park (Teo), campaign banner, market view",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-jefe",
+   "kind": "sprite",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/jefe/**"
+   ],
+   "origin": "Rastro original SVG drawn by generar.mjs (jefe family: round body, big eyes, own head ornament)",
+   "licence": "MIT (repo)",
+   "proof": "Rastro-Parque-Central/recursos/sprites/generar.mjs draws it; sha256 in Rastro-Parque-Central/recursos/inventario.json",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "app park, market and campaign views (/sprites/); docs/contest/characters-preview.svg",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "sprite-inventory",
+   "kind": "manifest",
+   "paths": [
+    "Rastro-Parque-Central/recursos/inventario.json"
+   ],
+   "origin": "Rastro (own manifest with sha256 per sprite, written by generar.mjs)",
+   "licence": "MIT (repo)",
+   "proof": "file",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "repo only",
+   "default": "update its origin field after D4",
+   "note": ""
+  },
+  {
+   "id": "sprite-generator",
+   "kind": "code",
+   "paths": [
+    "Rastro-Parque-Central/recursos/sprites/generar.mjs"
+   ],
+   "origin": "Sprite generator written for Rastro (Node, no dependencies; deterministic SVG from parameters)",
+   "licence": "MIT (repo)",
+   "proof": "file",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "repo only; draws the families, inventario.json and the preview",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "font-fraunces",
+   "kind": "font",
+   "paths": [
+    "Rastro-Parque-Central/recursos/fuentes/fraunces.woff2",
+    "Rastro-Parque-Central/recursos/fuentes/fraunces-OFL.txt"
+   ],
+   "origin": "Fraunces, Copyright 2018 The Fraunces Project Authors",
+   "licence": "SIL Open Font License 1.1",
+   "proof": "Rastro-Parque-Central/recursos/fuentes/fraunces-OFL.txt",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "every app page (/fonts/, style.css)",
+   "default": "keep the OFL file next to the font",
+   "note": "OFL forbids selling the font alone and using Reserved Font Names for modified versions; we ship it unmodified"
+  },
+  {
+   "id": "font-plex",
+   "kind": "font",
+   "paths": [
+    "Rastro-Parque-Central/recursos/fuentes/plex.woff2",
+    "Rastro-Parque-Central/recursos/fuentes/plex-OFL.txt"
+   ],
+   "origin": "IBM Plex Mono, Copyright 2017 IBM Corp., Reserved Font Name 'Plex'",
+   "licence": "SIL Open Font License 1.1",
+   "proof": "Rastro-Parque-Central/recursos/fuentes/plex-OFL.txt",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "every app page (/fonts/, style.css)",
+   "default": "keep the OFL file next to the font",
+   "note": "OFL forbids selling the font alone and using Reserved Font Names for modified versions; we ship it unmodified"
+  },
+  {
+   "id": "font-source",
+   "kind": "font",
+   "paths": [
+    "Rastro-Parque-Central/recursos/fuentes/source.woff2",
+    "Rastro-Parque-Central/recursos/fuentes/source-OFL.txt"
+   ],
+   "origin": "Source Sans 3, Copyright 2010-2020 Adobe, Reserved Font Name 'Source'",
+   "licence": "SIL Open Font License 1.1",
+   "proof": "Rastro-Parque-Central/recursos/fuentes/source-OFL.txt",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "every app page (/fonts/, style.css)",
+   "default": "keep the OFL file next to the font",
+   "note": "OFL forbids selling the font alone and using Reserved Font Names for modified versions; we ship it unmodified"
+  },
+  {
+   "id": "art-backgrounds",
+   "kind": "image",
+   "paths": [
+    "rastro-app/web/art/bg1.png",
+    "rastro-app/web/art/bg2.png",
+    "rastro-app/web/art/bg3.png"
+   ],
+   "origin": "AI-generated park backgrounds made for Rastro with the built-in 'imagegen' tool; exact prompts in Rastro-Parque-Central/visual/arte.md; empty scenes, no characters, no text",
+   "licence": "Rastro (owner holds output under the image tool's terms) [I]",
+   "proof": "Rastro-Parque-Central/visual/arte.md 'Producción' and prompts; bg3 checked visually: no figures or text",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "park background (style.css, map.js), campaign (campaign.css)",
+   "default": "keep; say 'AI-assisted illustration' in credits",
+   "note": "T04 could not confirm which provider ran 'imagegen'; owner should name it in THIRD_PARTY §4"
+  },
+  {
+   "id": "art-logo",
+   "kind": "image",
+   "paths": [
+    "rastro-app/web/art/rastro.svg"
+   ],
+   "origin": "Rastro logo, 362-byte hand-made SVG path",
+   "licence": "MIT (repo)",
+   "proof": "file content",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "favicon and header of index.html and city.html",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "visual-four-scales",
+   "kind": "image",
+   "paths": [
+    "Rastro-Parque-Central/visual/*.png",
+    "Rastro-Parque-Central/Escalas.png"
+   ],
+   "origin": "AI backgrounds composited with Rastro's characters and UI text (arte.md)",
+   "licence": "backgrounds: Rastro (MIT) [I]; sprites inside: MIT (Alan's new characters, generar.mjs)",
+   "proof": "Rastro-Parque-Central/visual/arte.md line 16; Escalas.png checked visually (sprites visible)",
+   "redistribute": "yes",
+   "status": "exclude",
+   "appears": "design package, README of Rastro-Parque-Central",
+   "default": "exclude from the public export (design mock-ups, 8.5 MB + Escalas.png); not loaded by the app",
+   "note": "D4 closed 15-Dec: the sprites inside are Alan's, MIT; excluded by choice, not for rights"
+  },
+  {
+   "id": "visual-notes",
+   "kind": "doc",
+   "paths": [
+    "Rastro-Parque-Central/visual/arte.md"
+   ],
+   "origin": "Rastro",
+   "licence": "MIT (repo)",
+   "proof": "file",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "repo",
+   "default": "keep (it is the provenance proof for the backgrounds)",
+   "note": ""
+  },
+  {
+   "id": "resumen-pdf",
+   "kind": "pdf",
+   "paths": [
+    "Rastro-Parque-Central/Resumen.pdf"
+   ],
+   "origin": "Project summary document made by the team (13.4 MB)",
+   "licence": "Rastro",
+   "proof": "THIRD_PARTY §4 says it contains captures with the sprites",
+   "redistribute": "unknown",
+   "status": "exclude",
+   "appears": "not linked by the app",
+   "default": "exclude from public export (size, sprites, internal plan text)",
+   "note": ""
+  },
+  {
+   "id": "demo-captures",
+   "kind": "image",
+   "paths": [
+    "demo/*.png"
+   ],
+   "origin": "Screenshots generated from the Rastro app itself",
+   "licence": "MIT (Rastro app screenshots; characters by Alan, same as D4)",
+   "proof": "checked visually: Parque.png, Movil.png show sprites in front; Informe, Laboratorio, Savant, Preparacion, Perfiles, Plan-Movil show sprites blurred behind a dialog",
+   "redistribute": "yes",
+   "appears": "contest submission",
+   "default": "exclude; the 13 old PNGs were deleted (fix 7) and the screenshots now live in docs/contest/screens/",
+   "status": "exclude",
+   "note": "D4 closed 15-Dec: the characters are Alan's, MIT"
+  },
+  {
+   "id": "demo-video",
+   "kind": "video",
+   "paths": [
+    "demo/Rastro-ContextMax.mp4"
+   ],
+   "origin": "Screen recording of the old app (59 s, 8.5 MB)",
+   "licence": "Rastro",
+   "proof": "THIRD_PARTY §4",
+   "redistribute": "no",
+   "status": "decide-D4",
+   "appears": "not linked",
+   "default": "pending: Alan records it",
+   "note": "also shows the pre-contest UI; the new video is added when Alan records it"
+  },
+  {
+   "id": "city-captures",
+   "kind": "image",
+   "paths": [
+    "ciudad/capturas/*.png"
+   ],
+   "origin": "Screenshots of the isometric city (branch ciudad-mins)",
+   "licence": "Rastro",
+   "proof": "checked visually: 01-ciudad and 04-mesa show only code-drawn buildings and figures, no park sprites; 02 and 03 checked in this task (see RIGHTS.md §1)",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "ciudad/ docs",
+   "default": "keep",
+   "note": ""
+  },
+  {
+   "id": "audit-captures",
+   "kind": "image",
+   "paths": [
+    "docs/auditoria/**/*.png"
+   ],
+   "origin": "Internal audit screenshots (126 files, 54.8 MB)",
+   "licence": "Rastro",
+   "proof": "names (bolsillo-*, campana-*, nimbo-*) are UI captures with sprites",
+   "redistribute": "unknown",
+   "status": "exclude",
+   "appears": "internal audit docs only",
+   "default": "exclude from public export",
+   "note": "largest image folder"
+  },
+  {
+   "id": "data-readme",
+   "kind": "doc",
+   "paths": [
+    "datos/mexico/README.md",
+    "datos/mexico/fuentes.md"
+   ],
+   "origin": "Rastro",
+   "licence": "MIT (repo)",
+   "proof": "file",
+   "redistribute": "yes",
+   "status": "keep-redact",
+   "appears": "repo; /data",
+   "default": "redact msg_ id in fuentes.md line 3; fix WID licence 'CC BY' → 'CC BY-NC-SA 4.0'",
+   "note": "fuentes.md cites [internal message]"
+  },
+  {
+   "id": "data-scripts",
+   "kind": "code",
+   "paths": [
+    "datos/mexico/scripts/**"
+   ],
+   "origin": "Rastro",
+   "licence": "MIT (repo)",
+   "proof": "file",
+   "redistribute": "yes",
+   "status": "keep",
+   "appears": "repo",
+   "default": "keep; __pycache__ excluded by export",
+   "note": ""
+  },
+  {
+   "id": "data-inegi-tables",
+   "kind": "data",
+   "paths": [
+    "datos/mexico/tablas/censo2020_*",
+    "datos/mexico/tablas/enigh2024_*",
+    "datos/mexico/tablas/endutih2024_*",
+    "datos/mexico/tablas/genero2024_*",
+    "datos/mexico/tablas/margen2024_*"
+   ],
+   "origin": "Aggregates computed by our scripts from INEGI Censo 2020 (ITER), ENIGH 2024 microdata, ENDUTIH 2024 microdata",
+   "licence": "INEGI Términos de libre uso",
+   "proof": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info_t.pdf (read 2026-12-13)",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "/data, Mins calibration, report",
+   "default": "INEGI attribution sentence (RIGHTS.md §2.1)",
+   "note": "aggregates only; microdata stay outside the repo"
+  },
+  {
+   "id": "data-inegi-tables-1x",
+   "kind": "data",
+   "paths": [
+    "datos/mexico/tablas/denue2026_*",
+    "datos/mexico/tablas/enoe2026t3_*",
+    "datos/mexico/tablas/envipe2026_*",
+    "datos/mexico/tablas/sinco2019_*",
+    "datos/mexico/tablas/zlfn_*",
+    "datos/mexico/tablas/zonas_canales_*"
+   ],
+   "origin": "Aggregates added on mins-1-0 (rules 1.0/1.1): INEGI DENUE (25-nov-2026 bulk download), ENOE 3T2026, ENVIPE 2026 microdata, SINCO 2019 catalogue, ZLFN, UPM socioeconomic stratum",
+   "licence": "INEGI Términos de libre uso",
+   "proof": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info_t.pdf (read 2026-12-13); download URLs and sha256 in each *_origen.txt",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "Mins 1.x calibration, /data (after T01 merges mins-1-0)",
+   "default": "INEGI attribution sentence; add these sources to fuentes.md (owner of datos/: T07)",
+   "note": "not yet on contest at 5d9e23cf; rows added so T15 does not miss them"
+  },
+  {
+   "id": "data-ine-prep",
+   "kind": "data",
+   "paths": [
+    "datos/mexico/tablas/prep2024_*"
+   ],
+   "origin": "Aggregates from INE PREP 2024 polling-station file (no personal data)",
+   "licence": "INE Términos de libre uso (datos abiertos)",
+   "proof": "https://sicee.ine.mx/ and http://siceef.ine.mx/terminos.html (read 2026-12-13)",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "/data, place indicators",
+   "default": "cite: 'PREP 2024, INE, https://prep2024.ine.mx/publicacion/nacional/base-datos, consulted 2026-12-13'",
+   "note": "terms read on INE's SICEE/SICEEF pages; the PREP site itself shows no separate licence"
+  },
+  {
+   "id": "data-published-wealth",
+   "kind": "data",
+   "paths": [
+    "datos/mexico/tablas/riqueza_publicada.csv"
+   ],
+   "origin": "Figures copied from WID/WIR 2026, CEPAL LC/TS.2023/44, UBS (via press), Forbes (via La Jornada), DOF",
+   "licence": "mixed: WIR 2026 CC BY-NC-SA 4.0; CEPAL © UN; press citations",
+   "proof": "WIR 2026 PDF colophon 'Creative Commons Licence: World Inequality Report 2026, CC BY-NC-SA 4.0'; wid.world chart share links to CC BY-NC-SA 4.0 (read 2026-12-13)",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "/data wealth context",
+   "default": "keep as cited figures with source per row; state the NC-SA licence for the WID rows; do not present them as MIT",
+   "note": "single numbers quoted with source are citation [I]; NC forbids commercial reuse of the WID material"
+  },
+  {
+   "id": "data-quotas",
+   "kind": "data",
+   "paths": [
+    "datos/mexico/cuotas/**",
+    "datos/mexico/dashboard/**",
+    "datos/mexico/mins/**"
+   ],
+   "origin": "Rastro, derived from the INEGI and INE tables above",
+   "licence": "MIT for our work; INEGI/INE attribution applies",
+   "proof": "datos/mexico/scripts/cuotas_mins.py, mezclas_dashboard.py, parametros_mins.py",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "/data, Mins",
+   "default": "INEGI attribution sentence",
+   "note": ""
+  },
+  {
+   "id": "data-inegi-pdfs",
+   "kind": "pdf",
+   "paths": [
+    "datos/mexico/originales/inegi-*.pdf"
+   ],
+   "origin": "INEGI press releases and results presentation (6 PDFs)",
+   "licence": "INEGI Términos de libre uso",
+   "proof": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info_t.pdf; URLs and sha256 in fuentes.md",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "repo (evidence of figures)",
+   "default": "keep unaltered (metadata must not be removed)",
+   "note": ""
+  },
+  {
+   "id": "data-coneval-pdf",
+   "kind": "pdf",
+   "paths": [
+    "datos/mexico/originales/coneval-*.pdf"
+   ],
+   "origin": "CONEVAL, Líneas de pobreza por ingresos, oct-2024",
+   "licence": "CONEVAL Términos de Uso Libre del sitio web",
+   "proof": "https://www.coneval.org.mx/Paginas/Pie/terminos-uso-libre.aspx §IV (read 2026-12-13)",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "repo",
+   "default": "cite per https://www.coneval.org.mx/Normateca/Documents/Citacion-de-contenidos-de-la-web-CONEVAL.pdf",
+   "note": "CONEVAL's DataMun platform forbids commercial use, but we use the website PDF, not DataMun"
+  },
+  {
+   "id": "mins-country-pack",
+   "kind": "data",
+   "paths": [
+    "mins/datos-pais/**/*.json",
+    "mins/datos-pais/**/*.pdf",
+    "mins/datos-pais/**/*.html"
+   ],
+   "origin": "INEGI ENIGH 2022/2024, ENDUTIH 2023, ENOE 3T2026, INPC bulletins and derived JSON; DOF minimum wage page (mins-1-0)",
+   "licence": "INEGI Términos de libre uso; DOF official text (LFDA art. 14 fr. VIII, not protected)",
+   "proof": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info_t.pdf; https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf art. 14 (read 2026-12-13)",
+   "redistribute": "yes",
+   "status": "keep-attribute",
+   "appears": "Mins calibration, /data",
+   "default": "INEGI attribution sentence",
+   "note": "covers files that arrive from mins-1-0 at T01"
+  }
+ ],
+ "internal": [
+  {
+   "paths": [
+    "docs/contest/GATES.md",
+    "docs/contest/STATUS.md"
+   ],
+   "marks": "internal gate log and status notes (they cite internal messages and 'the final judge said not to publish yet')",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "Kit-ContextMax.md"
+   ],
+   "marks": "submission kit, placeholders, internal plan",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "mins/revision-*/**"
+   ],
+   "marks": "internal review order, the coordinator",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "mins/scripts/__pycache__/**"
+   ],
+   "marks": "bytecode with a personal path",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "mins/BITACORA-bucle.md"
+   ],
+   "marks": "the coordinator ×15, msg_ ×10, internal orders",
+   "status": "keep-redact",
+   "action": "replace the coordinator→'the coordinator', msg_<id>→'[internal message]'; keep the log (it is evidence for the calibration claim)"
+  },
+  {
+   "paths": [
+    "mins/protocolo.json",
+    "mins/reglas-0.5.json",
+    "mins/reglas-0.6.json",
+    "mins/REPORTE-fase-3.md",
+    "mins/REPORTE-fase-4.md",
+    "mins/REPORTE-reglas-0.5.md",
+    "mins/COMPARACION-0.2-0.4.md",
+    "mins/COMPARACION-antes-despues.md",
+    "mins/scripts/bucle.py",
+    "mins/scripts/voz/ciegas.mjs",
+    "mins/scripts/roles-genero.mjs",
+    "mins/investigacion-mexico/REPORTE-238.md",
+    "experimento/REPORTE.md",
+    "experimento/ensayo.json",
+    "experimento/protocolo/protocolo.md",
+    "datos/mexico/fuentes.md"
+   ],
+   "marks": "the coordinator and/or msg_ ids in text",
+   "status": "keep-redact",
+   "action": "same redaction; for protocolo.json, reglas-*.json, ensayo.json and protocolo.md redact ONLY in the export copy and record the sha256 change, because they are registered protocol/rule files whose hashes are cited"
+  },
+  {
+   "paths": [
+    "docs/AUDITORIA-dashboards.md",
+    "docs/auditoria/**"
+   ],
+   "marks": "the coordinator, personal worktree paths (docs/auditoria/bolsillo.md lines 3 and 39), 54.8 MB of captures",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "Rastro-Parque-Central/encargos/**",
+    "Rastro-Parque-Central/tareas/**",
+    "Rastro-Parque-Central/plan/**",
+    "Rastro-Parque-Central/Plan.html",
+    "Rastro-Parque-Central/Ciudad-Mins.html",
+    "Rastro-Parque-Central/Visuales.html",
+    "Rastro-Parque-Central/01-ENCARGO-SUBQ.txt"
+   ],
+   "marks": "agent orders, task cards, 'coordinador', 'Alan'",
+   "status": "exclude",
+   "action": "exclude; fix the links from Rastro-Parque-Central/README.md (T16)"
+  },
+  {
+   "paths": [
+    "rastro-app/docs/PLAN-COMPETENCIA.md",
+    "rastro-app/docs/avance.md",
+    "rastro-app/docs/operacion.md"
+   ],
+   "marks": "internal contest calendar and progress notes",
+   "status": "exclude",
+   "action": "exclude; fix the link in rastro-app/README.md"
+  },
+  {
+   "paths": [
+    "ciudad/DECISIONES-PARA-ALAN.md",
+    "docs/MEJORAS-PROACTIVAS.md"
+   ],
+   "marks": "decision memos addressed to the owner",
+   "status": "exclude"
+  },
+  {
+   "paths": [
+    "rastro-app/src/**",
+    "rastro-app/tests/**",
+    "mins/scripts/**"
+   ],
+   "marks": "code comments 'decisión de Alan', 'Supuesto de Alan' (owner's first name, not a third party)",
+   "status": "keep",
+   "action": "keep; optional wording change to 'owner decision'"
+  },
+  {
+   "paths": [
+    "rastro-app/evidence/**"
+   ],
+   "marks": "'coordinador' is a fictional character role inside the synthetic corpus",
+   "status": "keep",
+   "action": "keep; never edit model inputs or outputs"
+  }
+ ],
+ "size": {
+  "measured_at": "contest 5d9e23cf, 2026-12-13, git ls-tree -l",
+  "tracked_files": 37407,
+  "tracked_mb": 399.5,
+  "note": "mins-1-0 tracks 42,293 files in mins/raw (140 MB) and ignores another 58,332 (260 MB, the 10k runs)",
+  "rows": [
+   {
+    "path": "mins/raw/**",
+    "files": 32761,
+    "mb": 108,
+    "status": "release-archive"
+   },
+   {
+    "path": "mins/corridas*/**",
+    "files": 483,
+    "mb": 154.5,
+    "status": "keep",
+    "action": "keep only the manifests and the run(s) the contest replays; move 0.3-0.6 heavy jsonl (each 8-9 MB) to the archive [P]"
+   },
+   {
+    "path": "docs/auditoria/**",
+    "files": 126,
+    "mb": 54.8,
+    "status": "exclude"
+   },
+   {
+    "path": "Rastro-Parque-Central/Resumen.pdf",
+    "files": 1,
+    "mb": 13.4,
+    "status": "exclude"
+   },
+   {
+    "path": "demo/**",
+    "files": 14,
+    "mb": 15.8,
+    "status": "keep (captures) · decide-D4 (video pending: Alan records it)"
+   },
+   {
+    "path": "experimento/raw/**",
+    "files": 2499,
+    "mb": 6.7,
+    "status": "keep"
+   },
+   {
+    "path": "rastro-app/**",
+    "files": 223,
+    "mb": 11.8,
+    "status": "keep"
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "format": "rastro-country-index-1",
+ "default_pack": "mx-inegi-2024",
+ "default_version": "1.1",
+ "packs": [
+  {
+   "id": "mx-inegi-2024",
+   "country": "Mexico",
+   "format": "calibracion-1",
+   "versions": [
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "1.1"
+   ],
+   "guide": "mins/GUIA-calibracion.md"
+  }
+ ],
+ "distance": [
+  {
+   "version": "0.2",
+   "points": 23.4,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.3",
+   "points": 18.4,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.5",
+   "points": 18.2,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.6",
+   "points": 18.2,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.7",
+   "points": 4.3,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.8",
+   "points": 2.5,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "0.9",
+   "points": 0.4,
+   "rows": 11,
+   "inherited_from": null
+  },
+  {
+   "version": "1.0",
+   "points": 0.4,
+   "rows": 11,
+   "inherited_from": "0.9"
+  },
+  {
+   "version": "1.1",
+   "points": 0.4,
+   "rows": 11,
+   "inherited_from": "0.9"
+  }
+ ]
+}

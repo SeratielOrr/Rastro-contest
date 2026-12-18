@@ -1,0 +1,883 @@
+{
+ "caso": "bolsillo-10000",
+ "n_sensibilidad": 2000,
+ "sensibilidad": [
+  {
+   "variable": "edad",
+   "prueba": "edad 25 → 45 → sube el valor de ahorrar tiempo",
+   "mide": "lectura.ahorra_tiempo.gana.tiempo",
+   "signo": "+",
+   "cambio_medio": 0.179,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "edad",
+   "prueba": "edad 45 → 70 → sube el valor de ahorrar esfuerzo",
+   "mide": "lectura.sin_esfuerzo.gana.energia",
+   "signo": "+",
+   "cambio_medio": 0.126,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "edad",
+   "prueba": "edad 25 → 45 → baja el valor de ganar dinero",
+   "mide": "lectura.ingreso_extra.gana.dinero",
+   "signo": "-",
+   "cambio_medio": -0.058,
+   "en_el_sentido_esperado": 1823,
+   "sin_cambio": 177,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "edad",
+   "prueba": "edad 45 → 70 → baja la energía",
+   "mide": "fenotipo.energia",
+   "signo": "-",
+   "cambio_medio": -0.31,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "soberbia",
+   "prueba": "soberbia +30 → sube lo que gana en estatus con el curso",
+   "mide": "lectura.curso_largo.gana.estatus",
+   "signo": "+",
+   "cambio_medio": 0.061,
+   "en_el_sentido_esperado": 1754,
+   "sin_cambio": 246,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "avaricia",
+   "prueba": "avaricia +30 → baja la intención en el servicio de 399 MXN",
+   "mide": "lectura.ahorra_tiempo.p_intencion",
+   "signo": "-",
+   "cambio_medio": -0.015,
+   "en_el_sentido_esperado": 1064,
+   "sin_cambio": 936,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "avaricia",
+   "prueba": "avaricia +30 → sube el dolor del precio en Bolsillo",
+   "mide": "lectura.bolsillo.cuesta.dinero",
+   "signo": "+",
+   "cambio_medio": 0.034,
+   "en_el_sentido_esperado": 1731,
+   "sin_cambio": 269,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "lujuria",
+   "prueba": "lujuria +30 → sube el valor de lo novedoso y sensorial",
+   "mide": "fenotipo.vale.novedad",
+   "signo": "+",
+   "cambio_medio": 0.151,
+   "en_el_sentido_esperado": 1745,
+   "sin_cambio": 255,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "ira",
+   "prueba": "ira +30 → sube la propensión a criticar",
+   "mide": "fenotipo.propension.criticar",
+   "signo": "+",
+   "cambio_medio": 0.15,
+   "en_el_sentido_esperado": 1734,
+   "sin_cambio": 266,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "ira",
+   "prueba": "ira +30 → sube D (ganas de discutir)",
+   "mide": "fenotipo.indices.D",
+   "signo": "+",
+   "cambio_medio": 0.107,
+   "en_el_sentido_esperado": 1734,
+   "sin_cambio": 266,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "gula",
+   "prueba": "gula +30 → sube el valor de la gratificación inmediata",
+   "mide": "fenotipo.vale.inmediato",
+   "signo": "+",
+   "cambio_medio": 0.152,
+   "en_el_sentido_esperado": 1744,
+   "sin_cambio": 256,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "envidia",
+   "prueba": "envidia +30 → sube lo que gana en estatus con el curso",
+   "mide": "lectura.curso_largo.gana.estatus",
+   "signo": "+",
+   "cambio_medio": 0.04,
+   "en_el_sentido_esperado": 1725,
+   "sin_cambio": 275,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "envidia",
+   "prueba": "envidia +30 → baja la propensión a apoyar",
+   "mide": "fenotipo.propension.apoyar",
+   "signo": "-",
+   "cambio_medio": -0.064,
+   "en_el_sentido_esperado": 1725,
+   "sin_cambio": 275,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "pereza",
+   "prueba": "pereza +30 → baja el interés por el ingreso extra",
+   "mide": "lectura.ingreso_extra.postura",
+   "signo": "-",
+   "cambio_medio": -0.095,
+   "en_el_sentido_esperado": 1736,
+   "sin_cambio": 264,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "pereza",
+   "prueba": "pereza +30 → sube el interés por compras sin esfuerzo",
+   "mide": "lectura.sin_esfuerzo.postura",
+   "signo": "+",
+   "cambio_medio": 0.095,
+   "en_el_sentido_esperado": 1736,
+   "sin_cambio": 264,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "humildad",
+   "prueba": "humildad +30 → baja el peso del estatus",
+   "mide": "fenotipo.peso_estatus",
+   "signo": "-",
+   "cambio_medio": -0.266,
+   "en_el_sentido_esperado": 1716,
+   "sin_cambio": 284,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "generosidad",
+   "prueba": "generosidad +30 → sube la propensión a compartir",
+   "mide": "fenotipo.propension.compartir",
+   "signo": "+",
+   "cambio_medio": 0.154,
+   "en_el_sentido_esperado": 1765,
+   "sin_cambio": 235,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "generosidad",
+   "prueba": "generosidad +30 → sube C (ganas de compartir)",
+   "mide": "fenotipo.indices.C",
+   "signo": "+",
+   "cambio_medio": 0.124,
+   "en_el_sentido_esperado": 1765,
+   "sin_cambio": 235,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "castidad",
+   "prueba": "castidad +30 → sube el freno ante lo impulsivo",
+   "mide": "fenotipo.freno_impulso",
+   "signo": "+",
+   "cambio_medio": 0.152,
+   "en_el_sentido_esperado": 1758,
+   "sin_cambio": 242,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "castidad",
+   "prueba": "castidad +30 → baja el valor de lo novedoso",
+   "mide": "fenotipo.vale.novedad",
+   "signo": "-",
+   "cambio_medio": -0.065,
+   "en_el_sentido_esperado": 1758,
+   "sin_cambio": 242,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "paciencia",
+   "prueba": "paciencia +30 → baja el valor de ahorrar tiempo",
+   "mide": "lectura.ahorra_tiempo.gana.tiempo",
+   "signo": "-",
+   "cambio_medio": -0.088,
+   "en_el_sentido_esperado": 1733,
+   "sin_cambio": 267,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "paciencia",
+   "prueba": "paciencia +30 → baja la propensión a criticar",
+   "mide": "fenotipo.propension.criticar",
+   "signo": "-",
+   "cambio_medio": -0.065,
+   "en_el_sentido_esperado": 1733,
+   "sin_cambio": 267,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "templanza",
+   "prueba": "templanza +30 → sube el costo del riesgo en Bolsillo",
+   "mide": "lectura.bolsillo.cuesta.riesgo",
+   "signo": "+",
+   "cambio_medio": 0.009,
+   "en_el_sentido_esperado": 1746,
+   "sin_cambio": 254,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "caridad",
+   "prueba": "caridad +30 → sube la propensión a apoyar a otros",
+   "mide": "fenotipo.propension.apoyar",
+   "signo": "+",
+   "cambio_medio": 0.153,
+   "en_el_sentido_esperado": 1769,
+   "sin_cambio": 231,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "diligencia",
+   "prueba": "diligencia +30 → sube la energía",
+   "mide": "fenotipo.energia",
+   "signo": "+",
+   "cambio_medio": 0.032,
+   "en_el_sentido_esperado": 1722,
+   "sin_cambio": 278,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "diligencia",
+   "prueba": "diligencia +30 → baja el costo de esfuerzo del ingreso extra",
+   "mide": "lectura.ingreso_extra.cuesta.energia",
+   "signo": "-",
+   "cambio_medio": -0.021,
+   "en_el_sentido_esperado": 1722,
+   "sin_cambio": 278,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "curiosidad",
+   "prueba": "curiosidad +0.3 → sube la atención a Bolsillo",
+   "mide": "lectura.bolsillo.p_atencion",
+   "signo": "+",
+   "cambio_medio": 0.048,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "apertura",
+   "prueba": "apertura +0.3 → baja el costo del riesgo en Bolsillo",
+   "mide": "lectura.bolsillo.cuesta.riesgo",
+   "signo": "-",
+   "cambio_medio": -0.012,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "escepticismo",
+   "prueba": "escepticismo +0.3 → baja el interés en Bolsillo",
+   "mide": "lectura.bolsillo.postura",
+   "signo": "-",
+   "cambio_medio": -0.032,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "sensibilidad_precio",
+   "prueba": "sensibilidad al precio +0.3 → baja la intención en Bolsillo",
+   "mide": "lectura.bolsillo.p_intencion",
+   "signo": "-",
+   "cambio_medio": -0.008,
+   "en_el_sentido_esperado": 1778,
+   "sin_cambio": 222,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "afinidad",
+   "prueba": "afinidad +0.2 → sube el interés en Bolsillo",
+   "mide": "lectura.bolsillo.postura",
+   "signo": "+",
+   "cambio_medio": 0.189,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "mediana_segmento",
+   "prueba": "mediana del segmento ×2 → sube el disponible",
+   "mide": "fenotipo.disponibleMXN",
+   "signo": "+",
+   "cambio_medio": 886.769,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "margen_pct",
+   "prueba": "margen +2 puntos → sube el disponible",
+   "mide": "fenotipo.disponibleMXN",
+   "signo": "+",
+   "cambio_medio": 354.713,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "suerte_ingreso",
+   "prueba": "suerte de ingreso +1/3 (ingreso ×2) → sube la intención en el servicio de 399 MXN",
+   "mide": "lectura.ahorra_tiempo.p_intencion",
+   "signo": "+",
+   "cambio_medio": 0.115,
+   "en_el_sentido_esperado": 1643,
+   "sin_cambio": 357,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "suerte_ingreso",
+   "prueba": "suerte de ingreso +1/3 (ingreso ×2) → baja el interés por el ingreso extra",
+   "mide": "lectura.ingreso_extra.postura",
+   "signo": "-",
+   "cambio_medio": -0.07,
+   "en_el_sentido_esperado": 1917,
+   "sin_cambio": 83,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "suerte_margen",
+   "prueba": "suerte de margen +0.3 → sube el dinero",
+   "mide": "fenotipo.dinero",
+   "signo": "+",
+   "cambio_medio": 0.071,
+   "en_el_sentido_esperado": 1837,
+   "sin_cambio": 163,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "suerte_tiempo",
+   "prueba": "suerte de tiempo +0.3 → sube el tiempo",
+   "mide": "fenotipo.tiempo",
+   "signo": "+",
+   "cambio_medio": 0.049,
+   "en_el_sentido_esperado": 1933,
+   "sin_cambio": 67,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "suerte_energia",
+   "prueba": "suerte de energía +0.3 → sube la energía",
+   "mide": "fenotipo.energia",
+   "signo": "+",
+   "cambio_medio": 0.05,
+   "en_el_sentido_esperado": 1969,
+   "sin_cambio": 31,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "ocupacion",
+   "prueba": "empleo → sin empleo → sube el tiempo",
+   "mide": "fenotipo.tiempo",
+   "signo": "+",
+   "cambio_medio": 0.283,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "ocupacion",
+   "prueba": "empleo → sin empleo → baja el ingreso",
+   "mide": "fenotipo.ingresoMXN",
+   "signo": "-",
+   "cambio_medio": -15645.625,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "a_cargo",
+   "prueba": "una persona más a cargo → sube el valor de ahorrar tiempo",
+   "mide": "lectura.ahorra_tiempo.gana.tiempo",
+   "signo": "+",
+   "cambio_medio": 0.028,
+   "en_el_sentido_esperado": 1805,
+   "sin_cambio": 195,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "a_cargo",
+   "prueba": "una persona más a cargo → baja el dinero",
+   "mide": "fenotipo.dinero",
+   "signo": "-",
+   "cambio_medio": -0.032,
+   "en_el_sentido_esperado": 1611,
+   "sin_cambio": 389,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "exposicion",
+   "prueba": "menos dinero (suerte de ingreso −0.3) → sube la probabilidad de ver el mensaje (Bolsillo)",
+   "mide": "lectura.bolsillo.p_atencion",
+   "signo": "+",
+   "cambio_medio": 0.013,
+   "en_el_sentido_esperado": 1740,
+   "sin_cambio": 260,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "variable": "escolaridad",
+   "prueba": "secundaria → superior → sube el ingreso",
+   "mide": "fenotipo.ingresoMXN",
+   "signo": "+",
+   "cambio_medio": 10276.8,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  }
+ ],
+ "diferidas": [
+  {
+   "variable": "presion_social",
+   "prueba": "presión social +0.3 → con un contacto crítico baja más el interés (N8)",
+   "fase": 5
+  },
+  {
+   "variable": "sexo",
+   "prueba": "sexo → las parejas son de distinto sexo salvo el 3 %",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "rol_hogar",
+   "prueba": "joven que vive con sus padres → recibe apoyo si los padres tienen holgura",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "menores",
+   "prueba": "un menor más → sube a_cargo del adulto",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "salud",
+   "prueba": "enfermedad grave → baja la energía del enfermo",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "cobertura",
+   "prueba": "grave sin cobertura → baja su disponible",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "apoyo",
+   "prueba": "sin transferencias → baja el dinero del joven que recibe",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "respaldo",
+   "prueba": "ingreso de los padres ×2 → baja el temor al riesgo del joven",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "estrato",
+   "prueba": "homofilia 0.5 → 0.8 → 1 → sube la parte de contactos del mismo estrato",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "grupo",
+   "prueba": "con la capa de grupo → suben los contactos por Min",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "rol_pareja",
+   "prueba": "rol cuida (frente a ambos) → sube el tiempo",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "rol_pareja",
+   "prueba": "rol cuida (frente a ambos) → baja el ingreso",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "rol_pareja",
+   "prueba": "rol provee (frente a ambos) → baja el tiempo",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "decide_compras",
+   "prueba": "cambiar quién decide → la compra del hogar sigue la intención del nuevo decisor",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "sexo_sin_efecto",
+   "prueba": "con el rol fijo, cambiar el sexo no mueve ningún número del fenotipo ni el rol",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "calibracion_pais",
+   "prueba": "promedio del ingreso por decil de hogares = el del dato oficial (±1 %)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "calibracion_pais",
+   "prueba": "margen medio por decil = (ingreso − gasto) / ingreso oficial (±1 %), con piso",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "calibracion_pais",
+   "prueba": "ingreso medio por decil = oficial × factor INPC (±1 %)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "calibracion_pais",
+   "prueba": "0.7: ingreso medio por lugar y decil = ENIGH 2024 × INPC (±1 %)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "exposicion",
+   "prueba": "parámetro sin_dinero 0 → 0.5 → sube la exposición en las rondas (alcanzados en la ronda 1)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "lugar",
+   "prueba": "global: reparto de adultos por lugar = Censo 2020 (±2 puntos)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "lugar",
+   "prueba": "rural → CDMX (mismo Min y hogar recalibrado) → sube el ingreso medio del lugar",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "peso_edad",
+   "prueba": "global: con el peso, la parte de 60 o más = Censo 2020 (±1 punto)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "margen_monetario",
+   "prueba": "global: margen medio por lugar y decil = (monetario − gasto) / corriente de la ENIGH 2024 (±0.01), con negativos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "margen_monetario",
+   "prueba": "global: parte de hogares con disponible negativo > 0 (la ENIGH da 29 %)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "patrimonio",
+   "prueba": "colchón 0 → 1 → baja el temor al riesgo",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "patrimonio",
+   "prueba": "global: vivienda propia por lugar = ENIGH 2024 (±3 puntos)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "menores_extra",
+   "prueba": "global: hay hogares de 5 o más (la ENIGH da 22 %)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "exposicion_datos",
+   "prueba": "decil del país I → X (estrato bajo → alto) → sube la probabilidad de ver el mensaje (Bolsillo)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "doble_jornada",
+   "prueba": "quien cuida y tiene trabajo pagado → baja el tiempo (frente a ambos)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "doble_jornada",
+   "prueba": "quien cuida sin trabajo pagado → sube el tiempo (frente a ambos; supuesto de Alan)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "cobertura_formalidad",
+   "prueba": "empleado enfermo grave: rural → CDMX (más formalidad) → sube su disponible",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "politica",
+   "prueba": "global: media de la inclinación por lugar = PREP 2024 por sección (±0.03)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "politica",
+   "prueba": "global: la inclinación no se correlaciona con el ingreso dentro del lugar (|ρ| < 0.1)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "piso_salario_minimo",
+   "prueba": "global: ningún empleado formal gana menos de 1 SM",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "piso_salario_minimo",
+   "prueba": "subir el SM 10 % → sube el ingreso de quien gana el piso",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "cola_alta",
+   "prueba": "global: la parte del ingreso del 1 % de arriba sube frente a 0.7 y queda entre la ENIGH (7.3 %) y el WID (25.6 %), con meta ≥ 15 %",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "cola_alta",
+   "prueba": "global: hay personas que ganan más que el ingreso medio de un hogar completo",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "dispersion_margen",
+   "prueba": "global: parte de hogares con disponible < 0 = ENIGH (gasto > ingreso monetario) ±3 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "dispersion_margen",
+   "prueba": "global: margen medio por lugar y decil sin cambio con la dispersión entre hogares (±0.01)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "posicion",
+   "prueba": "global: posición de los ocupados con pago (asalariado, empleador, por su cuenta) = ENIGH 2024 ±5 puntos (la ENOE se informa)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "oficio",
+   "prueba": "global: ningún Min con oficio gana (ingreso equivalente) más que el tope p99 de su oficio, salvo los marcados «sobre el tope»",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "oficio",
+   "prueba": "ingreso del Min más alto → sube la mediana de la ENOE de su oficio (ρ > 0.3)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "sector",
+   "prueba": "global: reparto de los ocupados por sector = ENOE ±3 puntos en cada sector",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "entidad",
+   "prueba": "global: Mins por estado dentro de cada lugar = Censo 2020 (error absoluto medio < 1 punto)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "colonia",
+   "prueba": "global: parte de Mins que siente insegura su colonia = ENVIPE 2026 por lugar ±4 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "colonia",
+   "prueba": "colonia segura → insegura → sube la parte que dejó de comprar en línea",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "habitos",
+   "prueba": "global: dejó de comprar en línea, de salir de noche y de llevar efectivo = ENVIPE 2026 nacional ±3 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "conexiones",
+   "prueba": "global: todo asalariado está en un centro; todo hogar con menores en una escuela si hay maestros en su lugar; todo hogar tiene tienda",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "conexiones",
+   "prueba": "con las capas de trabajo, escuela y comercio → suben los contactos por Min frente a 0.9",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "zona",
+   "prueba": "global: parte de hogares por zona = ENIGH 2024 por lugar ±5 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "zona",
+   "prueba": "decil más alto → zona más alta (ρ > 0.3, ENIGH)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "casos_raros",
+   "prueba": "global: hogares del decil 10 nacional en zona baja y del decil 1 en zona alta = ENIGH 2024 ±1.5 puntos (entre los de ese decil)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "seguridad_zona",
+   "prueba": "global: colonia insegura por zona = ENVIPE 2026 nacional ±6 puntos y en el mismo orden",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "seguridad_zona",
+   "prueba": "zona baja → alta: baja la colonia insegura y sube la confianza en vecinos (ENVIPE)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "confianza_autoridad",
+   "prueba": "global: confianza en el Ministerio Público por zona = ENVIPE 2026 ±6 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "canales",
+   "prueba": "global: uso de WhatsApp, Facebook, TikTok y TV por zona y edad = ENDUTIH 2024 nacional ±6 puntos",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  },
+  {
+   "variable": "canales",
+   "prueba": "zona baja → alta: sube el uso de internet (ENDUTIH)",
+   "fase": "1b (prueba de hogar o global, en medir-1b.mjs)"
+  }
+ ],
+ "al_reves_total": 0,
+ "triangulo": {
+  "joven 18-29": {
+   "n": 1993,
+   "tiempo": 0.655,
+   "dinero": 0.534,
+   "energia": 0.849,
+   "disponibleMXN_mediana": 1265.7828128940444
+  },
+  "adulto 30-59": {
+   "n": 5207,
+   "tiempo": 0.225,
+   "dinero": 0.586,
+   "energia": 0.565,
+   "disponibleMXN_mediana": 1747.2355149533994
+  },
+  "mayor 60+": {
+   "n": 2800,
+   "tiempo": 0.722,
+   "dinero": 0.462,
+   "energia": 0.297,
+   "disponibleMXN_mediana": 900
+  }
+ },
+ "triangulo_referencia": {
+  "joven 18-29": {
+   "n": 1993,
+   "tiempo": 0.686,
+   "dinero": 0.273,
+   "energia": 0.867,
+   "disponibleMXN_mediana": 383
+  },
+  "adulto 30-59": {
+   "n": 5207,
+   "tiempo": 0.274,
+   "dinero": 0.454,
+   "energia": 0.611,
+   "disponibleMXN_mediana": 775
+  },
+  "mayor 60+": {
+   "n": 2800,
+   "tiempo": 0.724,
+   "dinero": 0.446,
+   "energia": 0.359,
+   "disponibleMXN_mediana": 750
+  }
+ },
+ "triangulo_dif_max": 0.261,
+ "triangulo_pasa": false,
+ "ocupaciones": {
+  "joven 18-29": {
+   "hogar": 328,
+   "empleo": 1076,
+   "patron": 67,
+   "estudia": 256,
+   "independiente": 116,
+   "sin_empleo": 71,
+   "limitacion": 68,
+   "retiro": 11
+  },
+  "adulto 30-59": {
+   "empleo": 3180,
+   "independiente": 481,
+   "patron": 329,
+   "hogar": 907,
+   "sin_empleo": 93,
+   "limitacion": 123,
+   "retiro": 64,
+   "estudia": 30
+  },
+  "mayor 60+": {
+   "independiente": 338,
+   "retiro": 624,
+   "hogar": 841,
+   "empleo": 505,
+   "limitacion": 286,
+   "patron": 182,
+   "sin_empleo": 18,
+   "estudia": 6
+  }
+ },
+ "a_cargo": {
+  "joven 18-29": {
+   "0": 1391,
+   "1": 394,
+   "2": 168,
+   "3": 40
+  },
+  "adulto 30-59": {
+   "0": 1828,
+   "1": 1482,
+   "2": 1280,
+   "3": 617
+  },
+  "mayor 60+": {
+   "0": 2048,
+   "1": 542,
+   "2": 178,
+   "3": 32
+  }
+ }
+}

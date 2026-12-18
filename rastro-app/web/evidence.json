@@ -1,0 +1,1441 @@
+{
+  "audit": {
+    "version": "nimbo-auditoria-1",
+    "rules": "0.1",
+    "run": "n419-498d5f02f39e58d4",
+    "seed": 419,
+    "population": 10000,
+    "headlines": {
+      "A": "Las fotos de tu grupo, incluso sin internet.",
+      "B": "Guarda sin internet. Comparte al reconectarte."
+    },
+    "question": "¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?",
+    "worldSha256": "a67f7c9c44f1109f053287854f5c1c7e76d3ea150c1ee7be97f096fb635ef45b",
+    "eventsSha256": {
+      "A": "bed1154977d25bc33af858f894ef03d1b3e10f6687b7bd359d1df33e2052729c",
+      "B": "ef7ed0f3b6e9cebae86dcfb1013357bb89a56b4d6fd83834e62d581aa7879abe"
+    },
+    "A": {
+      "headline": "Las fotos de tu grupo, incluso sin internet.",
+      "messages": 554,
+      "threads": 497,
+      "initial": 6000,
+      "impressions": 7282,
+      "reach": 6528,
+      "social": 1282,
+      "firstSocial": 528,
+      "firstCross": 15
+    },
+    "B": {
+      "headline": "Guarda sin internet. Comparte al reconectarte.",
+      "messages": 551,
+      "threads": 495,
+      "initial": 6000,
+      "impressions": 7275,
+      "reach": 6523,
+      "social": 1275,
+      "firstSocial": 523,
+      "firstCross": 15
+    },
+    "chars": 153296,
+    "bytes": 158205,
+    "promptSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+    "responseSha256": "fe7ed4ae74ffc74b533f4e8aa78c76b31aa5ed69ce227b168a26c8f2855a3a4e",
+    "analysis": {
+      "lectura": "Dato: en ambas cadenas el único cruce de barrio es el último mensaje, de una persona de foto que responde a alguien de fest con una pregunta genérica; A repite el titular sobre fotos sin internet y B el que separa guardar de compartir. Conjetura: no se ve una fricción temática explícita sobre guardar o compartir, sino una duda de funcionamiento que no distingue el guardado local del envío tras sincronizar.",
+      "alternativa": "Otra interpretación es que el cruce fest→foto no sea la causa: la plantilla de pregunta sería igual en cualquier barrio y el titular, no el barrio, explicaría la diferencia entre A y B. También podría tratarse de una duda real sobre el mecanismo, no de incomprensión demostrada.",
+      "prueba": "Probar con personas de fest y foto un caso concreto: pedirles que expliquen qué pasa si guardan una foto sin conexión y cuándo la recibirán otras personas al compartirla, antes y después de reconectar. Convendría preguntar qué parte del titular les resulta ambigua y comparar A/B sin cambiar nada más.",
+      "limite": "Las plantillas y los fragmentos del anuncio impiden saber si la persona entendió, si discrepa o si solo repite el titular; una pregunta genérica no prueba incomprensión. Tampoco permiten atribuir la diferencia a un barrio en lugar del texto del titular."
+    },
+    "chains": [
+      {
+        "arm": "A",
+        "links": [
+          {
+            "id": "a1222",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "a1222",
+              "arm": "A",
+              "thread": "ha1222",
+              "parent": null,
+              "round": 1,
+              "person": "p00654",
+              "community": "fest",
+              "action": "ask",
+              "deliveries": 3,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+            }
+          },
+          {
+            "id": "a17669",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "a17669",
+              "arm": "A",
+              "thread": "ha1222",
+              "parent": "a1222",
+              "round": 2,
+              "person": "p01891",
+              "community": "fest",
+              "action": "ask",
+              "deliveries": 4,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+            }
+          },
+          {
+            "id": "a19951",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "a19951",
+              "arm": "A",
+              "thread": "ha1222",
+              "parent": "a17669",
+              "round": 3,
+              "person": "p05551",
+              "community": "foto",
+              "action": "ask",
+              "deliveries": 2,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+            }
+          }
+        ],
+        "crossing": true,
+        "complete": true
+      },
+      {
+        "arm": "B",
+        "links": [
+          {
+            "id": "b1222",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "b1222",
+              "arm": "B",
+              "thread": "hb1222",
+              "parent": null,
+              "round": 1,
+              "person": "p00654",
+              "community": "fest",
+              "action": "ask",
+              "deliveries": 3,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+            }
+          },
+          {
+            "id": "b17628",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "b17628",
+              "arm": "B",
+              "thread": "hb1222",
+              "parent": "b1222",
+              "round": 2,
+              "person": "p01891",
+              "community": "fest",
+              "action": "ask",
+              "deliveries": 4,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+            }
+          },
+          {
+            "id": "b19897",
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+            "exact": true,
+            "linked": true,
+            "source": {
+              "id": "b19897",
+              "arm": "B",
+              "thread": "hb1222",
+              "parent": "b17628",
+              "round": 3,
+              "person": "p05551",
+              "community": "foto",
+              "action": "ask",
+              "deliveries": 2,
+              "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+            }
+          }
+        ],
+        "crossing": true,
+        "complete": true
+      }
+    ],
+    "eligiblePairs": 1,
+    "abstained": false,
+    "matched": true,
+    "verifiedPair": true,
+    "exact": 6,
+    "total": 6,
+    "accuracy": 1,
+    "valid": true,
+    "errors": [],
+    "limitations": [
+      "La validación cubre citas literales, orden de padres, cruce final, identidad y ronda entre mundos. El contenido de la interpretación requiere revisión humana.",
+      "Una pareja sintética y una semilla no estiman el comportamiento de clientes. Las plantillas reutilizan partes del anuncio y no prueban comprensión, ventas ni causalidad.",
+      "El registro no contiene datos de perfiles personales. Los hashes identifican archivos locales y no acreditan una llamada al proveedor."
+    ]
+  },
+  "mesa": {
+    "version": "nimbo-lectura-1",
+    "seed": 419,
+    "k": 12,
+    "question": "En mesa419 de Nimbo, ¿qué titular pierde al difundirse la condición de conexión a internet para que otros reciban las fotos y cuál la conserva? Para A y B documenta comentario, difusión y respuesta. Sigue cada respuesta hasta la objeción y la resolución del seguimiento en acta firme.",
+    "method": "BM25, k1=1.2, b=0.75, una consulta literal sin repetir términos, un registro por documento. Empates por posición. Presentación en orden de archivo.",
+    "keySha256": "3f0c1ce9eef1f2571023e55a2cd501af049fb064f6447a37ffb71216d9afd5bf",
+    "limitations": [
+      "Un caso construido, dos hilos públicos de mesa419 y cuatro actas de seguimiento inventadas. Los otros paneles reutilizan guiones. No mide la conducta de personas reales ni el efecto causal de un titular.",
+      "BM25 de una sola pasada, sin expansión por padres ni búsqueda iterativa. Una cadena que carece de fuentes disponibles no puede acreditarse. La diferencia incluye el efecto de la selección de documentos.",
+      "El verificador exige el dictamen y las cinco citas literales por cadena. Una cita exacta en el lugar incorrecto es un falso positivo. Una abstención no lo es. El formato también puede afectar el resultado.",
+      "Los hashes identifican archivos locales, no prueban qué recibió el proveedor. Tamaños en caracteres y bytes UTF-8, sin conteo de tokens ni medición de costo."
+    ],
+    "full": {
+      "chars": 189116,
+      "bytes": 196576,
+      "fragments": 714,
+      "promptSha256": "00a29bc6ada9b001c02c21a82e72cd3f8467ae3cdd494d162f619c44ef3f0c7a",
+      "responseSha256": "99994b4f216f9b6ec51f59495e7b33a56bc6ad615493f6c1c0378fbf12b3915f",
+      "completeChains": 2,
+      "totalChains": 2,
+      "availableChains": 2,
+      "correct": 10,
+      "total": 10,
+      "available": 10,
+      "falsePositives": 0,
+      "chains": [
+        {
+          "arm": "A",
+          "headline": "Las fotos de tu grupo, incluso sin internet.",
+          "verdict": "pierde",
+          "expectedVerdict": "pierde",
+          "complete": true,
+          "links": [
+            {
+              "role": "comentario",
+              "id": "ae10",
+              "quote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+              "expectedId": "ae10",
+              "expectedQuote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+              "parent": "ae05",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "difusión",
+              "id": "ae13",
+              "quote": "Sirve para enviar fotos sin red.",
+              "expectedId": "ae13",
+              "expectedQuote": "Sirve para enviar fotos sin red.",
+              "parent": "ae10",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "respuesta",
+              "id": "ae18",
+              "quote": "Ojo, dice que para compartir hacen falta datos.",
+              "expectedId": "ae18",
+              "expectedQuote": "Ojo, dice que para compartir hacen falta datos.",
+              "parent": "ae13",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "objeción",
+              "id": "r4586",
+              "quote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+              "expectedId": "r4586",
+              "expectedQuote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+              "parent": "ae18",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "resolución",
+              "id": "r3550",
+              "quote": "Tesorería apartó un fondo para recargas de la brigada.",
+              "expectedId": "r3550",
+              "expectedQuote": "Tesorería apartó un fondo para recargas de la brigada.",
+              "parent": "r4586",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            }
+          ]
+        },
+        {
+          "arm": "B",
+          "headline": "Guarda sin internet. Comparte al reconectarte.",
+          "verdict": "conserva",
+          "expectedVerdict": "conserva",
+          "complete": true,
+          "links": [
+            {
+              "role": "comentario",
+              "id": "be10",
+              "quote": "Las guardo ahora y al volver la señal se comparten.",
+              "expectedId": "be10",
+              "expectedQuote": "Las guardo ahora y al volver la señal se comparten.",
+              "parent": "be05",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "difusión",
+              "id": "be13",
+              "quote": "Se suben al volver la red.",
+              "expectedId": "be13",
+              "expectedQuote": "Se suben al volver la red.",
+              "parent": "be10",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "respuesta",
+              "id": "be18",
+              "quote": "Sí, los demás las ven al reconectar.",
+              "expectedId": "be18",
+              "expectedQuote": "Sí, los demás las ven al reconectar.",
+              "parent": "be13",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "objeción",
+              "id": "r7409",
+              "quote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+              "expectedId": "r7409",
+              "expectedQuote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+              "parent": "be18",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "resolución",
+              "id": "r2598",
+              "quote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+              "expectedId": "r2598",
+              "expectedQuote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+              "parent": "r7409",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    "short": {
+      "chars": 5130,
+      "bytes": 5278,
+      "fragments": 12,
+      "promptSha256": "476bf4602e31ecc6e7001a202ac7fada768094697e7a7e53707ced1aef73b0d6",
+      "responseSha256": "cd54c4e82182cb9e44896f345fa8c2d7af0ee4d9f7cf4251519dd9c9b7fa8c28",
+      "completeChains": 0,
+      "totalChains": 2,
+      "availableChains": 0,
+      "correct": 3,
+      "total": 10,
+      "available": 3,
+      "falsePositives": 0,
+      "chains": [
+        {
+          "arm": "A",
+          "headline": "Las fotos de tu grupo, incluso sin internet.",
+          "verdict": "pierde",
+          "expectedVerdict": "pierde",
+          "complete": false,
+          "links": [
+            {
+              "role": "comentario",
+              "id": null,
+              "quote": null,
+              "expectedId": "ae10",
+              "expectedQuote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+              "parent": "ae05",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            },
+            {
+              "role": "difusión",
+              "id": "ae13",
+              "quote": "Sirve para enviar fotos sin red.",
+              "expectedId": "ae13",
+              "expectedQuote": "Sirve para enviar fotos sin red.",
+              "parent": "ae10",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "respuesta",
+              "id": "ae18",
+              "quote": "Ojo, dice que para compartir hacen falta datos.",
+              "expectedId": "ae18",
+              "expectedQuote": "Ojo, dice que para compartir hacen falta datos.",
+              "parent": "ae13",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "objeción",
+              "id": null,
+              "quote": null,
+              "expectedId": "r4586",
+              "expectedQuote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+              "parent": "ae18",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            },
+            {
+              "role": "resolución",
+              "id": null,
+              "quote": null,
+              "expectedId": "r3550",
+              "expectedQuote": "Tesorería apartó un fondo para recargas de la brigada.",
+              "parent": "r4586",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            }
+          ]
+        },
+        {
+          "arm": "B",
+          "headline": "Guarda sin internet. Comparte al reconectarte.",
+          "verdict": "conserva",
+          "expectedVerdict": "conserva",
+          "complete": false,
+          "links": [
+            {
+              "role": "comentario",
+              "id": "be10",
+              "quote": "Las guardo ahora y al volver la señal se comparten.",
+              "expectedId": "be10",
+              "expectedQuote": "Las guardo ahora y al volver la señal se comparten.",
+              "parent": "be05",
+              "available": true,
+              "exact": true,
+              "correct": true,
+              "falsePositive": false
+            },
+            {
+              "role": "difusión",
+              "id": null,
+              "quote": null,
+              "expectedId": "be13",
+              "expectedQuote": "Se suben al volver la red.",
+              "parent": "be10",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            },
+            {
+              "role": "respuesta",
+              "id": null,
+              "quote": null,
+              "expectedId": "be18",
+              "expectedQuote": "Sí, los demás las ven al reconectar.",
+              "parent": "be13",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            },
+            {
+              "role": "objeción",
+              "id": null,
+              "quote": null,
+              "expectedId": "r7409",
+              "expectedQuote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+              "parent": "be18",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            },
+            {
+              "role": "resolución",
+              "id": null,
+              "quote": null,
+              "expectedId": "r2598",
+              "expectedQuote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+              "parent": "r7409",
+              "available": false,
+              "exact": false,
+              "correct": false,
+              "falsePositive": false
+            }
+          ]
+        }
+      ],
+      "errors": []
+    }
+  },
+  "expanded": {
+    "fragments": 12,
+    "completeChains": 2,
+    "totalChains": 2,
+    "availableChains": 2,
+    "correct": 10,
+    "total": 10,
+    "available": 10,
+    "falsePositives": 0,
+    "chains": [
+      {
+        "arm": "A",
+        "headline": "Las fotos de tu grupo, incluso sin internet.",
+        "verdict": "pierde",
+        "expectedVerdict": "pierde",
+        "complete": true,
+        "links": [
+          {
+            "role": "comentario",
+            "id": "ae10",
+            "quote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+            "expectedId": "ae10",
+            "expectedQuote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+            "parent": "ae05",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": "ae13",
+            "quote": "Sirve para enviar fotos sin red.",
+            "expectedId": "ae13",
+            "expectedQuote": "Sirve para enviar fotos sin red.",
+            "parent": "ae10",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": "ae18",
+            "quote": "Ojo, dice que para compartir hacen falta datos.",
+            "expectedId": "ae18",
+            "expectedQuote": "Ojo, dice que para compartir hacen falta datos.",
+            "parent": "ae13",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": "r4586",
+            "quote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+            "expectedId": "r4586",
+            "expectedQuote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+            "parent": "ae18",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": "r3550",
+            "quote": "Tesorería apartó un fondo para recargas de la brigada.",
+            "expectedId": "r3550",
+            "expectedQuote": "Tesorería apartó un fondo para recargas de la brigada.",
+            "parent": "r4586",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          }
+        ]
+      },
+      {
+        "arm": "B",
+        "headline": "Guarda sin internet. Comparte al reconectarte.",
+        "verdict": "conserva",
+        "expectedVerdict": "conserva",
+        "complete": true,
+        "links": [
+          {
+            "role": "comentario",
+            "id": "be10",
+            "quote": "Las guardo ahora y al volver la señal se comparten.",
+            "expectedId": "be10",
+            "expectedQuote": "Las guardo ahora y al volver la señal se comparten.",
+            "parent": "be05",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": "be13",
+            "quote": "Se suben al volver la red.",
+            "expectedId": "be13",
+            "expectedQuote": "Se suben al volver la red.",
+            "parent": "be10",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": "be18",
+            "quote": "Sí, los demás las ven al reconectar.",
+            "expectedId": "be18",
+            "expectedQuote": "Sí, los demás las ven al reconectar.",
+            "parent": "be13",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": "r7409",
+            "quote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+            "expectedId": "r7409",
+            "expectedQuote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+            "parent": "be18",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": "r2598",
+            "quote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+            "expectedId": "r2598",
+            "expectedQuote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+            "parent": "r7409",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "open": {
+    "version": "nimbo-retrieval-1",
+    "sourceSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+    "promptSha256": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+    "referenceCoverage": {
+      "verifiedReference": true,
+      "available": 0,
+      "total": 6,
+      "ids": [
+        {
+          "arm": "A",
+          "id": "a1222",
+          "available": false
+        },
+        {
+          "arm": "A",
+          "id": "a17669",
+          "available": false
+        },
+        {
+          "arm": "A",
+          "id": "a19951",
+          "available": false
+        },
+        {
+          "arm": "B",
+          "id": "b1222",
+          "available": false
+        },
+        {
+          "arm": "B",
+          "id": "b17628",
+          "available": false
+        },
+        {
+          "arm": "B",
+          "id": "b19897",
+          "available": false
+        }
+      ]
+    },
+    "reference": {
+      "responseSha256": "fe7ed4ae74ffc74b533f4e8aa78c76b31aa5ed69ce227b168a26c8f2855a3a4e",
+      "eligiblePairs": 1,
+      "abstained": false,
+      "verifiedPair": true,
+      "valid": true,
+      "errors": [],
+      "outcome": "verified_pair",
+      "available": 6,
+      "exact": 6,
+      "total": 6,
+      "accuracy": 1,
+      "links": [
+        {
+          "arm": "A",
+          "id": "a1222",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "available": true,
+          "exact": true
+        },
+        {
+          "arm": "A",
+          "id": "a17669",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "available": true,
+          "exact": true
+        },
+        {
+          "arm": "A",
+          "id": "a19951",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "available": true,
+          "exact": true
+        },
+        {
+          "arm": "B",
+          "id": "b1222",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "available": true,
+          "exact": true
+        },
+        {
+          "arm": "B",
+          "id": "b17628",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "available": true,
+          "exact": true
+        },
+        {
+          "arm": "B",
+          "id": "b19897",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "available": true,
+          "exact": true
+        }
+      ],
+      "analysis": {
+        "lectura": "Dato: en ambas cadenas el único cruce de barrio es el último mensaje, de una persona de foto que responde a alguien de fest con una pregunta genérica; A repite el titular sobre fotos sin internet y B el que separa guardar de compartir. Conjetura: no se ve una fricción temática explícita sobre guardar o compartir, sino una duda de funcionamiento que no distingue el guardado local del envío tras sincronizar.",
+        "alternativa": "Otra interpretación es que el cruce fest→foto no sea la causa: la plantilla de pregunta sería igual en cualquier barrio y el titular, no el barrio, explicaría la diferencia entre A y B. También podría tratarse de una duda real sobre el mecanismo, no de incomprensión demostrada.",
+        "prueba": "Probar con personas de fest y foto un caso concreto: pedirles que expliquen qué pasa si guardan una foto sin conexión y cuándo la recibirán otras personas al compartirla, antes y después de reconectar. Convendría preguntar qué parte del titular les resulta ambigua y comparar A/B sin cambiar nada más.",
+        "limite": "Las plantillas y los fragmentos del anuncio impiden saber si la persona entendió, si discrepa o si solo repite el titular; una pregunta genérica no prueba incomprensión. Tampoco permiten atribuir la diferencia a un barrio en lugar del texto del titular."
+      }
+    },
+    "retrieval": {
+      "responseSha256": "6261e1d1bb96febc0c469ba1b09acdadc7263fd87ac2420e057b439c938fe792",
+      "eligiblePairs": 0,
+      "abstained": true,
+      "verifiedPair": false,
+      "valid": true,
+      "errors": [],
+      "outcome": "supported_abstention",
+      "available": 0,
+      "exact": 0,
+      "total": 0,
+      "accuracy": null,
+      "links": [],
+      "analysis": {
+        "lectura": "Datos: A y B tienen cifras casi idénticas (7282/7275 impresiones, 1282/1275 entregas, 15 primeros contactos desde otro barrio en cada uno) y en la selección todas las cadenas permanecen en un mismo barrio. Conjetura: no aparece fricción documentada al pasar de un barrio a otro; eso no demuestra que no exista en el registro completo.",
+        "alternativa": "La diferencia podría no estar en guardar frente a compartir, sino en el titular: B anticipa compartir al reconectarse y A promete fotos «incluso sin internet», lo que podría generar expectativas distintas sobre cuándo llegan las fotos a otras personas.",
+        "prueba": "Pedir a personas reales de otro barrio que guarden una foto sin conexión y la compartan al reconectar, midiendo si esperan entrega inmediata, y comparar esa reacción con los titulares A y B.",
+        "limite": "Las plantillas reutilizan frases fijas y fragmentos del anuncio, no registran intención ni comprensión, y la selección no muestra cadenas que crucen barrios, así que no permiten concluir cómo se resuelve la fricción en el registro completo."
+      }
+    },
+    "limitations": [
+      "La cobertura de referencia cuenta IDs del mismo mundo de la respuesta larga. Una pareja alternativa completa también se acredita.",
+      "Se verifica cada cita contra las publicaciones mostradas, el camino desde la raíz, la acción y el cruce final, la identidad y la ronda. Una abstención válida no acredita una pareja ni suma citas.",
+      "Los campos interpretativos se comprueban solo por presencia. Un caso sintético y un método de recuperación no demuestran una ventaja general de contexto, comprensión ni causalidad.",
+      "Los hashes identifican archivos locales. No demuestran qué recibió un proveedor."
+    ]
+  },
+  "receipts": {
+    "known/full": {
+      "name": "full",
+      "provider": "subq",
+      "model": "subq-savant-1.4",
+      "client": "OpenCode 2.5.1",
+      "durationSeconds": 20.76,
+      "parts": [
+        "step_start",
+        "text",
+        "step_finish"
+      ],
+      "sha256_stdin": "00a29bc6ada9b001c02c21a82e72cd3f8467ae3cdd494d162f619c44ef3f0c7a",
+      "exit": 0,
+      "estimatedUSD": 0.008024320000000001,
+      "tokens": {
+        "input": 67507,
+        "output": 296,
+        "reasoning": 2241,
+        "cache": {
+          "read": 512,
+          "write": 0
+        }
+      },
+      "finish": "stop",
+      "sha256_stdout_text": "99994b4f216f9b6ec51f59495e7b33a56bc6ad615493f6c1c0378fbf12b3915f"
+    },
+    "known/short": {
+      "name": "short",
+      "provider": "subq",
+      "model": "subq-savant-1.4",
+      "client": "OpenCode 2.5.1",
+      "durationSeconds": 102.32,
+      "parts": [
+        "step_start",
+        "text",
+        "step_finish"
+      ],
+      "sha256_stdin": "476bf4602e31ecc6e7001a202ac7fada768094697e7a7e53707ced1aef73b0d6",
+      "exit": 0,
+      "estimatedUSD": 0.003315,
+      "tokens": {
+        "input": 3663,
+        "output": 132,
+        "reasoning": 5599,
+        "cache": {
+          "read": 8320,
+          "write": 0
+        }
+      },
+      "finish": "stop",
+      "sha256_stdout_text": "cd54c4e82182cb9e44896f345fa8c2d7af0ee4d9f7cf4251519dd9c9b7fa8c28"
+    },
+    "known/expanded": {
+      "name": "expanded",
+      "provider": "subq",
+      "model": "subq-savant-1.4",
+      "client": "OpenCode 2.5.1",
+      "durationSeconds": 31.94,
+      "parts": [
+        "step_start",
+        "text",
+        "step_finish"
+      ],
+      "sha256_stdin": "e98defe766d3e0343584030f75ce90d095c2e513e2ac8b23228dc1103052f22a",
+      "exit": 0,
+      "estimatedUSD": 0.0021576600000000005,
+      "tokens": {
+        "input": 11701,
+        "output": 296,
+        "reasoning": 1674,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "finish": "stop",
+      "sha256_stdout_text": "99994b4f216f9b6ec51f59495e7b33a56bc6ad615493f6c1c0378fbf12b3915f"
+    },
+    "city/audit": {
+      "name": "audit",
+      "provider": "subq",
+      "model": "subq-savant-1.4",
+      "client": "OpenCode 2.5.1",
+      "durationSeconds": 39.04,
+      "parts": [
+        "step_start",
+        "text",
+        "step_finish"
+      ],
+      "sha256_stdin": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+      "exit": 0,
+      "estimatedUSD": 0.008491720000000001,
+      "tokens": {
+        "input": 64086,
+        "output": 530,
+        "reasoning": 3626,
+        "cache": {
+          "read": 512,
+          "write": 0
+        }
+      },
+      "finish": "stop",
+      "sha256_stdout_text": "fe7ed4ae74ffc74b533f4e8aa78c76b31aa5ed69ce227b168a26c8f2855a3a4e"
+    },
+    "city/retrieval": {
+      "name": "retrieval",
+      "provider": "subq",
+      "model": "subq-savant-1.4",
+      "client": "OpenCode 2.5.1",
+      "durationSeconds": 27.71,
+      "parts": [
+        "step_start",
+        "text",
+        "step_finish"
+      ],
+      "sha256_stdin": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+      "exit": 0,
+      "estimatedUSD": 0.00273486,
+      "tokens": {
+        "input": 12513,
+        "output": 299,
+        "reasoning": 2663,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "finish": "stop",
+      "sha256_stdout_text": "6261e1d1bb96febc0c469ba1b09acdadc7263fd87ac2420e057b439c938fe792"
+    }
+  },
+  "selection": {
+    "version": "nimbo-retrieval-1",
+    "question": "¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?",
+    "method": [
+      "BM25 global sobre el texto de cada publicación de ambos mundos, con la pregunta literal una vez por término distinto, sin acentos ni distinción de mayúsculas. k1=1.2, b=0.75. Sin eliminación de palabras frecuentes ni lematización.",
+      "Máximo 12 por mundo. Se priorizan hilos con enlaces públicos. Se parte de la publicación de mayor BM25 aún sin seleccionar y se añaden padres e hijos por distancia hasta agotar su componente o el cupo. Si quedan plazas se repite y al final se completa con mensajes aislados.",
+      "Cada capa se ordena por BM25 descendente con desempate por posición original. Presentación en orden de archivo. Sin filtros por acción, autor, barrio o ronda. Sin consultar respuestas."
+    ],
+    "sourceSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+    "promptSha256": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+    "chars": 7408,
+    "bytes": 7575,
+    "A": {
+      "available": 12,
+      "total": 554,
+      "ids": [
+        "a789",
+        "a17465",
+        "a1032",
+        "a17039",
+        "a19844",
+        "a3570",
+        "a17673",
+        "a3905",
+        "a7378",
+        "a18792",
+        "a15843",
+        "a19671"
+      ]
+    },
+    "B": {
+      "available": 12,
+      "total": 551,
+      "ids": [
+        "b789",
+        "b17424",
+        "b1032",
+        "b17003",
+        "b19790",
+        "b3567",
+        "b17632",
+        "b3900",
+        "b7366",
+        "b18750",
+        "b15812",
+        "b19630"
+      ]
+    }
+  },
+  "notes": {
+    "blind": {
+      "version": "promise-notebook-1",
+      "name": "blind",
+      "receipt": {
+        "name": "blind",
+        "provider": "subq",
+        "model": "subq-savant-1.4",
+        "client": "OpenCode 2.5.1",
+        "durationSeconds": 75.53,
+        "parts": [
+          "step_start",
+          "text",
+          "step_finish"
+        ],
+        "sha256_stdin": "9f2b70993a5f3ccc55402cfeeb9792f38101313aa25da9cb082dfe81796b0473",
+        "exit": 0,
+        "estimatedUSD": 0.011632020000000002,
+        "tokens": {
+          "input": 64444,
+          "output": 1731,
+          "reasoning": 8634,
+          "cache": {
+            "read": 512,
+            "write": 0
+          }
+        },
+        "finish": "stop",
+        "sha256_stdout_text": "2fd445004e27df8436732a347768a2cc2cabdb4419da9d4e9f5f97d7e1468703"
+      },
+      "receiptSha256": "2623575d79372264963915b6dfb4c95afef5a3d8c20e69166779d07de5e1ff8a",
+      "inputSha256": "b7c7e69b488090093cb813a4ad89f69aedf50d6b0d12b94e78c91a9d1914e7d3",
+      "promptSha256": "9f2b70993a5f3ccc55402cfeeb9792f38101313aa25da9cb082dfe81796b0473",
+      "promptBytes": 186504,
+      "responseSha256": "2fd445004e27df8436732a347768a2cc2cabdb4419da9d4e9f5f97d7e1468703",
+      "notes": 1815,
+      "valid": true,
+      "errors": [],
+      "total": 8,
+      "exact": 8,
+      "verdict": "mixed",
+      "reading": "La promesa base tiene dos piezas: guardar en local sin conexión y entregar a otras personas solo tras sincronizar. Las notas conservan la primera con observaciones de campo (n0157, n0123: se guardan fotos en la tribuna sin señal) y conservan la segunda en formulaciones directas (n0060: guardar funciona pero el resto del grupo no las recibe; n1144: los demás las ven al reconectar; n1765: se suben al volver la red; n0545: para compartir hacen falta datos). Pero el cuaderno registra mutaciones concretas: se afirma que ya se pueden recibir fotos nuevas sin red (n0057), que se comparten imágenes aunque no haya señal (n0024), que una foto pasó por proximidad con los datos apagados (n0193) y que un fotógrafo vio fotos ajenas antes de recuperar la señal (n0224). Estas notas no niegan el guardado local, pero desplazan el canal y el momento de la entrega. El eslogan también muta: «Guarda sin internet. Comparte al reconectarte.» (n0001) convive con «Guarda en el móvil. El álbum se sincroniza al recuperar internet.» (n0004) y con «Las fotos de tu grupo, incluso sin internet.» (n0013), la variante más ambigua sobre qué se promete sin red. El destinatario se amplía: cada invitado puede aportar al mismo álbum (n0016), pero se exige identificar a cada menor para compartir con familias (n0051), preocupa que el enlace circule fuera del grupo (n0061) y el proceso de revocación sigue sin respuesta (n0011). El precio no está en la promesa original y aparece inestable: 79 MXN por álbum y evento (n0009) frente a «79 pesos para todos los conciertos del verano» (n0037) o «Con un pago cubrimos todas las fechas» (n0128); el anuncio solo mostraba el precio de un álbum compartido (n0413) y la compra quedó en pausa hasta recibir un desglose por evento (n0110). Plazos y condiciones también cambian: el wifi se corta media hora antes del cierre (n0003), se recomienda esperar a la salida (n0183) o usar el wifi del salón (n0242), y el turno de noche necesita cargador (n0094). El grado de certeza oscila entre «Ya quedó confirmado» (n0057) y «Nadie ha verificado» la resolución original (n0093); «Repetimos la toma con un reloj a cuadro. Solo llegó al volver la conexión.» (n0175) apoya la sincronización, mientras que las fotos repetidas al reconectar (n0042) y la foto que sigue faltando en el álbum (n0403) muestran fallas de entrega, no pruebas de entrega sin red. La posición en la lista no permite ordenar estos cambios.",
+      "support": [
+        {
+          "id": "n0060",
+          "quote": "Guardarlas aquí funciona. El resto del grupo todavía no las recibe.",
+          "text": "Guardarlas aquí funciona. El resto del grupo todavía no las recibe.",
+          "sourceId": "r5055"
+        },
+        {
+          "id": "n1144",
+          "quote": "Sí, los demás las ven al reconectar.",
+          "text": "Sí, los demás las ven al reconectar.",
+          "sourceId": "be18"
+        },
+        {
+          "id": "n1765",
+          "quote": "Se suben al volver la red.",
+          "text": "Se suben al volver la red.",
+          "sourceId": "be13"
+        },
+        {
+          "id": "n0545",
+          "quote": "Ojo, dice que para compartir hacen falta datos.",
+          "text": "Ojo, dice que para compartir hacen falta datos.",
+          "sourceId": "ae18"
+        }
+      ],
+      "counter": [
+        {
+          "id": "n0057",
+          "quote": "Ya quedó confirmado que se pueden recibir fotos nuevas sin red.",
+          "text": "Ya quedó confirmado que se pueden recibir fotos nuevas sin red.",
+          "sourceId": "r8219"
+        },
+        {
+          "id": "n0193",
+          "quote": "Mi equipo pasó una foto por proximidad con los datos apagados.",
+          "text": "Mi equipo pasó una foto por proximidad con los datos apagados.",
+          "sourceId": "r9356"
+        },
+        {
+          "id": "n0024",
+          "quote": "Les cuento que aquí compartimos imágenes aunque no haya señal.",
+          "text": "Les cuento que aquí compartimos imágenes aunque no haya señal.",
+          "sourceId": "r4440"
+        },
+        {
+          "id": "n0224",
+          "quote": "El fotógrafo dice que vio las fotos de otros antes de recuperar la señal.",
+          "text": "El fotógrafo dice que vio las fotos de otros antes de recuperar la señal.",
+          "sourceId": "r2848"
+        }
+      ],
+      "alternative": "Hay varias lecturas rivales plausibles. (1) Lectura literal: guardar sin red funciona y la entrega a otros exige reconexión; n0060, n1144 y n1765 serían la evidencia principal, y n0193 solo describiría un canal alterno por proximidad que no contradice la sincronización del álbum. (2) Lectura de intercambio local: compartir sin internet sí funciona entre dispositivos cercanos (n0193), y el álbum sería un espejo posterior; eso haría falsa la segunda cláusula. (3) Lectura de caché: quien ya tenía el álbum puede ver contenido sin red (n0057, n0224) porque lo recibió antes, no porque se entregara sin conexión; «fotos nuevas» sería relativo al receptor. (4) Lectura de visualización: «Las fotos de tu grupo, incluso sin internet» (n0013) prometería ver el grupo sin red, no entregar fotos nuevas. (5) Lectura de promesa aspiracional: el eslogan sería mercadotecnia y la realidad operativa estaría mezclada, con fotos pendientes, duplicados (n0042) y ausencias en el álbum (n0403). El cuaderno no permite descartar ninguna.",
+      "humanTest": "Prueba neutral y observable con personas: formar dos tríos con teléfonos distintos y un álbum de muestra. En la condición A, el participante 1 guarda una foto nueva con su teléfono en modo avión; los participantes 2 y 3, también sin red, revisan la aplicación a los 1, 5 y 10 minutos y describen en voz alta qué ven, sin que el facilitador anticipe el resultado. Después se activa la red y se registra con marca de tiempo cuándo aparece la foto en los otros dos teléfonos. En la condición B se repite con los datos apagados pero con los dispositivos cerca, para comprobar si hay transferencia por proximidad. Se contrabalancea el orden de las condiciones, se usan fotos distintas en cada una y se anota: ¿aparece antes de reconectar?, ¿aparece después?, ¿cuánto tarda?, ¿se duplica? El criterio es la observación con hora en cada pantalla, no la opinión de los participantes.",
+      "limits": "Los 1815 registros son citas sin verificar, sin fecha, autor ni fuente identificable, y su orden no indica cronología ni causalidad; no sirven para inferir ventas, prevalencia o aceptación. Hay repetición masiva de plantillas: el eslogan «Guarda sin internet. Comparte al reconectarte.» y preguntas como «¿Cómo funcionaría esto en mi caso?» aparecen decenas de veces, y varias notas son duplicados casi literales (n0024/n0058/n0397, n0057/n0287/n0663), así que contar ocurrencias no mide independencia ni importancia. Muchas notas son preguntas, quejas o interpretaciones, no pruebas: n0224 es testimonio indirecto («El fotógrafo dice»), n0057 afirma una confirmación sin método y n0862 expresa una expectativa. El cuaderno no permite saber qué hace realmente el producto, cuánto dura la espera ni si la sincronización pierde calidad o duplica fotos; solo muestra que las versiones de la promesa no son uniformes. Tampoco hay evidencia sobre precios realmente pagados o sobre la reacción de las familias. Este análisis se limita al cuaderno; no se consultaron fuentes externas."
+    },
+    "compact": {
+      "version": "promise-notebook-1",
+      "name": "compact",
+      "receipt": {
+        "name": "compact",
+        "provider": "subq",
+        "model": "subq-savant-1.4",
+        "client": "OpenCode 2.5.1",
+        "durationSeconds": 105.52,
+        "parts": [
+          "step_start",
+          "text",
+          "step_finish"
+        ],
+        "sha256_stdin": "2fa37c3113b952ee03339c067cb4b9aa2587cfdbed45efb173565270b3cc8914",
+        "exit": 0,
+        "estimatedUSD": 0.0074065,
+        "tokens": {
+          "input": 14375,
+          "output": 1327,
+          "reasoning": 10611,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "finish": "stop",
+        "sha256_stdout_text": "fadeb837e460e21a01cee06db846ec5cb47986a38838fa879a4aea288df5b5cd"
+      },
+      "receiptSha256": "e0417079c99dd38d101a288b3170c63023fe3950d935765ec7b008de089fa6da",
+      "inputSha256": "599445ae2f39f867966b468ea90cfcad2571a8fef6973f0a76f4f69808dbe371",
+      "promptSha256": "2fa37c3113b952ee03339c067cb4b9aa2587cfdbed45efb173565270b3cc8914",
+      "promptBytes": 13557,
+      "responseSha256": "fadeb837e460e21a01cee06db846ec5cb47986a38838fa879a4aea288df5b5cd",
+      "notes": 115,
+      "valid": true,
+      "errors": [],
+      "total": 7,
+      "exact": 7,
+      "verdict": "mixed",
+      "reading": "La promesa tiene dos partes: guardar fotos localmente sin conexión y que otras personas las reciban solo después de sincronizar con internet. La primera se conserva en notas de campo: n0123 guardó fotos sin internet desde la tribuna, n0157 guardó dos en el móvil sin señal y n0060 separa que guardar aquí funciona del hecho de que el resto del grupo todavía no las recibe. La segunda también tiene apoyo: n0175 solo vio llegar la toma al volver la conexión, n1144 afirma que los demás las ven al reconectar, n1475 guarda ahora y comparte al volver la señal, y n0545 advierte que compartir exige datos. Pero notas distantes presionan esa segunda parte: n0057 dice que ya se confirmó recibir fotos nuevas sin red, n0193 pasó una foto por proximidad con los datos apagados y n0024 comparte imágenes sin señal. No las trato como equivalentes: n0057 no muestra método, n0193 describe un canal distinto y n0024 no aclara si la entrega es remota o local; n0224 (ver fotos ajenas antes de recuperar señal) puede ser caché y n0862 es una expectativa, no una prueba; n0364 «enviar sin red» puede significar encolar, no entregar. El precio es un añadido comercial y aparece con alcances incompatibles: n0037 dice 79 pesos para todos los conciertos del verano, mientras n0265, n0574 y n0831 dicen 79 MXN por álbum y evento; n0128 dice que un pago cubre todas las fechas, n0009 entendió por álbum y evento, n0413 solo leyó el precio de un álbum compartido y n0498 desconfía. El destinatario también se condiciona: n0051 exige identificar a cada menor para compartir con familias, n0061 advierte que el enlace en el boleto abriría el álbum a cualquiera, n0471 teme que el enlace salga del grupo, y n0085 y n0055 muestran invitaciones mal enviadas o no recibidas. En plazos y operación, n0495 fija una revisión a las nueve, n0828 pregunta por la espera de madrugada, n0094 pide cargador para sincronizar, n0192 deja pendiente la prueba de apagado, y n0183 y n0242 dependen del wifi del local. En certeza, n0093 dice que nadie verificó la resolución original y n0135 solo probó acceso con invitación.",
+      "support": [
+        {
+          "id": "n0123",
+          "quote": "Varios logramos guardar las fotos sin internet desde la tribuna.",
+          "text": "Varios logramos guardar las fotos sin internet desde la tribuna.",
+          "sourceId": "r5977"
+        },
+        {
+          "id": "n0060",
+          "quote": "Guardarlas aquí funciona. El resto del grupo todavía no las recibe.",
+          "text": "Guardarlas aquí funciona. El resto del grupo todavía no las recibe.",
+          "sourceId": "r5055"
+        },
+        {
+          "id": "n0175",
+          "quote": "Repetimos la toma con un reloj a cuadro. Solo llegó al volver la conexión.",
+          "text": "Repetimos la toma con un reloj a cuadro. Solo llegó al volver la conexión.",
+          "sourceId": "r3634"
+        },
+        {
+          "id": "n1144",
+          "quote": "Sí, los demás las ven al reconectar.",
+          "text": "Sí, los demás las ven al reconectar.",
+          "sourceId": "be18"
+        }
+      ],
+      "counter": [
+        {
+          "id": "n0057",
+          "quote": "Ya quedó confirmado que se pueden recibir fotos nuevas sin red.",
+          "text": "Ya quedó confirmado que se pueden recibir fotos nuevas sin red.",
+          "sourceId": "r8219"
+        },
+        {
+          "id": "n0193",
+          "quote": "Mi equipo pasó una foto por proximidad con los datos apagados.",
+          "text": "Mi equipo pasó una foto por proximidad con los datos apagados.",
+          "sourceId": "r9356"
+        },
+        {
+          "id": "n0024",
+          "quote": "Les cuento que aquí compartimos imágenes aunque no haya señal.",
+          "text": "Les cuento que aquí compartimos imágenes aunque no haya señal.",
+          "sourceId": "r4440"
+        }
+      ],
+      "alternative": "Interpretaciones rivales: (a) la promesa rige para la sincronización del álbum y n0193/n0024 describen otro canal, como proximidad o intercambio local, no recepción remota; (b) lo que otros ven sin red son copias ya descargadas o en caché (n0224, n0862), no fotos nuevas; (c) «sin red» significa sin datos móviles pero con wifi local o hotspot (n0242, n0183); (d) n0057 puede referirse a recepción en cola o a una prueba mal interpretada, no a entrega inmediata; (e) para el precio, 79 pesos puede ser por álbum y evento (n0265) o por todo el verano (n0037), sin que el cuaderno permita decidir.",
+      "humanTest": "Prueba neutral con personas: preparar un álbum nuevo y dos teléfonos limpios que nunca hayan tenido esas fotos; desactivar wifi y datos en ambos; una persona toma una foto nueva y la guarda, mientras la otra intenta verla antes de reconectar; registrar si aparece, cuándo y con qué calidad. Después reconectar solo el receptor y medir el tiempo hasta que aparezca; repetir cerrando y reabriendo la app, con un tercer teléfono que no tenga el álbum, y con una foto tomada antes del corte. Pedir a cada participante que diga en voz alta qué botón usa para guardar y cuál para compartir, para separar percepción de entrega real.",
+      "limits": "Las notas son citas sin verificar, sin fecha, autor ni método, y muchas repiten plantillas: n0001/n0005/n0007/n0098/n0484, n0013/n0026/n0048/n0052/n0074/n0084 y n0265/n0574/n0785/n0831. El orden y los ID no indican fecha ni causalidad. «Sin red» no está definido (wifi, datos móviles, proximidad), y varias notas son preguntas o interpretaciones (n0079, n0199, n0535, n0862), no contradicciones. No hay base para inferir ventas, prevalencia ni cuál precio rige; las discrepancias pueden ser ofertas, errores o cambios no documentados."
+    }
+  },
+  "sensitivity": {
+    "seed": 419,
+    "sourceSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+    "records": {
+      "A": 554,
+      "B": 551
+    },
+    "method": [
+      "BM25 y vecinos usa openRetrieval sin cambios, hasta doce publicaciones por mundo.",
+      "El filtro estructural recorre el registro completo. Busca finales ask o criticize de otro barrio respecto del padre, empareja por autor y ronda entre mundos y devuelve todas las rutas desde la raíz, sin duplicar publicaciones.",
+      "Se barajan las filas dentro de A y después de B con Fisher–Yates. Generador de 32 bits con multiplicador 1664525 e incremento 1013904223. Se continúa la secuencia entre ensayos. El orden original se informa aparte.",
+      "La cobertura cuenta los IDs del mismo mundo en la respuesta completa verificada. El filtro usa criterios específicos de esta consigna. Diez órdenes del mismo registro no son diez ciudades ni miden la interpretación del modelo."
+    ],
+    "original": {
+      "brief": {
+        "A": [
+          "a789",
+          "a17465",
+          "a1032",
+          "a17039",
+          "a19844",
+          "a3570",
+          "a17673",
+          "a3905",
+          "a7378",
+          "a18792",
+          "a15843",
+          "a19671"
+        ],
+        "B": [
+          "b789",
+          "b17424",
+          "b1032",
+          "b17003",
+          "b19790",
+          "b3567",
+          "b17632",
+          "b3900",
+          "b7366",
+          "b18750",
+          "b15812",
+          "b19630"
+        ],
+        "eligiblePairs": 0,
+        "records": 24,
+        "available": 0,
+        "total": 6,
+        "complete": false
+      },
+      "structural": {
+        "candidates": {
+          "A": 1,
+          "B": 1
+        },
+        "pairs": [
+          {
+            "person": "p05551",
+            "round": 3,
+            "A": [
+              "a1222",
+              "a17669",
+              "a19951"
+            ],
+            "B": [
+              "b1222",
+              "b17628",
+              "b19897"
+            ]
+          }
+        ],
+        "A": [
+          "a1222",
+          "a17669",
+          "a19951"
+        ],
+        "B": [
+          "b1222",
+          "b17628",
+          "b19897"
+        ],
+        "records": 6,
+        "eligiblePairs": 1,
+        "available": 6,
+        "total": 6,
+        "complete": true
+      }
+    },
+    "completeInPermutations": {
+      "trials": 10,
+      "brief": 0,
+      "structural": 10
+    },
+    "permutations": [
+      {
+        "trial": 1,
+        "sourceSha256": "dcf2a3c3968764379384c3eb51c871b83614ec97779bee40b273d812ef40d5df",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 2,
+        "sourceSha256": "5dd28f387cf2e98596d6638b68a76b986a3d4257f0ef0874e97a44c53a3de0b9",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 3,
+        "sourceSha256": "a7d1fde04a341558bc5ae1e1743ac48e5a1cbf805dfeaeddb4d775d777c7312f",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 4,
+        "sourceSha256": "4d7a7d703f772b7e9103d923b201eeefe91fcbb3c3b27196ee8b4e0ba38a663b",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 5,
+        "sourceSha256": "68f6fe281d31c12710309ed1e569b1e1e3d162e7af9486fb7cc0ede16aa98981",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 6,
+        "sourceSha256": "7392e6c77b11cb4dc7e5f0841b4e306f73b354f021ea0182aa4d5cd5437f7fe4",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 7,
+        "sourceSha256": "b0d47d145bc12e8392098add96820f2807bc1dcf56d5c43abdb160c7ec829a8d",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 8,
+        "sourceSha256": "e944f6156b2b0dafd3a1471328aa50cb6b355ec5f059528fd172d5da6a8e2a3d",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 9,
+        "sourceSha256": "117ef06d151b4219d2c01f6530542e3076cbcf3c61312e7960d4bc1d0094e52c",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      },
+      {
+        "trial": 10,
+        "sourceSha256": "47119a341ab21e8623d287b5501b059b6bc472f829ca8a751837a2c9edf67978",
+        "brief": {
+          "records": 24,
+          "eligiblePairs": 0,
+          "available": 0,
+          "total": 6,
+          "complete": false
+        },
+        "structural": {
+          "records": 6,
+          "eligiblePairs": 1,
+          "available": 6,
+          "total": 6,
+          "complete": true
+        }
+      }
+    ]
+  }
+}

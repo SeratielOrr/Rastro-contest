@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00441",
+ "ids": [
+  "MIN-0419-00441"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4d906a8b6799ffc0718a6b3585ca003c28c959547b2d6a77b15237b09517d968",
+ "bytes_prompt": 2140,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 11.303,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 759,
+    "output": 93,
+    "reasoning": 446,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00035179999999999993,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-00441\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Valora ahorro y simplicidad, pero su curiosidad es mínima y el escepticismo alto; prefiere privacidad y no comenta ni comparte.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Valora ahorro y simplicidad, pero su curiosidad es mínima y el escepticismo alto; prefiere privacidad y no comenta ni comparte."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

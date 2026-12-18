@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "7f976d688f096eeefc0f045fa91dad6bc91476747ec64de0503b6132e1f276b8",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-06286",
+ "ids": [
+  "MIN-0419-06286"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "433d81a47ea76a6e6c67aff2497f4fabdfbe01fb63bf968191598709680bb537",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "d4994f63339b83a6d8fbdd6c0d3c19528d004b88a8d3a296f4afb1bf5229d656",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:42.598Z",
+   "segundos": 2.458,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 194,
+    "total_tokens": 765,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 132
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 571,
+  "completion_tokens": 194,
+  "total_tokens": 765,
+  "reasoning_tokens": 132,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le intriga el presupuesto de ejemplo, pero su escepticismo y alta sensibilidad al precio lo frenan; prefiere leer sin actuar hasta tener una explicación breve y clara.",
+ "texto": "{\"min_id\": \"MIN-0419-06286\", \"reason\": \"Le intriga el presupuesto de ejemplo, pero su escepticismo y alta sensibilidad al precio lo frenan; prefiere leer sin actuar hasta tener una explicación breve y clara.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zlzs_itvfc3",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 571,
+  "completion_tokens": 194,
+  "total_tokens": 765,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 132
+  }
+ }
+}

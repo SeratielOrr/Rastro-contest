@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "e996de85413ff8a20a83d171381a5ad52dee2bb9fb103a7686f1ca9809f11355",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-07059",
+ "ids": [
+  "MIN-0419-07059"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "b61075849c2f2f76122b7db48a08b232190affd6bb758d146ca7be8bafc81052",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:52.328Z",
+   "segundos": 5.335,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 365,
+    "total_tokens": 1053,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 270
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 688,
+  "completion_tokens": 365,
+  "total_tokens": 1053,
+  "reasoning_tokens": 270,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.32,
+   "reason": "Le atrae un primer paso sencillo y el precio cabe en su presupuesto, pero la duda del contacto y su baja apertura lo frenan; solo lee."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-07059\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.32, \"reason\": \"Le atrae un primer paso sencillo y el precio cabe en su presupuesto, pero la duda del contacto y su baja apertura lo frenan; solo lee.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5plcc_eww3fj",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 688,
+  "completion_tokens": 365,
+  "total_tokens": 1053,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 270
+  }
+ }
+}

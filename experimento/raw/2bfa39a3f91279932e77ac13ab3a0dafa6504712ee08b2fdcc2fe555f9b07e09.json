@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "2bfa39a3f91279932e77ac13ab3a0dafa6504712ee08b2fdcc2fe555f9b07e09",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03522",
+ "ids": [
+  "MIN-0419-03522"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "5a3eba4ae74f4456e08bc86e9ed6c805046411cd29e1879cc248a2d907d9f9e6",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "29e2bd7a5481e7254d3af102ba906f5fa33e4e4036119ae5cad59b3482475aa9",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:58.277Z",
+   "segundos": 6.965,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 355,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 288
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 569,
+  "completion_tokens": 355,
+  "total_tokens": 924,
+  "reasoning_tokens": 288,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa practicar hábitos y la afinidad es alta, pero su escepticismo (0.83), baja apertura y autonomía lo llevan a evaluar en privado sin comentar ni compartir.",
+ "texto": "{\"min_id\": \"MIN-0419-03522\", \"reason\": \"Le interesa practicar hábitos y la afinidad es alta, pero su escepticismo (0.83), baja apertura y autonomía lo llevan a evaluar en privado sin comentar ni compartir.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl601kk_9bcbip",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 569,
+  "completion_tokens": 355,
+  "total_tokens": 924,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 288
+  }
+ }
+}

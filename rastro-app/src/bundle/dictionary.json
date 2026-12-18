@@ -1,0 +1,1377 @@
+{
+ "format": "run-bundle-dictionary-1",
+ "note": "Keys are stable English names. Values are kept exactly as the Mins pipeline wrote them (Spanish codes and names). Use `labels` to display them in en or es. `source` is the file and key the value comes from, relative to the Mins run folder.",
+ "decisions": [
+  {
+   "key": "min_id",
+   "source": "diez-mil/<msg>/decisiones.jsonl min_id",
+   "type": "string",
+   "description": "Min identifier, MIN-<seed>-<n>."
+  },
+  {
+   "key": "reaction",
+   "source": "decisiones.jsonl reaction",
+   "type": "string",
+   "description": "Reaction to the message (Snap, ficha P4).",
+   "labels": "reaction"
+  },
+  {
+   "key": "p_reaction",
+   "source": "decisiones.jsonl p_reaction",
+   "type": "object<string,number>",
+   "description": "Snap probability of each reaction.",
+   "labels": "reaction"
+  },
+  {
+   "key": "intent",
+   "source": "decisiones.jsonl intent",
+   "type": "number 0-1",
+   "description": "Final purchase intention: formula + 2 x Snap, then the money lock (0 if the Min cannot afford it)."
+  },
+  {
+   "key": "intent_snap",
+   "source": "decisiones.jsonl intent_snap",
+   "type": "number 0-1",
+   "description": "Snap probability of buying (ficha P3), before the lock."
+  },
+  {
+   "key": "intent_formula",
+   "source": "decisiones.jsonl intent_formula",
+   "type": "number 0-1",
+   "description": "Formula intention, before the lock."
+  },
+  {
+   "key": "can_afford",
+   "source": "decisiones.jsonl le_alcanza",
+   "type": "boolean",
+   "description": "Price is within the Min's available money."
+  },
+  {
+   "key": "gap",
+   "source": "decisiones.jsonl hueco",
+   "type": "string",
+   "description": "Main objection (Snap).",
+   "labels": "gap"
+  },
+  {
+   "key": "p_gap",
+   "source": "decisiones.jsonl p_hueco",
+   "type": "object<string,number>",
+   "description": "Snap probability of each objection.",
+   "labels": "gap"
+  },
+  {
+   "key": "change",
+   "source": "decisiones.jsonl cambio",
+   "type": "string",
+   "description": "Change to the proposal the Min asks for (Snap).",
+   "labels": "change"
+  },
+  {
+   "key": "p_change",
+   "source": "decisiones.jsonl p_cambio",
+   "type": "object<string,number>",
+   "description": "Snap probability of each change.",
+   "labels": "change"
+  },
+  {
+   "key": "trusts",
+   "source": "decisiones.jsonl cree",
+   "type": "string",
+   "description": "Whom the Min believes about this kind of offer.",
+   "labels": "trusts"
+  },
+  {
+   "key": "recommend",
+   "source": "decisiones.jsonl recomienda",
+   "type": "number 0-1",
+   "description": "Probability of recommending it."
+  },
+  {
+   "key": "stratum",
+   "source": "decisiones.jsonl estrato",
+   "type": "integer",
+   "description": "Household socioeconomic stratum."
+  },
+  {
+   "key": "household_type",
+   "source": "decisiones.jsonl tipo_hogar",
+   "type": "string",
+   "description": "Household type.",
+   "labels": "household_type"
+  },
+  {
+   "key": "minors",
+   "source": "decisiones.jsonl menores",
+   "type": "integer",
+   "description": "Children in the household."
+  },
+  {
+   "key": "age",
+   "source": "decisiones.jsonl edad",
+   "type": "integer",
+   "description": "Age in years."
+  },
+  {
+   "key": "available_mxn",
+   "source": "decisiones.jsonl disponibleMXN",
+   "type": "number",
+   "description": "Money available per month after needs, MXN."
+  },
+  {
+   "key": "income_mxn",
+   "source": "decisiones.jsonl ingresoMXN",
+   "type": "number",
+   "description": "Monthly income, MXN."
+  },
+  {
+   "key": "age_weight",
+   "source": "peso-edad.json grupos[].peso",
+   "type": "number",
+   "description": "Weight that brings the Mins' age pyramid to the Census (used by every exact average)."
+  },
+  {
+   "key": "income_quintile",
+   "source": "computed (informe-sector-10.mjs quintil)",
+   "type": "Q1-Q5",
+   "description": "Income quintile among the Mins of this run."
+  },
+  {
+   "key": "place",
+   "source": "bolsillo-10000/trabajo.jsonl lugar",
+   "type": "string",
+   "description": "Type of place.",
+   "labels": "place"
+  },
+  {
+   "key": "state",
+   "source": "trabajo.jsonl estado_nombre",
+   "type": "string",
+   "description": "State (entidad federativa), Spanish name."
+  },
+  {
+   "key": "position",
+   "source": "trabajo.jsonl posicion",
+   "type": "string",
+   "description": "Work position (ENOE).",
+   "labels": "position"
+  },
+  {
+   "key": "sector",
+   "source": "trabajo.jsonl sector_nombre",
+   "type": "string|null",
+   "description": "Economic sector (SCIAN). null = not in paid work; exact.json writes it as «(no trabaja por pago)».",
+   "labels": "sector"
+  },
+  {
+   "key": "division",
+   "source": "trabajo.jsonl division_nombre",
+   "type": "string|null",
+   "description": "Occupation division (SINCO 2019). null = no occupation.",
+   "labels": "division"
+  },
+  {
+   "key": "occupation",
+   "source": "trabajo.jsonl oficio_nombre",
+   "type": "string|null",
+   "description": "Occupation (SINCO 2019 subgroup).",
+   "labels": "occupation"
+  },
+  {
+   "key": "occupation_code",
+   "source": "trabajo.jsonl oficio",
+   "type": "string|null",
+   "description": "SINCO 2019 code."
+  },
+  {
+   "key": "colony",
+   "source": "trabajo.jsonl colonia",
+   "type": "string",
+   "description": "Whether the Min feels their neighbourhood is safe (ENVIPE).",
+   "labels": "colony"
+  },
+  {
+   "key": "stopped_buying_online",
+   "source": "trabajo.jsonl habitos.dejo_comprar_en_linea",
+   "type": "boolean",
+   "description": "Stopped buying online out of fear (ENVIPE)."
+  },
+  {
+   "key": "saw_ad",
+   "source": "diez-mil/<msg>/difusion.jsonl vio_anuncio",
+   "type": "boolean",
+   "description": "Saw the ad directly (round 0)."
+  },
+  {
+   "key": "heard_from",
+   "source": "difusion.jsonl oyo_de",
+   "type": "string|null",
+   "description": "min_id of the contact who passed it on."
+  },
+  {
+   "key": "round",
+   "source": "difusion.jsonl ronda",
+   "type": "integer|null",
+   "description": "Round it arrived (0 = ad). null = never reached."
+  },
+  {
+   "key": "layer",
+   "source": "difusion.jsonl capa",
+   "type": "string|null",
+   "description": "Network layer it arrived by.",
+   "labels": "layer"
+  },
+  {
+   "key": "critiques_received",
+   "source": "difusion.jsonl criticas_recibidas",
+   "type": "integer",
+   "description": "Critical comments received from contacts."
+  },
+  {
+   "key": "contacts",
+   "source": "difusion.jsonl contactos",
+   "type": "integer",
+   "description": "Number of contacts."
+  },
+  {
+   "key": "zone",
+   "source": "bolsillo-10000/zona.jsonl zona",
+   "type": "string",
+   "description": "Zone (rules 1.1+ only).",
+   "labels": "zone",
+   "optional": true
+  },
+  {
+   "key": "rare_case",
+   "source": "zona.jsonl raro",
+   "type": "string|null",
+   "description": "Rare case flag (rules 1.1+ only).",
+   "optional": true
+  },
+  {
+   "key": "trusts_prosecutor",
+   "source": "zona.jsonl confia_mp",
+   "type": "boolean",
+   "description": "Trusts the public prosecutor (rules 1.1+ only).",
+   "optional": true
+  },
+  {
+   "key": "internet",
+   "source": "zona.jsonl internet",
+   "type": "boolean",
+   "description": "Uses the internet (rules 1.1+ only).",
+   "optional": true
+  },
+  {
+   "key": "channel",
+   "source": "zona.jsonl internet + canales (same rule as medio in informe-sector-10.mjs)",
+   "type": "string",
+   "description": "Main channel: TikTok, Instagram, Facebook, internet without those networks, TV without internet, or neither (rules 1.1+ only).",
+   "optional": true
+  }
+ ],
+ "diffusion": [
+  {
+   "key": "round",
+   "source": "difusion.jsonl ronda",
+   "type": "integer",
+   "description": "Round of the delivery; 0 = saw the ad."
+  },
+  {
+   "key": "from",
+   "source": "difusion.jsonl oyo_de",
+   "type": "string|null",
+   "description": "Sender min_id; null for the ad itself."
+  },
+  {
+   "key": "to",
+   "source": "difusion.jsonl min_id",
+   "type": "string",
+   "description": "Receiver min_id."
+  },
+  {
+   "key": "layer",
+   "source": "difusion.jsonl capa",
+   "type": "string|null",
+   "description": "Network layer; null for the ad.",
+   "labels": "layer"
+  }
+ ],
+ "labels": {
+  "place": {
+   "cdmx": {
+    "en": "Mexico City",
+    "es": "CDMX"
+   },
+   "ciudad_grande": {
+    "en": "Large city",
+    "es": "Ciudad grande"
+   },
+   "ciudad_chica": {
+    "en": "Small city",
+    "es": "Ciudad chica"
+   },
+   "rural": {
+    "en": "Rural",
+    "es": "Rural"
+   }
+  },
+  "zone": {
+   "1_bajo": {
+    "en": "1 low (marginalised)",
+    "es": "1 baja (marginada)"
+   },
+   "2_medio_bajo": {
+    "en": "2 lower-middle",
+    "es": "2 media baja"
+   },
+   "3_medio_alto": {
+    "en": "3 upper-middle",
+    "es": "3 media alta"
+   },
+   "4_alto": {
+    "en": "4 high",
+    "es": "4 alta"
+   }
+  },
+  "gap": {
+   "precio": {
+    "en": "Price",
+    "es": "Precio"
+   },
+   "ingreso_irregular": {
+    "en": "Irregular income",
+    "es": "Ingreso irregular"
+   },
+   "desconfianza_fraude": {
+    "en": "Distrust, fear of fraud",
+    "es": "Desconfianza, miedo a fraude"
+   },
+   "promesa_exagerada": {
+    "en": "Exaggerated promise",
+    "es": "Promesa exagerada"
+   },
+   "sin_tarjeta_efectivo": {
+    "en": "No card, pays cash",
+    "es": "Sin tarjeta, paga en efectivo"
+   },
+   "no_lo_necesita": {
+    "en": "Does not need it",
+    "es": "No lo necesita"
+   },
+   "sin_tiempo": {
+    "en": "No time",
+    "es": "Sin tiempo"
+   },
+   "complicado": {
+    "en": "Too complicated",
+    "es": "Complicado"
+   },
+   "ninguno": {
+    "en": "None",
+    "es": "Ninguno"
+   }
+  },
+  "change": {
+   "mas_barato": {
+    "en": "Cheaper",
+    "es": "Más barato"
+   },
+   "prueba_sin_tarjeta": {
+    "en": "Trial without a card",
+    "es": "Prueba sin tarjeta"
+   },
+   "pago_efectivo": {
+    "en": "Cash payment",
+    "es": "Pago en efectivo"
+   },
+   "recomendacion": {
+    "en": "A recommendation",
+    "es": "Recomendación"
+   },
+   "promesa_honesta": {
+    "en": "An honest promise",
+    "es": "Promesa honesta"
+   },
+   "version_negocio": {
+    "en": "Business version",
+    "es": "Versión para negocio"
+   },
+   "mas_simple": {
+    "en": "Simpler",
+    "es": "Más simple"
+   },
+   "ninguno_no": {
+    "en": "Nothing, still no",
+    "es": "Nada, sigue sin interés"
+   },
+   "ya_probaria": {
+    "en": "Would already try it",
+    "es": "Ya lo probaría"
+   }
+  },
+  "reaction": {
+   "share": {
+    "en": "Shares",
+    "es": "Comparte"
+   },
+   "comment_support": {
+    "en": "Comments in support",
+    "es": "Comenta a favor"
+   },
+   "comment_critique": {
+    "en": "Comments critically",
+    "es": "Critica"
+   },
+   "ignore": {
+    "en": "Ignores",
+    "es": "Ignora"
+   },
+   "read_silent": {
+    "en": "Reads silently",
+    "es": "Lee en silencio"
+   }
+  },
+  "position": {
+   "asalariado": {
+    "en": "Employee",
+    "es": "Asalariado"
+   },
+   "empleador": {
+    "en": "Employer (owner)",
+    "es": "Empleador (dueño)"
+   },
+   "por_su_cuenta": {
+    "en": "Self-employed",
+    "es": "Por su cuenta"
+   },
+   "sin_pago": {
+    "en": "Unpaid worker",
+    "es": "Sin pago"
+   },
+   "desocupado": {
+    "en": "Unemployed",
+    "es": "Desocupado"
+   },
+   "no_activo": {
+    "en": "Not in paid work",
+    "es": "No trabaja por pago"
+   }
+  },
+  "household_type": {
+   "nuclear": {
+    "en": "Nuclear",
+    "es": "Nuclear"
+   },
+   "extendido": {
+    "en": "Extended",
+    "es": "Extendido"
+   },
+   "monoparental": {
+    "en": "Single parent",
+    "es": "Monoparental"
+   },
+   "pareja": {
+    "en": "Couple",
+    "es": "Pareja"
+   },
+   "unipersonal": {
+    "en": "Lives alone",
+    "es": "Unipersonal"
+   },
+   "companeros": {
+    "en": "Housemates",
+    "es": "Compañeros"
+   }
+  },
+  "trusts": {
+   "vecinos": {
+    "en": "Neighbours",
+    "es": "Vecinos"
+   },
+   "familia": {
+    "en": "Family",
+    "es": "Familia"
+   },
+   "trabajo": {
+    "en": "Work",
+    "es": "Trabajo"
+   },
+   "escuela": {
+    "en": "School",
+    "es": "Escuela"
+   },
+   "comercio": {
+    "en": "Local shops",
+    "es": "Comercio"
+   },
+   "internet": {
+    "en": "Internet",
+    "es": "Internet"
+   },
+   "nadie": {
+    "en": "Nobody",
+    "es": "Nadie"
+   }
+  },
+  "colony": {
+   "segura": {
+    "en": "Feels safe",
+    "es": "Segura"
+   },
+   "insegura": {
+    "en": "Feels unsafe",
+    "es": "Insegura"
+   }
+  },
+  "layer": {
+   "hogar": {
+    "en": "Household",
+    "es": "Hogar"
+   },
+   "escuela": {
+    "en": "School",
+    "es": "Escuela"
+   },
+   "grupo": {
+    "en": "Social group",
+    "es": "Grupo"
+   },
+   "salud": {
+    "en": "Health",
+    "es": "Salud"
+   },
+   "trabajo": {
+    "en": "Work",
+    "es": "Trabajo"
+   },
+   "comercio": {
+    "en": "Shops",
+    "es": "Comercio"
+   },
+   "jefe": {
+    "en": "Boss",
+    "es": "Jefe"
+   }
+  },
+  "sector": {
+   "Agricultura, ganadería, forestal, pesca y caza": {
+    "en": "Agriculture, livestock, forestry, fishing and hunting",
+    "es": "Agricultura, ganadería, forestal, pesca y caza"
+   },
+   "Minería": {
+    "en": "Mining",
+    "es": "Minería"
+   },
+   "Electricidad, agua y gas": {
+    "en": "Electricity, water and gas",
+    "es": "Electricidad, agua y gas"
+   },
+   "Construcción": {
+    "en": "Construction",
+    "es": "Construcción"
+   },
+   "Industrias manufactureras": {
+    "en": "Manufacturing",
+    "es": "Industrias manufactureras"
+   },
+   "Comercio al por mayor": {
+    "en": "Wholesale trade",
+    "es": "Comercio al por mayor"
+   },
+   "Comercio al por menor": {
+    "en": "Retail trade",
+    "es": "Comercio al por menor"
+   },
+   "Transportes, correos y almacenamiento": {
+    "en": "Transport, mail and storage",
+    "es": "Transportes, correos y almacenamiento"
+   },
+   "Información en medios masivos": {
+    "en": "Media and information",
+    "es": "Información en medios masivos"
+   },
+   "Servicios financieros y de seguros": {
+    "en": "Finance and insurance",
+    "es": "Servicios financieros y de seguros"
+   },
+   "Servicios inmobiliarios y de alquiler": {
+    "en": "Real estate and rental",
+    "es": "Servicios inmobiliarios y de alquiler"
+   },
+   "Servicios profesionales, científicos y técnicos": {
+    "en": "Professional, scientific and technical services",
+    "es": "Servicios profesionales, científicos y técnicos"
+   },
+   "Corporativos": {
+    "en": "Corporate offices",
+    "es": "Corporativos"
+   },
+   "Servicios de apoyo a los negocios y desechos": {
+    "en": "Business support and waste services",
+    "es": "Servicios de apoyo a los negocios y desechos"
+   },
+   "Servicios educativos": {
+    "en": "Education",
+    "es": "Servicios educativos"
+   },
+   "Servicios de salud y asistencia social": {
+    "en": "Health and social assistance",
+    "es": "Servicios de salud y asistencia social"
+   },
+   "Esparcimiento, cultura y deporte": {
+    "en": "Leisure, culture and sport",
+    "es": "Esparcimiento, cultura y deporte"
+   },
+   "Hospedaje y preparación de alimentos": {
+    "en": "Lodging and food service",
+    "es": "Hospedaje y preparación de alimentos"
+   },
+   "Otros servicios (excepto gobierno)": {
+    "en": "Other services (except government)",
+    "es": "Otros servicios (excepto gobierno)"
+   },
+   "Actividades gubernamentales": {
+    "en": "Government",
+    "es": "Actividades gubernamentales"
+   },
+   "(no trabaja por pago)": {
+    "en": "(not in paid work)",
+    "es": "(no trabaja por pago)"
+   }
+  },
+  "division": {
+   "Funcionarios, directores y jefes": {
+    "en": "Officials, directors and managers",
+    "es": "Funcionarios, directores y jefes"
+   },
+   "Profesionistas y técnicos": {
+    "en": "Professionals and technicians",
+    "es": "Profesionistas y técnicos"
+   },
+   "Trabajadores auxiliares en actividades administrativas": {
+    "en": "Clerical support workers",
+    "es": "Trabajadores auxiliares en actividades administrativas"
+   },
+   "Comerciantes, empleados en ventas y agentes de ventas": {
+    "en": "Traders, sales staff and sales agents",
+    "es": "Comerciantes, empleados en ventas y agentes de ventas"
+   },
+   "Trabajadores en servicios personales y de vigilancia": {
+    "en": "Personal service and security workers",
+    "es": "Trabajadores en servicios personales y de vigilancia"
+   },
+   "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca": {
+    "en": "Farming, livestock, forestry, hunting and fishing workers",
+    "es": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca"
+   },
+   "Trabajadores artesanales, en la construcción y otros oficios": {
+    "en": "Craft, construction and trade workers",
+    "es": "Trabajadores artesanales, en la construcción y otros oficios"
+   },
+   "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte": {
+    "en": "Machine operators, assemblers and drivers",
+    "es": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte"
+   },
+   "Trabajadores en actividades elementales y de apoyo": {
+    "en": "Elementary and support workers",
+    "es": "Trabajadores en actividades elementales y de apoyo"
+   },
+   "(sin oficio)": {
+    "en": "(no occupation)",
+    "es": "(sin oficio)"
+   }
+  },
+  "occupation": {
+   "Presidentes y directores generales": {
+    "en": "Presidents and chief executives",
+    "es": "Presidentes y directores generales",
+    "code": "112"
+   },
+   "Directores de organizaciones políticas, sindicales y civiles": {
+    "en": "Directors of political, union and civic organisations",
+    "es": "Directores de organizaciones políticas, sindicales y civiles",
+    "code": "113"
+   },
+   "Directores y gerentes en servicios financieros y administrativos": {
+    "en": "Directors and managers in financial and administrative services",
+    "es": "Directores y gerentes en servicios financieros y administrativos",
+    "code": "121"
+   },
+   "Directores y gerentes en servicios de salud, enseñanza y sociales": {
+    "en": "Directors and managers in health, education and social services",
+    "es": "Directores y gerentes en servicios de salud, enseñanza y sociales",
+    "code": "122"
+   },
+   "Directores y gerentes en producción agropecuaria, industrial, construcción y mantenimiento": {
+    "en": "Directors and managers in farming, industry, construction and maintenance",
+    "es": "Directores y gerentes en producción agropecuaria, industrial, construcción y mantenimiento",
+    "code": "131"
+   },
+   "Directores y gerentes en informática, telecomunicaciones, transporte y en investigación y desarrollo tec-": {
+    "en": "Directors and managers in IT, telecoms, transport and R&D",
+    "es": "Directores y gerentes en informática, telecomunicaciones, transporte y en investigación y desarrollo tec-",
+    "code": "132"
+   },
+   "Directores y gerentes de ventas, restaurantes y hoteles": {
+    "en": "Directors and managers of sales, restaurants and hotels",
+    "es": "Directores y gerentes de ventas, restaurantes y hoteles",
+    "code": "141"
+   },
+   "Directores y gerentes de museos, cines y otros establecimientos": {
+    "en": "Directors and managers of museums, cinemas and other venues",
+    "es": "Directores y gerentes de museos, cines y otros establecimientos",
+    "code": "142"
+   },
+   "Coordinadores y jefes de área en servicios financieros y administrativos": {
+    "en": "Coordinators and heads in financial and administrative services",
+    "es": "Coordinadores y jefes de área en servicios financieros y administrativos",
+    "code": "151"
+   },
+   "Coordinadores y jefes de área en servicios de salud, enseñanza, sociales y jueces calificadores": {
+    "en": "Coordinators and heads in health, education, social services; judges",
+    "es": "Coordinadores y jefes de área en servicios de salud, enseñanza, sociales y jueces calificadores",
+    "code": "152"
+   },
+   "Coordinadores y jefes de área en producción agropecuaria, industrial, construcción y mantenimiento": {
+    "en": "Coordinators and heads in farming, industry, construction and maintenance",
+    "es": "Coordinadores y jefes de área en producción agropecuaria, industrial, construcción y mantenimiento",
+    "code": "161"
+   },
+   "Coordinadores y jefes de área en informática, telecomunicaciones, transporte y en investigación y desa-": {
+    "en": "Coordinators and heads in IT, telecoms, transport and R&D",
+    "es": "Coordinadores y jefes de área en informática, telecomunicaciones, transporte y en investigación y desa-",
+    "code": "162"
+   },
+   "Coordinadores y jefes de área de ventas, restaurantes y hoteles": {
+    "en": "Coordinators and heads of sales, restaurants and hotels",
+    "es": "Coordinadores y jefes de área de ventas, restaurantes y hoteles",
+    "code": "171"
+   },
+   "Coordinadores y jefes de área en museos, cines y otros establecimientos": {
+    "en": "Coordinators and heads of museums, cinemas and other venues",
+    "es": "Coordinadores y jefes de área en museos, cines y otros establecimientos",
+    "code": "172"
+   },
+   "Administradores y mercadólogos": {
+    "en": "Administrators and marketers",
+    "es": "Administradores y mercadólogos",
+    "code": "211"
+   },
+   "Contadores, auditores y profesionistas en finanzas": {
+    "en": "Accountants, auditors and finance professionals",
+    "es": "Contadores, auditores y profesionistas en finanzas",
+    "code": "212"
+   },
+   "Investigadores y profesionistas en ciencias sociales": {
+    "en": "Social science researchers and professionals",
+    "es": "Investigadores y profesionistas en ciencias sociales",
+    "code": "213"
+   },
+   "Investigadores y profesionistas en ciencias humanistas": {
+    "en": "Humanities researchers and professionals",
+    "es": "Investigadores y profesionistas en ciencias humanistas",
+    "code": "214"
+   },
+   "Escritores, periodistas y traductores": {
+    "en": "Writers, journalists and translators",
+    "es": "Escritores, periodistas y traductores",
+    "code": "215"
+   },
+   "Pintores, diseñadores y dibujantes artísticos, escultores y escenógrafos": {
+    "en": "Painters, artistic designers, sculptors and set designers",
+    "es": "Pintores, diseñadores y dibujantes artísticos, escultores y escenógrafos",
+    "code": "216"
+   },
+   "Artistas interpretativos": {
+    "en": "Performing artists",
+    "es": "Artistas interpretativos",
+    "code": "217"
+   },
+   "Investigadores y profesionistas en ciencias biológicas, químicas y del medio ambiente": {
+    "en": "Biology, chemistry and environment professionals",
+    "es": "Investigadores y profesionistas en ciencias biológicas, químicas y del medio ambiente",
+    "code": "222"
+   },
+   "Profesionistas en ciencias agronómicas": {
+    "en": "Agronomy professionals",
+    "es": "Profesionistas en ciencias agronómicas",
+    "code": "223"
+   },
+   "Ingenieros eléctricos y en electrónica": {
+    "en": "Electrical and electronics engineers",
+    "es": "Ingenieros eléctricos y en electrónica",
+    "code": "224"
+   },
+   "Ingenieros químicos, mecánicos, industriales, mineros y metalúrgicos": {
+    "en": "Chemical, mechanical, industrial, mining and metallurgical engineers",
+    "es": "Ingenieros químicos, mecánicos, industriales, mineros y metalúrgicos",
+    "code": "225"
+   },
+   "Ingenieros civiles, topógrafos y arquitectos": {
+    "en": "Civil engineers, surveyors and architects",
+    "es": "Ingenieros civiles, topógrafos y arquitectos",
+    "code": "226"
+   },
+   "Investigadores y profesionistas en sistemas computacionales": {
+    "en": "Computer systems professionals",
+    "es": "Investigadores y profesionistas en sistemas computacionales",
+    "code": "227"
+   },
+   "Ingenieros en comunicaciones y telecomunicaciones": {
+    "en": "Communications and telecom engineers",
+    "es": "Ingenieros en comunicaciones y telecomunicaciones",
+    "code": "228"
+   },
+   "Supervisores educativos y especialistas en ciencias de la educación": {
+    "en": "Education supervisors and specialists",
+    "es": "Supervisores educativos y especialistas en ciencias de la educación",
+    "code": "231"
+   },
+   "Profesores de nivel medio y superior": {
+    "en": "Secondary and higher education teachers",
+    "es": "Profesores de nivel medio y superior",
+    "code": "232"
+   },
+   "Profesores de nivel básico": {
+    "en": "Primary school teachers",
+    "es": "Profesores de nivel básico",
+    "code": "233"
+   },
+   "Profesores de enseñanza especial": {
+    "en": "Special education teachers",
+    "es": "Profesores de enseñanza especial",
+    "code": "234"
+   },
+   "Médicos generales y dentistas": {
+    "en": "General doctors and dentists",
+    "es": "Médicos generales y dentistas",
+    "code": "241"
+   },
+   "Médicos especialistas": {
+    "en": "Medical specialists",
+    "es": "Médicos especialistas",
+    "code": "242"
+   },
+   "Otros especialistas en salud": {
+    "en": "Other health specialists",
+    "es": "Otros especialistas en salud",
+    "code": "243"
+   },
+   "Auxiliares en administración, contabilidad y finanzas": {
+    "en": "Administration, accounting and finance assistants",
+    "es": "Auxiliares en administración, contabilidad y finanzas",
+    "code": "251"
+   },
+   "Inspectores públicos": {
+    "en": "Public inspectors",
+    "es": "Inspectores públicos",
+    "code": "252"
+   },
+   "Auxiliares en ciencias sociales y humanistas": {
+    "en": "Social science and humanities assistants",
+    "es": "Auxiliares en ciencias sociales y humanistas",
+    "code": "253"
+   },
+   "Diseñadores de modas, industriales, gráficos y decoradores de interiores": {
+    "en": "Fashion, industrial, graphic and interior designers",
+    "es": "Diseñadores de modas, industriales, gráficos y decoradores de interiores",
+    "code": "254"
+   },
+   "Locutores, animadores y payasos": {
+    "en": "Announcers, hosts and clowns",
+    "es": "Locutores, animadores y payasos",
+    "code": "255"
+   },
+   "Deportistas, entrenadores y árbitros": {
+    "en": "Athletes, coaches and referees",
+    "es": "Deportistas, entrenadores y árbitros",
+    "code": "256"
+   },
+   "Auxiliares y técnicos en ciencias físicas, matemáticas, biológicas, químicas, del medio ambiente y agronómicas": {
+    "en": "Science and agronomy technicians",
+    "es": "Auxiliares y técnicos en ciencias físicas, matemáticas, biológicas, químicas, del medio ambiente y agronómicas",
+    "code": "261"
+   },
+   "Auxiliares y técnicos industriales, topógrafos, mineros y dibujantes técnicos": {
+    "en": "Industrial, survey, mining and drafting technicians",
+    "es": "Auxiliares y técnicos industriales, topógrafos, mineros y dibujantes técnicos",
+    "code": "262"
+   },
+   "Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru-": {
+    "en": "Mechanics and maintenance technicians",
+    "es": "Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru-",
+    "code": "263"
+   },
+   "Técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos": {
+    "en": "Electrical, electronics and telecom technicians",
+    "es": "Técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos",
+    "code": "264"
+   },
+   "Auxiliares y técnicos en informática y en equipos de comunicaciones y grabación": {
+    "en": "IT, communications and recording technicians",
+    "es": "Auxiliares y técnicos en informática y en equipos de comunicaciones y grabación",
+    "code": "265"
+   },
+   "Controladores de tráfico aéreo y de otros transportes": {
+    "en": "Air and other traffic controllers",
+    "es": "Controladores de tráfico aéreo y de otros transportes",
+    "code": "266"
+   },
+   "Auxiliares y técnicos en educación, instructores y capacitadores": {
+    "en": "Education assistants, instructors and trainers",
+    "es": "Auxiliares y técnicos en educación, instructores y capacitadores",
+    "code": "271"
+   },
+   "Enfermeras y técnicos en medicina": {
+    "en": "Nurses and medical technicians",
+    "es": "Enfermeras y técnicos en medicina",
+    "code": "281"
+   },
+   "Trabajadores de apoyo en salud": {
+    "en": "Health support workers",
+    "es": "Trabajadores de apoyo en salud",
+    "code": "282"
+   },
+   "Supervisores de secretarias, capturistas, cajeros y trabajadores de control de archivo y transporte": {
+    "en": "Supervisors of clerks, cashiers, records and transport control",
+    "es": "Supervisores de secretarias, capturistas, cajeros y trabajadores de control de archivo y transporte",
+    "code": "310"
+   },
+   "Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina": {
+    "en": "Secretaries, typists, data entry and office machine operators",
+    "es": "Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina",
+    "code": "311"
+   },
+   "Cajeros, cobradores y pagadores": {
+    "en": "Cashiers, collectors and paymasters",
+    "es": "Cajeros, cobradores y pagadores",
+    "code": "312"
+   },
+   "Trabajadores en archivo y control de almacén y bodega": {
+    "en": "Records, stock and warehouse clerks",
+    "es": "Trabajadores en archivo y control de almacén y bodega",
+    "code": "313"
+   },
+   "Trabajadores en el control de la operación de transporte": {
+    "en": "Transport operations control workers",
+    "es": "Trabajadores en el control de la operación de transporte",
+    "code": "314"
+   },
+   "Supervisores de trabajadores que brindan y manejan información": {
+    "en": "Supervisors of information workers",
+    "es": "Supervisores de trabajadores que brindan y manejan información",
+    "code": "320"
+   },
+   "Recepcionistas, trabajadores que brindan información y telefonistas": {
+    "en": "Receptionists, information clerks and telephonists",
+    "es": "Recepcionistas, trabajadores que brindan información y telefonistas",
+    "code": "321"
+   },
+   "Trabajadores en agencias de viajes e información turística": {
+    "en": "Travel agency and tourist information workers",
+    "es": "Trabajadores en agencias de viajes e información turística",
+    "code": "322"
+   },
+   "Encuestadores y codificadores": {
+    "en": "Survey interviewers and coders",
+    "es": "Encuestadores y codificadores",
+    "code": "323"
+   },
+   "Comerciantes en establecimientos": {
+    "en": "Shopkeepers",
+    "es": "Comerciantes en establecimientos",
+    "code": "411"
+   },
+   "Encargados y supervisores de ventas de productos y de servicios financieros": {
+    "en": "Sales and financial services supervisors",
+    "es": "Encargados y supervisores de ventas de productos y de servicios financieros",
+    "code": "420"
+   },
+   "Empleados de ventas y vendedores por teléfono": {
+    "en": "Sales staff and telephone sellers",
+    "es": "Empleados de ventas y vendedores por teléfono",
+    "code": "421"
+   },
+   "Agentes, representantes de ventas y vendedores por catálogo": {
+    "en": "Sales agents, representatives and catalogue sellers",
+    "es": "Agentes, representantes de ventas y vendedores por catálogo",
+    "code": "422"
+   },
+   "Trabajadores en la promoción de ventas y modelos": {
+    "en": "Sales promoters and models",
+    "es": "Trabajadores en la promoción de ventas y modelos",
+    "code": "423"
+   },
+   "Trabajadores en servicios de alquiler": {
+    "en": "Rental service workers",
+    "es": "Trabajadores en servicios de alquiler",
+    "code": "431"
+   },
+   "Supervisores en la preparación y servicio de alimentos y bebidas, así como en servicios de esparcimiento": {
+    "en": "Food, drink and leisure service supervisors",
+    "es": "Supervisores en la preparación y servicio de alimentos y bebidas, así como en servicios de esparcimiento",
+    "code": "510"
+   },
+   "Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos": {
+    "en": "Food and drink service workers",
+    "es": "Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos",
+    "code": "511"
+   },
+   "Supervisores y encargados de trabajadores en cuidados personales y del hogar": {
+    "en": "Personal and home care supervisors",
+    "es": "Supervisores y encargados de trabajadores en cuidados personales y del hogar",
+    "code": "520"
+   },
+   "Peluqueros, embellecedores y similares": {
+    "en": "Hairdressers, beauticians and similar",
+    "es": "Peluqueros, embellecedores y similares",
+    "code": "521"
+   },
+   "Trabajadores en el cuidado de personas": {
+    "en": "Care workers",
+    "es": "Trabajadores en el cuidado de personas",
+    "code": "522"
+   },
+   "Azafatas y sobrecargos": {
+    "en": "Flight attendants and stewards",
+    "es": "Azafatas y sobrecargos",
+    "code": "523"
+   },
+   "Jardineros": {
+    "en": "Gardeners",
+    "es": "Jardineros",
+    "code": "524"
+   },
+   "Trabajadores en otros servicios personales": {
+    "en": "Other personal service workers",
+    "es": "Trabajadores en otros servicios personales",
+    "code": "525"
+   },
+   "Supervisores en servicios de protección y vigilancia": {
+    "en": "Security and guard supervisors",
+    "es": "Supervisores en servicios de protección y vigilancia",
+    "code": "530"
+   },
+   "Trabajadores en servicios de protección y vigilancia": {
+    "en": "Security guards and protection workers",
+    "es": "Trabajadores en servicios de protección y vigilancia",
+    "code": "531"
+   },
+   "Trabajadores de la Armada, Ejército y Fuerza Aérea": {
+    "en": "Armed forces",
+    "es": "Trabajadores de la Armada, Ejército y Fuerza Aérea",
+    "code": "541"
+   },
+   "Supervisores, encargados y capataces agropecuarios": {
+    "en": "Farm supervisors and foremen",
+    "es": "Supervisores, encargados y capataces agropecuarios",
+    "code": "610"
+   },
+   "Trabajadores en actividades agrícolas": {
+    "en": "Crop farm workers",
+    "es": "Trabajadores en actividades agrícolas",
+    "code": "611"
+   },
+   "Trabajadores en actividades ganaderas y en la cría de animales": {
+    "en": "Livestock workers",
+    "es": "Trabajadores en actividades ganaderas y en la cría de animales",
+    "code": "612"
+   },
+   "Trabajadores que combinan actividades agrícolas con ganaderas": {
+    "en": "Mixed crop and livestock workers",
+    "es": "Trabajadores que combinan actividades agrícolas con ganaderas",
+    "code": "613"
+   },
+   "Supervisores, encargados y capataces de trabajadores en actividades pesqueras, acuícolas, forestales,": {
+    "en": "Fishing, aquaculture and forestry supervisors",
+    "es": "Supervisores, encargados y capataces de trabajadores en actividades pesqueras, acuícolas, forestales,",
+    "code": "620"
+   },
+   "Trabajadores en actividades pesqueras y de acuacultura": {
+    "en": "Fishing and aquaculture workers",
+    "es": "Trabajadores en actividades pesqueras y de acuacultura",
+    "code": "621"
+   },
+   "Trabajadores en actividades silvícolas y forestales": {
+    "en": "Forestry workers",
+    "es": "Trabajadores en actividades silvícolas y forestales",
+    "code": "622"
+   },
+   "Operadores de maquinaria agropecuaria y forestal": {
+    "en": "Farm and forestry machinery operators",
+    "es": "Operadores de maquinaria agropecuaria y forestal",
+    "code": "631"
+   },
+   "Supervisores de trabajadores en la extracción, albañiles y en acabados de la construcción": {
+    "en": "Extraction, masonry and finishing supervisors",
+    "es": "Supervisores de trabajadores en la extracción, albañiles y en acabados de la construcción",
+    "code": "710"
+   },
+   "Trabajadores en la extracción": {
+    "en": "Extraction workers",
+    "es": "Trabajadores en la extracción",
+    "code": "711"
+   },
+   "Albañiles y otros trabajadores en la edificación de construcciones": {
+    "en": "Bricklayers and building workers",
+    "es": "Albañiles y otros trabajadores en la edificación de construcciones",
+    "code": "712"
+   },
+   "Yeseros, instaladores de pisos, climas, impermeabilizante, vidrio, etc., plomeros y pintores": {
+    "en": "Plasterers, floor, HVAC, glass, plumbing and painting workers",
+    "es": "Yeseros, instaladores de pisos, climas, impermeabilizante, vidrio, etc., plomeros y pintores",
+    "code": "713"
+   },
+   "Supervisores de artesanos y trabajadores en el tratamiento y elaboración de productos de metal": {
+    "en": "Metalwork supervisors",
+    "es": "Supervisores de artesanos y trabajadores en el tratamiento y elaboración de productos de metal",
+    "code": "720"
+   },
+   "Moldeadores, soldadores, hojalateros y pintores de metales": {
+    "en": "Moulders, welders, sheet-metal workers and metal painters",
+    "es": "Moldeadores, soldadores, hojalateros y pintores de metales",
+    "code": "721"
+   },
+   "Herreros, cerrajeros, joyeros y artesanos en la elaboración de productos de metal": {
+    "en": "Blacksmiths, locksmiths, jewellers and metal artisans",
+    "es": "Herreros, cerrajeros, joyeros y artesanos en la elaboración de productos de metal",
+    "code": "722"
+   },
+   "Supervisores de artesanos y trabajadores en la elaboración de productos de madera, papel, textiles y de": {
+    "en": "Wood, paper and textile craft supervisors",
+    "es": "Supervisores de artesanos y trabajadores en la elaboración de productos de madera, papel, textiles y de",
+    "code": "730"
+   },
+   "Artesanos y trabajadores en la elaboración de productos de madera": {
+    "en": "Wood artisans and workers",
+    "es": "Artesanos y trabajadores en la elaboración de productos de madera",
+    "code": "731"
+   },
+   "Artesanos y trabajadores en la elaboración de productos de papel, cartón y trabajos de impresión": {
+    "en": "Paper, cardboard and printing workers",
+    "es": "Artesanos y trabajadores en la elaboración de productos de papel, cartón y trabajos de impresión",
+    "code": "732"
+   },
+   "Trabajadores en la preparación de fibras textiles y tejedores de fibras textiles": {
+    "en": "Fibre preparers and weavers",
+    "es": "Trabajadores en la preparación de fibras textiles y tejedores de fibras textiles",
+    "code": "733"
+   },
+   "Artesanos en la elaboración de productos textiles, cuero, piel y similares": {
+    "en": "Textile, leather and hide artisans",
+    "es": "Artesanos en la elaboración de productos textiles, cuero, piel y similares",
+    "code": "734"
+   },
+   "Tapiceros y trabajadores en el tratamiento y elaboración de productos de cuero y piel": {
+    "en": "Upholsterers and leather workers",
+    "es": "Tapiceros y trabajadores en el tratamiento y elaboración de productos de cuero y piel",
+    "code": "735"
+   },
+   "Artesanos y trabajadores en la elaboración de productos de hule, caucho, plásticos y de sustancias químicas": {
+    "en": "Rubber, plastics and chemical product artisans",
+    "es": "Artesanos y trabajadores en la elaboración de productos de hule, caucho, plásticos y de sustancias químicas",
+    "code": "741"
+   },
+   "Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco": {
+    "en": "Food, drink and tobacco processing workers",
+    "es": "Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco",
+    "code": "751"
+   },
+   "Artesanos y trabajadores en la elaboración de productos de cerámica, vidrio, azulejo y similares": {
+    "en": "Ceramics, glass and tile artisans",
+    "es": "Artesanos y trabajadores en la elaboración de productos de cerámica, vidrio, azulejo y similares",
+    "code": "761"
+   },
+   "Supervisores de operadores de maquinaria industrial": {
+    "en": "Industrial machinery supervisors",
+    "es": "Supervisores de operadores de maquinaria industrial",
+    "code": "810"
+   },
+   "Operadores de máquinas y equipos para la extracción en minas, canteras y pozos": {
+    "en": "Mining and quarrying machine operators",
+    "es": "Operadores de máquinas y equipos para la extracción en minas, canteras y pozos",
+    "code": "811"
+   },
+   "Operadores de máquinas y equipos en la fabricación metalúrgica, fabricación de maquinaria y productos": {
+    "en": "Metal and machinery manufacturing machine operators",
+    "es": "Operadores de máquinas y equipos en la fabricación metalúrgica, fabricación de maquinaria y productos",
+    "code": "812"
+   },
+   "Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de": {
+    "en": "Chemical and plastics machine operators",
+    "es": "Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de",
+    "code": "813"
+   },
+   "Operadores de máquinas para la madera y papel": {
+    "en": "Wood and paper machine operators",
+    "es": "Operadores de máquinas para la madera y papel",
+    "code": "814"
+   },
+   "Operadores de máquinas y equipos en la elaboración de productos textiles, cuero y piel": {
+    "en": "Textile, leather and hide machine operators",
+    "es": "Operadores de máquinas y equipos en la elaboración de productos textiles, cuero y piel",
+    "code": "815"
+   },
+   "Operadores de máquinas en la elaboración de alimentos, bebidas y tabaco": {
+    "en": "Food, drink and tobacco machine operators",
+    "es": "Operadores de máquinas en la elaboración de alimentos, bebidas y tabaco",
+    "code": "816"
+   },
+   "Operadores de máquinas en la elaboración de cemento y productos de cerámica, vidrio y similares": {
+    "en": "Cement, ceramics and glass machine operators",
+    "es": "Operadores de máquinas en la elaboración de cemento y productos de cerámica, vidrio y similares",
+    "code": "817"
+   },
+   "Operadores de máquinas para la generación de energía": {
+    "en": "Power generation machine operators",
+    "es": "Operadores de máquinas para la generación de energía",
+    "code": "818"
+   },
+   "Otros operadores de instalaciones y maquinaria fija industrial, no clasificados anteriormente": {
+    "en": "Other fixed industrial plant operators",
+    "es": "Otros operadores de instalaciones y maquinaria fija industrial, no clasificados anteriormente",
+    "code": "819"
+   },
+   "Supervisores en procesos de ensamblado y montaje de maquinaria, herramientas y productos metálicos,": {
+    "en": "Assembly line supervisors",
+    "es": "Supervisores en procesos de ensamblado y montaje de maquinaria, herramientas y productos metálicos,",
+    "code": "820"
+   },
+   "Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos": {
+    "en": "Assemblers of tools, machinery, metal and electronic products",
+    "es": "Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos",
+    "code": "821"
+   },
+   "Supervisores de conductores de transporte y de maquinaria móvil": {
+    "en": "Transport and mobile machinery supervisors",
+    "es": "Supervisores de conductores de transporte y de maquinaria móvil",
+    "code": "830"
+   },
+   "Conductores de transporte terrestre con motor": {
+    "en": "Motor vehicle drivers",
+    "es": "Conductores de transporte terrestre con motor",
+    "code": "834"
+   },
+   "Conductores de maquinaria móvil": {
+    "en": "Mobile machinery operators",
+    "es": "Conductores de maquinaria móvil",
+    "code": "835"
+   },
+   "Otros operadores de maquinaria industrial, ensambladores y conductores de transporte, no clasi ficados": {
+    "en": "Other machine operators, assemblers and drivers",
+    "es": "Otros operadores de maquinaria industrial, ensambladores y conductores de transporte, no clasi ficados",
+    "code": "899"
+   },
+   "Trabajadores de apoyo en actividades agropecuarias": {
+    "en": "Farm labourers",
+    "es": "Trabajadores de apoyo en actividades agropecuarias",
+    "code": "911"
+   },
+   "Trabajadores de apoyo en actividades forestales, pesca y caza": {
+    "en": "Forestry, fishing and hunting labourers",
+    "es": "Trabajadores de apoyo en actividades forestales, pesca y caza",
+    "code": "912"
+   },
+   "Trabajadores de apoyo en la minería y extracción": {
+    "en": "Mining labourers",
+    "es": "Trabajadores de apoyo en la minería y extracción",
+    "code": "921"
+   },
+   "Trabajadores de apoyo en la construcción y la plomería": {
+    "en": "Construction and plumbing labourers",
+    "es": "Trabajadores de apoyo en la construcción y la plomería",
+    "code": "922"
+   },
+   "Trabajadores de apoyo en la industria": {
+    "en": "Industry labourers",
+    "es": "Trabajadores de apoyo en la industria",
+    "code": "923"
+   },
+   "Ayudantes de conductores de transporte": {
+    "en": "Drivers' helpers",
+    "es": "Ayudantes de conductores de transporte",
+    "code": "931"
+   },
+   "Cargadores": {
+    "en": "Porters and loaders",
+    "es": "Cargadores",
+    "code": "933"
+   },
+   "Ayudantes en la preparación de alimentos": {
+    "en": "Food preparation helpers",
+    "es": "Ayudantes en la preparación de alimentos",
+    "code": "941"
+   },
+   "Vendedores ambulantes (excluyendo los de venta de alimentos)": {
+    "en": "Street vendors (non-food)",
+    "es": "Vendedores ambulantes (excluyendo los de venta de alimentos)",
+    "code": "951"
+   },
+   "Vendedores ambulantes de alimentos": {
+    "en": "Street food vendors",
+    "es": "Vendedores ambulantes de alimentos",
+    "code": "952"
+   },
+   "Supervisores en limpieza, amas de llaves, mayordomos y en estacionamientos": {
+    "en": "Cleaning, housekeeping and parking supervisors",
+    "es": "Supervisores en limpieza, amas de llaves, mayordomos y en estacionamientos",
+    "code": "960"
+   },
+   "Trabajadores domésticos": {
+    "en": "Domestic workers",
+    "es": "Trabajadores domésticos",
+    "code": "961"
+   },
+   "Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado": {
+    "en": "Cleaners, room attendants and shoe shiners",
+    "es": "Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado",
+    "code": "962"
+   },
+   "Lavadores y cuidadores de vehículos": {
+    "en": "Car washers and minders",
+    "es": "Lavadores y cuidadores de vehículos",
+    "code": "963"
+   },
+   "Lavanderos y planchadores": {
+    "en": "Launderers and ironers",
+    "es": "Lavanderos y planchadores",
+    "code": "964"
+   },
+   "Ayudantes de jardineros": {
+    "en": "Gardeners' helpers",
+    "es": "Ayudantes de jardineros",
+    "code": "965"
+   },
+   "Recolectores de desechos, material reciclable y de otros materiales": {
+    "en": "Waste and recycling collectors",
+    "es": "Recolectores de desechos, material reciclable y de otros materiales",
+    "code": "966"
+   },
+   "Trabajadores de paquetería, empacado y de apoyo para espectáculos": {
+    "en": "Packing, parcel and event support workers",
+    "es": "Trabajadores de paquetería, empacado y de apoyo para espectáculos",
+    "code": "971"
+   },
+   "Trabajadores repartidores de mensajería y mercancías (a pie o en bicicleta)": {
+    "en": "Couriers on foot or by bicycle",
+    "es": "Trabajadores repartidores de mensajería y mercancías (a pie o en bicicleta)",
+    "code": "972"
+   },
+   "Lecturistas de medidores, recolectores de dinero y elevadoristas": {
+    "en": "Meter readers, cash collectors and lift operators",
+    "es": "Lecturistas de medidores, recolectores de dinero y elevadoristas",
+    "code": "973"
+   },
+   "Ocupaciones no especificadas": {
+    "en": "Unspecified occupations",
+    "es": "Ocupaciones no especificadas",
+    "code": "999"
+   },
+   "(sin oficio)": {
+    "en": "(no occupation)",
+    "es": "(sin oficio)"
+   }
+  }
+ }
+}

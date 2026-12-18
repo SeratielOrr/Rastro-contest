@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "e2d130e2fdf11a7514d6c75954644003d7b5e3d65dacd2c2862168a6ad220bd5",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-02041",
+ "ids": [
+  "MIN-0419-02041"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "fb825c7a9593444f2a51a3f7e3042865277f87cb5e9528f93809020fb1f7f8a9",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "bde7590bb17704788cf907797781b0ef909807f8b3ecf42118850f2b53ebee2a",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:26:49.987Z",
+   "segundos": 3.844,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 146,
+    "total_tokens": 744,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 81
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 598,
+  "completion_tokens": 146,
+  "total_tokens": 744,
+  "reasoning_tokens": 81,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa el aprendizaje financiero, pero con escepticismo alto y ganas de comprobar detalles, lee la publicación sin interactuar: prefiere informarse por su cuenta antes de comentar.",
+ "texto": "{\"min_id\": \"MIN-0419-02041\", \"reason\": \"Le interesa el aprendizaje financiero, pero con escepticismo alto y ganas de comprobar detalles, lee la publicación sin interactuar: prefiere informarse por su cuenta antes de comentar.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5yigv_pjrb36",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 598,
+  "completion_tokens": 146,
+  "total_tokens": 744,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 81
+  }
+ }
+}

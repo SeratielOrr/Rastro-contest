@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02435",
+ "ids": [
+  "MIN-0419-02435"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "cbdc98b56f0bcfedf055ba078a038fa2f699a1259ca5a9a33f031613711a5bdd",
+ "bytes_prompt": 2123,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 114.648,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 94,
+    "reasoning": 175,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002161,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02435\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Le interesa aprender, pero el mensaje es vago y su curiosidad es baja; probablemente lo lee sin interactuar y solo probaría si alguien se lo explica breve y claro.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 15.447,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 748,
+    "output": 91,
+    "reasoning": 866,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005596999999999999,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-02435\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.65, \"reason\": \"Aprendiz activa a quien atrae practicar con un presupuesto de ejemplo; el precio cabe en su disponible, aunque su baja curiosidad la frena a compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Aprendiz activa a quien atrae practicar con un presupuesto de ejemplo; el precio cabe en su disponible, aunque su baja curiosidad la frena a compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

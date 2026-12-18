@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "6bbc15c0d109c9cc9f981ab3839f6daaa06e0188a223fcef55778471643e5504",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-01682",
+ "ids": [
+  "MIN-0419-01682"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "0603a5c0dc63801a4573fd27335b4fef8b0bd02cc6e0e3545c55caaa6c505559",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:33.660Z",
+   "segundos": 3.74,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 190,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 101
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 658,
+  "completion_tokens": 190,
+  "total_tokens": 848,
+  "reasoning_tokens": 101,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-01682",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Le interesan los ejemplos concretos para practicar el ahorro; el precio entra en su margen disponible, aunque es sensible al costo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-01682\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.62, \"reason\": \"Le interesan los ejemplos concretos para practicar el ahorro; el precio entra en su margen disponible, aunque es sensible al costo.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5k0ik_mhs8id",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 658,
+  "completion_tokens": 190,
+  "total_tokens": 848,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 101
+  }
+ }
+}

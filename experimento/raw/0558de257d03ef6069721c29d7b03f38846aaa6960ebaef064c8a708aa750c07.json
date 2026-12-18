@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "0558de257d03ef6069721c29d7b03f38846aaa6960ebaef064c8a708aa750c07",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-01045",
+ "ids": [
+  "MIN-0419-01045"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "b54c96ac5eadde589b397388e251503a2458857bd3aebadbdad303de2bd4bbb1",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "fceea55aa8d23d5a764fb29b3a0b14323d89d7ec4f53cbb416b98021b2dabdf6",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:02.475Z",
+   "segundos": 2.373,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 95,
+    "total_tokens": 663,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 30
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 568,
+  "completion_tokens": 95,
+  "total_tokens": 663,
+  "reasoning_tokens": 30,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa aprender, pero su alta sensibilidad al precio y su escepticismo la frenan: prefiere comprobar detalles antes de actuar, así que solo lee la publicación en silencio.",
+ "texto": "{\"min_id\": \"MIN-0419-01045\", \"reason\": \"Le interesa aprender, pero su alta sensibilidad al precio y su escepticismo la frenan: prefiere comprobar detalles antes de actuar, así que solo lee la publicación en silencio.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5yqyw_bogmda",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 568,
+  "completion_tokens": 95,
+  "total_tokens": 663,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30
+  }
+ }
+}

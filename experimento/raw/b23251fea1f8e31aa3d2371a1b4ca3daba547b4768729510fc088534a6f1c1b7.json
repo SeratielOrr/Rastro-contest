@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b23251fea1f8e31aa3d2371a1b4ca3daba547b4768729510fc088534a6f1c1b7",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-09317",
+ "ids": [
+  "MIN-0419-09317"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "b5bf86b957f2aa37d364e2754809ff171a4a772bbf6ae6fb0709d4865eff77a8",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:59.668Z",
+   "segundos": 1.782,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 99,
+    "total_tokens": 757,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 658,
+  "completion_tokens": 99,
+  "total_tokens": 757,
+  "reasoning_tokens": 0,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09317",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Escéptico y sensible al precio; «ahorro garantizado» le suena exagerado. Le faltan ejemplos concretos y el precio 149 MXN le frena."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-09317\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.18, \"reason\": \"Escéptico y sensible al precio; «ahorro garantizado» le suena exagerado. Le faltan ejemplos concretos y el precio 149 MXN le frena.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5n3o2_rl1x86",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 658,
+  "completion_tokens": 99,
+  "total_tokens": 757,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

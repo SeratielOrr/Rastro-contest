@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b024622a20c76ac4b3f5f1209135feb5f52979c65110e28c72ce32041ee99c04",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-05598",
+ "ids": [
+  "MIN-0419-05598"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "a047f2040a9f5785e7ca67ba7c2bb189d2bb0ec4fe10cdef07c9c6a6a8e65743",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:37.714Z",
+   "segundos": 4.635,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 370,
+    "total_tokens": 1059,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 268
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 689,
+  "completion_tokens": 370,
+  "total_tokens": 1059,
+  "reasoning_tokens": 268,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Escéptica y cauta: coincide con la duda del contacto. Le interesa el ahorro y el presupuesto de ejemplo, pero desconfía antes de pagar 149 MXN."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-05598\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.35, \"reason\": \"Escéptica y cauta: coincide con la duda del contacto. Le interesa el ahorro y el presupuesto de ejemplo, pero desconfía antes de pagar 149 MXN.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5p9ix_sjtl19",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 689,
+  "completion_tokens": 370,
+  "total_tokens": 1059,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 268
+  }
+ }
+}

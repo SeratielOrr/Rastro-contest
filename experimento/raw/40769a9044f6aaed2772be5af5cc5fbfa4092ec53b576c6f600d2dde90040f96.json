@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "40769a9044f6aaed2772be5af5cc5fbfa4092ec53b576c6f600d2dde90040f96",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "g05",
+ "ids": [
+  "MIN-0419-08356",
+  "MIN-0419-05637",
+  "MIN-0419-09459",
+  "MIN-0419-09042",
+  "MIN-0419-02532",
+  "MIN-0419-07876",
+  "MIN-0419-02795",
+  "MIN-0419-02786",
+  "MIN-0419-08942",
+  "MIN-0419-03522"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "2fb054c65e8a5fc836c1f2b5e128af05e00f72c708bff2d4c1289c69b8870dc4",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:32.757Z",
+   "segundos": 81.51,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2525,
+    "completion_tokens": 5263,
+    "total_tokens": 7788,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4615
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2525,
+  "completion_tokens": 5263,
+  "total_tokens": 7788,
+  "reasoning_tokens": 4615,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Le interesa el tema, pero la afinidad es baja y el precio lo frena; probablemente solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-05637",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Le atrae practicar ahorro y probar el ejemplo, pero el precio lo hace desconfiar."
+  },
+  {
+   "min_id": "MIN-0419-09459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Poca curiosidad, baja afinidad y precio alto; no le presta atención."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Su escepticismo es muy alto y no ve ejemplos concretos suficientes; criticaría la propuesta."
+  },
+  {
+   "min_id": "MIN-0419-02532",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Le interesa aprender, pero desconfía mucho; pediría pruebas antes de probar la app."
+  },
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "La curiosidad lo lleva a leerlo, pero su baja apertura y poca presión social no lo mueven a actuar."
+  },
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Le interesa ahorrar y probar el presupuesto, aunque el precio y su ingreso la hacen cauta."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.65,
+   "reason": "Le parecen útiles los ejemplos concretos y la idea de practicar ahorro; lo comparte con su red."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "La baja curiosidad y la afinidad media hacen que lo vea sin interesarse; no siente necesidad de responder."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le interesa el aprendizaje, pero su escepticismo alto lo lleva a dudar y pedir una explicación breve."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Le interesa el tema, pero la afinidad es baja y el precio lo frena; probablemente solo lo lee.\"},{\"min_id\":\"MIN-0419-05637\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Le atrae practicar ahorro y probar el ejemplo, pero el precio lo hace desconfiar.\"},{\"min_id\":\"MIN-0419-09459\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"Poca curiosidad, baja afinidad y precio alto; no le presta atención.\"},{\"min_id\":\"MIN-0419-09042\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Su escepticismo es muy alto y no ve ejemplos concretos suficientes; criticaría la propuesta.\"},{\"min_id\":\"MIN-0419-02532\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Le interesa aprender, pero desconfía mucho; pediría pruebas antes de probar la app.\"},{\"min_id\":\"MIN-0419-07876\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"La curiosidad lo lleva a leerlo, pero su baja apertura y poca presión social no lo mueven a actuar.\"},{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Le interesa ahorrar y probar el presupuesto, aunque el precio y su ingreso la hacen cauta.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.65,\"reason\":\"Le parecen útiles los ejemplos concretos y la idea de practicar ahorro; lo comparte con su red.\"},{\"min_id\":\"MIN-0419-08942\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"La baja curiosidad y la afinidad media hacen que lo vea sin interesarse; no siente necesidad de responder.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.35,\"reason\":\"Le interesa el aprendizaje, pero su escepticismo alto lo lleva a dudar y pedir una explicación breve.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5qt0m_iabwj6",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2525,
+  "completion_tokens": 5263,
+  "total_tokens": 7788,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4615
+  }
+ }
+}

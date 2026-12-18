@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "3f518b55f475dec9ebcdf5f899a060ed3ede2e1bb19fec6fb3d40e41722dd27c",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-09290",
+ "ids": [
+  "MIN-0419-09290"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "0ad84aa117eae013e7fc89058d61d4d049842dcd39f1e02d98a6d231cd419637",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:11.089Z",
+   "segundos": 10.962,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 933,
+    "total_tokens": 1585,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 838
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 652,
+  "completion_tokens": 933,
+  "total_tokens": 1585,
+  "reasoning_tokens": 838,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Curioso y abierto, valora herramientas prácticas; el ejemplo concreto le atrae aunque «ahorro garantizado» suena exagerado y el precio le pesa."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-09290\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Curioso y abierto, valora herramientas prácticas; el ejemplo concreto le atrae aunque «ahorro garantizado» suena exagerado y el precio le pesa.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5iedh_o2ox0c",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 652,
+  "completion_tokens": 933,
+  "total_tokens": 1585,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 838
+  }
+ }
+}

@@ -1,0 +1,921 @@
+{
+ "protocolo": "236-F3-v1",
+ "estado": "congelado",
+ "congelado_en": "2026-12-13T03:32:41.056Z",
+ "nota": "Protocolo de la fase 3 del plan 236. Se congela (fecha y sha256) antes de la primera llamada del ensayo. Un cambio posterior va en «cambios» con fecha y motivo.",
+ "cambios": [
+  {
+   "fecha": "2026-12-13T03:42:45.027Z",
+   "tipo": "corrección de error",
+   "cambio": "aplicarCambio toma el campo del registro de variables (S1 y S2: u_ingreso)",
+   "motivo": "S1 y S2 cambiaban un campo inexistente («suerte_ingreso»); el estado no cambiaba y dieron 100 empates en G y en F. Se repiten solo los 200 estados «después» de G y la parte de F. Umbrales sin cambio."
+  },
+  {
+   "fecha": "2026-12-13T03:42:45.027Z",
+   "tipo": "aplicación del plan B fijado de antes",
+   "cambio": "Se evalúa la forma GB (plan §3.4): atención e intención de la fórmula; Snap reparte el tipo de reacción entre quienes atienden.",
+   "motivo": "G falló N1 en pruebas de dinero o edad; el plan B estaba escrito en el protocolo antes de la masiva. Sin llamadas nuevas."
+  },
+  {
+   "fecha": "2026-12-13T04:17:59.407Z",
+   "tipo": "corrección de transcripción (decisión de the coordinator, [internal message], opción a)",
+   "cambio": "S6 y S8 vuelven a medir el valor, como en plan.md §7 («Una persona más a cargo → sube el valor de ahorrar tiempo»; «Edad 45 → 70 → sube el valor de ahorrar esfuerzo»), con la tarjeta de porqué (gana.tiempo y gana.energia). Se agregan S6b y S8b: la misma intención, solo en Mins con disponible ≥ 3 × el precio antes y después. Umbral de S6b y S8b fijado antes de correrlas: el de N1 (≥ 80 % en el sentido esperado e IC 95 % que excluye 0).",
+   "motivo": "Al escribir el protocolo de Snap convertí esas dos pruebas en intención. Era incorrecto: la fórmula del plan (§1.2) le quita margen a cada persona a cargo (−12 %) y la curva de ingreso baja a los 70, así que en la intención el precio tapa el valor; incluso la forma F, que es la fórmula, iba al revés (55 y 64 casos). No se toca la fórmula de la fase 1 ni ningún umbral."
+  },
+  {
+   "fecha": "2026-12-13T04:31:14.391Z",
+   "tipo": "criterio fijado antes de calcular (the coordinator, [internal message])",
+   "cambio": "GH (plantilla P1, b = 3) cuenta como «pasa con plan B (híbrido)» solo si Snap aporta algo que la fórmula sola no da: GH supera a F (solo fórmula), medida con el mismo evaluador (mins/scripts/bucle.py) y los mismos 100 Mins, en M4 por al menos 0.10 o en N4 por al menos 0.15 bits. Son los umbrales prácticos de M4 y de entropía del protocolo 235-v2. Si no lo supera, Snap es decorado y la recomendación pasa a ser solo fórmula.",
+   "motivo": "En GH la fórmula gobierna cómo responde cada Min a un cambio de variable, y Snap pone el nivel de base de cada Min con cada mensaje; N1 y N6 examinan la fórmula, no a Snap."
+  },
+  {
+   "fecha": "2026-12-13T04:54:55.233Z",
+   "tipo": "fijado antes de correr (the coordinator, [internal message])",
+   "cambio": "M4-hogar y muestra de jóvenes que viven con sus padres; ver M4_hogar y muestra_jovenes. La búsqueda de P1 + H queda pendiente."
+  },
+  {
+   "fecha": "2026-12-13T05:21:22.246Z",
+   "tipo": "forma vigente para 0.3 (bucle, ciclo P4)",
+   "cambio": "GH-P34: reacción visible de Snap con la plantilla P4 (P1 sin la tarjeta de la fórmula, más «inclinación a criticar» y «le alcanza el dinero: sí/no») e intención de Snap con la plantilla P3 (sin la inclinación a criticar); intención = log-odds de la fórmula + 2 × log-odds de Snap en el estado base; candado de la fórmula. Muestra de jóvenes: 86 por estrato = 430. Cada variante se fijó en BITACORA-bucle.md antes de calcularla; el ensayo P2 en Bolsillo fue exploratorio y se anotó como tal."
+  },
+  {
+   "fecha": "2026-12-13",
+   "cambio": "Reglas 0.7 (item 238): las 13 propuestas de REPORTE-238 con calibración de país separada (mx-inegi-2024, ejemplo). Puerta de reglas_07 con GH-P34 (b = 2): pasa en la muestra original y en la réplica (M4c 0.779/0.714 y 0.736/0.718; CA 0.733 y 0.797 frente a 0.618). Exposición: sin_dinero = 0 y dato de la ENDUTIH 2024, porque Alan cambió el supuesto. La forma oficial sigue en reglas 0.6 hasta que Alan decida."
+  }
+ ],
+ "muestra": {
+  "caso": "muestra-100",
+  "archivo": "experimento/muestra.json",
+  "n": 100
+ },
+ "semilla": 419,
+ "modelos": {
+  "snap": {
+   "id": "subq-snap-1.3",
+   "url": "https://api.subq.ai/v1/systemone",
+   "timeout_s": 120
+  }
+ },
+ "cuentas": {
+  "snap": [
+   {
+    "etiqueta": "SubQ 2",
+    "simultaneas": 10
+   },
+   {
+    "etiqueta": "SubQ 3",
+    "simultaneas": 10
+   }
+  ],
+  "prohibida": "SubQ",
+  "solicitudes_por_minuto": 250
+ },
+ "tope_llamadas_snap": 8000,
+ "limite_red": "2026-12-14T01:59:00-06:00",
+ "reintentos": 2,
+ "mensajes": [
+  {
+   "id": "m1_hb17",
+   "propuesta": "bolsillo",
+   "fuente": "experimento/mensajes.json",
+   "preguntas": "decision_v1"
+  },
+  {
+   "id": "m2_anuncioA",
+   "propuesta": "bolsillo",
+   "fuente": "experimento/mensajes.json",
+   "preguntas": "decision_v1"
+  },
+  {
+   "id": "m3_a22",
+   "propuesta": "bolsillo",
+   "fuente": "experimento/mensajes.json",
+   "preguntas": "decision_v1"
+  },
+  {
+   "id": "p_ahorra_tiempo",
+   "propuesta": "ahorra_tiempo",
+   "preguntas": "decision_236",
+   "oferta": {
+    "nombre": "Pendientes Listos",
+    "brief": "Un servicio que hace por ti los trámites, pagos y encargos de la semana. Tú solo apruebas la lista en 10 minutos.",
+    "precioMXN": 399,
+    "cta": "Contratar el primer mes"
+   },
+   "mensaje": {
+    "tipo": "anuncio",
+    "autor": "Anuncio patrocinado de Pendientes Listos",
+    "texto": "¿Sin tiempo? Nosotros hacemos tus pendientes de la semana por 399 MXN al mes."
+   }
+  },
+  {
+   "id": "p_sin_esfuerzo",
+   "propuesta": "sin_esfuerzo",
+   "preguntas": "decision_236",
+   "oferta": {
+    "nombre": "Despensa a la Puerta",
+    "brief": "Compras del súper a domicilio: eliges desde el celular y te las suben hasta la puerta, sin cargar nada.",
+    "precioMXN": 249,
+    "cta": "Pedir la primera despensa"
+   },
+   "mensaje": {
+    "tipo": "anuncio",
+    "autor": "Anuncio patrocinado de Despensa a la Puerta",
+    "texto": "Olvídate de cargar bolsas: tu despensa hasta la puerta por 249 MXN al mes."
+   }
+  },
+  {
+   "id": "p_ingreso_extra",
+   "propuesta": "ingreso_extra",
+   "preguntas": "decision_236",
+   "oferta": {
+    "nombre": "Reparte y Gana",
+    "brief": "Gana dinero extra repartiendo paquetes en tu colonia en tus horas libres. Registro gratis; se pide unas 6 horas a la semana y caminar o pedalear.",
+    "precioMXN": 0,
+    "cta": "Registrarme gratis"
+   },
+   "mensaje": {
+    "tipo": "anuncio",
+    "autor": "Anuncio patrocinado de Reparte y Gana",
+    "texto": "Gana un ingreso extra repartiendo en tu colonia. Registro gratis, tú eliges tus horas."
+   }
+  },
+  {
+   "id": "p_curso_largo",
+   "propuesta": "curso_largo",
+   "preguntas": "decision_236",
+   "oferta": {
+    "nombre": "Certificado Pro",
+    "brief": "Curso en línea de 3 meses con certificado profesional para mejorar tu empleo. Pide unas 5 horas a la semana y tareas.",
+    "precioMXN": 1500,
+    "cta": "Inscribirme"
+   },
+   "mensaje": {
+    "tipo": "anuncio",
+    "autor": "Anuncio patrocinado de Certificado Pro",
+    "texto": "Consigue tu certificado profesional en 3 meses y destaca en tu trabajo. 1,500 MXN."
+   }
+  }
+ ],
+ "preguntas": {
+  "decision_v1": "experimento/protocolo.json#preguntas_snap.decision_v1 (sin cambio; para comparar con E en Bolsillo)",
+  "decision_236": {
+   "reaction": {
+    "type": "choice",
+    "instructions": "¿Cómo reacciona esta persona al ver el mensaje?",
+    "criteria": {
+     "share": "Lo comparte con sus contactos",
+     "comment_support": "Comenta a favor o con interés",
+     "comment_critique": "Comenta con duda, crítica o desconfianza",
+     "ignore": "No le presta atención",
+     "read_silent": "Lo lee pero no hace nada visible"
+    }
+   },
+   "would_share": {
+    "type": "noul",
+    "instructions": "¿Compartiría este mensaje con sus contactos?",
+    "criteria": {
+     "true": "Sí lo compartiría",
+     "false": "No lo compartiría"
+    }
+   },
+   "sentiment": {
+    "type": "score",
+    "instructions": "¿Qué sentimiento le provoca el mensaje?",
+    "criteria": [
+     "Muy negativo",
+     "Negativo",
+     "Neutral",
+     "Positivo",
+     "Muy positivo"
+    ]
+   },
+   "intent": {
+    "type": "noul",
+    "instructions": "¿Probaría o contrataría la oferta?",
+    "criteria": {
+     "true": "La probaría o contrataría",
+     "false": "No la probaría ni contrataría"
+    }
+   }
+  }
+ },
+ "formas": {
+  "F": {
+   "modelo": null,
+   "descripcion": "Solo fórmula (reglas-0.2.json, bloque decision_formula). Sin red."
+  },
+  "G": {
+   "modelo": "snap",
+   "descripcion": "Snap con bloque común (oferta y mensaje) primero y el Min al final: ficha completa con los 14 rasgos, inclinaciones, recursos y tarjeta de porqué (plan §3.2).",
+   "corridas": [
+    1,
+    2
+   ],
+   "mensajes": "los 7"
+  },
+  "E_nueva": {
+   "modelo": "snap",
+   "descripcion": "Snap con la ficha del experimento 235 tal cual (estadoE de experimento/scripts/protocolo.mjs).",
+   "corridas": [
+    1
+   ],
+   "mensajes": [
+    "p_ahorra_tiempo",
+    "p_sin_esfuerzo",
+    "p_ingreso_extra",
+    "p_curso_largo"
+   ]
+  },
+  "E_235": {
+   "modelo": "snap",
+   "descripcion": "E del experimento 235 en los 3 mensajes de Bolsillo: se lee de experimento/registros.jsonl; no se vuelve a correr."
+  }
+ },
+ "sorteo": {
+  "formula": "u = worldDraw(419, persona, 'decide.<pregunta>')",
+  "sin": [
+   "anuncio",
+   "corrida",
+   "ronda"
+  ],
+  "orden_reacciones": [
+   "comment_critique",
+   "ignore",
+   "read_silent",
+   "comment_support",
+   "share"
+  ]
+ },
+ "candado": "Si pide_MXN > disponible: intent = 0 y motivo «no_le_alcanza». La probabilidad de Snap se guarda como intent_snap.",
+ "sensibilidad_snap": {
+  "medida": "intent (con candado)",
+  "pruebas": [
+   {
+    "id": "S1",
+    "variable": "suerte_ingreso",
+    "cambio": {
+     "op": "sumar",
+     "valor": 0.3333333333333333
+    },
+    "mensaje": "p_ahorra_tiempo",
+    "signo": "+",
+    "texto": "ingreso ×2 → sube la intención en el servicio de 399 MXN",
+    "e_nueva": {
+     "campo_ficha": "ingreso",
+     "op": "multiplicar",
+     "valor": 2
+    }
+   },
+   {
+    "id": "S2",
+    "variable": "suerte_ingreso",
+    "cambio": {
+     "op": "sumar",
+     "valor": 0.3333333333333333
+    },
+    "mensaje": "p_ingreso_extra",
+    "signo": "-",
+    "texto": "ingreso ×2 → baja la intención en el ingreso extra",
+    "e_nueva": {
+     "campo_ficha": "ingreso",
+     "op": "multiplicar",
+     "valor": 2
+    }
+   },
+   {
+    "id": "S3",
+    "variable": "avaricia",
+    "cambio": {
+     "op": "sumar",
+     "valor": 30,
+     "max": 100
+    },
+    "mensaje": "p_ahorra_tiempo",
+    "signo": "-",
+    "texto": "avaricia +30 → baja la intención en el servicio de 399 MXN"
+   },
+   {
+    "id": "S4",
+    "variable": "pereza",
+    "cambio": {
+     "op": "sumar",
+     "valor": 30,
+     "max": 100
+    },
+    "mensaje": "p_ingreso_extra",
+    "signo": "-",
+    "texto": "pereza +30 → baja la intención en el ingreso extra"
+   },
+   {
+    "id": "S5",
+    "variable": "pereza",
+    "cambio": {
+     "op": "sumar",
+     "valor": 30,
+     "max": 100
+    },
+    "mensaje": "p_sin_esfuerzo",
+    "signo": "+",
+    "texto": "pereza +30 → sube la intención en compras sin esfuerzo"
+   },
+   {
+    "id": "S6",
+    "variable": "a_cargo",
+    "cambio": {
+     "op": "sumar",
+     "valor": 1,
+     "max": 3
+    },
+    "mensaje": "p_ahorra_tiempo",
+    "signo": "+",
+    "texto": "una persona más a cargo → sube el valor de ahorrar tiempo (servicio de 399 MXN)",
+    "medida": "tarjeta.gana.tiempo"
+   },
+   {
+    "id": "S7",
+    "variable": "edad",
+    "cambio": {
+     "op": "fijar",
+     "desde": 25,
+     "hasta": 45
+    },
+    "mensaje": "p_ahorra_tiempo",
+    "signo": "+",
+    "texto": "edad 25 → 45 → sube la intención en el servicio que ahorra tiempo",
+    "e_nueva": {
+     "campo_ficha": "edad",
+     "op": "fijar",
+     "desde": 25,
+     "hasta": 45
+    }
+   },
+   {
+    "id": "S8",
+    "variable": "edad",
+    "cambio": {
+     "op": "fijar",
+     "desde": 45,
+     "hasta": 70
+    },
+    "mensaje": "p_sin_esfuerzo",
+    "signo": "+",
+    "texto": "edad 45 → 70 → sube el valor de ahorrar esfuerzo (compras sin esfuerzo)",
+    "e_nueva": {
+     "campo_ficha": "edad",
+     "op": "fijar",
+     "desde": 45,
+     "hasta": 70
+    },
+    "medida": "tarjeta.gana.energia"
+   },
+   {
+    "id": "S9",
+    "variable": "escepticismo",
+    "cambio": {
+     "op": "sumar",
+     "valor": 0.3,
+     "max": 1
+    },
+    "mensaje": "m2_anuncioA",
+    "signo": "-",
+    "texto": "escepticismo +0.3 → baja la intención en Bolsillo (anuncio A)"
+   },
+   {
+    "id": "S10",
+    "variable": "sensibilidad_precio",
+    "cambio": {
+     "op": "sumar",
+     "valor": 0.3,
+     "max": 1
+    },
+    "mensaje": "m2_anuncioA",
+    "signo": "-",
+    "texto": "sensibilidad al precio +0.3 → baja la intención en Bolsillo (anuncio A)"
+   },
+   {
+    "id": "S11",
+    "variable": "ocupacion",
+    "cambio": {
+     "op": "fijar",
+     "desde": "empleo",
+     "hasta": "sin_empleo"
+    },
+    "mensaje": "p_ingreso_extra",
+    "signo": "+",
+    "texto": "empleo → sin empleo → sube la intención en el ingreso extra"
+   },
+   {
+    "id": "S12",
+    "variable": "ira",
+    "cambio": {
+     "op": "sumar",
+     "valor": 30,
+     "max": 100
+    },
+    "mensaje": "m3_a22",
+    "signo": "+",
+    "medida": "p_reaction.comment_critique",
+    "texto": "ira +30 → sube la probabilidad de criticar (mensaje crítico m3)"
+   },
+   {
+    "id": "S6b",
+    "variable": "a_cargo",
+    "cambio": {
+     "op": "sumar",
+     "valor": 1,
+     "max": 3
+    },
+    "mensaje": "p_ahorra_tiempo",
+    "signo": "+",
+    "filtro": {
+     "sobra_dinero": {
+      "regla": "disponible ≥ 3 × precio de la oferta, antes y después del cambio",
+      "factor": 3
+     }
+    },
+    "texto": "una persona más a cargo → sube la intención en el servicio de 399 MXN, solo en Mins a los que les sobra el dinero"
+   },
+   {
+    "id": "S8b",
+    "variable": "edad",
+    "cambio": {
+     "op": "fijar",
+     "desde": 45,
+     "hasta": 70
+    },
+    "mensaje": "p_sin_esfuerzo",
+    "signo": "+",
+    "filtro": {
+     "sobra_dinero": {
+      "regla": "disponible ≥ 3 × precio de la oferta, antes y después del cambio",
+      "factor": 3
+     }
+    },
+    "texto": "edad 45 → 70 → sube la intención en compras sin esfuerzo, solo en Mins a los que les sobra el dinero"
+   }
+  ],
+  "n6": {
+   "id": "N6",
+   "mensaje": "p_ahorra_tiempo",
+   "cambio": "precio −25 % (399 → 299 MXN) en la oferta y en la propuesta",
+   "signo": "+",
+   "regla": "ningún Min baja su intención"
+  }
+ },
+ "ensayo": {
+  "mins": 5,
+  "mensaje": "p_ahorra_tiempo",
+  "forma": "G",
+  "criterios": [
+   "5 de 5 respuestas HTTP 200 con las 5 probabilidades de reacción, would_share, sentiment e intent",
+   "la misma entrada dos veces da exactamente las mismas respuestas (Snap determinista)",
+   "el estado mide menos de 6,000 caracteres"
+  ],
+  "regla": "Si no cumple los tres, se detiene y se avisa a the coordinator con la evidencia; no se hace la corrida masiva."
+ },
+ "lote": {
+  "mensaje": "m2_anuncioA",
+  "tamanos": [
+   100,
+   25
+  ],
+  "pregunta": "reaction por Min (una pregunta choice por Min)",
+  "umbral_dif_media": 0.03
+ },
+ "metricas": {
+  "N1": "por prueba: % de Mins en el sentido esperado (sin contar empates) y efecto medio con IC bootstrap 95 % por Min (B=2000, semilla 236). Pasa si ≥ 80 % y el IC excluye 0.",
+  "N2": "cobertura: variables de la tabla de sensibilidad de Snap con efecto cuyo IC excluye 0 / variables probadas.",
+  "N3": "triángulo: con intención media de G por tramo; esperado: adulto mayor que joven y que mayor en p_ahorra_tiempo; mayor el más alto en p_sin_esfuerzo; joven el más alto en p_ingreso_extra. Meta 3 de 3.",
+  "N4": "entropía de Miller–Madow de la reacción visible (sorteo fijo) y peso de la moda, por mensaje y en promedio. Meta ≥ 1.8 bits y moda ≤ 50 %.",
+  "N5": "acuerdo de la reacción visible entre G corrida 1 y G corrida 2 (llamadas nuevas, misma entrada). Meta 100 %.",
+  "N6": "al bajar solo el precio, casos en que la intención baja. Meta 0.",
+  "M1": "reparto de reacciones visibles por forma y mensaje (como en 235).",
+  "M3": "entropía y moda (= N4) para G, F, E_nueva y E_235.",
+  "M4": "Spearman entre el índice del 235 (match + readiness + apertura − escepticismo − 0.5·sensibilidad al precio) e intent, media sobre mensajes, con IC bootstrap. También Spearman de intent con dinero, tiempo, energía y edad."
+ },
+ "umbrales_plan_8": {
+  "N1": "G pasa todas las pruebas declaradas y E_nueva pasa menos",
+  "N4": "entropía de G ≥ entropía de E (1.97) − 0.15",
+  "M4": "ρ de G ≥ ρ de E (0.87) − 0.10",
+  "N5": "100 %",
+  "voz_y_costo": "se miden en la fase 4"
+ },
+ "plan_b": "Si G falla N1 en dinero, tiempo, energía o edad (S1, S2, S6, S7, S8), la atención y la intención las decide la fórmula (F) y Snap solo elige el tipo de reacción pública entre quienes atendieron (plan §3.4).",
+ "revision_opus": {
+  "estado": "preparada, no corrida",
+  "archivo": "mins/revision-opus/PEDIDO.md",
+  "nota": "Alan pidió el 12-dic seguir sin esperar; la revisión la lanza the coordinator."
+ },
+ "criterio_hibrido": {
+  "fijado": "2026-12-13T04:31:14.391Z",
+  "compara": "GH (P1, b = 3) contra F",
+  "M4_margen": 0.1,
+  "N4_margen": 0.15,
+  "regla": "pasa si M4(GH) − M4(F) ≥ 0.10 o N4(GH) − N4(F) ≥ 0.15"
+ },
+ "M4_hogar": {
+  "fijado": "2026-12-13T04:54:55.233Z",
+  "decision": "the coordinator, [internal message]",
+  "uso": "La puerta de 0.3 se juzga con M4-hogar y el mismo umbral 0.772 (ρ de Spearman índice-hogar contra intención, media de los 3 mensajes de Bolsillo, mismos 100 Mins). El M4 del 235 se sigue reportando como dato de continuidad.",
+  "formula": "indice_hogar = match + readiness + apertura − escepticismo − 0.5·sensibilidad_precio + 0.5·[etiqueta de apoyo = «con apoyo»] − 0.5·[salud grave sin atención] − 0.25·[cuida a alguien] + 0.5·clip(ln(disponible_0.3 / disponible_0.2), −1, 1)",
+  "fuentes": "match, readiness, apertura, escepticismo y sensibilidad_precio de experimento/muestra.json (los del 235); disponible_0.2 = availableMXN de la misma muestra; apoyo, salud, cuidado y disponible_0.3 de la ficha 0.3 (procesar del hogar).",
+  "pesos": "Fijados a mano antes de calcular, sin ajustar a los datos: el apoyo y la salud valen como la mitad de una variable del 235; cuidar, un cuarto; el cambio de disponible entra en log-razón acotada."
+ },
+ "muestra_jovenes": {
+  "fijado": "2026-12-13T04:54:55.233Z",
+  "decision": "the coordinator, [internal message]",
+  "poblacion": "Jóvenes (18-29) que viven con sus padres (rel = hijo) en el mundo de 10,000 con reglas 0.3: 726.",
+  "diseno": "Estratificada por estrato del hogar: 70 por estrato (1 a 5) = 350, elegidos por orden de sha256(\"236-F3-jovenes|\" + min_id) dentro de cada estrato. 2 llamadas a Snap por joven (estado base con el servicio de 399 MXN y con el anuncio A de Bolsillo) = 700 llamadas.",
+  "tamano": "Calculado con la fórmula sola sobre los 726 (sin llamadas), antes de correr. F1: entre quienes cambian, 100 % en el sentido esperado; efecto medio 0.044 (DE 0.085) → con 350, el IC95 del efecto tiene medio ancho ≈ 0.009, poder ≈ 1. N10a, servicio de 399 MXN: diferencia 0.049 con DE 0.185 → con 350 (≈ 190 con apoyo y 160 sin) el error estándar es ≈ 0.020 y el poder ≈ 0.70; con Bolsillo: 0.099 con DE 0.162 → poder ≈ 1. El tope de llamadas (8,000 en la fase 3; van 7247) no deja llegar a 0.80 en el servicio, que pediría ≈ 430.",
+  "criterios": "F1 y N10a con los mismos umbrales que en la muestra de 100: F1, ≥ 80 % en el sentido esperado e IC95 que excluye 0; N10a, IC95 de la diferencia (con apoyo − sin apoyo) por encima de 0. Forma GH (P1 + línea HOGAR, b = 3).",
+  "nota": "En GH la respuesta a un cambio de variable (F1) viene de la fórmula; la parte de Snap fija el nivel de cada joven y sí entra en N10a."
+ },
+ "pendiente_alan": [
+  "Forma de la intención: F + R, FI + R o GH-P34 (bitácora R2)",
+  "Definición de «disponible» y piso del margen en 0.5",
+  "INPC de agosto de 2022 (123.803): de fuente secundaria, verificar"
+ ],
+ "M4c": {
+  "fijado": "2026-12-13T06:27:48.428Z",
+  "decision": "Alan, [internal message] (aprobó la propuesta del veredicto de Opus, punto 3)",
+  "uso": "puerta de reglas 0.5 (y siguientes); reemplaza a M4-hogar desde 0.5. M4 del 235 y M4-hogar se siguen reportando.",
+  "formula": "Para cada mensaje de Bolsillo m (m1_hb17, m2_anuncioA, m3_a22) con precio p_m: A_m = Mins con disponible ≥ p_m (el candado de fenotipo.mjs → lectura: bloqueado = pide.dineroMXN > disponibleMXN). K_m = parte de los Mins fuera de A_m con intención 0 (debe ser 1.00). M4c_m = ρ de Spearman (rangos con empates promediados) entre índice_hogar e intención, solo en A_m. M4c = media de los 3 M4c_m.",
+  "indice_hogar": "el de M4_hogar: match + readiness + apertura − escepticismo − 0.5·sensibilidad_precio + 0.5·[con apoyo] − 0.5·[grave sin atención] − 0.25·[cuida] + 0.5·clip(ln(disponible de las reglas evaluadas / disponible del 235), −1, 1)",
+  "umbral": "ρ de la forma E del 235 (corrida 1, experimento/registros.jsonl, campo intent) sobre el mismo A_m con el mismo índice_hogar, menos 0.10; media de los 3 mensajes. Si E no tiene dato para algún Min de A, se usa 0.772 y se dice.",
+  "muestra_minima": "|A_m| ≥ 60 en cada mensaje; si no, M4c_m no se evalúa y la puerta no pasa.",
+  "ic": "IC95 por bootstrap de Mins dentro de A_m (2,000 remuestreos, semilla 236).",
+  "pasa": "M4c ≥ umbral y K_m = 1.00 en los 3 mensajes.",
+  "diagnostico": "discordancia del candado = parte de los bloqueados que el índice pone en la mitad alta (sin puerta).",
+  "no_usar": "poner a los bloqueados al fondo del índice y calcular ρ con los 100."
+ },
+ "CA": {
+  "fijado": "2026-12-13T06:39:07.089Z",
+  "encargo": "task_25bd63fdf007 (the coordinator): medida que no depende del índice del 235, porque FI usa ese índice como base y M4c compara contra él (ventaja posiblemente circular, revisión de Opus §2).",
+  "definicion": "Concordancia con la forma A del experimento 235 (Savant lee la ficha completa, un Min por llamada; corrida 1, experimento/registros.jsonl). Por mensaje de Bolsillo m: CA_m = ρ de Spearman entre la intención de la forma evaluada y la intención de A, solo en A_m (Mins a los que les alcanza, como en M4c) con dato de A. CA = media de los 3. Secundaria: acuerdo de reacción = parte de Mins con la misma reacción que A (5 categorías).",
+  "muestra": "solo la muestra original de 100 (la forma A no existe para la réplica; correrla pediría 300 llamadas a Savant, fuera de este encargo).",
+  "ic": "IC95 bootstrap de Mins (2,000, semilla 236).",
+  "uso": "INFORMATIVA, sin umbral de puerta. Regla de lectura fijada antes: si FI supera a GH-P34 en M4c pero NO en CA (IC de la diferencia que incluya 0 o en contra), la ventaja de FI en M4c se considera circular. Además se reporta el ρ entre el índice del 235 y A, como techo de lo que el índice explica de A.",
+  "nota": "A no es la verdad: es otra lectura de un modelo (Savant) sobre la misma ficha. Sirve para ver si una forma ordena a los Mins como lo haría una lectura cualitativa, sin pasar por la suma del índice."
+ },
+ "reglas_07": {
+  "fijado": "2026-12-13T07:44:31.258Z",
+  "encargo": "task_7e81a455f61f (item 238). Decisión de Alan del 13-dic: «usa el dato del inegi y mete las 13 como 0.7 dato de inegi, y recuerda que el usuario puede elegir, por ejemplo nosotros damos este ejemplo. procede».",
+  "forma": "GH-P34 (b = 2), la forma oficial; plantillas P4 (reacción) y P3 (intención) sin cambios de estructura: Snap ve los mismos renglones, con los valores nuevos de cada Min.",
+  "puerta": {
+   "muestra_original": "N1: las 12 pruebas S1–S12 del plan, cada una ≥ 80 % en sentido con IC95 que no toca 0. N4 ≥ 1.7902. N5 = 100 % (dos corridas sin red dan el mismo archivo). N6 = 0 (nadie baja al rebajar el precio). M4c ≥ E del 235 sobre A − 0.10 (protocolo.json → M4c), K = 1 y |A| ≥ 60 en los 3 mensajes.",
+   "replica": "La misma puerta en los 100 Mins de mins/muestra-replica.json; el umbral de M4c sale de la forma E del 235 corrida sobre la réplica (mins/corridas-replica-235.jsonl).",
+   "CA": "En las dos muestras: CA ≥ CA del índice solo + 0.05 y el IC95 de (CA − índice) > 0 (meta del bucle autónomo; protocolo.json → CA)."
+  },
+  "umbrales": "Ninguno baja. Ninguna prueba se quita. Si |A| < 60 por el margen negativo, M4c no se evalúa y la puerta no pasa (regla de M4c).",
+  "si_no_pasa": "Se dice y se explica la causa con un diagnóstico sin red. No se ajustan pesos a ciegas; cualquier variante se fija aquí antes de correrla.",
+  "tambien": "Se reportan, sin puerta: pruebas nuevas de las 13 propuestas (medir-07), antes y después contra 0.6 (edad con peso, hogares, ocupación, ingreso, margen, exposición), N10a y la tabla de bloqueados.",
+  "llamadas": "Snap con SubQ 2 y SubQ 3; nunca «SubQ». Todas se anotan en la bitácora."
+ },
+ "reglas_08": {
+  "fijado": "2026-12-13T08:40:15.220Z",
+  "encargo": "task_e18aa338442e (item 238): bucle hacia la propuesta 0.8. Alan: «deja que el savant coordine; recuerda también ver el salario mínimo y cuánto gana el salario mínimo, también influye, y hay ricos que ganan mucho más que lo que un hogar junto».",
+  "puerta": "La misma de reglas_07 (N1 12 de 12, N4, N5, N6, M4c con K = 1 y |A| ≥ 60 en la muestra original y en la réplica, y CA ≥ índice + 0.05 con IC > 0 en las dos). GH-P34 (b = 2). Sin bajar umbrales ni quitar pruebas. 0.8 queda como PROPUESTA para Alan solo si pasa todo; no reemplaza a 0.7 sin su sí.",
+  "datos_nuevos": {
+   "salario_minimo": "DOF 9-dic-2025 (CONASAMI): 315.04 diarios (general) y 440.87 (Zona Libre de la Frontera Norte, ZLFN), vigentes desde el 1-ene-2026. Mensual = diario × 30.4. Parte de la población de cada lugar en la ZLFN: Censo 2020 (ITER) con la lista de municipios del DOF. ENOE 3T-2026 (boletín 703/26): 45.2 % de los ocupados gana hasta 1 SM, 32.5 % de 1 a 2, 4.6 % no recibe ingresos y 9.0 % no lo especifica.",
+   "cola_alta": "Pareto para el ingreso de las personas de arriba, que la ENIGH no capta. α del ingreso con WID 2026 (top 10 % = 59.1 % y top 1 % = 25.6 %): α = 1 / (1 − log10(59.1 / 25.6)) ≈ 1.57. Para la riqueza se conserva el α ≈ 1.37 de 0.7.",
+   "efectos": "ENIGH 2024 (microdatos): mediana del ingreso individual por ocupación (patrón y limitación frente a empleo) y por escolaridad (frente a media superior); horas totales de trabajo (pagado + no pagado) por ocupación; parte de los ocupados con ingreso laboral ≤ 1 SM de 2024 por lugar; parte de hogares con gasto > ingreso monetario por lugar."
+  },
+  "metodo": {
+   "piso_sm": "Piso de ingreso por persona: un Min con empleo FORMAL (sorteo vida.formal < formalidad del lugar) recibe al menos 1 SM mensual (ZLFN para la parte del lugar en la frontera, sorteo vida.zlfn). Los informales y los que trabajan por su cuenta no tienen piso (como en la ENOE, donde 45 % gana hasta 1 SM). Se aplica después de calibrar el ingreso, y su efecto en el disponible es la diferencia × el margen del decil.",
+   "cola": "Las personas del 1 % de arriba por ingreso (entre los adultos con ingreso) reciben ingreso = p99 × U^(−1/α), con U de su propio sorteo (vida.cola). Va DESPUÉS de calibrar los deciles, porque es lo que la ENIGH no capta. El disponible extra = la diferencia × el margen de su decil.",
+   "efectos_ingreso": "ocupacion.ingreso.patron y .limitacion = cociente de medianas ENIGH (patrón / empleo y limitación / empleo) × el multiplicador de empleo (1). escolaridad.ingreso[nivel] = mediana del nivel / mediana de media superior.",
+   "efectos_tiempo": "Escala anclada en las reglas existentes: 0.3 de tiempo = horas totales de empleo − horas totales de sin empleo (ENIGH 2024, ambos sexos). Patrón y limitación: 0.3 × (H_empleo − H_ocupación) / (H_empleo − H_sin_empleo). Doble jornada: −0.3 × (H_mujer_empleo − H_ocupados_empleo) / (H_empleo − H_sin_empleo); con los datos de 0.7 da cerca de −0.025.",
+   "colchon": "Sin dato del INEGI que diga cuánto baja el temor al riesgo con el patrimonio (necesitaría la ENFIH 2019). Se queda en el valor de arranque y se declara así.",
+   "exposicion": "peso = 1: odds de ver el mensaje proporcional a las horas de internet (supuesto declarado de proporcionalidad; no cambia la decisión de Bolsillo porque la intención no usa la atención).",
+   "hogares": "Calibración sin red de hogar.menores_extra.p, hogar.menores_extra.por_lugar_extra y de la probabilidad «solo» por tramo (hogar.rol.tramos), por búsqueda en rejilla. Objetivo fijado: minimizar la suma de |Mins − ENIGH 2024| en la parte de hogares de 1, 2, 3, 4 y 5+ personas (nacional). Meta: cada celda dentro de ±3 puntos.",
+   "negativos": "Dispersión del margen dentro del decil: razón_i = objetivo + k × (razón_i − media del decil), con k global en rejilla para que la parte de hogares con disponible < 0 (después de salud y transferencias) quede cerca del 29.1 % de la ENIGH 2024 (gasto > ingreso monetario). Meta: ±3 puntos nacional; por lugar se reporta.",
+   "replica": "No se ajusta nada mirando la réplica. El margen de M4c se reporta tal cual; si baja o no pasa, se dice."
+  },
+  "pruebas_nuevas": "medir-08: el piso del SM se respeta (0 formales debajo), la parte de ocupados ≤ 1 SM y de 1 a 2 SM frente a la ENOE (informativa; el ingreso de los Mins es total, no solo laboral), la parte del ingreso del 1 % de arriba frente a ENIGH (7.3 %) y WID (25.6 %) con meta ≥ 15 %, cuántas personas ganan más que un hogar medio, hogares por tamaño (±3) y negativos (±3). Las 16 de medir-07 siguen.",
+  "variante_08a": {
+   "fijado": "2026-12-13T08:43:28.177Z",
+   "datos": "datos/mexico/tablas/enigh2024_efectos_mins.csv y zlfn_poblacion_por_lugar.csv (salario_cola.py)",
+   "valores": {
+    "ocupacion.ingreso.patron": 0.804,
+    "ocupacion.ingreso.limitacion": 0.205,
+    "escolaridad.ingreso": {
+     "sin_escolaridad": 0.346,
+     "primaria_incompleta": 0.478,
+     "primaria": 0.689,
+     "secundaria": 0.91,
+     "media_superior": 1,
+     "superior": 1.484,
+     "posgrado": 2.611
+    },
+    "ocupacion.tiempo.patron": 0,
+    "ocupacion.tiempo.limitacion": 0.452,
+    "roles.doble_jornada.tiempo": -0.031,
+    "exposicion.datos.peso": 1,
+    "patrimonio": "sin cambio (sin dato del INEGI)",
+    "cola.alfa_ingreso": 1.571,
+    "cola.parte": 0.01
+   },
+   "nota_independiente": "La mediana de ENIGH de «por su cuenta» frente a «empleo» es 0.48 (en las reglas, 1.1). No es un efecto nuevo de 0.7 y no se toca aquí; se anota como pendiente.",
+   "pruebas": "Las 16 de medir-07 siguen. La de «deciles = ENIGH × INPC (±1 %)» se mide en el paso de calibración (antes del piso del SM y de la cola), porque la cola agrega a propósito lo que la ENIGH no capta. La diferencia después del piso y la cola se reporta aparte. Lo mismo para el margen por decil.",
+   "rejilla": "Hogares: s_solo ∈ {1, 0.85, 0.7, 0.55} (multiplica la probabilidad «solo» en cada tramo; la masa quitada pasa a «pareja») × p0 de menores_extra ∈ {0.45, 0.6, 0.75, 0.9} (p1 y p2 en proporción 7:4 con el resto), con por_lugar_extra igual. Se elige el punto que minimiza Σ|Mins − ENIGH| en 1, 2, 3, 4 y 5+. Negativos: k ∈ {1, 1.5, 2, 2.5, 3, 3.5, 4, 5} sobre ese punto; se elige el k cuya parte de hogares con disponible < 0 quede más cerca de 29.1 %. Todo sin red y sin mirar la puerta."
+  },
+  "resultado_08a": {
+   "fecha": "2026-12-13T09:05:31.802Z",
+   "pasa": true,
+   "original": {
+    "M4c": 0.741,
+    "umbral": 0.687,
+    "A": 85,
+    "N4": 1.975,
+    "CA": 0.744,
+    "CA_indice": 0.626
+   },
+   "replica": {
+    "M4c": 0.675,
+    "umbral": 0.654,
+    "A": 74,
+    "N4": 1.923,
+    "CA": 0.794,
+    "CA_indice": 0.608
+   },
+   "estado": "propuesta para Alan; no reemplaza a 0.7"
+  }
+ },
+ "reglas_09": {
+  "fijado": "2026-12-13T09:20:02.723Z",
+  "encargo": "task_33ee4dcf4236 (item 238). Alan: «Sí, adoptar la 0.8 y seguir afinando». Base: reglas 0.8 (oficial).",
+  "puerta": "La misma de reglas_07 y reglas_08 (N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ E − 0.10 con K = 1 y |A| ≥ 60, CA ≥ índice + 0.05 con IC > 0), en la muestra original y en la réplica, con GH-P34 (b = 2). 0.9 queda como PROPUESTA solo si pasa todo.",
+  "variante_09a": {
+   "por_su_cuenta": {
+    "ocupacion.ingreso.independiente": 0.481,
+    "ocupacion.tiempo.independiente": 0.016,
+    "metodo": "El mismo de 0.8 para patrón y limitación: mediana de la ENIGH 2024 / mediana de empleo, y 0.3 × (horas de empleo − horas de la ocupación) / (empleo − sin empleo)."
+   },
+   "cola_alta": {
+    "metodo": "El piso de la Pareto (x_m) se escala con un factor f ≥ 1, buscado por bisección, hasta que la parte del ingreso del 1 % de arriba de los Mins sea igual a calibracion.cola_alta.objetivo_top1. México: 0.256 (WID 2026; es un modelo). Mismo α (1.571), mismos sorteos y tope de 200 × p99 × f. Va después de calibrar los deciles.",
+    "meta": "top 1 % entre 0.226 y 0.286 (±3 puntos del WID)."
+   },
+   "negativos": {
+    "metodo": "Dispersión del margen ENTRE hogares del mismo decil y lugar: a la razón disponible/ingreso de cada hogar se suma s × (u_h − media de u en su decil), con u_h de su sorteo (vida.margen_hogar). Conserva el margen medio del decil. s en una rejilla fija {0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8}; se elige la s cuya parte de hogares con disponible < 0 quede más cerca de 29.1 % (ENIGH 2024). La k = 5 de dentro del hogar sigue.",
+    "meta": "±3 puntos nacional."
+   },
+   "hogares": {
+    "metodo": "Rejilla fija: desde_menores ∈ {1, 2} × p0 ∈ {0.75, 0.8, 0.85, 0.9, 0.95} × escala_solo ∈ {0.45, 0.55, 0.65}; el resto de p en proporción 7:4. Objetivo: el mínimo de Σ|Mins − ENIGH| en 1, 2, 3, 4 y 5+ personas.",
+    "meta": "cada celda dentro de ±3 puntos."
+   },
+   "sin_dato": "El colchón del patrimonio y el peso de la exposición no se cambian: el INEGI no publica el efecto en el temor al riesgo (habría que usar la ENFIH 2019, no descargada) ni la exposición a anuncios por hora de internet. Se declaran como supuestos.",
+   "replica": "No se ajusta nada mirando la réplica; el margen se reporta tal cual.",
+   "orden": "Primero las rejillas sin red (sobre 0.9 con por su cuenta y la cola ya puestos), luego la puerta con Snap."
+  },
+  "resultado_09a": {
+   "fecha": "2026-12-13T09:38:18.649Z",
+   "pasa": true,
+   "original": {
+    "M4c": 0.79,
+    "umbral": 0.73,
+    "A": 76,
+    "N4": 1.959,
+    "CA": 0.756,
+    "CA_indice": 0.645
+   },
+   "replica": {
+    "M4c": 0.688,
+    "umbral": 0.656,
+    "A": 76,
+    "N4": 1.9,
+    "CA": 0.786,
+    "CA_indice": 0.59
+   },
+   "estado": "propuesta para Alan; no reemplaza a 0.8"
+  }
+ },
+ "reglas_10": {
+  "fijado": "2026-12-13T18:46:30.721Z",
+  "encargo": "task_7fbbbabf4237 (item 242, the coordinator). Alan: Mins con profesiones, dinero, inseguridad y conexiones, y un informe por sector.",
+  "base": "reglas 0.9 (propuesta); oficial sigue 0.8. Genotipo, hogar y fenotipo de 1.0 = los de 0.9 (se comprueba por sha256).",
+  "puerta": "La misma de reglas_07, 08 y 09, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral (E del 235 sobre A − 0.10) con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2). 1.0 queda como PROPUESTA solo si pasa todo.",
+  "variante_10a": {
+   "cambio": "Las fichas P3 (intención) y P4 (reacción) llevan tres líneas más al final, después de HOGAR: TRABAJO (oficio SINCO, posición, sector y el rango y tope de su oficio en la ENOE), SEGURIDAD (estado, colonia segura o insegura, hábitos que dejó por miedo y confianza en vecinos, ENVIPE 2026) y CONEXIONES (dueño, compañeros, clientes, escuela). Lo demás igual: preguntas, b = 2, candado, sorteo fijo.",
+   "datos": "mins/datos-pais/mx-inegi-2024/calibracion-1.0.json (calibracion-mx-10.mjs) y reglas-1.0.json → trabajo; construcción en mins/scripts/trabajo.mjs.",
+   "sin_ajuste": "No se ajusta nada mirando la puerta ni la réplica. Si no pasa, se reporta y se decide una variante 10b, fijada aquí antes de correrla."
+  },
+  "llamadas_estimadas": "unas 3,000 a Snap (SubQ 2 y SubQ 3); Savant 0",
+  "resultado_10a": {
+   "fecha": "2026-12-13T18:53:34.742Z",
+   "pasa": true,
+   "original": {
+    "N1_plan": "12 de 12 (S1 a S12)",
+    "F1": "no pasa (igual que 0.8 y 0.9; no es parte de las 12 del plan)",
+    "N4": 1.951,
+    "N6": 0,
+    "M4c": 0.783,
+    "umbral": 0.73,
+    "A": 76,
+    "K": 1,
+    "CA": 0.759,
+    "CA_indice": 0.645,
+    "CA_menos_indice_ic95": [
+     0.066,
+     0.162
+    ]
+   },
+   "replica": {
+    "N1_plan": "12 de 12",
+    "N4": 1.895,
+    "N6": 0,
+    "M4c": 0.678,
+    "umbral": 0.656,
+    "A": 76,
+    "K": 1,
+    "CA": 0.781,
+    "CA_indice": 0.59,
+    "CA_menos_indice_ic95": [
+     0.122,
+     0.255
+    ]
+   },
+   "N5": "100 % (repetir sin red da los 14 archivos de decisiones con el mismo sha256)",
+   "llamadas_snap": 2976,
+   "estado": "propuesta para Alan; no reemplaza a 0.8 ni a 0.9"
+  }
+ },
+ "informe_10": {
+  "fijado": "2026-12-13T18:46:30.721Z",
+  "pregunta": "¿Qué gana un modelo que lee en una sola petición las decisiones y críticas de los 10,000 Mins frente a uno que lee una muestra o un resumen?",
+  "corrida": "Campaña Bolsillo, mensaje m2_anuncioA (anuncio A, 149 MXN), los 10,000 Mins de reglas 1.0. Por Min: reacción (Snap, ficha P4 1.0), intención (fórmula + 2 × Snap con P3 1.0, candado), y crítica (Snap, ficha P4 1.0 con preguntas de hueco y cambio). Difusión por las conexiones con sorteo fijo (difusion-10.mjs).",
+  "verdad": "Agregados exactos calculados por script sobre los 10,000 (informe-sector-10.mjs): intención media ponderada por edad, hueco principal y parte de cada hueco, y alcance por la red, por sector, división de oficio, quintil de ingreso, lugar, posición, colonia y tipo de hogar.",
+  "condiciones": {
+   "L": "Largo: Savant (subq-savant-1.4) recibe las 10,000 filas, sin ningún agregado, en una sola petición.",
+   "C1": "Corto por muestra: Savant recibe 400 filas al azar (sorteo fijo) con el mismo formato.",
+   "C2": "Corto por resumen: Savant recibe un resumen de 4,000 caracteres hecho por script (totales nacionales y 20 frases de crítica de ejemplo), como lo haría un sistema con recuperación limitada."
+  },
+  "esquema": "El mismo JSON para las tres: por segmento pedido (lista fija de 40 segmentos), la probabilidad de adopción estimada y el hueco principal; más los 5 huecos generales con su parte, 3 segmentos donde más llega por la red y 5 cambios a la propuesta, cada uno con 2 citas de min_id.",
+  "medidas": {
+   "MAE": "error absoluto medio entre la probabilidad estimada y la exacta en los 40 segmentos (menor es mejor)",
+   "rho": "Spearman entre estimada y exacta en los 40 segmentos",
+   "hueco": "parte de los 40 segmentos con el hueco principal correcto",
+   "chicos": "MAE solo en los segmentos con menos de 150 Mins (los que una muestra de 400 casi no ve)",
+   "citas": "parte de las citas con min_id que existe y cuyo hueco coincide con lo citado"
+  },
+  "regla": "La lectura larga «gana» en una medida si es mejor que las dos cortas. Se reporta todo, también si pierde.",
+  "llamadas": "3 a Savant (SubQ 3), más una prueba de tamaño si hace falta; unas 30,000 a Snap para los 10,000 Mins."
+ },
+ "reglas_11": {
+  "fijado": "2026-12-13T19:28:13.038Z",
+  "encargo": "task_7fbbbabf4237 (item 242). Agregado de Alan del 13-dic (vía Orca, [internal message] y [internal message]): zonas por marginación, seguridad por zona y dinero, canales por perfil y casos raros.",
+  "base": "reglas 1.0 (propuesta). Genotipo, hogares, fenotipo, grupos, conexiones, oficio, posición y estado = los de 1.0 (sha256 y comparación en medir-11).",
+  "puerta": "La misma de reglas_10, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2).",
+  "variante_11a": {
+   "cambio": "Sobre 10a: (1) la línea SEGURIDAD usa la colonia, los hábitos y la víctima de 1.1 (probabilidad de 1.0 × razón zona/lugar de la ENVIPE 2026, mismos números al azar); (2) dos líneas más al final de P3 y P4: ZONA (zona del INEGI, sueldo típico y escolaridad de la zona, servicios de su casa, resolución de delitos en zonas así, confianza en policía y Ministerio Público) y MEDIOS (TV, radio, internet y apps). Preguntas, b = 2, candado y sorteo fijo iguales.",
+   "datos": "mins/datos-pais/mx-inegi-2024/calibracion-1.1.json (calibracion-mx-11.mjs, desde datos/mexico/scripts/zonas_canales.py) y reglas-1.1.json → zona; construcción en mins/scripts/zona.mjs y trabajo.mjs.",
+   "sin_ajuste": "No se ajusta nada mirando la puerta ni la réplica. Antes de la puerta se probaron dos construcciones de la zona contra los datos (no contra la puerta): una zona única por cuadra con el decil mediano (aplanaba la relación decil-zona: error 3.5 puntos) y la final, por hogar con número al azar compartido en la cuadra (mezcla_cuadra 0.7). Con la final, medir-11 da 7 de 10; las 3 que no pasan se informan tal cual (zona por decil: error medio 3.0 con tolerancia < 3; colonia insegura en ciudad chica zona baja a 6.4 puntos con tolerancia 6; TikTok 18-29 en zona baja a 5.4 con tolerancia 5) y no se cambian sus tolerancias.",
+   "nota_construccion": "Antes de fijar se corrigió la construcción (no la puerta): la primera versión ponía una sola zona por cuadra con el decil mediano y aplanaba la relación decil-zona (error 3.5 puntos); quedó zona por hogar con P(zona | decil) y 70 % del número al azar compartido en la cuadra. También se conectó la lista de hábitos que ajusta la zona, que no se estaba leyendo."
+  },
+  "llamadas_estimadas": "unas 3,000 a Snap (SubQ 2 y SubQ 3); Savant 0",
+  "medir_11_antes_de_la_puerta": {
+   "pasan": 7,
+   "de": 10,
+   "sha256_capa": "4ee3bc7307bb825b"
+  },
+  "resultado_11a": {
+   "fecha": "2026-12-13T19:58:41.010Z",
+   "pasa": true,
+   "original": {
+    "N1_plan": "12 de 12 (S1 a S12)",
+    "F1": "no pasa (igual que 0.8, 0.9 y 1.0)",
+    "N4": 1.957,
+    "N6": 0,
+    "M4c": 0.786,
+    "umbral": 0.73,
+    "A": 76,
+    "K": 1,
+    "CA": 0.77,
+    "CA_indice": 0.645,
+    "CA_menos_indice_ic95": [
+     0.079,
+     0.173
+    ]
+   },
+   "replica": {
+    "N1_plan": "12 de 12",
+    "N4": 1.919,
+    "N6": 0,
+    "M4c": 0.683,
+    "umbral": 0.656,
+    "A": 76,
+    "K": 1,
+    "CA": 0.777,
+    "CA_indice": 0.59,
+    "CA_menos_indice_ic95": [
+     0.122,
+     0.248
+    ]
+   },
+   "N5": "100 % (14 de 14 archivos de decisiones con el mismo sha256 al repetir sin red)",
+   "llamadas_snap": 2412,
+   "cambio_frente_a_10": "la reacción cambia en 4 de 100 Mins (anuncio A); Snap se mueve 0.024 en promedio",
+   "estado": "propuesta para Alan; no reemplaza a 0.8, 0.9 ni 1.0"
+  }
+ },
+ "reglas_11b": {
+  "fijado": "2026-12-13T22:24:06.649Z",
+  "adoptado": "2026-12-13 (Alan: «Sí, adoptar 1.1b»; [internal message])",
+  "base": "reglas 1.1 (variante 11a). Nada de reglas_11 se reescribe.",
+  "protocolo_previo": "mins/mejoras/05-reglas-1.1b/protocolo-1.1b.json (commit 1a7659ff, antes de la primera llamada)",
+  "reglas": "mins/reglas-1.1b.json (sha256 2dca2b7f67bd5b646b4093a68dd334eecf9b300ff9682aae67b39e5fb8bd31f8)",
+  "cambios": [
+   "(a) zona.copula = exacta: CDF exacta de c·U1 + (1−c)·U2 (P1-1)",
+   "(b) escolaridad.por_edad: P(escolaridad | lugar, tramo de edad) de la ENIGH 2024 (P1-2)"
+  ],
+  "codigo": "mins/scripts/zona.mjs y genotipo.mjs con los parches exactos de mins/mejoras/05-reglas-1.1b/aplicar.mjs (contest 750f0b39); con reglas 1.1 dan los mismos sha256.",
+  "puerta": "La misma de reglas_10, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2).",
+  "resultado_11b": {
+   "pasa": true,
+   "original": {
+    "N1_plan": "12 de 12",
+    "N4": 1.973,
+    "N6": 0,
+    "M4c": 0.773,
+    "umbral": 0.705,
+    "A": 76,
+    "K": 1,
+    "CA": 0.778,
+    "CA_indice": 0.633,
+    "CA_menos_indice_ic95": [
+     0.099,
+     0.192
+    ]
+   },
+   "replica": {
+    "N1_plan": "12 de 12",
+    "N4": 1.89,
+    "N6": 0,
+    "M4c": 0.663,
+    "umbral": 0.614,
+    "A": 73,
+    "K": 1,
+    "CA": 0.795,
+    "CA_indice": 0.604,
+    "CA_menos_indice_ic95": [
+     0.125,
+     0.265
+    ]
+   },
+   "N5": "43 de 43 archivos de mins/corridas-1.1b = mins/mejoras/05-reglas-1.1b/resultados/sha256-corridas-1.1b.txt",
+   "llamadas_snap": 2976,
+   "medir_11": "8 de 10"
+  },
+  "estado": "adoptada; sustituida para el concurso por 1.1c. La oficial sigue 0.8."
+ },
+ "reglas_11c": {
+  "fijado": "2026-12-13 17:50 CST (commit 1bd2ff68)",
+  "adoptado": "2026-12-13 (Alan: «sí adopta la 1.1c»; [internal message])",
+  "base": "reglas 1.1b. Nada de reglas_11 ni reglas_11b se reescribe.",
+  "protocolo_previo": "mins/mejoras/07-reglas-1.1c/protocolo-1.1c.json (commit 1bd2ff68, antes de la primera llamada)",
+  "reglas": "mins/reglas-1.1c.json (sha256 cc50b2d5ccf68fd5aee2d85f66c8818516054ac3dab6c8e5ca35e05856037c80)",
+  "cambios": [
+   "trabajo.seguridad.mezcla_miedo 0.6 → 0.5 (P1-6: φ medio ENVIPE 2026 0.33; Mins 1.1b 0.42, 1.1c 0.30)"
+  ],
+  "codigo": "ninguno además de 1.1b",
+  "puerta": "La misma de reglas_10, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2).",
+  "resultado_11c": {
+   "pasa": true,
+   "original": {
+    "N1_plan": "12 de 12",
+    "N4": 1.969,
+    "N6": 0,
+    "M4c": 0.774,
+    "umbral": 0.705,
+    "A": 76,
+    "K": 1,
+    "CA": 0.775,
+    "CA_indice": 0.633,
+    "CA_menos_indice_ic95": [
+     0.096,
+     0.191
+    ]
+   },
+   "replica": {
+    "N1_plan": "12 de 12",
+    "N4": 1.888,
+    "N6": 0,
+    "M4c": 0.66,
+    "umbral": 0.614,
+    "A": 73,
+    "K": 1,
+    "CA": 0.797,
+    "CA_indice": 0.604,
+    "CA_menos_indice_ic95": [
+     0.124,
+     0.27
+    ]
+   },
+   "N5": "43 de 43 archivos de mins/corridas-1.1c = mins/mejoras/07-reglas-1.1c/resultados/sha256-corridas-1.1c.txt",
+   "llamadas_snap_nuevas": 700,
+   "medir_11": "8 de 10",
+   "cambio_frente_a_11b": "solo trabajo.jsonl; reacción al anuncio A cambia en 0 de 100 (original) y 1 de 100 (réplica)"
+  },
+  "estado": "reglas del concurso desde el 13-dic; la oficial sigue 0.8."
+ }
+}

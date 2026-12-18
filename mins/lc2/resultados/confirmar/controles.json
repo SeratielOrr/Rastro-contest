@@ -1,0 +1,130 @@
+{
+ "escrito": "2026-12-13T23:06:26.569Z",
+ "K0": {
+  "total": null,
+  "validas": 2,
+  "pasa": false
+ },
+ "barajado": {
+  "hueco_vs_original": 0.16,
+  "citas_ligadas": 0.013,
+  "azar": {
+   "permutaciones": 1000,
+   "hueco": {
+    "p025": 0.133,
+    "p975": 0.6
+   },
+   "citas_ligadas": {
+    "p025": 0,
+    "p975": 0.2
+   }
+  },
+  "validas": 3,
+  "medido": true,
+  "pasa": true
+ },
+ "tareas": {
+  "K0": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 2,
+    "estados": [
+     "fallo_llamada",
+     "ok",
+     "ok",
+     "fallo_llamada",
+     "fallo_llamada"
+    ],
+    "tokens_entrada": [
+     null,
+     1687368,
+     1687368,
+     null,
+     null
+    ],
+    "est_tokens": [
+     1639536,
+     1639536,
+     1639536,
+     1639536,
+     1639536
+    ],
+    "diferencias": [
+     null,
+     0,
+     0,
+     null,
+     null
+    ],
+    "total": null
+   }
+  },
+  "BAR": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 3,
+    "estados": [
+     "truncado",
+     "ok",
+     "ok",
+     "truncado",
+     "ok"
+    ],
+    "tokens_entrada": [
+     844145,
+     844145,
+     844145,
+     844145,
+     844145
+    ],
+    "est_tokens": [
+     820389,
+     820389,
+     820389,
+     820389,
+     820389
+    ],
+    "a_cita2": 0.6,
+    "b_mae": 0.291,
+    "hueco": 0.16,
+    "por_rep": [
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.09,
+      "hueco": 0.333,
+      "invalidas": 2,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.183,
+      "hueco": 0.267,
+      "invalidas": 1,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.184,
+      "hueco": 0.2,
+      "invalidas": 3,
+      "inventadas": 0
+     }
+    ]
+   }
+  }
+ }
+}

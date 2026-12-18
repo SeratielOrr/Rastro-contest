@@ -1,0 +1,157 @@
+{
+  "version": "nimbo-lectura-1",
+  "seed": 419,
+  "k": 12,
+  "question": "En mesa419 de Nimbo, ¿qué titular pierde al difundirse la condición de conexión a internet para que otros reciban las fotos y cuál la conserva? Para A y B documenta comentario, difusión y respuesta. Sigue cada respuesta hasta la objeción y la resolución del seguimiento en acta firme.",
+  "method": "BM25, k1=1.2, b=0.75, una consulta literal sin repetir términos, un registro por documento. Empates por posición. Presentación en orden de archivo.",
+  "full": {
+    "chars": 189116,
+    "bytes": 196576,
+    "fragments": 714,
+    "promptSha256": "00a29bc6ada9b001c02c21a82e72cd3f8467ae3cdd494d162f619c44ef3f0c7a"
+  },
+  "short": {
+    "chars": 5130,
+    "bytes": 5278,
+    "fragments": 12,
+    "promptSha256": "476bf4602e31ecc6e7001a202ac7fada768094697e7a7e53707ced1aef73b0d6"
+  },
+  "ranking": [
+    {
+      "id": "r3084",
+      "index": 611,
+      "score": 14.32835714
+    },
+    {
+      "id": "r4207",
+      "index": 598,
+      "score": 14.17871924
+    },
+    {
+      "id": "ae18",
+      "index": 383,
+      "score": 13.60355792
+    },
+    {
+      "id": "r7142",
+      "index": 618,
+      "score": 13.55653799
+    },
+    {
+      "id": "r9647",
+      "index": 671,
+      "score": 13.16298456
+    },
+    {
+      "id": "r4747",
+      "index": 631,
+      "score": 12.83594741
+    },
+    {
+      "id": "ae13",
+      "index": 211,
+      "score": 12.81129744
+    },
+    {
+      "id": "r8814",
+      "index": 111,
+      "score": 12.65829294
+    },
+    {
+      "id": "r2848",
+      "index": 109,
+      "score": 12.63772403
+    },
+    {
+      "id": "be10",
+      "index": 136,
+      "score": 12.59993867
+    },
+    {
+      "id": "r1603",
+      "index": 543,
+      "score": 12.44441808
+    },
+    {
+      "id": "r9373",
+      "index": 184,
+      "score": 12.43191392
+    }
+  ],
+  "chains": [
+    {
+      "arm": "A",
+      "headline": "Las fotos de tu grupo, incluso sin internet.",
+      "verdict": "pierde",
+      "links": [
+        {
+          "role": "comentario",
+          "id": "ae10",
+          "quote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+          "parent": "ae05"
+        },
+        {
+          "role": "difusión",
+          "id": "ae13",
+          "quote": "Sirve para enviar fotos sin red.",
+          "parent": "ae10"
+        },
+        {
+          "role": "respuesta",
+          "id": "ae18",
+          "quote": "Ojo, dice que para compartir hacen falta datos.",
+          "parent": "ae13"
+        },
+        {
+          "role": "objeción",
+          "id": "r4586",
+          "quote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+          "parent": "ae18"
+        },
+        {
+          "role": "resolución",
+          "id": "r3550",
+          "quote": "Tesorería apartó un fondo para recargas de la brigada.",
+          "parent": "r4586"
+        }
+      ]
+    },
+    {
+      "arm": "B",
+      "headline": "Guarda sin internet. Comparte al reconectarte.",
+      "verdict": "conserva",
+      "links": [
+        {
+          "role": "comentario",
+          "id": "be10",
+          "quote": "Las guardo ahora y al volver la señal se comparten.",
+          "parent": "be05"
+        },
+        {
+          "role": "difusión",
+          "id": "be13",
+          "quote": "Se suben al volver la red.",
+          "parent": "be10"
+        },
+        {
+          "role": "respuesta",
+          "id": "be18",
+          "quote": "Sí, los demás las ven al reconectar.",
+          "parent": "be13"
+        },
+        {
+          "role": "objeción",
+          "id": "r7409",
+          "quote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+          "parent": "be18"
+        },
+        {
+          "role": "resolución",
+          "id": "r2598",
+          "quote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+          "parent": "r7409"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "e471f97460b4ef9aaa7f777bb3bf9037df649bbc6d62a761682876080712b4e9",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07539",
+ "ids": [
+  "MIN-0419-07539"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "caeeffbe800c7d0c76fe894f95af30305272f00aff4acfcf359af76f3cc48097",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "9619a531436ad7a042f1a98f3968dd8c5f6fc2ef928735827d8f391211ec128a",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:06.076Z",
+   "segundos": 1.755,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": "reason",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 122,
+    "total_tokens": 697,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 48
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 575,
+  "completion_tokens": 122,
+  "total_tokens": 697,
+  "reasoning_tokens": 48,
+  "cached_tokens": 256
+ },
+ "estado_final": "invalido",
+ "motivo": "reason",
+ "reason": null,
+ "texto": "{\"min_id\": \"MIN-0419-07539\", \"reason\": \"Es escéptico y cauto: lee la mención de Hugo Deza, pero su baja curiosidad y apertura no lo llevan a probar ni comentar; prefiere simplicidad y privacidad antes de dar sus datos.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5yt9q_gh6w4x",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 575,
+  "completion_tokens": 122,
+  "total_tokens": 697,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 48
+  }
+ }
+}

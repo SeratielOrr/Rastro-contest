@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "7969b4baad8dddc49050b7dfaa4276f0b984600287181f87c5bafd321aa4ea64",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "g01",
+ "ids": [
+  "MIN-0419-04676",
+  "MIN-0419-09209",
+  "MIN-0419-05902",
+  "MIN-0419-00995",
+  "MIN-0419-02786",
+  "MIN-0419-01331",
+  "MIN-0419-03522",
+  "MIN-0419-04627",
+  "MIN-0419-03696",
+  "MIN-0419-04740"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "2d027f468b104bdddce92e17dc24999355fc4aa7f0b05cdd3814759588fc0873",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:39.223Z",
+   "segundos": 29.196,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2508,
+    "completion_tokens": 2213,
+    "total_tokens": 4721,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1590
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2508,
+  "completion_tokens": 2213,
+  "total_tokens": 4721,
+  "reasoning_tokens": 1590,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Le atrae la curiosidad, pero desconfía del “ahorro garantizado” y del precio sin detalles."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Como facilitadora, cuestiona qué aporta: falta un ejemplo concreto y el precio le pesa."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Su alto escepticismo y sus pocos ingresos disponibles lo hacen dudar de la promesa."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa practicar un presupuesto de ejemplo antes de pagar; pide más concreción."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Alta afinidad y presión social: la idea de ahorrar le parece útil para compartir."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Su curiosidad es muy baja; el anuncio no le motiva a actuar."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Desconfía de la promesa de ahorro garantizado y quiere una explicación breve y clara."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Lee el anuncio, pero su baja apertura no la impulsa a probar la oferta."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa ahorrar, pero el anuncio no muestra el ejemplo concreto que necesita."
+  },
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "La promesa de ahorro garantizado le genera dudas; prefiere comprobar los detalles."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-04676\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Le atrae la curiosidad, pero desconfía del “ahorro garantizado” y del precio sin detalles.\"},{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Como facilitadora, cuestiona qué aporta: falta un ejemplo concreto y el precio le pesa.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Su alto escepticismo y sus pocos ingresos disponibles lo hacen dudar de la promesa.\"},{\"min_id\":\"MIN-0419-00995\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le interesa practicar un presupuesto de ejemplo antes de pagar; pide más concreción.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Alta afinidad y presión social: la idea de ahorrar le parece útil para compartir.\"},{\"min_id\":\"MIN-0419-01331\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Su curiosidad es muy baja; el anuncio no le motiva a actuar.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Desconfía de la promesa de ahorro garantizado y quiere una explicación breve y clara.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Lee el anuncio, pero su baja apertura no la impulsa a probar la oferta.\"},{\"min_id\":\"MIN-0419-03696\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa ahorrar, pero el anuncio no muestra el ejemplo concreto que necesita.\"},{\"min_id\":\"MIN-0419-04740\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"La promesa de ahorro garantizado le genera dudas; prefiere comprobar los detalles.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5n91p_ygv9nq",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2508,
+  "completion_tokens": 2213,
+  "total_tokens": 4721,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1590
+  }
+ }
+}

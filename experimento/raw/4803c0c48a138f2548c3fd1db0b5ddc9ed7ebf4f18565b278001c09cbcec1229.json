@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "4803c0c48a138f2548c3fd1db0b5ddc9ed7ebf4f18565b278001c09cbcec1229",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-08194",
+ "ids": [
+  "MIN-0419-08194"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "503cd2dc17ccc97e75a86a22b66777d758656cfe7444f5c0573439d3e8adb619",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:46.510Z",
+   "segundos": 2.897,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 276,
+    "total_tokens": 928,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 179
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 652,
+  "completion_tokens": 276,
+  "total_tokens": 928,
+  "reasoning_tokens": 179,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Escéptico ante «ahorro garantizado»: promesa hueca, sin ejemplo concreto, y 149 MXN pesa frente a sus 433 MXN disponibles."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-08194\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.08, \"reason\": \"Escéptico ante «ahorro garantizado»: promesa hueca, sin ejemplo concreto, y 149 MXN pesa frente a sus 433 MXN disponibles.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5peyy_c2vwd2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 652,
+  "completion_tokens": 276,
+  "total_tokens": 928,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 179
+  }
+ }
+}

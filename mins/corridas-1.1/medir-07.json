@@ -1,0 +1,661 @@
+{
+ "antes_despues": {
+  "edad": {
+   "mins_0_6": {
+    "18-29": 19.9,
+    "30-59": 52.1,
+    "60+": 28
+   },
+   "mins_0_7_con_peso": {
+    "18-29": 29.6,
+    "30-59": 57.1,
+    "60+": 13.3
+   },
+   "censo": {
+    "18-29": 29.6,
+    "30-59": 57.1,
+    "60+": 13.3
+   }
+  },
+  "lugar": {
+   "cdmx": {
+    "mins": 8.3
+   },
+   "ciudad_grande": {
+    "mins": 42.2
+   },
+   "ciudad_chica": {
+    "mins": 30
+   },
+   "rural": {
+    "mins": 19.6
+   }
+  },
+  "hogares": {
+   "0.6": {
+    "1": 15.5,
+    "2": 21.5,
+    "3": 22.2,
+    "4": 40.9,
+    "5+": 0
+   },
+   "0.7": {
+    "1": 13.8,
+    "2": 21.4,
+    "3": 22,
+    "4": 20.3,
+    "5+": 22.6
+   },
+   "enigh_2024": {
+    "1": 13.7,
+    "2": 21.7,
+    "3": 21.2,
+    "4": 21,
+    "5+": 22.4
+   },
+   "n_0_6": 5410,
+   "n_0_7": 5144
+  },
+  "ocupacion": {
+   "0.6": {
+    "18-24": {
+     "estudia": 53.6,
+     "independiente": 5.6,
+     "empleo": 29.4,
+     "sin_empleo": 11.5
+    },
+    "25-59": {
+     "empleo": 62,
+     "hogar": 11.6,
+     "sin_empleo": 8.6,
+     "independiente": 17.8
+    },
+    "60-66": {
+     "hogar": 11.3,
+     "independiente": 16.1,
+     "empleo": 33.5,
+     "retiro": 39
+    },
+    "67+": {
+     "independiente": 9.9,
+     "retiro": 81.1,
+     "hogar": 9
+    }
+   },
+   "0.7": {
+    "18-24": {
+     "estudia": 21.4,
+     "hogar": 15.6,
+     "empleo": 50.7,
+     "sin_empleo": 4.5,
+     "independiente": 3,
+     "limitacion": 3.3,
+     "patron": 1.5
+    },
+    "25-59": {
+     "empleo": 60.8,
+     "hogar": 17.5,
+     "independiente": 9.3,
+     "patron": 6.3,
+     "sin_empleo": 1.8,
+     "limitacion": 2.5,
+     "retiro": 1.2,
+     "estudia": 0.5
+    },
+    "60-66": {
+     "independiente": 15.4,
+     "hogar": 26.9,
+     "empleo": 27.6,
+     "patron": 8,
+     "retiro": 16.3,
+     "limitacion": 4.9,
+     "sin_empleo": 0.6,
+     "estudia": 0.3
+    },
+    "67+": {
+     "retiro": 27.1,
+     "hogar": 32.6,
+     "independiente": 9.4,
+     "empleo": 10.3,
+     "limitacion": 14.6,
+     "patron": 5.3,
+     "sin_empleo": 0.6,
+     "estudia": 0.1
+    }
+   }
+  },
+  "ingreso": {
+   "0.6": {
+    "mediana_hogar": 19005.650587500804,
+    "disponible_mediano": 5423.71701729489,
+    "negativos": 1.4
+   },
+   "0.7": {
+    "mediana_hogar": 22450.963626920173,
+    "disponible_mediano": 2792.667640823675,
+    "negativos": 28.9
+   },
+   "por_lugar": {
+    "cdmx": {
+     "hogares": 445,
+     "mediana": 29859.06342018,
+     "enigh_mediana_x_inpc": null,
+     "negativos": 27.2
+    },
+    "ciudad_grande": {
+     "hogares": 2173,
+     "mediana": 27063.651546721587,
+     "enigh_mediana_x_inpc": null,
+     "negativos": 23.1
+    },
+    "ciudad_chica": {
+     "hogares": 1559,
+     "mediana": 20386.283422420605,
+     "enigh_mediana_x_inpc": null,
+     "negativos": 30.1
+    },
+    "rural": {
+     "hogares": 967,
+     "mediana": 14062.448335568482,
+     "enigh_mediana_x_inpc": null,
+     "negativos": 41
+    }
+   }
+  },
+  "exposicion": {
+   "0.7_atencion_por_decil_pais": {
+    "1": 0.306,
+    "2": 0.303,
+    "3": 0.369,
+    "4": 0.369,
+    "5": 0.365,
+    "6": 0.367,
+    "7": 0.428,
+    "8": 0.418,
+    "9": 0.411,
+    "10": 0.478
+   },
+   "horas_por_decil": {
+    "1": 1.935,
+    "2": 2.019,
+    "3": 2.925,
+    "4": 3.053,
+    "5": 3.154,
+    "6": 3.297,
+    "7": 4.336,
+    "8": 4.321,
+    "9": 4.405,
+    "10": 5.819
+   }
+  }
+ },
+ "pruebas": [
+  {
+   "nombre": "lugar: reparto de Mins por lugar = Censo (dada su edad), ±2 puntos",
+   "pasa": true,
+   "detalle": "{\"cdmx\":[8.3,8.5],\"ciudad_grande\":[42.2,43],\"ciudad_chica\":[30,28.9],\"rural\":[19.6,19.6]}"
+  },
+  {
+   "nombre": "lugar: el ingreso mediano por hogar sube de rural a CDMX",
+   "pasa": true,
+   "detalle": "{\"cdmx\":29859.06342018,\"ciudad_grande\":27063.651546721587,\"ciudad_chica\":20386.283422420605,\"rural\":14062.448335568482}"
+  },
+  {
+   "nombre": "peso por edad: con el peso, la parte de 60+ = Censo (±1 punto)",
+   "pasa": true,
+   "detalle": "{\"mins_0_6\":{\"18-29\":19.9,\"30-59\":52.1,\"60+\":28},\"mins_0_7_con_peso\":{\"18-29\":29.6,\"30-59\":57.1,\"60+\":13.3},\"censo\":{\"18-29\":29.6,\"30-59\":57.1,\"60+\":13.3}}"
+  },
+  {
+   "nombre": "deciles: ingreso medio por lugar y decil = ENIGH 2024 × INPC (±1 %)",
+   "pasa": true,
+   "detalle": "error máximo 0 %"
+  },
+  {
+   "nombre": "margen: margen por lugar y decil = (monetario − gasto) / corriente (±0.01), con negativos",
+   "pasa": true,
+   "detalle": "error máximo 0.005"
+  },
+  {
+   "nombre": "margen: hay hogares con disponible negativo (ENIGH: 29 % gasta más de lo que recibe en efectivo)",
+   "pasa": true,
+   "detalle": "28.9 % (0.6: 1.4 %)"
+  },
+  {
+   "nombre": "patrimonio: vivienda propia por lugar = ENIGH 2024 (±3 puntos)",
+   "pasa": true,
+   "detalle": "{\"cdmx\":[58.4,58.9],\"ciudad_grande\":[66.3,65.1],\"ciudad_chica\":[70.2,70.7],\"rural\":[81.3,82.7]}"
+  },
+  {
+   "nombre": "patrimonio: colchón 0 → 1 → baja el temor al riesgo",
+   "pasa": true,
+   "detalle": "2000 en sentido, 0 al revés"
+  },
+  {
+   "nombre": "hogares: hay hogares de 5 o más (ENIGH: 22.4 %)",
+   "pasa": true,
+   "detalle": "22.6 % (0.6: 0 %)"
+  },
+  {
+   "nombre": "exposición: decil del país I → X → sube la probabilidad de ver el mensaje (Bolsillo)",
+   "pasa": true,
+   "detalle": "3000 en sentido, 0 al revés"
+  },
+  {
+   "nombre": "doble jornada (salud congelada): quien cuida y tiene trabajo pagado → baja el tiempo",
+   "pasa": true,
+   "detalle": "n = 1183, bajan 1150, suben 0"
+  },
+  {
+   "nombre": "supuesto de Alan (salud congelada): quien cuida sin trabajo pagado → sube el tiempo",
+   "pasa": true,
+   "detalle": "n = 651, suben 619, bajan 0"
+  },
+  {
+   "nombre": "cobertura: empleado enfermo grave, formalidad rural → CDMX → sube su disponible",
+   "pasa": true,
+   "detalle": "n = 25, 25 en sentido, 0 al revés"
+  },
+  {
+   "nombre": "política: media por lugar = PREP 2024 por sección (±0.03)",
+   "pasa": true,
+   "detalle": "{\"cdmx\":[0.545,0.539],\"ciudad_grande\":[0.579,0.582],\"ciudad_chica\":[0.578,0.582],\"rural\":[0.651,0.645]}"
+  },
+  {
+   "nombre": "política: no se correlaciona con el ingreso dentro del lugar (|ρ| < 0.1)",
+   "pasa": true,
+   "detalle": "[0.024,-0.009,-0.015,-0.023]"
+  },
+  {
+   "nombre": "escolaridad: secundaria → superior → sube el ingreso (vía la fórmula)",
+   "pasa": true,
+   "detalle": "multiplicador 0.91 → 1.484 (también en sensibilidad.mjs)"
+  },
+  {
+   "nombre": "salario mínimo: ningún empleado con piso gana menos de 1 SM",
+   "pasa": true,
+   "detalle": "645 Mins suben al piso (de 4761 con empleo)"
+  },
+  {
+   "nombre": "salario mínimo (informativa): ocupados hasta 1 SM y de 1 a 2 SM frente a la ENOE 3T-2026 (45.2 % y 32.5 %) y la ENIGH 2024 (29.6 % y 32.1 %)",
+   "pasa": true,
+   "detalle": "Mins: 40.4 % y 30.8 % (el ingreso de los Mins es total, no solo laboral)"
+  },
+  {
+   "nombre": "cola alta (0.9): la parte del 1 % de arriba = objetivo de la calibración ±3 puntos",
+   "pasa": true,
+   "detalle": "25.6 % frente a 25.6 % (factor del piso 2.574)"
+  },
+  {
+   "nombre": "cola alta: hay personas que ganan más que el ingreso medio de un hogar completo",
+   "pasa": true,
+   "detalle": "647 Mins ganan más que el hogar medio (36704 MXN); 182 más que el percentil 90 de los hogares"
+  },
+  {
+   "nombre": "negativos: parte de hogares con disponible < 0 = ENIGH (gasto > ingreso monetario) ±3 puntos",
+   "pasa": true,
+   "detalle": "28.9 % frente a 29.1 %"
+  },
+  {
+   "nombre": "hogares: cada tamaño (1, 2, 3, 4, 5+) = ENIGH 2024 ±3 puntos",
+   "pasa": true,
+   "detalle": "{\"1\":[13.8,13.7],\"2\":[21.4,21.7],\"3\":[22,21.2],\"4\":[20.3,21],\"5+\":[22.6,22.4]}"
+  }
+ ],
+ "deciles_lugar": {
+  "cdmx": [
+   {
+    "d": 1,
+    "oficial": 9009,
+    "simulado": 9009,
+    "margen_oficial": -0.215,
+    "margen_simulado": -0.22,
+    "hogares": 44
+   },
+   {
+    "d": 2,
+    "oficial": 14636,
+    "simulado": 14636,
+    "margen_oficial": -0.003,
+    "margen_simulado": 0,
+    "hogares": 45
+   },
+   {
+    "d": 3,
+    "oficial": 18686,
+    "simulado": 18686,
+    "margen_oficial": 0.068,
+    "margen_simulado": 0.067,
+    "hogares": 44
+   },
+   {
+    "d": 4,
+    "oficial": 22679,
+    "simulado": 22679,
+    "margen_oficial": 0.052,
+    "margen_simulado": 0.053,
+    "hogares": 45
+   },
+   {
+    "d": 5,
+    "oficial": 27465,
+    "simulado": 27465,
+    "margen_oficial": 0.145,
+    "margen_simulado": 0.144,
+    "hogares": 44
+   },
+   {
+    "d": 6,
+    "oficial": 32576,
+    "simulado": 32576,
+    "margen_oficial": 0.163,
+    "margen_simulado": 0.162,
+    "hogares": 45
+   },
+   {
+    "d": 7,
+    "oficial": 39781,
+    "simulado": 39781,
+    "margen_oficial": 0.18,
+    "margen_simulado": 0.179,
+    "hogares": 44
+   },
+   {
+    "d": 8,
+    "oficial": 49318,
+    "simulado": 49318,
+    "margen_oficial": 0.199,
+    "margen_simulado": 0.2,
+    "hogares": 45
+   },
+   {
+    "d": 9,
+    "oficial": 64479,
+    "simulado": 64479,
+    "margen_oficial": 0.269,
+    "margen_simulado": 0.27,
+    "hogares": 44
+   },
+   {
+    "d": 10,
+    "oficial": 123061,
+    "simulado": 123061,
+    "margen_oficial": 0.291,
+    "margen_simulado": 0.289,
+    "hogares": 45
+   }
+  ],
+  "ciudad_grande": [
+   {
+    "d": 1,
+    "oficial": 8746,
+    "simulado": 8746,
+    "margen_oficial": -0.188,
+    "margen_simulado": -0.189,
+    "hogares": 217
+   },
+   {
+    "d": 2,
+    "oficial": 13751,
+    "simulado": 13751,
+    "margen_oficial": 0.006,
+    "margen_simulado": 0.005,
+    "hogares": 217
+   },
+   {
+    "d": 3,
+    "oficial": 17305,
+    "simulado": 17305,
+    "margen_oficial": 0.074,
+    "margen_simulado": 0.072,
+    "hogares": 217
+   },
+   {
+    "d": 4,
+    "oficial": 20716,
+    "simulado": 20716,
+    "margen_oficial": 0.109,
+    "margen_simulado": 0.109,
+    "hogares": 218
+   },
+   {
+    "d": 5,
+    "oficial": 24282,
+    "simulado": 24282,
+    "margen_oficial": 0.152,
+    "margen_simulado": 0.152,
+    "hogares": 217
+   },
+   {
+    "d": 6,
+    "oficial": 28549,
+    "simulado": 28549,
+    "margen_oficial": 0.194,
+    "margen_simulado": 0.194,
+    "hogares": 217
+   },
+   {
+    "d": 7,
+    "oficial": 33765,
+    "simulado": 33765,
+    "margen_oficial": 0.227,
+    "margen_simulado": 0.227,
+    "hogares": 218
+   },
+   {
+    "d": 8,
+    "oficial": 40711,
+    "simulado": 40711,
+    "margen_oficial": 0.262,
+    "margen_simulado": 0.262,
+    "hogares": 217
+   },
+   {
+    "d": 9,
+    "oficial": 51765,
+    "simulado": 51765,
+    "margen_oficial": 0.279,
+    "margen_simulado": 0.279,
+    "hogares": 217
+   },
+   {
+    "d": 10,
+    "oficial": 96842,
+    "simulado": 96842,
+    "margen_oficial": 0.355,
+    "margen_simulado": 0.358,
+    "hogares": 218
+   }
+  ],
+  "ciudad_chica": [
+   {
+    "d": 1,
+    "oficial": 6375,
+    "simulado": 6375,
+    "margen_oficial": -0.302,
+    "margen_simulado": -0.301,
+    "hogares": 155
+   },
+   {
+    "d": 2,
+    "oficial": 10153,
+    "simulado": 10153,
+    "margen_oficial": -0.07,
+    "margen_simulado": -0.071,
+    "hogares": 156
+   },
+   {
+    "d": 3,
+    "oficial": 12829,
+    "simulado": 12829,
+    "margen_oficial": 0.014,
+    "margen_simulado": 0.013,
+    "hogares": 156
+   },
+   {
+    "d": 4,
+    "oficial": 15455,
+    "simulado": 15455,
+    "margen_oficial": 0.076,
+    "margen_simulado": 0.076,
+    "hogares": 156
+   },
+   {
+    "d": 5,
+    "oficial": 18271,
+    "simulado": 18271,
+    "margen_oficial": 0.11,
+    "margen_simulado": 0.11,
+    "hogares": 156
+   },
+   {
+    "d": 6,
+    "oficial": 21468,
+    "simulado": 21468,
+    "margen_oficial": 0.153,
+    "margen_simulado": 0.153,
+    "hogares": 156
+   },
+   {
+    "d": 7,
+    "oficial": 25278,
+    "simulado": 25278,
+    "margen_oficial": 0.177,
+    "margen_simulado": 0.177,
+    "hogares": 156
+   },
+   {
+    "d": 8,
+    "oficial": 30485,
+    "simulado": 30485,
+    "margen_oficial": 0.241,
+    "margen_simulado": 0.241,
+    "hogares": 156
+   },
+   {
+    "d": 9,
+    "oficial": 38807,
+    "simulado": 38807,
+    "margen_oficial": 0.274,
+    "margen_simulado": 0.275,
+    "hogares": 156
+   },
+   {
+    "d": 10,
+    "oficial": 70429,
+    "simulado": 70429,
+    "margen_oficial": 0.376,
+    "margen_simulado": 0.377,
+    "hogares": 156
+   }
+  ],
+  "rural": [
+   {
+    "d": 1,
+    "oficial": 3988,
+    "simulado": 3988,
+    "margen_oficial": -0.541,
+    "margen_simulado": -0.545,
+    "hogares": 96
+   },
+   {
+    "d": 2,
+    "oficial": 6597,
+    "simulado": 6597,
+    "margen_oficial": -0.164,
+    "margen_simulado": -0.166,
+    "hogares": 97
+   },
+   {
+    "d": 3,
+    "oficial": 8565,
+    "simulado": 8565,
+    "margen_oficial": -0.053,
+    "margen_simulado": -0.053,
+    "hogares": 97
+   },
+   {
+    "d": 4,
+    "oficial": 10386,
+    "simulado": 10386,
+    "margen_oficial": 0.025,
+    "margen_simulado": 0.028,
+    "hogares": 96
+   },
+   {
+    "d": 5,
+    "oficial": 12367,
+    "simulado": 12367,
+    "margen_oficial": 0.042,
+    "margen_simulado": 0.041,
+    "hogares": 97
+   },
+   {
+    "d": 6,
+    "oficial": 14624,
+    "simulado": 14624,
+    "margen_oficial": 0.102,
+    "margen_simulado": 0.101,
+    "hogares": 97
+   },
+   {
+    "d": 7,
+    "oficial": 17413,
+    "simulado": 17413,
+    "margen_oficial": 0.149,
+    "margen_simulado": 0.148,
+    "hogares": 96
+   },
+   {
+    "d": 8,
+    "oficial": 21297,
+    "simulado": 21297,
+    "margen_oficial": 0.215,
+    "margen_simulado": 0.215,
+    "hogares": 97
+   },
+   {
+    "d": 9,
+    "oficial": 27484,
+    "simulado": 27484,
+    "margen_oficial": 0.263,
+    "margen_simulado": 0.264,
+    "hogares": 97
+   },
+   {
+    "d": 10,
+    "oficial": 51467,
+    "simulado": 51467,
+    "margen_oficial": 0.389,
+    "margen_simulado": 0.387,
+    "hogares": 97
+   }
+  ]
+ },
+ "salario_minimo": {
+  "ocupados_hasta_1": 40.4,
+  "de_1_a_2": 30.8,
+  "enoe": {
+   "hasta_1": 0.452,
+   "de_1_a_2": 0.325,
+   "sin_ingreso": 0.046,
+   "no_especificado": 0.09,
+   "fuente": "INEGI, ENOE 3T-2026, boletín 703/26 (salarios mínimos equivalentes, base enero de 2026; originales/inegi-enoe-3t2026-boletin.pdf)"
+  },
+  "enigh_2024": {
+   "hasta_1": 0.296,
+   "de_1_a_2": 0.321,
+   "sin_ingreso": 0.223,
+   "formal_hasta_1": 0.165
+  },
+  "en_piso": 645
+ },
+ "cola_alta": {
+  "top1_pct": 25.6,
+  "top1_enigh": 7.3,
+  "top1_wid": 25.6,
+  "max": 7010836,
+  "ingreso_medio_hogar": 36704,
+  "personas_mas_que_hogar_medio": 647,
+  "personas_mas_que_p90_hogar": 182
+ }
+}

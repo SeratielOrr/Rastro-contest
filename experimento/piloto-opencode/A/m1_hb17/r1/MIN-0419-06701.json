@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-06701",
+ "ids": [
+  "MIN-0419-06701"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "94a981df8a51043adbf2b8edb3b085cda93bcb36da005324e3a6da4228dfaafe",
+ "bytes_prompt": 2141,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 33.714,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 87,
+    "reasoning": 375,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00031289999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-06701\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.6, \"reason\": \"Le llama la atención el ejemplo práctico; curiosidad alta y precio asequible, pero su pereza y baja presión social la frenan de compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le llama la atención el ejemplo práctico; curiosidad alta y precio asequible, pero su pereza y baja presión social la frenan de compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

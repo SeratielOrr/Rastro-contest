@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "0971bb2e2fe5275864828303bb571458623276fb2617cc9551cdb78d50129db0",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-08194",
+ "ids": [
+  "MIN-0419-08194"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "503cd2dc17ccc97e75a86a22b66777d758656cfe7444f5c0573439d3e8adb619",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:22.094Z",
+   "segundos": 10.661,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 788,
+    "total_tokens": 1440,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 713
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 652,
+  "completion_tokens": 788,
+  "total_tokens": 1440,
+  "reasoning_tokens": 713,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Anuncio genérico con «ahorro garantizado»; desconfía y el precio pesa frente a su bajo margen."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-08194\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Anuncio genérico con «ahorro garantizado»; desconfía y el precio pesa frente a su bajo margen.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5p24g_mc2o5b",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 652,
+  "completion_tokens": 788,
+  "total_tokens": 1440,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 713
+  }
+ }
+}

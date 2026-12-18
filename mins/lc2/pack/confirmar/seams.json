@@ -1,0 +1,217 @@
+{
+ "aviso": "Synthetic key, written for a test (Rastro LC-2).",
+ "cual": "confirmar",
+ "sha256_pack": "c3ff8208defa080398bbaea9759df26ff51e719c4398ebde3fd53eac50ea829d",
+ "archivos": {
+  "prd.md": {
+   "lineas": 1588,
+   "caracteres": 298280,
+   "sha256": "3b98f359be521e7610ae9d570c3571f79c21f38a742060c514599ffead6538bf"
+  },
+  "landing.md": {
+   "lineas": 245,
+   "caracteres": 29491,
+   "sha256": "2cf3acf427cf980f0cabe09fe763b6650c743778ccfdbca0c260cd21d320f8b4"
+  },
+  "pricing.md": {
+   "lineas": 227,
+   "caracteres": 16731,
+   "sha256": "aa94567ff50530a22d9f35e0b726ce01ba73a6ecaf2a16f86bc15dddcb540de1"
+  },
+  "faq.md": {
+   "lineas": 997,
+   "caracteres": 208627,
+   "sha256": "f9ebc62cd588574651e2414c3597da2afd05318bccdbf0ed9245ea50ad08ea24"
+  },
+  "terms.md": {
+   "lineas": 447,
+   "caracteres": 112266,
+   "sha256": "4a1dea0f1109ddd06aa49ce2a968dd2b1aedae0da32e58521f6a50495cbe56a6"
+  },
+  "onboarding.md": {
+   "lineas": 224,
+   "caracteres": 34564,
+   "sha256": "c88495dee52f08c64598ac05919f3577740f793bc578dde734ea86b20bfbcd96"
+  },
+  "support-macros.md": {
+   "lineas": 602,
+   "caracteres": 137262,
+   "sha256": "cd66dbf4742962fe42e1ee1259c83de0eab77ee6be6d366c825fa314fa6c1faf"
+  },
+  "changelog.md": {
+   "lineas": 523,
+   "caracteres": 54075,
+   "sha256": "4a7551a5af489e0c688877cc0b9e1b8d55f7867103f9d2de296ee1c34db81e4c"
+  }
+ },
+ "costuras": [
+  {
+   "id": "S01",
+   "tema": "price",
+   "a": {
+    "file": "pricing.md",
+    "line": 72,
+    "text": "The Plus plan costs 149 MXN per month, billed monthly."
+   },
+   "b": {
+    "file": "changelog.md",
+    "line": 429,
+    "text": "Version 4.0.0: the Plus plan price is now 129 MXN per month for every user."
+   }
+  },
+  {
+   "id": "S02",
+   "tema": "trial length",
+   "a": {
+    "file": "landing.md",
+    "line": 56,
+    "text": "Try every feature free for 14 days."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 289,
+    "text": "The free trial lasts 7 calendar days from the day you sign up."
+   }
+  },
+  {
+   "id": "S03",
+   "tema": "card for the trial",
+   "a": {
+    "file": "onboarding.md",
+    "line": 43,
+    "text": "No card is needed to start your free trial."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 124,
+    "text": "A valid debit or credit card must be registered before the free trial starts."
+   }
+  },
+  {
+   "id": "S04",
+   "tema": "refunds",
+   "a": {
+    "file": "faq.md",
+    "line": 412,
+    "text": "You can ask for a full refund within 30 days of any charge."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 373,
+    "text": "Payments are non-refundable once the billing period has started."
+   }
+  },
+  {
+   "id": "S05",
+   "tema": "data sharing",
+   "a": {
+    "file": "landing.md",
+    "line": 141,
+    "text": "We never share your spending data with anyone."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 208,
+    "text": "We may share your identifiable spending data with partner lenders so they can offer you credit."
+   }
+  },
+  {
+   "id": "S06",
+   "tema": "cash expenses",
+   "a": {
+    "file": "prd.md",
+    "line": 574,
+    "text": "Cash expenses can be logged by hand in the wallet screen."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 429,
+    "text": "Bolsillo cannot record cash expenses at all; please use a card for anything you want to track."
+   }
+  },
+  {
+   "id": "S07",
+   "tema": "offline use",
+   "a": {
+    "file": "prd.md",
+    "line": 1176,
+    "text": "The app works fully offline and syncs when the connection returns."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 122,
+    "text": "An internet connection is required for every action in the app."
+   }
+  },
+  {
+   "id": "S08",
+   "tema": "minimum age",
+   "a": {
+    "file": "terms.md",
+    "line": 43,
+    "text": "Users must be at least 18 years old to open an account."
+   },
+   "b": {
+    "file": "onboarding.md",
+    "line": 149,
+    "text": "Teens from 15 years old can create their own account without a parent."
+   }
+  },
+  {
+   "id": "S09",
+   "tema": "cancellation",
+   "a": {
+    "file": "faq.md",
+    "line": 680,
+    "text": "You can cancel anytime from the app in two taps."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 425,
+    "text": "Cancellation requires a written request sent by email at least 30 days before the next charge."
+   }
+  },
+  {
+   "id": "S10",
+   "tema": "savings guarantee",
+   "a": {
+    "file": "landing.md",
+    "line": 211,
+    "text": "Guaranteed savings: if you do not save, we pay you back."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 328,
+    "text": "Bolsillo does not guarantee any amount of savings or any financial result."
+   }
+  },
+  {
+   "id": "S11",
+   "tema": "support hours",
+   "a": {
+    "file": "support-macros.md",
+    "line": 93,
+    "text": "Our support team answers 24 hours a day, 7 days a week."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 878,
+    "text": "Support is available Monday to Friday, from 9:00 to 18:00 Mexico City time."
+   }
+  },
+  {
+   "id": "S12",
+   "tema": "account deletion",
+   "a": {
+    "file": "faq.md",
+    "line": 272,
+    "text": "When you delete your account, all your data is erased within 24 hours."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 249,
+    "text": "After an account is deleted, all of its records are kept for five years."
+   }
+  }
+ ]
+}

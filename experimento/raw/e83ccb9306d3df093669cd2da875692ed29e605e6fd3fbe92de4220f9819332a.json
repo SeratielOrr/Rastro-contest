@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "e83ccb9306d3df093669cd2da875692ed29e605e6fd3fbe92de4220f9819332a",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-08626",
+ "ids": [
+  "MIN-0419-08626"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "e8ca124c8a0c7ddd9fc41d20a4530eae9a2faab37b4c5db2d30fee12badabb6c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "ec55f8a2d388d849215db878fd175a7b067e290dd57cf2c24718808c59ca4e1d",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:26:49.516Z",
+   "segundos": 1.567,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 91,
+    "total_tokens": 656,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 20
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 565,
+  "completion_tokens": 91,
+  "total_tokens": 656,
+  "reasoning_tokens": 20,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa la educación financiera y valora la claridad, pero el mensaje «ahorro garantizado» le resulta poco creíble; con 369 MXN disponibles, prefiere revisar detalles antes de involucrarse.",
+ "texto": "{\"min_id\": \"MIN-0419-08626\", \"reason\": \"Le interesa la educación financiera y valora la claridad, pero el mensaje «ahorro garantizado» le resulta poco creíble; con 369 MXN disponibles, prefiere revisar detalles antes de involucrarse.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ygci_ujwp2l",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 565,
+  "completion_tokens": 91,
+  "total_tokens": 656,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 20
+  }
+ }
+}

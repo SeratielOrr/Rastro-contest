@@ -1,0 +1,51 @@
+{
+ "corrida": "bolsillo-b",
+ "regla": "C3: IC bootstrap 95 % excluye 0 y permutación p < 0.05 con Holm; dirección esperada",
+ "pruebas": [
+  {
+   "prueba": "hueco precio: Q1 > Q5",
+   "n1": 2001,
+   "n2": 1999,
+   "parte1": 0.459,
+   "parte2": 0.054,
+   "dif": 0.405,
+   "ic95": [
+    0.38,
+    0.43
+   ],
+   "p": 0.0005,
+   "p_holm": 0.0015,
+   "pasa": true
+  },
+  {
+   "prueba": "hueco desconfianza_fraude: colonia insegura > segura",
+   "n1": 3525,
+   "n2": 6475,
+   "parte1": 0.3,
+   "parte2": 0.156,
+   "dif": 0.144,
+   "ic95": [
+    0.124,
+    0.163
+   ],
+   "p": 0.0005,
+   "p_holm": 0.0015,
+   "pasa": true
+  },
+  {
+   "prueba": "hueco precio o ingreso_irregular: zona baja > zona alta",
+   "n1": 1549,
+   "n2": 1766,
+   "parte1": 0.464,
+   "parte2": 0.161,
+   "dif": 0.304,
+   "ic95": [
+    0.27,
+    0.335
+   ],
+   "p": 0.0005,
+   "p_holm": 0.0015,
+   "pasa": true
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "638c0d898a63d34935903dd086df42b6b4739be89de0c9e06dd63e2eaad0ac38",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-02786",
+ "ids": [
+  "MIN-0419-02786"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "1c59d966ff57b41dc5a1727f2339883bc6bc19412473d41e3b0691e61f1adc13",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:39.772Z",
+   "segundos": 3.166,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 288,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 191
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 660,
+  "completion_tokens": 288,
+  "total_tokens": 948,
+  "reasoning_tokens": 191,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.7,
+   "reason": "Le interesa aprender y ahorrar; el ejemplo concreto le atrae y el precio le alcanza. Valora su privacidad, así que comenta pero no comparte."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-02786\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.7, \"reason\": \"Le interesa aprender y ahorrar; el ejemplo concreto le atrae y el precio le alcanza. Valora su privacidad, así que comenta pero no comparte.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5nzom_pxlwy3",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 660,
+  "completion_tokens": 288,
+  "total_tokens": 948,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 191
+  }
+ }
+}

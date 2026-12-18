@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "c7aa268b3a67a9bddadd76043e36425fce616357552820f537b5589e59ac4e9d",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-07436",
+ "ids": [
+  "MIN-0419-07436"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "23cc804587375f2a12305370fb2804a0b797205d42d2e882edb1ac755fe9e1d2",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:07.071Z",
+   "segundos": 4.878,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 466,
+    "total_tokens": 1123,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 375
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 657,
+  "completion_tokens": 466,
+  "total_tokens": 1123,
+  "reasoning_tokens": 375,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.38,
+   "reason": "Le interesa un primer paso sencillo, pero el anuncio es vago y no explica privacidad ni funcionamiento; 'ahorro garantizado' genera dudas y probablemente solo lo lee."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.38,\"reason\":\"Le interesa un primer paso sencillo, pero el anuncio es vago y no explica privacidad ni funcionamiento; 'ahorro garantizado' genera dudas y probablemente solo lo lee.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5kr6b_cyprlb",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 657,
+  "completion_tokens": 466,
+  "total_tokens": 1123,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 375
+  }
+ }
+}

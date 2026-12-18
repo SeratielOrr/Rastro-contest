@@ -1,0 +1,56 @@
+{
+ "name": "sector-read",
+ "prompt_version": "sector-read-v3",
+ "run": "bolsillo-a-1.1c",
+ "model": "subq-savant-1.4",
+ "model_returned": "subq-savant-1.4",
+ "account_label": "SubQ 3",
+ "fingerprint": "d33c2069d6c29a0107da6af954083743445f78129fe514c8ed3ca65cb96be39f",
+ "sha256_request": "a0442a3200354b0f9ac5a303d6e5d49e3a9d5f253e46537ea3828b694a36325c",
+ "sha256_input": "888d910c1ea8f7971d0971a55f7545c930b68c3402f324a6d5e2308c12f1bf0f",
+ "sha256_response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "input_chars": 2265748,
+ "rows": 10000,
+ "usage": {
+  "prompt_tokens": 862586,
+  "completion_tokens": 24000,
+  "total_tokens": 886586,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 24000
+  }
+ },
+ "reasoning_effort": "medium",
+ "finish_reason": "length",
+ "status": "truncado",
+ "attempts": [
+  {
+   "n": 0,
+   "started": "2026-12-14T03:44:23.823Z",
+   "seconds": 0.584,
+   "http": 429,
+   "error": "http_429: {\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.\",\"type\":\"rate_limit_error\",\"code\":\"rate_limit_exceeded\"}",
+   "usage": null
+  },
+  {
+   "n": 1,
+   "started": "2026-12-14T03:44:25.524Z",
+   "seconds": 186.915,
+   "http": 200,
+   "error": null,
+   "usage": {
+    "prompt_tokens": 862586,
+    "completion_tokens": 24000,
+    "total_tokens": 886586,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 24000
+    }
+   }
+  }
+ ]
+}

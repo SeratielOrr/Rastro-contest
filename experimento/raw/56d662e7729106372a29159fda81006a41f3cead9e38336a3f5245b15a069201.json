@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "56d662e7729106372a29159fda81006a41f3cead9e38336a3f5245b15a069201",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-07969",
+ "ids": [
+  "MIN-0419-07969"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "dfadcd22585670c66ed22afa2153f1853f13112b36c7573a7e3546bd9692c23d",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "3402b495a94c45626431fc9bba1a115ea4dc818e013c3bfd0489883785c09ce1",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:12.254Z",
+   "segundos": 2.235,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": "reason",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 99,
+    "total_tokens": 670,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 33
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 571,
+  "completion_tokens": 99,
+  "total_tokens": 670,
+  "reasoning_tokens": 33,
+  "cached_tokens": 256
+ },
+ "estado_final": "invalido",
+ "motivo": "reason",
+ "reason": null,
+ "texto": "{\"min_id\": \"MIN-0419-07969\", \"reason\": \"Su escepticismo alto (0.88) y la baja presión social la llevan a no prestar atención a una publicación vaga que solo repite el llamado, sin explicación breve ni detalle del precio.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl608pf_dqkxph",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 571,
+  "completion_tokens": 99,
+  "total_tokens": 670,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 33
+  }
+ }
+}

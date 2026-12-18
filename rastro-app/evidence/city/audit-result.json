@@ -1,0 +1,187 @@
+{
+  "version": "nimbo-auditoria-1",
+  "rules": "0.1",
+  "run": "n419-498d5f02f39e58d4",
+  "seed": 419,
+  "population": 10000,
+  "headlines": {
+    "A": "Las fotos de tu grupo, incluso sin internet.",
+    "B": "Guarda sin internet. Comparte al reconectarte."
+  },
+  "question": "¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?",
+  "worldSha256": "a67f7c9c44f1109f053287854f5c1c7e76d3ea150c1ee7be97f096fb635ef45b",
+  "eventsSha256": {
+    "A": "bed1154977d25bc33af858f894ef03d1b3e10f6687b7bd359d1df33e2052729c",
+    "B": "ef7ed0f3b6e9cebae86dcfb1013357bb89a56b4d6fd83834e62d581aa7879abe"
+  },
+  "A": {
+    "headline": "Las fotos de tu grupo, incluso sin internet.",
+    "messages": 554,
+    "threads": 497,
+    "initial": 6000,
+    "impressions": 7282,
+    "reach": 6528,
+    "social": 1282,
+    "firstSocial": 528,
+    "firstCross": 15
+  },
+  "B": {
+    "headline": "Guarda sin internet. Comparte al reconectarte.",
+    "messages": 551,
+    "threads": 495,
+    "initial": 6000,
+    "impressions": 7275,
+    "reach": 6523,
+    "social": 1275,
+    "firstSocial": 523,
+    "firstCross": 15
+  },
+  "chars": 153296,
+  "bytes": 158205,
+  "promptSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+  "responseSha256": "fe7ed4ae74ffc74b533f4e8aa78c76b31aa5ed69ce227b168a26c8f2855a3a4e",
+  "analysis": {
+    "lectura": "Dato: en ambas cadenas el único cruce de barrio es el último mensaje, de una persona de foto que responde a alguien de fest con una pregunta genérica; A repite el titular sobre fotos sin internet y B el que separa guardar de compartir. Conjetura: no se ve una fricción temática explícita sobre guardar o compartir, sino una duda de funcionamiento que no distingue el guardado local del envío tras sincronizar.",
+    "alternativa": "Otra interpretación es que el cruce fest→foto no sea la causa: la plantilla de pregunta sería igual en cualquier barrio y el titular, no el barrio, explicaría la diferencia entre A y B. También podría tratarse de una duda real sobre el mecanismo, no de incomprensión demostrada.",
+    "prueba": "Probar con personas de fest y foto un caso concreto: pedirles que expliquen qué pasa si guardan una foto sin conexión y cuándo la recibirán otras personas al compartirla, antes y después de reconectar. Convendría preguntar qué parte del titular les resulta ambigua y comparar A/B sin cambiar nada más.",
+    "limite": "Las plantillas y los fragmentos del anuncio impiden saber si la persona entendió, si discrepa o si solo repite el titular; una pregunta genérica no prueba incomprensión. Tampoco permiten atribuir la diferencia a un barrio en lugar del texto del titular."
+  },
+  "chains": [
+    {
+      "arm": "A",
+      "links": [
+        {
+          "id": "a1222",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "a1222",
+            "arm": "A",
+            "thread": "ha1222",
+            "parent": null,
+            "round": 1,
+            "person": "p00654",
+            "community": "fest",
+            "action": "ask",
+            "deliveries": 3,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+          }
+        },
+        {
+          "id": "a17669",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "a17669",
+            "arm": "A",
+            "thread": "ha1222",
+            "parent": "a1222",
+            "round": 2,
+            "person": "p01891",
+            "community": "fest",
+            "action": "ask",
+            "deliveries": 4,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+          }
+        },
+        {
+          "id": "a19951",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "a19951",
+            "arm": "A",
+            "thread": "ha1222",
+            "parent": "a17669",
+            "round": 3,
+            "person": "p05551",
+            "community": "foto",
+            "action": "ask",
+            "deliveries": 2,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+          }
+        }
+      ],
+      "crossing": true,
+      "complete": true
+    },
+    {
+      "arm": "B",
+      "links": [
+        {
+          "id": "b1222",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "b1222",
+            "arm": "B",
+            "thread": "hb1222",
+            "parent": null,
+            "round": 1,
+            "person": "p00654",
+            "community": "fest",
+            "action": "ask",
+            "deliveries": 3,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+          }
+        },
+        {
+          "id": "b17628",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "b17628",
+            "arm": "B",
+            "thread": "hb1222",
+            "parent": "b1222",
+            "round": 2,
+            "person": "p01891",
+            "community": "fest",
+            "action": "ask",
+            "deliveries": 4,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+          }
+        },
+        {
+          "id": "b19897",
+          "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+          "exact": true,
+          "linked": true,
+          "source": {
+            "id": "b19897",
+            "arm": "B",
+            "thread": "hb1222",
+            "parent": "b17628",
+            "round": 3,
+            "person": "p05551",
+            "community": "foto",
+            "action": "ask",
+            "deliveries": 2,
+            "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+          }
+        }
+      ],
+      "crossing": true,
+      "complete": true
+    }
+  ],
+  "eligiblePairs": 1,
+  "abstained": false,
+  "matched": true,
+  "verifiedPair": true,
+  "exact": 6,
+  "total": 6,
+  "accuracy": 1,
+  "valid": true,
+  "errors": [],
+  "limitations": [
+    "La validación cubre citas literales, orden de padres, cruce final, identidad y ronda entre mundos. El contenido de la interpretación requiere revisión humana.",
+    "Una pareja sintética y una semilla no estiman el comportamiento de clientes. Las plantillas reutilizan partes del anuncio y no prueban comprensión, ventas ni causalidad.",
+    "El registro no contiene datos de perfiles personales. Los hashes identifican archivos locales y no acreditan una llamada al proveedor."
+  ]
+}

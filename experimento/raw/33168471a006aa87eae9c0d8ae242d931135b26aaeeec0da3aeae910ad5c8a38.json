@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "33168471a006aa87eae9c0d8ae242d931135b26aaeeec0da3aeae910ad5c8a38",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-03696",
+ "ids": [
+  "MIN-0419-03696"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "569ffe378a7f0be499a80c3c3801fc3642226136c9385eaf201a1bb9335ba8e0",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:38.364Z",
+   "segundos": 7.588,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 666,
+    "completion_tokens": 578,
+    "total_tokens": 1244,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 489
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 666,
+  "completion_tokens": 578,
+  "total_tokens": 1244,
+  "reasoning_tokens": 489,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.68,
+   "reason": "Le interesa practicar el ahorro con ejemplos concretos y el precio cabe en su presupuesto; comenta con interés, pero no comparte por su preferencia de privacidad."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-03696\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.68,\"reason\":\"Le interesa practicar el ahorro con ejemplos concretos y el precio cabe en su presupuesto; comenta con interés, pero no comparte por su preferencia de privacidad.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5pcaz_9rye4y",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 666,
+  "completion_tokens": 578,
+  "total_tokens": 1244,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 489
+  }
+ }
+}

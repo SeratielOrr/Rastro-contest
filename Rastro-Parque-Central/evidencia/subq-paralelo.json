@@ -1,0 +1,81 @@
+{
+  "fecha": "2026-12-12",
+  "paralelismo": 3,
+  "ventana_segundos": 343.44,
+  "coste_estimado_usd": 0.03867642,
+  "nota": "Telemetría de OpenCode para desarrollo. No acredita el importe facturado. Sin uso en ejecución del simulador.",
+  "trabajos": [
+    {
+      "encargo": "voices",
+      "origen": "OpenCode 2.5.1",
+      "modelo_solicitado": "subq/subq-savant-1.4",
+      "fin": "stop",
+      "segundos": 82.6,
+      "solicitud": "encargos/subq-voices.txt",
+      "sha256_solicitud": "6ab41dbc40d4d9ab1de7b0c066c60d61309977230e04c3d89284dcd989f2def8",
+      "respuesta": "docs/subq/voices.txt",
+      "sha256_respuesta": "787f9442fb8c216cb33cdbe76487b77fd1489c192acc7f7592392506e42a95e0",
+      "integrado": "src/scheduler/voices.ts",
+      "sha256_integrado": "6bbf9d49761d805753858887f464eafc85e9f53d430487c92ea11389a4642b2b",
+      "revision": "Se valida la entrada también con cupo cero y se rechazan rondas no positivas.",
+      "tokens": {
+        "input": 2615,
+        "output": 1075,
+        "reasoning": 9135,
+        "cache": {
+          "read": 8320,
+          "write": 0
+        }
+      },
+      "coste_estimado_usd": 0.0054497
+    },
+    {
+      "encargo": "cascades",
+      "origen": "OpenCode 2.5.1",
+      "modelo_solicitado": "subq/subq-savant-1.4",
+      "fin": "stop",
+      "segundos": 343.44,
+      "solicitud": "encargos/subq-cascades.txt",
+      "sha256_solicitud": "476a34ad58260f11175e7acdbc60f2578d46e6e1c8641e9ae362cdcc17473e50",
+      "respuesta": "docs/subq/cascades.txt",
+      "sha256_respuesta": "84d6453f390d27af46778b04aec380b06260da8836e37f5418eb66f44b82be67",
+      "integrado": "src/metrics/cascades.ts",
+      "sha256_integrado": "e2e20f150bd179ffa38463ab94f03dd08741353c2fdf1ae6c9e3f06726ec511f",
+      "revision": "Se exigen secuencias y rondas enteras positivas.",
+      "tokens": {
+        "input": 10751,
+        "output": 1304,
+        "reasoning": 35978,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "coste_estimado_usd": 0.01971866
+    },
+    {
+      "encargo": "critique",
+      "origen": "OpenCode 2.5.1",
+      "modelo_solicitado": "subq/subq-savant-1.4",
+      "fin": "stop",
+      "segundos": 245.46,
+      "solicitud": "encargos/subq-critique.txt",
+      "sha256_solicitud": "432251758e6695db8b0e6714dd1689c20734fa105bca669906d1802c0b55c383",
+      "respuesta": "docs/subq/critique.txt",
+      "sha256_respuesta": "1f1704d611b33ef46be3b65aef719a2cd5f3deadd17a879f6239e6a7be88b09d",
+      "integrado": "src/critique/check.ts",
+      "sha256_integrado": "b655e6aa38b38f02a852e6a608abf5bffcd525c53be40a493b6ede88cde40dc3",
+      "revision": "Se corrigió la condición de abstención. Solo evidence con hallazgos e insufficient sin hallazgos son válidos.",
+      "tokens": {
+        "input": 10750,
+        "output": 1127,
+        "reasoning": 23734,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "coste_estimado_usd": 0.01350806
+    }
+  ]
+}

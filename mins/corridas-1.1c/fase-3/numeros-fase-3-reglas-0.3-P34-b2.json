@@ -1,0 +1,854 @@
+{
+ "reglas": "1.1c",
+ "forma": "GH",
+ "N4": 1.969,
+ "moda": 0.397,
+ "M4": 0.448,
+ "reves": [
+  {
+   "prueba": "S2",
+   "id": "MIN-0419-05826",
+   "d": 0.016,
+   "despues": {
+    "alc": true,
+    "f": 0.225,
+    "sb": 0.327
+   },
+   "antes": {
+    "alc": true,
+    "f": 0.176,
+    "sb": 0.327
+   }
+  }
+ ],
+ "N1": {
+  "S1 ingreso ×2 → sube la intención en el servicio de 399 MXN": {
+   "n": 100,
+   "en_sentido": 71,
+   "al_reves": 4,
+   "pct": 0.947,
+   "efecto": 0.009,
+   "ic95": [
+    0.004,
+    0.015
+   ],
+   "pasa": true
+  },
+  "S2 ingreso ×2 → baja la intención en el ingreso extra": {
+   "n": 100,
+   "en_sentido": 56,
+   "al_reves": 1,
+   "pct": 0.982,
+   "efecto": -0.003,
+   "ic95": [
+    -0.006,
+    -0.001
+   ],
+   "pasa": true
+  },
+  "S3 avaricia +30 → baja la intención en el servicio de 399 MXN": {
+   "n": 100,
+   "en_sentido": 60,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": -0.002,
+   "ic95": [
+    -0.003,
+    -0.001
+   ],
+   "pasa": true
+  },
+  "S4 pereza +30 → baja la intención en el ingreso extra": {
+   "n": 100,
+   "en_sentido": 85,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": -0.012,
+   "ic95": [
+    -0.016,
+    -0.008
+   ],
+   "pasa": true
+  },
+  "S5 pereza +30 → sube la intención en compras sin esfuerzo": {
+   "n": 100,
+   "en_sentido": 66,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.011,
+   "ic95": [
+    0.008,
+    0.014
+   ],
+   "pasa": true
+  },
+  "S6 una persona más a cargo → sube el valor de ahorrar tiempo (servicio de 399 MXN)": {
+   "n": 100,
+   "en_sentido": 72,
+   "al_reves": 1,
+   "pct": 0.986,
+   "efecto": 0.024,
+   "ic95": [
+    0.02,
+    0.03
+   ],
+   "pasa": true
+  },
+  "S7 edad 25 → 45 → sube la intención en el servicio que ahorra tiempo": {
+   "n": 100,
+   "en_sentido": 68,
+   "al_reves": 7,
+   "pct": 0.907,
+   "efecto": 0.038,
+   "ic95": [
+    0.018,
+    0.064
+   ],
+   "pasa": true
+  },
+  "S8 edad 45 → 70 → sube el valor de ahorrar esfuerzo (compras sin esfuerzo)": {
+   "n": 100,
+   "en_sentido": 100,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.124,
+   "ic95": [
+    0.116,
+    0.133
+   ],
+   "pasa": true
+  },
+  "S9 escepticismo +0.3 → baja la intención en Bolsillo (anuncio A)": {
+   "n": 100,
+   "en_sentido": 76,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": -0.005,
+   "ic95": [
+    -0.006,
+    -0.003
+   ],
+   "pasa": true
+  },
+  "S10 sensibilidad al precio +0.3 → baja la intención en Bolsillo (anuncio A)": {
+   "n": 100,
+   "en_sentido": 76,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": -0.001,
+   "ic95": [
+    -0.002,
+    -0.001
+   ],
+   "pasa": true
+  },
+  "S11 empleo → sin empleo → sube la intención en el ingreso extra": {
+   "n": 100,
+   "en_sentido": 100,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.041,
+   "ic95": [
+    0.029,
+    0.056
+   ],
+   "pasa": true
+  },
+  "S12 ira +30 → sube la probabilidad de criticar (mensaje crítico m3)": {
+   "n": 100,
+   "en_sentido": 90,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.168,
+   "ic95": [
+    0.144,
+    0.185
+   ],
+   "pasa": true
+  },
+  "F1 ingreso de los padres ×2 → sube la intención del joven (servicio de 399 MXN), solo jóvenes que viven con sus padres": {
+   "n": 7,
+   "en_sentido": 2,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.001,
+   "ic95": [
+    0,
+    0.003
+   ],
+   "pasa": false
+  },
+  "F2 enfermedad grave sin atención → baja la intención en Bolsillo (anuncio A)": {
+   "n": 100,
+   "en_sentido": 65,
+   "al_reves": 11,
+   "pct": 0.855,
+   "efecto": -0.058,
+   "ic95": [
+    -0.086,
+    -0.023
+   ],
+   "pasa": true
+  },
+  "F3 cuida a un enfermo grave → sube lo que le vale ahorrar tiempo (servicio de 399 MXN)": {
+   "n": 70,
+   "en_sentido": 66,
+   "al_reves": 0,
+   "pct": 1,
+   "efecto": 0.053,
+   "ic95": [
+    0.047,
+    0.059
+   ],
+   "pasa": true
+  }
+ },
+ "N1_pasan": 14,
+ "N1_de": 15,
+ "N6_bajan": 0,
+ "N10a": {
+  "p_ahorra_tiempo": {
+   "con_apoyo": 0,
+   "sin_apoyo": 22,
+   "dif": null,
+   "ic95": [
+    null,
+    null
+   ],
+   "cumple": false
+  },
+  "m2_anuncioA": {
+   "con_apoyo": 0,
+   "sin_apoyo": 22,
+   "dif": null,
+   "ic95": [
+    null,
+    null
+   ],
+   "cumple": false
+  }
+ },
+ "reparto": {
+  "m1_hb17": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.286,
+     "read_silent": 0.5,
+     "intent": 0.128
+    },
+    "2": {
+     "n": 23,
+     "share": 0.087,
+     "comment_support": 0.087,
+     "comment_critique": 0.217,
+     "ignore": 0.043,
+     "read_silent": 0.565,
+     "intent": 0.294
+    },
+    "3": {
+     "n": 19,
+     "share": 0.211,
+     "comment_support": 0,
+     "comment_critique": 0.211,
+     "ignore": 0.158,
+     "read_silent": 0.421,
+     "intent": 0.43
+    },
+    "4": {
+     "n": 21,
+     "share": 0.048,
+     "comment_support": 0.095,
+     "comment_critique": 0.476,
+     "ignore": 0.19,
+     "read_silent": 0.19,
+     "intent": 0.305
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.087,
+     "comment_critique": 0.217,
+     "ignore": 0.261,
+     "read_silent": 0.435,
+     "intent": 0.354
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.111,
+     "comment_support": 0.074,
+     "comment_critique": 0.222,
+     "ignore": 0.222,
+     "read_silent": 0.37,
+     "intent": 0.335
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.208,
+     "ignore": 0.167,
+     "read_silent": 0.583,
+     "intent": 0.304
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.091,
+     "comment_critique": 0.455,
+     "ignore": 0.091,
+     "read_silent": 0.364,
+     "intent": 0.266
+    }
+   }
+  },
+  "m2_anuncioA": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.357,
+     "read_silent": 0.429,
+     "intent": 0.115
+    },
+    "2": {
+     "n": 23,
+     "share": 0.043,
+     "comment_support": 0.13,
+     "comment_critique": 0.261,
+     "ignore": 0.174,
+     "read_silent": 0.391,
+     "intent": 0.24
+    },
+    "3": {
+     "n": 19,
+     "share": 0.158,
+     "comment_support": 0.053,
+     "comment_critique": 0.316,
+     "ignore": 0.105,
+     "read_silent": 0.368,
+     "intent": 0.377
+    },
+    "4": {
+     "n": 21,
+     "share": 0,
+     "comment_support": 0.048,
+     "comment_critique": 0.571,
+     "ignore": 0.19,
+     "read_silent": 0.19,
+     "intent": 0.277
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.261,
+     "ignore": 0.217,
+     "read_silent": 0.522,
+     "intent": 0.298
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.056,
+     "comment_support": 0.074,
+     "comment_critique": 0.296,
+     "ignore": 0.222,
+     "read_silent": 0.352,
+     "intent": 0.284
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.292,
+     "ignore": 0.167,
+     "read_silent": 0.5,
+     "intent": 0.265
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.045,
+     "comment_critique": 0.455,
+     "ignore": 0.182,
+     "read_silent": 0.318,
+     "intent": 0.241
+    }
+   }
+  },
+  "m3_a22": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.143,
+     "ignore": 0.357,
+     "read_silent": 0.5,
+     "intent": 0.068
+    },
+    "2": {
+     "n": 23,
+     "share": 0.043,
+     "comment_support": 0.13,
+     "comment_critique": 0.304,
+     "ignore": 0.13,
+     "read_silent": 0.391,
+     "intent": 0.233
+    },
+    "3": {
+     "n": 19,
+     "share": 0.105,
+     "comment_support": 0.105,
+     "comment_critique": 0.316,
+     "ignore": 0.053,
+     "read_silent": 0.421,
+     "intent": 0.322
+    },
+    "4": {
+     "n": 21,
+     "share": 0,
+     "comment_support": 0.048,
+     "comment_critique": 0.571,
+     "ignore": 0.19,
+     "read_silent": 0.19,
+     "intent": 0.23
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.043,
+     "comment_critique": 0.348,
+     "ignore": 0.13,
+     "read_silent": 0.478,
+     "intent": 0.276
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.037,
+     "comment_support": 0.093,
+     "comment_critique": 0.315,
+     "ignore": 0.167,
+     "read_silent": 0.389,
+     "intent": 0.254
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.333,
+     "ignore": 0.125,
+     "read_silent": 0.5,
+     "intent": 0.251
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.091,
+     "comment_critique": 0.455,
+     "ignore": 0.182,
+     "read_silent": 0.273,
+     "intent": 0.176
+    }
+   }
+  },
+  "p_ahorra_tiempo": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.286,
+     "read_silent": 0.5,
+     "intent": 0.062
+    },
+    "2": {
+     "n": 23,
+     "share": 0.043,
+     "comment_support": 0.087,
+     "comment_critique": 0.304,
+     "ignore": 0.087,
+     "read_silent": 0.478,
+     "intent": 0.177
+    },
+    "3": {
+     "n": 19,
+     "share": 0.211,
+     "comment_support": 0,
+     "comment_critique": 0.316,
+     "ignore": 0.105,
+     "read_silent": 0.368,
+     "intent": 0.311
+    },
+    "4": {
+     "n": 21,
+     "share": 0,
+     "comment_support": 0.048,
+     "comment_critique": 0.571,
+     "ignore": 0.19,
+     "read_silent": 0.19,
+     "intent": 0.324
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.043,
+     "comment_critique": 0.304,
+     "ignore": 0.174,
+     "read_silent": 0.478,
+     "intent": 0.31
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.074,
+     "comment_support": 0.074,
+     "comment_critique": 0.315,
+     "ignore": 0.204,
+     "read_silent": 0.333,
+     "intent": 0.293
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.333,
+     "ignore": 0.083,
+     "read_silent": 0.542,
+     "intent": 0.245
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.455,
+     "ignore": 0.136,
+     "read_silent": 0.409,
+     "intent": 0.14
+    }
+   }
+  },
+  "p_sin_esfuerzo": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.286,
+     "read_silent": 0.5,
+     "intent": 0.062
+    },
+    "2": {
+     "n": 23,
+     "share": 0.043,
+     "comment_support": 0.13,
+     "comment_critique": 0.304,
+     "ignore": 0.087,
+     "read_silent": 0.435,
+     "intent": 0.221
+    },
+    "3": {
+     "n": 19,
+     "share": 0.211,
+     "comment_support": 0.053,
+     "comment_critique": 0.263,
+     "ignore": 0.158,
+     "read_silent": 0.316,
+     "intent": 0.386
+    },
+    "4": {
+     "n": 21,
+     "share": 0,
+     "comment_support": 0.048,
+     "comment_critique": 0.571,
+     "ignore": 0.19,
+     "read_silent": 0.19,
+     "intent": 0.325
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.087,
+     "comment_critique": 0.304,
+     "ignore": 0.217,
+     "read_silent": 0.391,
+     "intent": 0.334
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.074,
+     "comment_support": 0.093,
+     "comment_critique": 0.296,
+     "ignore": 0.222,
+     "read_silent": 0.315,
+     "intent": 0.319
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.333,
+     "ignore": 0.125,
+     "read_silent": 0.5,
+     "intent": 0.303
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.091,
+     "comment_critique": 0.455,
+     "ignore": 0.136,
+     "read_silent": 0.318,
+     "intent": 0.149
+    }
+   }
+  },
+  "p_ingreso_extra": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.214,
+     "read_silent": 0.571,
+     "intent": 0.178
+    },
+    "2": {
+     "n": 23,
+     "share": 0.087,
+     "comment_support": 0.087,
+     "comment_critique": 0.304,
+     "ignore": 0.13,
+     "read_silent": 0.391,
+     "intent": 0.279
+    },
+    "3": {
+     "n": 19,
+     "share": 0.211,
+     "comment_support": 0.053,
+     "comment_critique": 0.263,
+     "ignore": 0.158,
+     "read_silent": 0.316,
+     "intent": 0.325
+    },
+    "4": {
+     "n": 21,
+     "share": 0.048,
+     "comment_support": 0,
+     "comment_critique": 0.476,
+     "ignore": 0.238,
+     "read_silent": 0.238,
+     "intent": 0.092
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.043,
+     "comment_critique": 0.304,
+     "ignore": 0.217,
+     "read_silent": 0.435,
+     "intent": 0.126
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.111,
+     "comment_support": 0.056,
+     "comment_critique": 0.259,
+     "ignore": 0.259,
+     "read_silent": 0.315,
+     "intent": 0.181
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.333,
+     "ignore": 0.125,
+     "read_silent": 0.5,
+     "intent": 0.297
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.045,
+     "comment_critique": 0.455,
+     "ignore": 0.091,
+     "read_silent": 0.409,
+     "intent": 0.139
+    }
+   }
+  },
+  "p_curso_largo": {
+   "estrato": {
+    "1": {
+     "n": 14,
+     "share": 0,
+     "comment_support": 0,
+     "comment_critique": 0.214,
+     "ignore": 0.214,
+     "read_silent": 0.571,
+     "intent": 0
+    },
+    "2": {
+     "n": 23,
+     "share": 0.043,
+     "comment_support": 0.13,
+     "comment_critique": 0.217,
+     "ignore": 0.13,
+     "read_silent": 0.478,
+     "intent": 0.049
+    },
+    "3": {
+     "n": 19,
+     "share": 0.158,
+     "comment_support": 0.053,
+     "comment_critique": 0.263,
+     "ignore": 0.158,
+     "read_silent": 0.368,
+     "intent": 0.107
+    },
+    "4": {
+     "n": 21,
+     "share": 0,
+     "comment_support": 0.048,
+     "comment_critique": 0.476,
+     "ignore": 0.238,
+     "read_silent": 0.238,
+     "intent": 0.074
+    },
+    "5": {
+     "n": 23,
+     "share": 0,
+     "comment_support": 0.043,
+     "comment_critique": 0.304,
+     "ignore": 0.174,
+     "read_silent": 0.478,
+     "intent": 0.068
+    }
+   },
+   "edad": {
+    "adulto 30-59": {
+     "n": 54,
+     "share": 0.056,
+     "comment_support": 0.093,
+     "comment_critique": 0.259,
+     "ignore": 0.222,
+     "read_silent": 0.37,
+     "intent": 0.061
+    },
+    "mayor 60+": {
+     "n": 24,
+     "share": 0.042,
+     "comment_support": 0,
+     "comment_critique": 0.292,
+     "ignore": 0.125,
+     "read_silent": 0.542,
+     "intent": 0.108
+    },
+    "joven 18-29": {
+     "n": 22,
+     "share": 0,
+     "comment_support": 0.045,
+     "comment_critique": 0.409,
+     "ignore": 0.136,
+     "read_silent": 0.409,
+     "intent": 0.017
+    }
+   }
+  }
+ },
+ "M4_235": 0.448,
+ "M4_hogar": 0.777,
+ "jovenes": null,
+ "diag": {
+  "snap": {
+   "m1_hb17": 0.768,
+   "m2_anuncioA": 0.784,
+   "m3_a22": 0.792
+  },
+  "formula": {
+   "m1_hb17": 0.566,
+   "m2_anuncioA": 0.566,
+   "m3_a22": 0.566
+  },
+  "gh": {
+   "m1_hb17": 0.771,
+   "m2_anuncioA": 0.779,
+   "m3_a22": 0.782
+  },
+  "snap_con_candado": {
+   "m1_hb17": 0.784,
+   "m2_anuncioA": 0.794,
+   "m3_a22": 0.799
+  },
+  "alcanza": {
+   "m1_hb17": 76,
+   "m2_anuncioA": 76,
+   "m3_a22": 76
+  }
+ },
+ "M4c": {
+  "por_mensaje": {
+   "m1_hb17": {
+    "A": 76,
+    "K": 1,
+    "M4c": 0.762,
+    "ic95": [
+     0.657,
+     0.835
+    ],
+    "E_sobre_A": 0.795,
+    "umbral": 0.695,
+    "discordancia": 0.083
+   },
+   "m2_anuncioA": {
+    "A": 76,
+    "K": 1,
+    "M4c": 0.777,
+    "ic95": [
+     0.679,
+     0.847
+    ],
+    "E_sobre_A": 0.818,
+    "umbral": 0.718,
+    "discordancia": 0.083
+   },
+   "m3_a22": {
+    "A": 76,
+    "K": 1,
+    "M4c": 0.783,
+    "ic95": [
+     0.692,
+     0.852
+    ],
+    "E_sobre_A": 0.803,
+    "umbral": 0.703,
+    "discordancia": 0.083
+   }
+  },
+  "M4c": 0.774,
+  "umbral": 0.705,
+  "pasa": true
+ },
+ "llamadas": 1490,
+ "b": 2
+}

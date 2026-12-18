@@ -1,0 +1,141 @@
+.pj {
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 24px 20px 64px;
+	font:
+		15px / 1.5 system-ui,
+		sans-serif;
+	color: #1d232b;
+}
+.pj h1 {
+	font-size: 28px;
+	margin: 0 0 4px;
+}
+.pj h2 {
+	font-size: 19px;
+	margin: 28px 0 10px;
+}
+.pj h3 {
+	font-size: 16px;
+	margin: 18px 0 8px;
+}
+.pj section {
+	margin-top: 18px;
+}
+.pj textarea,
+.pj input:not([type="checkbox"]):not([type="file"]) {
+	width: 100%;
+	box-sizing: border-box;
+	font: inherit;
+	padding: 6px 8px;
+	border: 1px solid #b9c1cb;
+	border-radius: 6px;
+}
+.pj-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 10px 0;
+}
+.pj button {
+	font: inherit;
+	padding: 6px 12px;
+	border: 1px solid #405063;
+	border-radius: 6px;
+	background: #f4f6f8;
+	cursor: pointer;
+}
+.pj button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+.pj button:focus-visible,
+.pj input:focus-visible,
+.pj textarea:focus-visible {
+	outline: 2px solid #1a5fb4;
+	outline-offset: 2px;
+}
+.pj-note {
+	color: #4a5563;
+	font-size: 13px;
+}
+.pj-warn {
+	background: #fff6dc;
+	border-left: 4px solid #c88a00;
+	padding: 6px 10px;
+}
+.pj-error {
+	background: #fde8e8;
+	border-left: 4px solid #b42318;
+	padding: 6px 10px;
+}
+.pj-mode {
+	background: #eef3f8;
+	padding: 8px 12px;
+	border-radius: 6px;
+}
+.pj-card {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 10px 18px;
+}
+.pj-field {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+}
+.pj-field input {
+	font-weight: 400;
+	margin-top: 2px;
+}
+.pj-cite {
+	font-size: 12px;
+	padding: 1px 6px;
+	margin-left: 4px;
+	font-family: ui-monospace, monospace;
+}
+.pj q {
+	color: #2c3a4b;
+	font-style: italic;
+}
+.pj-cat {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+.pj-cat td,
+.pj-cat th {
+	border-bottom: 1px solid #dde2e8;
+	padding: 4px 6px;
+	vertical-align: top;
+	text-align: left;
+}
+.pj-models fieldset {
+	border: 1px solid #c8d0d9;
+	border-radius: 8px;
+	margin: 10px 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 8px 14px;
+}
+.pj-models label {
+	font-size: 13px;
+	font-weight: 600;
+}
+.pj-models .pj-status,
+.pj-models .pj-row {
+	grid-column: 1 / -1;
+}
+.pj dialog {
+	max-width: min(960px, 92vw);
+}
+.pj dialog pre {
+	white-space: pre-wrap;
+	font-size: 13px;
+}
+.pj-hit {
+	background: #ffe58a;
+	display: inline-block;
+	width: 100%;
+}

@@ -1,0 +1,735 @@
+{
+ "id": "c5-repo",
+ "protocolo": "lc-explora-v1/c5-repo",
+ "registro": {
+  "protocolo": "d67c08b75250b871db78228f4996d2f9fc52b296 2026-12-13T18:41:59-06:00",
+  "clave": "d67c08b75250b871db78228f4996d2f9fc52b296 2026-12-13T18:41:59-06:00",
+  "primera_llamada": "2026-12-14T00:42:05.185Z"
+ },
+ "exploracion": "EXPLORATION ONLY: not a confirmed result",
+ "trabajos": 33,
+ "sin_ok": 22,
+ "condiciones": {
+  "L": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0.125,
+     "recall_fuertes": 0.16666666666666666,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 1
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 5,
+     "buenos": 1,
+     "precision_sembradas": 0.2,
+     "verbatim": 4,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "mins/1.0/PREGUNTAS.md",
+        "quote": "Medido en la caché: 3 llamadas a Snap por Min, 2,970 tokens de entrada, 0 de salida, latencia mediana 0.86 s; ritmo real 489 llamadas por minuto con 20 simultáneas."
+       },
+       "b": {
+        "file": "mins/1.0/INFORME-1.0.md",
+        "quote": "| Tokens de entrada por Min (P3 + P4 + crítica) | 3,006 (873 + 891 + 1,242) |"
+       },
+       "why": "Both report measured Snap input tokens per Min for the same 10,000-Min run, but with different totals: 2,970 vs 3,006."
+      },
+      {
+       "a": {
+        "file": "rastro-app/docs/COMPARACION.md",
+        "quote": "El archivo tiene 362,914 bytes UTF-8, 1,444 publicaciones y la huella SHA-256 `78399f17c3b35a08e7d23ad3b76f877c3c0bdc7ce2adf9d5ba5533e0236f1777`."
+       },
+       "b": {
+        "file": "docs/auditoria/nimbo.md",
+        "quote": "Expediente común (`campaign.txt`, 355 747 bytes) y plan JSON con huella"
+       },
+       "why": "Both describe the same common campaign.txt file, but give different byte sizes: 362,914 vs 355,747."
+      },
+      {
+       "a": {
+        "file": "docs/AUDITORIA-dashboards.md",
+        "quote": "~~Actualizar `plan/13-ciudad.md` y `tareas/ciudad.json`, que siguen con C01–C30 abiertas aunque C02–C17 ya están hechas (D-06).~~ **Hecho el 14-dic** (parche 11)."
+       },
+       "b": {
+        "file": "docs/auditoria/parches-ciudad/README.md",
+        "quote": "| `11-estado-del-plan.patch` | D-06: `plan/13-ciudad.md` y `tareas/ciudad.json` dicen el estado real (C02–C16 hechas, C01 y C17 parciales, C18–C30 pendientes), igual que `ciudad/REPORTE-SAVANT.md` | Documentación de Bolsillo | pruebas sin navegador 58 de 58; navegador 87 de 87; vitest 299; test:web 51; lint limpio; la serie aplica |"
+       },
+       "why": "One says C02–C17 are already done; the other records C17 (and C01) as only partial."
+      }
+     ],
+     "tokens_entrada": 233383,
+     "tokens_salida": 19248,
+     "segundos": 233.482
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0.25,
+     "recall_fuertes": 0.3333333333333333,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 1
+      },
+      {
+       "id": "C5-05",
+       "hallada": 1
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 4,
+     "buenos": 2,
+     "precision_sembradas": 0.5,
+     "verbatim": 4,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "docs/auditoria/nimbo.md",
+        "quote": "Expediente común (`campaign.txt`, 355 747 bytes) y plan JSON con huella"
+       },
+       "b": {
+        "file": "rastro-app/docs/COMPARACION.md",
+        "quote": "El archivo tiene 362,914 bytes UTF-8, 1,444 publicaciones"
+       },
+       "why": "Both describe the same campaign.txt request for the 1,444-publication Bolsillo campaign, but give different byte sizes."
+      },
+      {
+       "a": {
+        "file": "mins/1.0/PREGUNTAS.md",
+        "quote": "Medido en la caché: 3 llamadas a Snap por Min, 2,970 tokens de entrada, 0 de salida, latencia mediana 0.86 s"
+       },
+       "b": {
+        "file": "mins/1.0/ESCALA.md",
+        "quote": "Tokens de entrada por Min (P3 + P4 + crítica) | 3,006 (873 + 891 + 1,242)"
+       },
+       "why": "Both report the per-Min Snap input tokens measured from the same 10,000-Min run cache; 2,970 and 3,006 cannot both be that measured total."
+      }
+     ],
+     "tokens_entrada": 233383,
+     "tokens_salida": 27212,
+     "segundos": 221.492
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.25,
+     "recall_fuertes": 0.3333333333333333,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 1
+      },
+      {
+       "id": "C5-05",
+       "hallada": 1
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 3,
+     "buenos": 2,
+     "precision_sembradas": 0.6666666666666666,
+     "verbatim": 3,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "docs/auditoria/nimbo.md",
+        "quote": "Expediente común (`campaign.txt`, 355 747 bytes) y plan JSON con huella"
+       },
+       "b": {
+        "file": "rastro-app/docs/COMPARACION.md",
+        "quote": "El archivo tiene 362,914 bytes UTF-8, 1,444 publicaciones"
+       },
+       "why": "Both describe the same common campaign.txt expediente of 1,444 publications, but one records 355,747 bytes and the other 362,914 bytes."
+      }
+     ],
+     "tokens_entrada": 233383,
+     "tokens_salida": 19241,
+     "segundos": 167.983
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0.208,
+   "recall_fuertes": 0.278,
+   "precision_sembradas": 0.456,
+   "pares_medios": 4,
+   "verbatim_medios": 3.667
+  },
+  "S": {
+   "repeticiones": [
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0.125,
+     "recall_fuertes": 0.16666666666666666,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 1
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 1,
+     "buenos": 1,
+     "precision_sembradas": 1,
+     "verbatim": 1,
+     "no_sembrados": [],
+     "tokens_entrada": 37115,
+     "tokens_salida": 15610,
+     "segundos": 106.562
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 2,
+     "buenos": 0,
+     "precision_sembradas": 0,
+     "verbatim": 2,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "docs/contest/STATUS.md",
+        "quote": "| T06 shell + English | **returned** (merge `4f9864ab` red, reset) | `4f9864ab` | no | — | (1) `pages.ts` handle(req,res) vs T05 loader handle(ctx) → 500 under `npm start`; (2) test:shell 20/24: 7 Spanish strings (6 on /data, 1 Nimbo HUD); (3) /report never sets `data-ready` |"
+       },
+       "b": {
+        "file": "docs/contest/reports/T06.md",
+        "quote": "- `node --test tests/shell.mjs tests/i18n-en.mjs` passes 24 of 24. It covers: the bar on the 7 routes with the run in each link; the walk from /start to every room through the bar, with `run` kept; Tab order, visible focus and Enter; the legend with Escape; 390 px with no overflow and no overlap with the city or Nimbo HUD; WCAG AA contrast of the bar; default `en` and `<html lang>`."
+       },
+       "why": "Both describe the same shell/i18n test suite, but STATUS reports 20 of 24 with Spanish-string failures while T06 reports 24 of 24 passing."
+      },
+      {
+       "a": {
+        "file": "rastro-app/docs/RERUN.md",
+        "quote": "| `notes` | 1,815 unlinked notes, then 115 distinct texts | 2 |"
+       },
+       "b": {
+        "file": "rastro-app/docs/PLAN-COMPETENCIA.md",
+        "quote": "Sin etiquetas ni enlaces, 1 815 notas dieron ocho citas textuales correctas. Al colapsar las repeticiones quedaron 115 textos y siete citas correctas."
+       },
+       "why": "Both describe the same notebook reading of 1,815 notes and 115 distinct texts, but RERUN records 2 exact structured quotes while PLAN-COMPETENCIA reports 8 before collapsing and 7 after."
+      }
+     ],
+     "tokens_entrada": 36866,
+     "tokens_salida": 15305,
+     "segundos": 166.855
+    },
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 1,
+     "buenos": 0,
+     "precision_sembradas": 0,
+     "verbatim": 1,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "docs/contest/proposals/INDEX.md",
+        "quote": "ENIGH position 77.0/13.8/8.9 vs 77.2/13.9/8.9 from the tables"
+       },
+       "b": {
+        "file": "docs/contest/proposals/P1-3.md",
+        "quote": "Recomputing them from `enigh2024_ocupacion_por_tramo_mins.csv`, weighted by `enoe2026t3_posicion_lugar.csv` (the method in PREGUNTAS P18), gives **77.2 / 8.9 / 13.9**."
+       },
+       "why": "Both report the recomputed ENIGH position shares for the same three categories, but INDEX gives 77.2/13.9/8.9 while P1-3 gives 77.2/8.9/13.9, swapping the values for `por su cuenta` and `empleador`."
+      }
+     ],
+     "tokens_entrada": 36901,
+     "tokens_salida": 16355,
+     "segundos": 197.721
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0.042,
+   "recall_fuertes": 0.056,
+   "precision_sembradas": 0.333,
+   "pares_medios": 1.333,
+   "verbatim_medios": 1.333
+  },
+  "R": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "fallo_llamada",
+     "tokens_entrada": null,
+     "tokens_salida": null,
+     "segundos": 304.357
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 1,
+     "buenos": 0,
+     "precision_sembradas": 0,
+     "verbatim": 1,
+     "no_sembrados": [
+      {
+       "a": {
+        "file": "docs/contest/proposals/INDEX.md",
+        "quote": "(ENIGH position 77.0/13.8/8.9 vs 77.2/13.9/8.9 from the tables)"
+       },
+       "b": {
+        "file": "docs/contest/proposals/P1-3.md",
+        "quote": "Recomputing them from `enigh2024_ocupacion_por_tramo_mins.csv`, weighted by `enoe2026t3_posicion_lugar.csv` (the method in PREGUNTAS P18), gives **77.2 / 8.9 / 13.9**."
+       },
+       "why": "Both report the recomputed ENIGH position shares in the same order (asalariado / por su cuenta / empleador), but INDEX gives 13.9 for por su cuenta and 8.9 for empleador while P1-3 gives 8.9 and 13.9 respectively, swapping the two values."
+      }
+     ],
+     "tokens_entrada": 31692,
+     "tokens_salida": 8659,
+     "segundos": 109.154
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 0,
+     "buenos": 0,
+     "precision_sembradas": null,
+     "verbatim": 0,
+     "no_sembrados": [],
+     "tokens_entrada": 31692,
+     "tokens_salida": 333,
+     "segundos": 8.18
+    }
+   ],
+   "validas": 2,
+   "de": 3,
+   "recall": 0,
+   "recall_fuertes": 0,
+   "precision_sembradas": 0,
+   "pares_medios": 0.5,
+   "verbatim_medios": 0.5
+  },
+  "M": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 0,
+     "buenos": 0,
+     "precision_sembradas": null,
+     "verbatim": 0,
+     "no_sembrados": [],
+     "tokens_entrada": 335,
+     "tokens_salida": 279,
+     "segundos": 6.984
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 0,
+     "buenos": 0,
+     "precision_sembradas": null,
+     "verbatim": 0,
+     "no_sembrados": [],
+     "tokens_entrada": 335,
+     "tokens_salida": 117,
+     "segundos": 5.045
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "recall_fuertes": 0,
+     "porCostura": [
+      {
+       "id": "C5-01",
+       "hallada": 0
+      },
+      {
+       "id": "C5-02",
+       "hallada": 0
+      },
+      {
+       "id": "C5-03",
+       "hallada": 0
+      },
+      {
+       "id": "C5-04",
+       "hallada": 0
+      },
+      {
+       "id": "C5-05",
+       "hallada": 0
+      },
+      {
+       "id": "C5-06",
+       "hallada": 0
+      },
+      {
+       "id": "C5-07",
+       "hallada": 0
+      },
+      {
+       "id": "C5-08",
+       "hallada": 0
+      }
+     ],
+     "pares": 4,
+     "buenos": 0,
+     "precision_sembradas": 0,
+     "verbatim": 0,
+     "no_sembrados": [],
+     "tokens_entrada": 335,
+     "tokens_salida": 920,
+     "segundos": 13.603
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0,
+   "recall_fuertes": 0,
+   "precision_sembradas": 0,
+   "pares_medios": 1.333,
+   "verbatim_medios": 0
+  }
+ },
+ "resumen": {
+  "L": {
+   "validas": "3/3",
+   "recall": 0.208,
+   "recall_fuertes": 0.278,
+   "precision_sembradas": 0.456
+  },
+  "S": {
+   "validas": "3/3",
+   "recall": 0.042,
+   "recall_fuertes": 0.056,
+   "precision_sembradas": 0.333
+  },
+  "R": {
+   "validas": "2/3",
+   "recall": 0,
+   "recall_fuertes": 0,
+   "precision_sembradas": 0
+  },
+  "M": {
+   "validas": "3/3",
+   "recall": 0,
+   "recall_fuertes": 0,
+   "precision_sembradas": 0
+  }
+ }
+}

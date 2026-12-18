@@ -1,0 +1,274 @@
+{
+ "fecha": "2026-12-13T01:12:05.049Z",
+ "pruebas": [
+  {
+   "nombre": "A_json_schema_enum",
+   "http_status": 200,
+   "error": null,
+   "segundos": 6.117,
+   "finish_reason": "stop",
+   "modelo_devuelto": "subq-savant-1.4",
+   "system_fingerprint": null,
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 341,
+    "total_tokens": 1000,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 251
+    }
+   },
+   "validacion": {
+    "llamada_valida": true,
+    "motivo": null,
+    "items": [
+     {
+      "min_id": "MIN-0419-02795",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.3,
+      "reason": "Le interesa el ahorro y puede pagarlo, pero la publicación no explica nada y ella prefiere algo breve y claro antes de actuar."
+     }
+    ],
+    "faltantes": [],
+    "invalidos": [],
+    "extras": [],
+    "duplicados": []
+   },
+   "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-02795\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"Le interesa el ahorro y puede pagarlo, pero la publicación no explica nada y ella prefiere algo breve y claro antes de actuar.\"}]}"
+  },
+  {
+   "nombre": "C_json_schema_enum",
+   "http_status": 200,
+   "error": null,
+   "segundos": 22.435,
+   "finish_reason": "stop",
+   "modelo_devuelto": "subq-savant-1.4",
+   "system_fingerprint": null,
+   "usage": {
+    "prompt_tokens": 2501,
+    "completion_tokens": 2683,
+    "total_tokens": 5184,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1988
+    }
+   },
+   "validacion": {
+    "llamada_valida": true,
+    "motivo": null,
+    "items": [
+     {
+      "min_id": "MIN-0419-09326",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 0,
+      "intent": 0.1,
+      "reason": "Le interesa la curiosidad, pero la publicación no da detalles concretos y su afinidad con finanzas es baja."
+     },
+     {
+      "min_id": "MIN-0419-03983",
+      "reaction": "comment_support",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.6,
+      "reason": "Le interesa ahorrar y aprender; el llamado encaja, aunque el mensaje es breve y no comparte detalles."
+     },
+     {
+      "min_id": "MIN-0419-02795",
+      "reaction": "comment_support",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.45,
+      "reason": "Le atrae aprender a ahorrar, pero su presupuesto es ajustado y necesita una explicación breve antes de probar."
+     },
+     {
+      "min_id": "MIN-0419-05293",
+      "reaction": "comment_critique",
+      "would_share": false,
+      "sentiment": -1,
+      "intent": 0.1,
+      "reason": "Es muy escéptica y prefiere comprobar detalles; el mensaje no explica qué hace la app ni cuánto cuesta."
+     },
+     {
+      "min_id": "MIN-0419-09815",
+      "reaction": "comment_critique",
+      "would_share": false,
+      "sentiment": -1,
+      "intent": 0.15,
+      "reason": "Su alta apertura no basta: el mensaje es vago y su escepticismo alto le hace dudar antes de recomendar o probar."
+     },
+     {
+      "min_id": "MIN-0419-04306",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 0,
+      "intent": 0.25,
+      "reason": "Aunque tiene buena disposición, la publicación no muestra el precio ni el valor; su alta sensibilidad al precio lo frena."
+     },
+     {
+      "min_id": "MIN-0419-04770",
+      "reaction": "comment_support",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.35,
+      "reason": "Le despierta curiosidad, pero con apertura baja y poco margen de gasto prefiere ver el precio antes de probar."
+     },
+     {
+      "min_id": "MIN-0419-06076",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 0,
+      "intent": 0.15,
+      "reason": "No es su tema y, con alta sensibilidad al precio y escepticismo, el mensaje breve no le da motivos para probar."
+     },
+     {
+      "min_id": "MIN-0419-04033",
+      "reaction": "comment_support",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.5,
+      "reason": "Le curiosea el ejemplo de presupuesto y el precio no le pesa; pediría más detalles antes de compartirlo."
+     },
+     {
+      "min_id": "MIN-0419-08356",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 0,
+      "intent": 0.1,
+      "reason": "La propuesta no encaja con sus intereses y su bajo margen disponible más la sensibilidad al precio lo llevan a no actuar."
+     }
+    ],
+    "faltantes": [],
+    "invalidos": [],
+    "extras": [],
+    "duplicados": []
+   },
+   "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Le interesa la curiosidad, pero la publicación no da detalles concretos y su afinidad con finanzas es baja.\"},{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa ahorrar y aprender; el llamado encaja, aunque el mensaje es breve y no comparte detalles.\"},{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Le atrae aprender a ahorrar, pero su presupuesto es ajustado y necesita una explicación breve antes de probar.\"},{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Es muy escéptica y prefiere comprobar detalles; el mensaje no explica qué hace la app ni cuánto cuesta.\"},{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Su alta apertura no basta: el mensaje es vago y su escepticismo alto le hace dudar antes de recomendar o probar.\"},{\"min_id\":\"MIN-0419-04306\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Aunque tiene buena disposición, la publicación no muestra el precio ni el valor; su alta sensibilidad al precio lo frena.\"},{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Le despierta curiosidad, pero con apertura baja y poco margen de gasto prefiere ver el precio antes de probar.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"No es su tema y, con alta sensibilidad al precio y escepticismo, el mensaje breve no le da motivos para probar.\"},{\"min_id\":\"MIN-0419-04033\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le curiosea el ejemplo de presupuesto y el precio no le pesa; pediría más detalles antes de compartirlo.\"},{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"La propuesta no encaja con sus intereses y su bajo margen disponible más la sensibilidad al precio lo llevan a no actuar.\"}]}"
+  },
+  {
+   "nombre": "D_razon_json_schema_enum",
+   "http_status": 200,
+   "error": null,
+   "segundos": 2.285,
+   "finish_reason": "stop",
+   "modelo_devuelto": "subq-savant-1.4",
+   "system_fingerprint": null,
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 115,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 55
+    }
+   },
+   "validacion": {
+    "ok": true,
+    "reason": "Le interesa el ahorro y probar un presupuesto, pero su alta sensibilidad al precio y bajo margen disponible la llevan a evaluarlo en privado sin comentar ni compartir."
+   },
+   "texto": "{\"min_id\":\"MIN-0419-02795\",\"reason\":\"Le interesa el ahorro y probar un presupuesto, pero su alta sensibilidad al precio y bajo margen disponible la llevan a evaluarlo en privado sin comentar ni compartir.\"}"
+  },
+  {
+   "nombre": "A_misma_semilla_repeticion_1",
+   "http_status": 200,
+   "error": null,
+   "segundos": 4.877,
+   "finish_reason": "stop",
+   "modelo_devuelto": "subq-savant-1.4",
+   "system_fingerprint": null,
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 314,
+    "total_tokens": 973,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 216
+    }
+   },
+   "validacion": {
+    "llamada_valida": true,
+    "motivo": null,
+    "items": [
+     {
+      "min_id": "MIN-0419-02795",
+      "reaction": "read_silent",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.5,
+      "reason": "Le interesa aprender y probar gratis encaja con su presupuesto, pero el mensaje es vago y su pereza y baja curiosidad la frenan a comentar."
+     }
+    ],
+    "faltantes": [],
+    "invalidos": [],
+    "extras": [],
+    "duplicados": []
+   },
+   "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-02795\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Le interesa aprender y probar gratis encaja con su presupuesto, pero el mensaje es vago y su pereza y baja curiosidad la frenan a comentar.\"}]}"
+  },
+  {
+   "nombre": "A_misma_semilla_repeticion_2",
+   "http_status": 200,
+   "error": null,
+   "segundos": 3.714,
+   "finish_reason": "stop",
+   "modelo_devuelto": "subq-savant-1.4",
+   "system_fingerprint": null,
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 205,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 112
+    }
+   },
+   "validacion": {
+    "llamada_valida": true,
+    "motivo": null,
+    "items": [
+     {
+      "min_id": "MIN-0419-02795",
+      "reaction": "comment_support",
+      "would_share": false,
+      "sentiment": 1,
+      "intent": 0.55,
+      "reason": "Le interesa aprender a ahorrar y el presupuesto de ejemplo encaja; el precio cabe en su disponible, aunque su pereza frena compartirlo."
+     }
+    ],
+    "faltantes": [],
+    "invalidos": [],
+    "extras": [],
+    "duplicados": []
+   },
+   "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-02795\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Le interesa aprender a ahorrar y el presupuesto de ejemplo encaja; el precio cabe en su disponible, aunque su pereza frena compartirlo.\"}]}"
+  }
+ ],
+ "json_schema_enum": {
+  "aceptado": true,
+  "salida_respeta_enum": true
+ },
+ "seed": {
+  "mismo_texto_con_misma_semilla": false,
+  "misma_decision_con_misma_semilla": false,
+  "nota": "Dos llamadas idénticas con seed = 235100 y temperature 1. Si el texto difiere, la semilla no fija la salida."
+ },
+ "pasa": true,
+ "response_format": true,
+ "decision": {
+  "fecha": "2026-12-13T01:13:24.765Z",
+  "por": "the coordinator ([internal message])",
+  "texto": "Opción 1: semilla como mejor esfuerzo, temperature 1; se declara en límites."
+ }
+}

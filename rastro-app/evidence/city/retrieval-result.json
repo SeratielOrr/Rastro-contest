@@ -1,0 +1,131 @@
+{
+  "version": "nimbo-retrieval-1",
+  "sourceSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+  "promptSha256": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+  "referenceCoverage": {
+    "verifiedReference": true,
+    "available": 0,
+    "total": 6,
+    "ids": [
+      {
+        "arm": "A",
+        "id": "a1222",
+        "available": false
+      },
+      {
+        "arm": "A",
+        "id": "a17669",
+        "available": false
+      },
+      {
+        "arm": "A",
+        "id": "a19951",
+        "available": false
+      },
+      {
+        "arm": "B",
+        "id": "b1222",
+        "available": false
+      },
+      {
+        "arm": "B",
+        "id": "b17628",
+        "available": false
+      },
+      {
+        "arm": "B",
+        "id": "b19897",
+        "available": false
+      }
+    ]
+  },
+  "reference": {
+    "responseSha256": "fe7ed4ae74ffc74b533f4e8aa78c76b31aa5ed69ce227b168a26c8f2855a3a4e",
+    "eligiblePairs": 1,
+    "abstained": false,
+    "verifiedPair": true,
+    "valid": true,
+    "errors": [],
+    "outcome": "verified_pair",
+    "available": 6,
+    "exact": 6,
+    "total": 6,
+    "accuracy": 1,
+    "links": [
+      {
+        "arm": "A",
+        "id": "a1222",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+        "available": true,
+        "exact": true
+      },
+      {
+        "arm": "A",
+        "id": "a17669",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+        "available": true,
+        "exact": true
+      },
+      {
+        "arm": "A",
+        "id": "a19951",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»",
+        "available": true,
+        "exact": true
+      },
+      {
+        "arm": "B",
+        "id": "b1222",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+        "available": true,
+        "exact": true
+      },
+      {
+        "arm": "B",
+        "id": "b17628",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+        "available": true,
+        "exact": true
+      },
+      {
+        "arm": "B",
+        "id": "b19897",
+        "quote": "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»",
+        "available": true,
+        "exact": true
+      }
+    ],
+    "analysis": {
+      "lectura": "Dato: en ambas cadenas el único cruce de barrio es el último mensaje, de una persona de foto que responde a alguien de fest con una pregunta genérica; A repite el titular sobre fotos sin internet y B el que separa guardar de compartir. Conjetura: no se ve una fricción temática explícita sobre guardar o compartir, sino una duda de funcionamiento que no distingue el guardado local del envío tras sincronizar.",
+      "alternativa": "Otra interpretación es que el cruce fest→foto no sea la causa: la plantilla de pregunta sería igual en cualquier barrio y el titular, no el barrio, explicaría la diferencia entre A y B. También podría tratarse de una duda real sobre el mecanismo, no de incomprensión demostrada.",
+      "prueba": "Probar con personas de fest y foto un caso concreto: pedirles que expliquen qué pasa si guardan una foto sin conexión y cuándo la recibirán otras personas al compartirla, antes y después de reconectar. Convendría preguntar qué parte del titular les resulta ambigua y comparar A/B sin cambiar nada más.",
+      "limite": "Las plantillas y los fragmentos del anuncio impiden saber si la persona entendió, si discrepa o si solo repite el titular; una pregunta genérica no prueba incomprensión. Tampoco permiten atribuir la diferencia a un barrio en lugar del texto del titular."
+    }
+  },
+  "retrieval": {
+    "responseSha256": "6261e1d1bb96febc0c469ba1b09acdadc7263fd87ac2420e057b439c938fe792",
+    "eligiblePairs": 0,
+    "abstained": true,
+    "verifiedPair": false,
+    "valid": true,
+    "errors": [],
+    "outcome": "supported_abstention",
+    "available": 0,
+    "exact": 0,
+    "total": 0,
+    "accuracy": null,
+    "links": [],
+    "analysis": {
+      "lectura": "Datos: A y B tienen cifras casi idénticas (7282/7275 impresiones, 1282/1275 entregas, 15 primeros contactos desde otro barrio en cada uno) y en la selección todas las cadenas permanecen en un mismo barrio. Conjetura: no aparece fricción documentada al pasar de un barrio a otro; eso no demuestra que no exista en el registro completo.",
+      "alternativa": "La diferencia podría no estar en guardar frente a compartir, sino en el titular: B anticipa compartir al reconectarse y A promete fotos «incluso sin internet», lo que podría generar expectativas distintas sobre cuándo llegan las fotos a otras personas.",
+      "prueba": "Pedir a personas reales de otro barrio que guarden una foto sin conexión y la compartan al reconectar, midiendo si esperan entrega inmediata, y comparar esa reacción con los titulares A y B.",
+      "limite": "Las plantillas reutilizan frases fijas y fragmentos del anuncio, no registran intención ni comprensión, y la selección no muestra cadenas que crucen barrios, así que no permiten concluir cómo se resuelve la fricción en el registro completo."
+    }
+  },
+  "limitations": [
+    "La cobertura de referencia cuenta IDs del mismo mundo de la respuesta larga. Una pareja alternativa completa también se acredita.",
+    "Se verifica cada cita contra las publicaciones mostradas, el camino desde la raíz, la acción y el cruce final, la identidad y la ronda. Una abstención válida no acredita una pareja ni suma citas.",
+    "Los campos interpretativos se comprueban solo por presencia. Un caso sintético y un método de recuperación no demuestran una ventaja general de contexto, comprensión ni causalidad.",
+    "Los hashes identifican archivos locales. No demuestran qué recibió un proveedor."
+  ]
+}

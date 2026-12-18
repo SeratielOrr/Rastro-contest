@@ -1,0 +1,87 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "5cf4789e3b9b34b7ff63a2f1b0ad0c405ea032ba1cbb40d8c4adce583fb2bfed",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03735",
+ "ids": [
+  "MIN-0419-03735"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "64bcb2c90814c6b8079cbc8d45312b59a6de73bcd7f61d1a535474876ff11097",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:51.027Z",
+   "segundos": 4.407,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 371,
+    "total_tokens": 1031,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 265
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 660,
+  "completion_tokens": 371,
+  "total_tokens": 1031,
+  "reasoning_tokens": 265,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [],
+ "faltantes": [
+  "MIN-0419-03735"
+ ],
+ "invalidos": [
+  {
+   "min_id": "MIN-0419-03735",
+   "error": "reason"
+  }
+ ],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-03735\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.62, \"reason\": \"Le interesa aprender y practicar; la curiosidad alta y el escepticismo bajo la llevan a comentar con interés, aunque el mensaje es vago y prefiere una explicación breve antes de compartir.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5htu4_3ymp15",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 660,
+  "completion_tokens": 371,
+  "total_tokens": 1031,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 265
+  }
+ }
+}

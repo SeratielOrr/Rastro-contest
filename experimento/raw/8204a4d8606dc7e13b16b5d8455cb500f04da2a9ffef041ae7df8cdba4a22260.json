@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "8204a4d8606dc7e13b16b5d8455cb500f04da2a9ffef041ae7df8cdba4a22260",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-06881",
+ "ids": [
+  "MIN-0419-06881"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "f3b1195bed260eda39ebb079370da3439be26e54ef5051677179eadb21c44688",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:17.928Z",
+   "segundos": 1.035,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 214,
+    "total_tokens": 903,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 141
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 689,
+  "completion_tokens": 214,
+  "total_tokens": 903,
+  "reasoning_tokens": 141,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-06881",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa aprender pero duda; prefiere revisar detalles por su cuenta antes de opinar o probar algo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-06881\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa aprender pero duda; prefiere revisar detalles por su cuenta antes de opinar o probar algo.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5kwl5_3ezw8q",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 689,
+  "completion_tokens": 214,
+  "total_tokens": 903,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 141
+  }
+ }
+}

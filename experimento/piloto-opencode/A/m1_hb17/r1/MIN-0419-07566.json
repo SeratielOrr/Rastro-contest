@@ -1,0 +1,64 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07566",
+ "ids": [
+  "MIN-0419-07566"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "dc8562c4b0beb8a877613dc9d9dc8e88bd6ab6689de25b1006c9bee764e29b22",
+ "bytes_prompt": 2127,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 20.678,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797123018629,\"sessionID\":\"ses_d931f2914ffetCL2jLYdCVrZm3\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 2,
+   "segundos": 20.594,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 81,
+    "reasoning": 731,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004879,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-07566\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.32,\"reason\":\"Le interesan el ahorro y los ejemplos concretos, pero su baja curiosidad y su escepticismo la llevan a leer sin comentar ni compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07566",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.32,
+   "reason": "Le interesan el ahorro y los ejemplos concretos, pero su baja curiosidad y su escepticismo la llevan a leer sin comentar ni compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

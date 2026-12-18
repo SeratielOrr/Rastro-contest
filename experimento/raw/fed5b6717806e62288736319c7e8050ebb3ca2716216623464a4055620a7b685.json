@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "fed5b6717806e62288736319c7e8050ebb3ca2716216623464a4055620a7b685",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "g04",
+ "ids": [
+  "MIN-0419-00459",
+  "MIN-0419-02759",
+  "MIN-0419-00427",
+  "MIN-0419-03692",
+  "MIN-0419-00917",
+  "MIN-0419-05857",
+  "MIN-0419-09465",
+  "MIN-0419-07687",
+  "MIN-0419-08899",
+  "MIN-0419-09446"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "bcfc9055a4f10239844781e2cd67df916d295ed137d455ba0b88a6967fd518e4",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:45.252Z",
+   "segundos": 23.339,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2513,
+    "completion_tokens": 2978,
+    "total_tokens": 5491,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2319
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2513,
+  "completion_tokens": 2978,
+  "total_tokens": 5491,
+  "reasoning_tokens": 2319,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curiosidad y apertura muy bajas; el anuncio es genérico y no le da motivos para prestar atención."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le atrae ahorrar, pero el precio pesa mucho en su ingreso; leería sin comprometerse."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Curiosa y abierta, con buena afinidad; el tema le interesa aunque pediría ver el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Escepticismo máximo: «ahorro garantizado» suena a promesa vacía y prefiere ejemplos concretos."
+  },
+  {
+   "min_id": "MIN-0419-00917",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curioso pero escéptico; la frase garantizada le hace pedir una explicación breve y pruebas."
+  },
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa ahorrar, pero el anuncio no muestra un ejemplo concreto; lo leería sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Poca afinidad con la oferta y escepticismo medio; el mensaje no le dice qué aporta la app."
+  },
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Curiosidad nula: un anuncio genérico no logra que se detenga a explorar la propuesta."
+  },
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Muy escéptico y con baja afinidad; «ahorro garantizado» le invita a dudar, no a probar."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Curioso pero muy escéptico y sensible al precio; quiere detalles antes de confiar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Curiosidad y apertura muy bajas; el anuncio es genérico y no le da motivos para prestar atención.\"},{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le atrae ahorrar, pero el precio pesa mucho en su ingreso; leería sin comprometerse.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Curiosa y abierta, con buena afinidad; el tema le interesa aunque pediría ver el ejemplo.\"},{\"min_id\":\"MIN-0419-03692\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Escepticismo máximo: «ahorro garantizado» suena a promesa vacía y prefiere ejemplos concretos.\"},{\"min_id\":\"MIN-0419-00917\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Curioso pero escéptico; la frase garantizada le hace pedir una explicación breve y pruebas.\"},{\"min_id\":\"MIN-0419-05857\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le interesa ahorrar, pero el anuncio no muestra un ejemplo concreto; lo leería sin actuar.\"},{\"min_id\":\"MIN-0419-09465\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Poca afinidad con la oferta y escepticismo medio; el mensaje no le dice qué aporta la app.\"},{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"Curiosidad nula: un anuncio genérico no logra que se detenga a explorar la propuesta.\"},{\"min_id\":\"MIN-0419-08899\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Muy escéptico y con baja afinidad; «ahorro garantizado» le invita a dudar, no a probar.\"},{\"min_id\":\"MIN-0419-09446\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Curioso pero muy escéptico y sensible al precio; quiere detalles antes de confiar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5n96g_wdmxvu",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2513,
+  "completion_tokens": 2978,
+  "total_tokens": 5491,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2319
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "1d2b605c4421ad7a7496a86f8ece0e4453168a4ddc8436bcd12af17e60174f96",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-01045",
+ "ids": [
+  "MIN-0419-01045"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "b539684c09518a8566b159739658b9c17435bb1d9ba2e126716ae0c249633368",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:16.982Z",
+   "segundos": 6.216,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 300,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 205
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 688,
+  "completion_tokens": 300,
+  "total_tokens": 988,
+  "reasoning_tokens": 205,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le llama la atención pero prefiere verificar detalles antes de confiar; con alta sensibilidad al precio duda que valga 149 MXN sin saber qué incluye."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-01045\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.3, \"reason\": \"Le llama la atención pero prefiere verificar detalles antes de confiar; con alta sensibilidad al precio duda que valga 149 MXN sin saber qué incluye.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ma5j_hrk0nk",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 688,
+  "completion_tokens": 300,
+  "total_tokens": 988,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 205
+  }
+ }
+}

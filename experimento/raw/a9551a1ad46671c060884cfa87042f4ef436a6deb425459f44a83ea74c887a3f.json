@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "a9551a1ad46671c060884cfa87042f4ef436a6deb425459f44a83ea74c887a3f",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-03183",
+ "ids": [
+  "MIN-0419-03183"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "cda47e85ec0f0270148d7425b1199093313acbd016a0baab167866a83d02197e",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:45.336Z",
+   "segundos": 5.962,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 696,
+    "completion_tokens": 490,
+    "total_tokens": 1186,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 393
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 696,
+  "completion_tokens": 490,
+  "total_tokens": 1186,
+  "reasoning_tokens": 393,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le atrae el tema de hábitos y ahorro, pero su escepticismo alto la lleva a dudar; quiere ver la prueba gratuita antes de confiar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-03183\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.45, \"reason\": \"Le atrae el tema de hábitos y ahorro, pero su escepticismo alto la lleva a dudar; quiere ver la prueba gratuita antes de confiar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hqn8_vlxt41",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 696,
+  "completion_tokens": 490,
+  "total_tokens": 1186,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 393
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/hilo.schema.json",
+  "title": "Rastro v1 / hilo",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "run": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "community": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "root": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+      },
+      "minItems": 1,
+      "maxItems": 1000000,
+      "uniqueItems": true
+    },
+    "closed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "run",
+    "arm",
+    "community",
+    "root",
+    "posts",
+    "closed"
+  ],
+  "additionalProperties": false
+}

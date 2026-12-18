@@ -1,0 +1,96 @@
+{
+ "registro": "protocolo-contest-1",
+ "fijado": "2026-12-13T21:46:07.045Z",
+ "encargo": "T19 (item 240, the coordinator) · plan del concurso #BuiltWithSavant, RUNS.md R1, R3, R4",
+ "decision_D2": "reglas 1.1 (valor por defecto de PLAN.md §8; pasa la puerta en las dos muestras)",
+ "reglas": {
+  "version": "1.1",
+  "archivo": "mins/reglas-1.1.json",
+  "sha256": "1418d382b9842dcc5b492d840c84318a8d2f7c7d0044bb424426d664d56eaec3",
+  "variante": "11a (mins/protocolo.json → reglas_11)"
+ },
+ "fichas": {
+  "codigo": "mins/scripts/estado.mjs + diez-mil.mjs (ficha P3/P4 + HOGAR, TRABAJO, SEGURIDAD, CONEXIONES, ZONA, MEDIOS)",
+  "sha256_estado": "77cf6cc17eda0290d20d449a9d8b6ee865cef58244967357aebb2f9992e3bdc4",
+  "sha256_diez_mil": "c392ebea943351768cc8e169f6101878c0ee6ea3ac2f47b7ff8ad40a5aa19145",
+  "sha256_protocolo_mjs": "40849b54d09f25fb354810cf07990ea40787ea5f44209548dd60e46aae1f87a3",
+  "sha256_protocolo_json": "f37da0de33571cc3e1cc05ac186175a464ee59d1eec2a81c91156931fb476372"
+ },
+ "mundo": {
+  "semilla": 419,
+  "casos": "mins/corridas-1.1/bolsillo-10000 (genotipos, fenotipos, grupos, conexiones, zona)"
+ },
+ "mins": 10000,
+ "oferta": {
+  "nombre": "Bolsillo",
+  "precioMXN": 149,
+  "cta": "Probar un presupuesto de ejemplo",
+  "fuente": "experimento/mensajes.json → campana (= rastro-app/evidence/campaign/configuration.json)"
+ },
+ "corridas": {
+  "bolsillo-a": {
+   "mensaje": "m2_anuncioA",
+   "titular": "A",
+   "texto": "¡Controla tus gastos ahora! Ahorro garantizado.",
+   "clave_difusion": "m2_anuncioA",
+   "nota": "Mismas huellas que mins/corridas-1.1/diez-mil/m2_anuncioA (mins-1-0, tanda 9). Si la caché está completa no hay llamadas nuevas."
+  },
+  "bolsillo-b": {
+   "mensaje": "c_anuncioB",
+   "titular": "B",
+   "texto": "Prueba un plan de ahorro de 7 días con tus gastos.",
+   "clave_difusion": "m2_anuncioA",
+   "nota": "Mismo mundo, oferta, precio, autor y tipo de mensaje que A; solo cambia el titular. Los sorteos de exposición usan la misma clave que A (números al azar comunes), así que la diferencia en difusión viene solo de las decisiones. Corrida reservada (held-out) para LC-2 (T02): no se mira su resultado por sector para ajustar nada."
+  },
+  "bolsillo-placebo": {
+   "mensaje": "c_placebo1",
+   "titular": "placebo",
+   "texto": "Bolsillo: una app para anotar tus gastos del día.",
+   "clave_difusion": "m2_anuncioA",
+   "fijado": "2026-12-13T23:10:37.581Z",
+   "nota": "R8 (B5.4), opción (a) de docs/contest/proposals/T19-1.md con P-1, elegida por el coordinador ([internal message]). Mismo mundo, oferta (bloque OFERTA con precio 149 MXN), autor y tipo que A; solo cambia el texto del anuncio. Como el precio sigue en la oferta, se espera que el hueco «precio» se mantenga; B5.4 prueba solo el hueco «promesa exagerada».",
+   "regla": "Pasa si la parte ponderada de promesa_exagerada en el placebo es ≤ 1/3 de la de bolsillo-a y la diferencia A − placebo pasa C3 (bootstrap 95 % excluye 0 y permutación pareada p < 0.05). Sin cambiar el umbral ni repetir si no pasa."
+  }
+ },
+ "llamadas": {
+  "modelo": "subq-snap-1.3",
+  "por_min": 3,
+  "esperadas_por_corrida": 30000,
+  "savant": 0
+ },
+ "tope_snap_por_corrida": 35000,
+ "cuentas": [
+  "SubQ 2",
+  "SubQ 3"
+ ],
+ "prohibida": "SubQ",
+ "limite_red": "2026-12-16T02:00:00-06:00",
+ "regla_limite": "Sin corte a la 01:30 ni a la 01:59 del 14-dic: las llamadas con «SubQ 2» y «SubQ 3» siguen hasta el 16-dic 02:00 CST sin pedir permiso (orden de Alan). «SubQ» sigue prohibida.",
+ "medidas": {
+  "puerta": "R1: fase3-reglas03.mjs con MINS_REGLAS=1.1 MINS_PLANTILLA=P1 MINS_P03=P34 MINS_JOV=0 MINS_B=2, muestra original y réplica; umbrales de protocolo.json → reglas_11 sin cambios.",
+  "salud": "B1.3: bajar el precio nunca baja la intención (fórmula, cuatro precios) y candado K = 1 (le_alcanza = no → intención 0), en cada corrida.",
+  "exacto": "informe-sector-10 (40 segmentos fijos y dimensiones) por corrida.",
+  "ruido": "B3.2 bootstrap 95 % de adopción por segmento (2,000 remuestreos, semilla 419) y B5.3 permutación A vs B por segmento con Holm; script sin modelo.",
+  "b14": "B1.4: hueco precio más alto en Q1 que en Q5; desconfianza_fraude más alto en colonia insegura que en segura; prueba de ruido C3.",
+  "b54": "R8: promesa_exagerada(placebo) ≤ promesa_exagerada(A) / 3, con prueba C3 pareada; precio se informa pero no se exige."
+ },
+ "respaldo_held_out": "Si R4 no termina: submuestra estratificada de 3,000 Mins definida por huella (mins/corridas-contest/submuestra-3000.json).",
+ "sin_ajuste": "No se cambian reglas, fichas, preguntas, umbrales ni tolerancias. Una respuesta inválida queda inválida.",
+ "cambios": [
+  {
+   "fecha": "2026-12-13T23:09:29.037Z",
+   "tipo": "solo de ejecución (no cambia reglas, fichas, preguntas, umbrales ni medidas)",
+   "cita": "Alan, 13-dic: «A Savant no le pongas límite, es ilimitado» (vía coordinador, [internal message] y [internal message])",
+   "antes": {
+    "limite_red": "2026-12-14T01:30:00-06:00",
+    "regla_limite": "Después de las 01:30 CST no se lanzan llamadas nuevas (T19 Caps); después de las 01:59 cualquier llamada es de pago y requiere el OK de the coordinator (D5).",
+    "tope_snap_por_corrida": 35000
+   },
+   "despues": {
+    "limite_red": "2026-12-16T02:00:00-06:00",
+    "tope_snap_por_corrida": "35000 (se conserva como freno contra duplicados; ya no es tope de gasto)"
+   },
+   "nota": "Se siguen registrando tokens y costo por la fórmula en BITACORA.md."
+  }
+ ]
+}

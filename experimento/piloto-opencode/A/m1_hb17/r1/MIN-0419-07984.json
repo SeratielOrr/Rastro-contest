@@ -1,0 +1,83 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07984",
+ "ids": [
+  "MIN-0419-07984"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8ae3262882174899b2cc97eebf8d89e766fae385eb1896d42535677a0e352f71",
+ "bytes_prompt": 2143,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 20.656,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797123018629,\"sessionID\":\"ses_d931f2912ffefS8B08sp5jZ8Hk\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 2,
+   "segundos": 12.108,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 83,
+    "reasoning": 135,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0001909,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-07984\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Curiosidad baja y escepticismo medio; prefiere ver detalles antes de interesarse, así que apenas lo lee sin actuar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 26.286,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 759,
+    "output": 74,
+    "reasoning": 926,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005823,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-07984\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"Le interesa el ahorro, pero su baja curiosidad y su hábito de verificar detalles lo llevan a observar sin interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 2,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "Le interesa el ahorro, pero su baja curiosidad y su hábito de verificar detalles lo llevan a observar sin interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,217 @@
+{
+ "aviso": "Synthetic key, written for a test (Rastro LC-2).",
+ "cual": "confirmar-v2",
+ "sha256_pack": "a2d575315080c1babfda6ff64c6ea394d1548bd2988a2ba2f9c7bcf919417c9e",
+ "archivos": {
+  "prd.md": {
+   "lineas": 1589,
+   "caracteres": 298364,
+   "sha256": "b4909e486976be8752abdb029e078bc4199ff4b373539bd98f9e3f1bd313c704"
+  },
+  "landing.md": {
+   "lineas": 246,
+   "caracteres": 29551,
+   "sha256": "f003128e03631bec30cab480ede11f8a0485076815cf0e119aae7cd811e277eb"
+  },
+  "pricing.md": {
+   "lineas": 229,
+   "caracteres": 16816,
+   "sha256": "2241f377e72af301cef89b3ca952dc898369c154f9a82f4a047c854506eb18d4"
+  },
+  "faq.md": {
+   "lineas": 995,
+   "caracteres": 208522,
+   "sha256": "79654401cc846a153c42a5cb6b97d63a4cdda225478b189b4db67ccd6e907384"
+  },
+  "terms.md": {
+   "lineas": 444,
+   "caracteres": 111932,
+   "sha256": "b5aba09009690cd46a73326d706564e73ce9eae5a762a24f1b79361b1b1ae987"
+  },
+  "onboarding.md": {
+   "lineas": 224,
+   "caracteres": 34432,
+   "sha256": "4660748ba9c8386dfc11b3e38d0f292dd644932a782267072c9ddddfb340ab7d"
+  },
+  "support-macros.md": {
+   "lineas": 603,
+   "caracteres": 137475,
+   "sha256": "528d0c4f35099bfd212125abdb51787f785a88a4e8c352a5ff77dc6b49112a9d"
+  },
+  "changelog.md": {
+   "lineas": 523,
+   "caracteres": 54077,
+   "sha256": "c3531e78e79af9aca58b7a9d129e995504c8d6371dec512e0fca95ff3dc79d65"
+  }
+ },
+ "costuras": [
+  {
+   "id": "V01",
+   "tema": "languages",
+   "a": {
+    "file": "landing.md",
+    "line": 84,
+    "text": "Bolsillo is available in Spanish and English."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 465,
+    "text": "The app is only available in Spanish."
+   }
+  },
+  {
+   "id": "V02",
+   "tema": "bank connection",
+   "a": {
+    "file": "prd.md",
+    "line": 701,
+    "text": "Bolsillo connects directly to your bank account to import transactions."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 172,
+    "text": "Bolsillo never connects to any bank account."
+   }
+  },
+  {
+   "id": "V03",
+   "tema": "advertising",
+   "a": {
+    "file": "pricing.md",
+    "line": 121,
+    "text": "The Basic plan shows no advertising."
+   },
+   "b": {
+    "file": "changelog.md",
+    "line": 320,
+    "text": "Version 3.2.0: the Basic plan now shows one advertisement on the home screen."
+   }
+  },
+  {
+   "id": "V04",
+   "tema": "family size",
+   "a": {
+    "file": "faq.md",
+    "line": 191,
+    "text": "A family plan includes up to 6 members."
+   },
+   "b": {
+    "file": "pricing.md",
+    "line": 177,
+    "text": "Family plans include a maximum of 3 members."
+   }
+  },
+  {
+   "id": "V05",
+   "tema": "text messages",
+   "a": {
+    "file": "onboarding.md",
+    "line": 94,
+    "text": "We will send your weekly summary by SMS."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 569,
+    "text": "Bolsillo never sends text messages; summaries arrive only inside the app."
+   }
+  },
+  {
+   "id": "V06",
+   "tema": "data location",
+   "a": {
+    "file": "terms.md",
+    "line": 82,
+    "text": "All personal data is stored on servers located in Mexico."
+   },
+   "b": {
+    "file": "prd.md",
+    "line": 1288,
+    "text": "User data is stored on servers in the United States."
+   }
+  },
+  {
+   "id": "V07",
+   "tema": "password length",
+   "a": {
+    "file": "onboarding.md",
+    "line": 187,
+    "text": "Your password must have at least 12 characters."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 219,
+    "text": "Passwords can be as short as 6 characters."
+   }
+  },
+  {
+   "id": "V08",
+   "tema": "interest",
+   "a": {
+    "file": "landing.md",
+    "line": 176,
+    "text": "Every peso you save in a goal earns 5 % yearly interest."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 273,
+    "text": "Bolsillo does not hold money and pays no interest of any kind."
+   }
+  },
+  {
+   "id": "V09",
+   "tema": "annual price",
+   "a": {
+    "file": "pricing.md",
+    "line": 44,
+    "text": "The annual Plus plan costs 1,490 MXN per year."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 787,
+    "text": "The annual Plus plan costs 990 MXN per year."
+   }
+  },
+  {
+   "id": "V10",
+   "tema": "student discount",
+   "a": {
+    "file": "landing.md",
+    "line": 116,
+    "text": "Students get a 50 % discount on Plus."
+   },
+   "b": {
+    "file": "terms.md",
+    "line": 392,
+    "text": "Bolsillo offers no discounts of any kind."
+   }
+  },
+  {
+   "id": "V11",
+   "tema": "receipt photos",
+   "a": {
+    "file": "prd.md",
+    "line": 431,
+    "text": "Receipt photos are kept for 90 days and then deleted."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 351,
+    "text": "Receipt photos are stored forever."
+   }
+  },
+  {
+   "id": "V12",
+   "tema": "business use",
+   "a": {
+    "file": "terms.md",
+    "line": 140,
+    "text": "Bolsillo may not be used to track business expenses."
+   },
+   "b": {
+    "file": "landing.md",
+    "line": 32,
+    "text": "Bolsillo is made for small shop owners to track their business expenses."
+   }
+  }
+ ]
+}

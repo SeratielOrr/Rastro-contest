@@ -1,0 +1,214 @@
+{
+ "format": "run-bundle-population-1",
+ "country_pack": "mx-inegi-2024",
+ "mins": 10000,
+ "age_weights": {
+  "source": "mins/corridas-contest/fuente-bolsillo-b-1.1c/corridas-1.1c/peso-edad.json",
+  "groups": [
+   {
+    "desde": 18,
+    "hasta": 19,
+    "censo": 0.0518,
+    "mins": 0.0333,
+    "peso": 1.556
+   },
+   {
+    "desde": 20,
+    "hasta": 24,
+    "censo": 0.1249,
+    "mins": 0.0849,
+    "peso": 1.471
+   },
+   {
+    "desde": 25,
+    "hasta": 29,
+    "censo": 0.1197,
+    "mins": 0.0811,
+    "peso": 1.4762
+   },
+   {
+    "desde": 30,
+    "hasta": 34,
+    "censo": 0.1129,
+    "mins": 0.0926,
+    "peso": 1.2188
+   },
+   {
+    "desde": 35,
+    "hasta": 39,
+    "censo": 0.1081,
+    "mins": 0.086,
+    "peso": 1.2566
+   },
+   {
+    "desde": 40,
+    "hasta": 44,
+    "censo": 0.1019,
+    "mins": 0.0829,
+    "peso": 1.2289
+   },
+   {
+    "desde": 45,
+    "hasta": 49,
+    "censo": 0.0952,
+    "mins": 0.0868,
+    "peso": 1.0963
+   },
+   {
+    "desde": 50,
+    "hasta": 54,
+    "censo": 0.0843,
+    "mins": 0.0839,
+    "peso": 1.0049
+   },
+   {
+    "desde": 55,
+    "hasta": 59,
+    "censo": 0.0682,
+    "mins": 0.0885,
+    "peso": 0.7709
+   },
+   {
+    "desde": 60,
+    "hasta": 64,
+    "censo": 0.0577,
+    "mins": 0.0892,
+    "peso": 0.6473
+   },
+   {
+    "desde": 65,
+    "hasta": 69,
+    "censo": 0.0436,
+    "mins": 0.0887,
+    "peso": 0.492
+   },
+   {
+    "desde": 70,
+    "hasta": 75,
+    "censo": 0.0317,
+    "mins": 0.1021,
+    "peso": 0.3104
+   }
+  ]
+ },
+ "income_quintile_cuts_mxn": [
+  5254,
+  9577,
+  13344,
+  21626
+ ],
+ "counts": {
+  "place": {
+   "cdmx": 828,
+   "ciudad_chica": 2995,
+   "ciudad_grande": 4217,
+   "rural": 1960
+  },
+  "position": {
+   "asalariado": 4761,
+   "desocupado": 182,
+   "empleador": 578,
+   "no_activo": 3385,
+   "por_su_cuenta": 935,
+   "sin_pago": 159
+  },
+  "sector": {
+   "(no trabaja por pago)": 3567,
+   "Actividades gubernamentales": 253,
+   "Agricultura, ganadería, forestal, pesca y caza": 755,
+   "Comercio al por mayor": 175,
+   "Comercio al por menor": 994,
+   "Construcción": 583,
+   "Corporativos": 5,
+   "Electricidad, agua y gas": 18,
+   "Esparcimiento, cultura y deporte": 61,
+   "Hospedaje y preparación de alimentos": 489,
+   "Industrias manufactureras": 1005,
+   "Información en medios masivos": 40,
+   "Minería": 15,
+   "Otros servicios (excepto gobierno)": 722,
+   "Servicios de apoyo a los negocios y desechos": 207,
+   "Servicios de salud y asistencia social": 186,
+   "Servicios educativos": 283,
+   "Servicios financieros y de seguros": 68,
+   "Servicios inmobiliarios y de alquiler": 53,
+   "Servicios profesionales, científicos y técnicos": 195,
+   "Transportes, correos y almacenamiento": 326
+  },
+  "household_type": {
+   "companeros": 235,
+   "extendido": 1578,
+   "monoparental": 1099,
+   "nuclear": 5096,
+   "pareja": 1284,
+   "unipersonal": 708
+  },
+  "colony": {
+   "insegura": 3550,
+   "segura": 6450
+  },
+  "stratum": {
+   "1": 2037,
+   "2": 2161,
+   "3": 2019,
+   "4": 1941,
+   "5": 1842
+  },
+  "income_quintile": {
+   "Q1": 2001,
+   "Q2": 2485,
+   "Q3": 1515,
+   "Q4": 2000,
+   "Q5": 1999
+  },
+  "zone": {
+   "1 baja (marginada)": 1429,
+   "2 media baja": 4497,
+   "3 media alta": 2467,
+   "4 alta": 1607
+  }
+ },
+ "checks_source": "mins/corridas-contest/fuente-bolsillo-b-1.1c/corridas-1.1c/medir-11c.json",
+ "checks": [
+  {
+   "name": "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+   "pass": false
+  },
+  {
+   "name": "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+   "pass": true
+  },
+  {
+   "name": "decil más alto → zona más alta (ρ de Spearman > 0.3)",
+   "pass": true
+  },
+  {
+   "name": "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)",
+   "pass": true
+  },
+  {
+   "name": "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+   "pass": true
+  },
+  {
+   "name": "colonia insegura por lugar sigue = ENVIPE ±4 puntos (como en 1.0)",
+   "pass": true
+  },
+  {
+   "name": "zona baja → alta: sube la confianza en vecinos y baja la confianza en el Ministerio Público (ENVIPE: 61.5 → 77.3 y 70.6 → 47.8)",
+   "pass": true
+  },
+  {
+   "name": "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)",
+   "pass": false
+  },
+  {
+   "name": "más edad → menos TikTok; zona más alta → más Instagram y más internet (ENDUTIH)",
+   "pass": true
+  },
+  {
+   "name": "la capa 1.1 es determinista (dos construcciones, mismo sha256)",
+   "pass": true
+  }
+ ]
+}

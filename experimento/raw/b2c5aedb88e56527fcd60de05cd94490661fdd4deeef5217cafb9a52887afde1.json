@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b2c5aedb88e56527fcd60de05cd94490661fdd4deeef5217cafb9a52887afde1",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-01681",
+ "ids": [
+  "MIN-0419-01681"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "84f6fc502336430853b9464f00ab7fb089a0f10562ff330e9e97d33c75156870",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:23.975Z",
+   "segundos": 16.797,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 1245,
+    "total_tokens": 1939,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1160
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 694,
+  "completion_tokens": 1245,
+  "total_tokens": 1939,
+  "reasoning_tokens": 1160,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.58,
+   "reason": "Le interesa aprender hábitos, pero la baja curiosidad y el escepticismo la frenan; prefiere revisar privacidad y detalles antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.58,\"reason\":\"Le interesa aprender hábitos, pero la baja curiosidad y el escepticismo la frenan; prefiere revisar privacidad y detalles antes de probar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mnpp_xvl1ao",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 694,
+  "completion_tokens": 1245,
+  "total_tokens": 1939,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1160
+  }
+ }
+}

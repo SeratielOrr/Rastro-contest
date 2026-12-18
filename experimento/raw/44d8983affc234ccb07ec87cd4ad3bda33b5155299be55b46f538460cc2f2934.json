@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "44d8983affc234ccb07ec87cd4ad3bda33b5155299be55b46f538460cc2f2934",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-03696",
+ "ids": [
+  "MIN-0419-03696"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "6198c8d4b39a86ad72c9ca991aa5b3b357f5b4b186fa57e0fd4707da3efe54e8",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:19.767Z",
+   "segundos": 6.306,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 696,
+    "completion_tokens": 457,
+    "total_tokens": 1153,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 354
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 696,
+  "completion_tokens": 457,
+  "total_tokens": 1153,
+  "reasoning_tokens": 354,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Aprendiz activo que valora ejemplos concretos: le interesa probar el presupuesto de muestra sin pagar, aunque el tono tibio del autor del post no lo entusiasma."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-03696\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Aprendiz activo que valora ejemplos concretos: le interesa probar el presupuesto de muestra sin pagar, aunque el tono tibio del autor del post no lo entusiasma.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5nmo3_2v8np7",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 696,
+  "completion_tokens": 457,
+  "total_tokens": 1153,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 354
+  }
+ }
+}

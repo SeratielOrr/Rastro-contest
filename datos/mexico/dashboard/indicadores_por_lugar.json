@@ -1,0 +1,135 @@
+{
+ "nota": "Ficha por lugar para el control de población del dashboard. Una mezcla se aproxima como promedio ponderado por la mezcla. No reemplaza correr la simulación.",
+ "lugares": {
+  "cdmx": {
+   "nombre": "Ciudad de México",
+   "pct_adultos_pais": 8.2,
+   "ficha": {
+    "ingreso_hogar_mediana_mes": 27289.3,
+    "pct_pobreza_ingreso": 26.3,
+    "pct_hogares_decil_I": 4.0,
+    "pct_hogares_decil_X": 21.7,
+    "pct_alcanza_149": 69.6,
+    "pct_alcanza_1500": 62.4,
+    "pct_adultos_60_mas": 20.8,
+    "pct_adultos_licenciatura_o_mas": 37.4,
+    "pct_ocupados_formales": 51.7,
+    "pct_usa_internet": 87.1,
+    "horas_internet_dia": 5.5,
+    "pct_tarjeta_credito": 46.3,
+    "pct_voto_sheinbaum": 55.1
+   }
+  },
+  "ciudad_grande": {
+   "nombre": "Ciudad grande",
+   "pct_adultos_pais": 42.8,
+   "ficha": {
+    "ingreso_hogar_mediana_mes": 24143.9,
+    "pct_pobreza_ingreso": 24.7,
+    "pct_hogares_decil_I": 4.0,
+    "pct_hogares_decil_X": 13.9,
+    "pct_alcanza_149": 73.7,
+    "pct_alcanza_1500": 66.5,
+    "pct_adultos_60_mas": 16.6,
+    "pct_adultos_licenciatura_o_mas": 30.7,
+    "pct_ocupados_formales": 53.6,
+    "pct_usa_internet": 88.1,
+    "horas_internet_dia": 5.3,
+    "pct_tarjeta_credito": 42.7,
+    "pct_voto_sheinbaum": 57.6
+   }
+  },
+  "ciudad_chica": {
+   "nombre": "Ciudad chica",
+   "pct_adultos_pais": 29.1,
+   "ficha": {
+    "ingreso_hogar_mediana_mes": 18173.9,
+    "pct_pobreza_ingreso": 45.6,
+    "pct_hogares_decil_I": 9.7,
+    "pct_hogares_decil_X": 6.4,
+    "pct_alcanza_149": 69.3,
+    "pct_alcanza_1500": 59.7,
+    "pct_adultos_60_mas": 16.1,
+    "pct_adultos_licenciatura_o_mas": 19.8,
+    "pct_ocupados_formales": 35.6,
+    "pct_usa_internet": 82.9,
+    "horas_internet_dia": 4.2,
+    "pct_tarjeta_credito": 30.3,
+    "pct_voto_sheinbaum": 57.6
+   }
+  },
+  "rural": {
+   "nombre": "Rural",
+   "pct_adultos_pais": 19.8,
+   "ficha": {
+    "ingreso_hogar_mediana_mes": 12327.2,
+    "pct_pobreza_ingreso": 48.2,
+    "pct_hogares_decil_I": 25.1,
+    "pct_hogares_decil_X": 2.7,
+    "pct_alcanza_149": 63.5,
+    "pct_alcanza_1500": 51.8,
+    "pct_adultos_60_mas": 19.1,
+    "pct_adultos_licenciatura_o_mas": 7.8,
+    "pct_ocupados_formales": 15.9,
+    "pct_usa_internet": 67.0,
+    "horas_internet_dia": 3.2,
+    "pct_tarjeta_credito": 16.0,
+    "pct_voto_sheinbaum": 64.0
+   }
+  }
+ },
+ "indicadores": {
+  "ingreso_hogar_mediana_mes": {
+   "etiqueta": "Ingreso mediano del hogar (MXN de 2024 al mes)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_pobreza_ingreso": {
+   "etiqueta": "Personas bajo la línea de pobreza por ingreso (%)",
+   "fuente": "ENIGH 2024, aprox. propia"
+  },
+  "pct_hogares_decil_I": {
+   "etiqueta": "Hogares en el decil I del país (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_hogares_decil_X": {
+   "etiqueta": "Hogares en el decil X del país (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_alcanza_149": {
+   "etiqueta": "Hogares a los que les sobran 149 MXN al mes en efectivo (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_alcanza_1500": {
+   "etiqueta": "Hogares a los que les sobran 1,500 MXN al mes en efectivo (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_adultos_60_mas": {
+   "etiqueta": "Adultos de 60 años o más (%)",
+   "fuente": "Censo 2020"
+  },
+  "pct_adultos_licenciatura_o_mas": {
+   "etiqueta": "Adultos con licenciatura o posgrado (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_ocupados_formales": {
+   "etiqueta": "Ocupados con servicio médico por su trabajo (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_usa_internet": {
+   "etiqueta": "Adultos que usan internet (%)",
+   "fuente": "ENDUTIH 2024"
+  },
+  "horas_internet_dia": {
+   "etiqueta": "Horas de internet al día, entre usuarios",
+   "fuente": "ENDUTIH 2024"
+  },
+  "pct_tarjeta_credito": {
+   "etiqueta": "Hogares con tarjeta de crédito (%)",
+   "fuente": "ENIGH 2024"
+  },
+  "pct_voto_sheinbaum": {
+   "etiqueta": "Voto por Sheinbaum 2024 (%; ciudad grande y chica comparten el dato urbano)",
+   "fuente": "PREP 2024"
+  }
+ }
+}

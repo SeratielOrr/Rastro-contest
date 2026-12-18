@@ -1,0 +1,24 @@
+{
+  "verdict": "evidence",
+  "findings": [
+    {
+      "arm": "A",
+      "kind": "drift",
+      "fact_id": "f2",
+      "claim": "El envío sin red se presenta como posible y otra comunidad lo cuestiona.",
+      "path": [
+        "ae10",
+        "ae13",
+        "ae18"
+      ],
+      "counterevidence": [
+        "ae18"
+      ],
+      "alternative": "El segundo mensaje podría ser una simplificación del primero.",
+      "next_test": "Pedir a usuarios reales que expliquen cuándo se verán las fotos."
+    }
+  ],
+  "limits": [
+    "Ejemplo construido a mano para pruebas. No es una respuesta de Savant."
+  ]
+}

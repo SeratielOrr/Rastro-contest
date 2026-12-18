@@ -1,0 +1,224 @@
+{
+ "reglas": "1.1c-mx",
+ "base": "1.1c",
+ "modo": "mx",
+ "nota": "En este archivo, «1.1» es la base (1.1c) y «1.1mx» la variante (1.1c-mx).",
+ "chequeos": [
+  {
+   "id": "h",
+   "nombre": "arreglos por lugar ±5 pp y los_dos sube con el decil",
+   "ok": true,
+   "detalle": "mayor diferencia -3.3 pp (cdmx solo_uno); fuera de ±5: 0 de 12; los_dos I-III 33.3 % → VIII-X 68.3 %"
+  },
+  {
+   "id": "i",
+   "nombre": "solo_uno en parejas de distinto sexo: cuida una mujer > 90 %",
+   "ok": true,
+   "detalle": "94.0 % (1389/1477); mismo sexo 29/46; todos los arreglos, distinto sexo: cuida la mujer en 97.3 %"
+  },
+  {
+   "id": "j",
+   "nombre": "quien trabaja y cuida tiene menos tiempo que los demás en pareja",
+   "ok": true,
+   "detalle": "trabaja_y_cuida 0.236 < resto 0.423 y < trabaja 0.351"
+  },
+  {
+   "id": "k",
+   "nombre": "cuidado pagado: decil 10 > decil 1, con costo",
+   "ok": true,
+   "detalle": "pagado decil 1 0.0 % → decil 10 9.9 %; 56 hogares pagan; sin costo 0; quién cubre {\"otro_adulto\":226,\"pagado\":56,\"nadie\":466}"
+  },
+  {
+   "id": "m",
+   "nombre": "1.1mx no cambia genotipos ni la composición de los hogares",
+   "ok": true,
+   "detalle": "genotipos iguales: true; hogares (id, tipo, menores, lugar, integrantes) iguales: true"
+  }
+ ],
+ "cambios": {
+  "arreglos": {
+   "los_dos": 1037,
+   "uno_y_medio": 674,
+   "solo_uno": 1523,
+   "ninguno": 69
+  },
+  "quien_cuida": {
+   "solo_uno": {
+    "distinto": 1477,
+    "mujer": 1389,
+    "mismo": 46,
+    "mujer_mismo": 29
+   },
+   "distinto_sexo_cuida_mujer_pct": 97.25343320848938
+  },
+  "cubre": {
+   "otro_adulto": 226,
+   "pagado": 56,
+   "nadie": 466
+  },
+  "cubre_pagado_por_decil": [
+   0,
+   0,
+   0,
+   2.4390243902439024,
+   1.408450704225352,
+   3.9215686274509802,
+   3.7037037037037037,
+   14.583333333333334,
+   12.173913043478262,
+   9.90566037735849
+  ],
+  "por_papel": [
+   {
+    "papel": "ambos",
+    "mins": 1761,
+    "mujeres_pct": 60.59057353776264,
+    "ingreso_mediano_11": 15455.710875474468,
+    "ingreso_mediano_mx": 17169.06593148158,
+    "tiempo_11": 0.4559693273000966,
+    "tiempo_mx": 0.4569062949321238
+   },
+   {
+    "papel": "cuida",
+    "mins": 1592,
+    "mujeres_pct": 93.27889447236181,
+    "ingreso_mediano_11": 9577.216,
+    "ingreso_mediano_mx": 725.5470501334631,
+    "tiempo_11": 0.38800990412316966,
+    "tiempo_mx": 0.5346636875705164
+   },
+   {
+    "papel": "cuida_y_trabaja_poco",
+    "mins": 674,
+    "mujeres_pct": 98.81305637982196,
+    "ingreso_mediano_11": 9924.19605729637,
+    "ingreso_mediano_mx": 4778.851560823895,
+    "tiempo_11": 0.37231491277961065,
+    "tiempo_mx": 0.42547036863156756
+   },
+   {
+    "papel": "provee",
+    "mins": 2197,
+    "mujeres_pct": 5.871643149749659,
+    "ingreso_mediano_11": 9894.00364401054,
+    "ingreso_mediano_mx": 15336.203507384196,
+    "tiempo_11": 0.38175349350222587,
+    "tiempo_mx": 0.37507969445732525
+   },
+   {
+    "papel": "sin_empleo",
+    "mins": 69,
+    "mujeres_pct": 0,
+    "ingreso_mediano_11": 11181.972375921736,
+    "ingreso_mediano_mx": 12351.312641193632,
+    "tiempo_11": 0.45507669880897966,
+    "tiempo_mx": 0.4545033173823274
+   },
+   {
+    "papel": "sin_pareja",
+    "mins": 1633,
+    "mujeres_pct": 53.27617881200245,
+    "ingreso_mediano_11": 9102.446917305952,
+    "ingreso_mediano_mx": 9577.216,
+    "tiempo_11": 0.7145201383607802,
+    "tiempo_mx": 0.7149427599570862
+   },
+   {
+    "papel": "trabaja",
+    "mins": 1037,
+    "mujeres_pct": 2.1215043394406945,
+    "ingreso_mediano_11": 12496.129368934638,
+    "ingreso_mediano_mx": 16278.82943164467,
+    "tiempo_11": 0.37872722093410177,
+    "tiempo_mx": 0.3512435672997702
+   },
+   {
+    "papel": "trabaja_y_cuida",
+    "mins": 1037,
+    "mujeres_pct": 99.1321118611379,
+    "ingreso_mediano_11": 11749.023103412525,
+    "ingreso_mediano_mx": 13402.448,
+    "tiempo_11": 0.38456893359262123,
+    "tiempo_mx": 0.23577363361019613
+   }
+  ],
+  "mins": {
+   "total": 10000,
+   "ingreso_cambia_mas_1pct": 9476,
+   "tiempo_cambia": 6277,
+   "disponible_cambia": 9841
+  },
+  "solo_cuida": {
+   "1.1": {
+    "mins": 1469,
+    "mujeres_pct": 49.89788972089857,
+    "ingreso_mediano": 6465.901877966364
+   },
+   "1.1mx": {
+    "mins": 1592,
+    "mujeres_pct": 93.27889447236181,
+    "ingreso_mediano": 725.5470501334631
+   }
+  },
+  "cuidan": {
+   "1.1": {
+    "mins": 1469,
+    "mujeres_pct": 49.89788972089857
+   },
+   "1.1mx": {
+    "mins": 3303,
+    "mujeres_pct": 96.24583711777173
+   }
+  },
+  "muestras": {
+   "original|m1_hb17": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.03649056259918217,
+    "p_intencion_formula_mueve_max": 0.35892014132137734
+   },
+   "original|m2_anuncioA": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.03649056259918217,
+    "p_intencion_formula_mueve_max": 0.35892014132137734
+   },
+   "original|m3_a22": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.03649056259918217,
+    "p_intencion_formula_mueve_max": 0.35892014132137734
+   },
+   "replica|m1_hb17": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 12,
+    "p_intencion_formula_mueve_media": 0.045447768904417325,
+    "p_intencion_formula_mueve_max": 0.4091981346367082
+   },
+   "replica|m2_anuncioA": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 12,
+    "p_intencion_formula_mueve_media": 0.045447768904417325,
+    "p_intencion_formula_mueve_max": 0.4091981346367082
+   },
+   "replica|m3_a22": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 12,
+    "p_intencion_formula_mueve_media": 0.045447768904417325,
+    "p_intencion_formula_mueve_max": 0.4091981346367082
+   }
+  }
+ }
+}

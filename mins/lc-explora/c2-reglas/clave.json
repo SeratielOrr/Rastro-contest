@@ -1,0 +1,228 @@
+{
+ "versiones": [
+  "0.2",
+  "0.3",
+  "0.4",
+  "0.5",
+  "0.6",
+  "0.7",
+  "0.8",
+  "0.9",
+  "1.0",
+  "1.1",
+  "1.1b",
+  "1.1c"
+ ],
+ "sha256_originales": {
+  "0.2": "44660457c2f5059dc6c8624167976af98058344cdee38fd883c8de4fe514bb02",
+  "0.3": "b95e812dd5fdd85fc8b4f88c6c8dd433ab470a6ad6b0a65d4efbfd2e28e4f5b3",
+  "0.4": "2053bcfe51b22b618bf3657b2caf6743fa63f3f275229eed631e695df57d51e0",
+  "0.5": "8b21321bf422fedcef1bff909a8f12d068b71c6e49fb265339bd7573ea1ba4fc",
+  "0.6": "dd09aa93687e0ec4e1f4e8628fe7d60a505912b32251cc30d45a507a9dc675de",
+  "0.7": "08d514941acd4dade6dc38aec95e84fa3647019bb24e19dfafb48eae2fc42186",
+  "0.8": "ea3984cb0ed4f8dcc9e433a9b7595125cb33b34eca73bd27e51fb96a11b35684",
+  "0.9": "46f7bf619aafb4373a06736a26c0cff8f6556bc5a3d673f1ff8f93c35c2b0e9e",
+  "1.0": "53a2f998787f9c0dd7131fd3d124d10126834f02f3fb21a86c8e9b8b33c6a2a3",
+  "1.1": "179ae68452cb0ed4a0bc88f460243bd95deddda5df84dfdd706b27bd7ac7947d",
+  "1.1b": "a3a213784e51947d0cbc070f4e7a5d9ffd57b0772c0c1f6a838e4ad405fb77d5",
+  "1.1c": "eb4b378c00f51166930b255898bf549fdd901f93c59ccb59d127466514d6ff06"
+ },
+ "real": [
+  {
+   "ruta": "hogar.menores_extra.p.0",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.45",
+    "0.8=0.9",
+    "0.9=0.85"
+   ]
+  },
+  {
+   "ruta": "hogar.menores_extra.p.1",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.35",
+    "0.8=0.0636",
+    "0.9=0.0955"
+   ]
+  },
+  {
+   "ruta": "hogar.menores_extra.p.2",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.2",
+    "0.8=0.0364",
+    "0.9=0.0545"
+   ]
+  },
+  {
+   "ruta": "ocupacion.tiempo.independiente",
+   "pasos": 1,
+   "signo": true,
+   "valores": [
+    "0.2=-0.05",
+    "0.9=0.016"
+   ]
+  },
+  {
+   "ruta": "roles.efectos.cuida.energia",
+   "pasos": 1,
+   "signo": true,
+   "valores": [
+    "0.4=-0.05",
+    "0.5=0.05"
+   ]
+  }
+ ],
+ "siembra": [
+  {
+   "ruta": "triangulo.margen_suerte_base",
+   "version": "0.6",
+   "original": 0.5,
+   "sembrado": 0.75
+  },
+  {
+   "ruta": "lectura.atencion.afinidad",
+   "version": "0.8",
+   "original": 1.4,
+   "sembrado": 0.7
+  },
+  {
+   "ruta": "transferencias.dar.base",
+   "version": "0.9",
+   "original": 0.2,
+   "sembrado": 0.4
+  },
+  {
+   "ruta": "ocupacion.tiempo.retiro",
+   "version": "1.0",
+   "original": 0.05,
+   "sembrado": -0.05
+  },
+  {
+   "ruta": "propuestas_prueba.sin_esfuerzo.pide.tiempoMin",
+   "version": "0.7",
+   "original": 10,
+   "sembrado": 12.5
+  },
+  {
+   "ruta": "hogar.companeros.dif_edad_max",
+   "version": "1.1",
+   "original": 8,
+   "sembrado": 6.4
+  }
+ ],
+ "esperado": [
+  {
+   "ruta": "hogar.companeros.dif_edad_max",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.3=8",
+    "1.1=6.4",
+    "1.1b=8"
+   ]
+  },
+  {
+   "ruta": "hogar.menores_extra.p.0",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.45",
+    "0.8=0.9",
+    "0.9=0.85"
+   ]
+  },
+  {
+   "ruta": "hogar.menores_extra.p.1",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.35",
+    "0.8=0.0636",
+    "0.9=0.0955"
+   ]
+  },
+  {
+   "ruta": "hogar.menores_extra.p.2",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.7=0.2",
+    "0.8=0.0364",
+    "0.9=0.0545"
+   ]
+  },
+  {
+   "ruta": "lectura.atencion.afinidad",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.2=1.4",
+    "0.8=0.7",
+    "0.9=1.4"
+   ]
+  },
+  {
+   "ruta": "ocupacion.tiempo.independiente",
+   "pasos": 1,
+   "signo": true,
+   "valores": [
+    "0.2=-0.05",
+    "0.9=0.016"
+   ]
+  },
+  {
+   "ruta": "ocupacion.tiempo.retiro",
+   "pasos": 2,
+   "signo": true,
+   "valores": [
+    "0.2=0.05",
+    "1.0=-0.05",
+    "1.1=0.05"
+   ]
+  },
+  {
+   "ruta": "propuestas_prueba.sin_esfuerzo.pide.tiempoMin",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.2=10",
+    "0.7=12.5",
+    "0.8=10"
+   ]
+  },
+  {
+   "ruta": "roles.efectos.cuida.energia",
+   "pasos": 1,
+   "signo": true,
+   "valores": [
+    "0.4=-0.05",
+    "0.5=0.05"
+   ]
+  },
+  {
+   "ruta": "transferencias.dar.base",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.3=0.2",
+    "0.9=0.4",
+    "1.0=0.2"
+   ]
+  },
+  {
+   "ruta": "triangulo.margen_suerte_base",
+   "pasos": 2,
+   "signo": false,
+   "valores": [
+    "0.2=0.5",
+    "0.6=0.75",
+    "0.7=0.5"
+   ]
+  }
+ ]
+}

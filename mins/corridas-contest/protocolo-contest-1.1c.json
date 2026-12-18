@@ -1,0 +1,98 @@
+{
+ "registro": "protocolo-contest-1.1c",
+ "fijado": "2026-12-14T00:17:02.046Z",
+ "encargo": "T19 (item 240) · corridas del concurso con reglas 1.1c (Alan: «sí adopta la 1.1c», 13-dic; coordinador [internal message], I1 [internal message]). Las corridas 1.1 (protocolo-contest.json) se conservan para comparar.",
+ "reglas": {
+  "version": "1.1c",
+  "archivo": "mins/reglas-1.1c.json",
+  "sha256": "cc50b2d5ccf68fd5aee2d85f66c8818516054ac3dab6c8e5ca35e05856037c80",
+  "base": "1.1b (escolaridad por edad y lugar, P1-6) + mezcla_miedo 0.5; código zona.mjs y genotipo.mjs de contest b28a03a5",
+  "puerta": "mins/corridas-1.1c/fase-3 (I1/P1, 43 de 43 salidas iguales a P1)"
+ },
+ "fichas": {
+  "codigo": "igual que 1.1: estado.mjs + diez-mil.mjs; la ficha cambia porque cambian los datos de la capa",
+  "sha256_estado": "77cf6cc17eda0290d20d449a9d8b6ee865cef58244967357aebb2f9992e3bdc4",
+  "sha256_diez_mil": "c392ebea943351768cc8e169f6101878c0ee6ea3ac2f47b7ff8ad40a5aa19145",
+  "sha256_zona": "247c462dc5d57c3c068214257e17fc806f345d33bb7efb3dd17931ee731f4730",
+  "sha256_genotipo": "b4c1401ec50bf6e0f08cd5c53c8dbbf1b52f7ec8a78b157ded737830d6d0298b",
+  "sha256_protocolo_mjs": "40849b54d09f25fb354810cf07990ea40787ea5f44209548dd60e46aae1f87a3"
+ },
+ "mundo": {
+  "semilla": 419,
+  "casos": "mins/corridas-1.1c/bolsillo-10000"
+ },
+ "mins": 10000,
+ "oferta": {
+  "nombre": "Bolsillo",
+  "precioMXN": 149,
+  "cta": "Probar un presupuesto de ejemplo",
+  "fuente": "experimento/mensajes.json → campana (= rastro-app/evidence/campaign/configuration.json)"
+ },
+ "corridas": {
+  "bolsillo-a-1.1c": {
+   "mensaje": "m2_anuncioA",
+   "titular": "A",
+   "texto": "¡Controla tus gastos ahora! Ahorro garantizado.",
+   "clave_difusion": "m2_anuncioA",
+   "nota": "Anuncio A con reglas 1.1c."
+  },
+  "bolsillo-b-1.1c": {
+   "mensaje": "c_anuncioB",
+   "titular": "B",
+   "texto": "Prueba un plan de ahorro de 7 días con tus gastos.",
+   "clave_difusion": "m2_anuncioA",
+   "nota": "Anuncio B con reglas 1.1c. Corrida reservada (held-out) para LC-2: no se mira su resultado por sector para ajustar nada."
+  },
+  "bolsillo-placebo-1.1c": {
+   "mensaje": "c_placebo1",
+   "titular": "placebo",
+   "texto": "Bolsillo: una app para anotar tus gastos del día.",
+   "clave_difusion": "m2_anuncioA",
+   "nota": "R8 placebo P-1, opción (a), con reglas 1.1c. Misma regla B5.4 que en 1.1.",
+   "regla": "Pasa si la parte ponderada de promesa_exagerada en el placebo es ≤ 1/3 de la de bolsillo-a y la diferencia A − placebo pasa C3 (bootstrap 95 % excluye 0 y permutación pareada p < 0.05). Sin cambiar el umbral ni repetir si no pasa."
+  }
+ },
+ "orden": [
+  "bolsillo-placebo-1.1c",
+  "bolsillo-a-1.1c",
+  "bolsillo-b-1.1c"
+ ],
+ "llamadas": {
+  "modelo": "subq-snap-1.3",
+  "por_min": 3,
+  "esperadas_por_corrida": 30000,
+  "savant": 0
+ },
+ "tope_snap_por_corrida": 35000,
+ "cuentas": [
+  "SubQ 2",
+  "SubQ 3"
+ ],
+ "prohibida": "SubQ",
+ "limite_red": "2026-12-16T02:00:00-06:00",
+ "regla_limite": "Sin corte a la 01:30 ni a la 01:59 del 14-dic: las llamadas con «SubQ 2» y «SubQ 3» siguen hasta el 16-dic 02:00 CST sin pedir permiso (orden de Alan). «SubQ» sigue prohibida.",
+ "medidas": {
+  "puerta": "R1: fase3-reglas03.mjs con MINS_REGLAS=1.1 MINS_PLANTILLA=P1 MINS_P03=P34 MINS_JOV=0 MINS_B=2, muestra original y réplica; umbrales de protocolo.json → reglas_11 sin cambios.",
+  "salud": "B1.3: bajar el precio nunca baja la intención (fórmula, cuatro precios) y candado K = 1 (le_alcanza = no → intención 0), en cada corrida.",
+  "exacto": "informe-sector-10 (40 segmentos fijos y dimensiones) por corrida.",
+  "ruido": "B3.2 bootstrap 95 % de adopción por segmento (2,000 remuestreos, semilla 419) y B5.3 permutación A vs B por segmento con Holm; script sin modelo.",
+  "b14": "B1.4: hueco precio más alto en Q1 que en Q5; desconfianza_fraude más alto en colonia insegura que en segura; prueba de ruido C3.",
+  "b54": "R8: promesa_exagerada(placebo) ≤ promesa_exagerada(A) / 3, con prueba C3 pareada; precio se informa pero no se exige."
+ },
+ "sin_ajuste": "No se cambian reglas, fichas, preguntas, umbrales ni tolerancias. Una respuesta inválida queda inválida.",
+ "r5": {
+  "fijado": "2026-12-14T03:44:05.658Z",
+  "orden": "coordinador [internal message], opción (b): la lectura queda en mins/corridas-contest/r5/ y se verifica ahí; el bundle sale sin lectura hasta que bundle.mjs liste readings/sector-read*.json.",
+  "corrida": "rastro-app/runs/bolsillo-a-1.1c (bundle.json sha256 0241677…, copia de trabajo git-ignorada en mins/corridas-contest/r5/run)",
+  "lector": "rastro-app/scripts/sector-read.mjs, prompt sector-read-v3, --send --effort medium --account \"SubQ 3\" (SubQ 2 si falla); modelo subq-savant-1.4; una petición",
+  "entrada": {
+   "proyecto": "mins/corridas-contest/r5-paquete/project (landing.md, precios.md de la lectura grabada de T09)",
+   "propuesta": "mins/corridas-contest/r5-paquete/proposal.json",
+   "bytes": 2276537,
+   "sha256_entrada": "888d910c1ea8f7971d0971a55f7545c930b68c3402f324a6d5e2308c12f1bf0f",
+   "huella": "d33c2069d6c29a0107da6af954083743445f78129fe514c8ed3ca65cb96be39f"
+  },
+  "medidas": "report-check --write: afirmaciones verificadas / total (A1.4 ≥ 90 %), B4.1–B4.4 por script; tokens de la petición (A1.2) del recibo.",
+  "reintento": "Uno solo, con la misma entrada, si la respuesta no es JSON válido o la llamada falla (RUNS.md §4 R5). Nunca se edita la respuesta."
+ }
+}

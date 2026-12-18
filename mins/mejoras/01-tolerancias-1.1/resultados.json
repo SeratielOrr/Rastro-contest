@@ -1,0 +1,167 @@
+{
+ "semilla_oficial": 419,
+ "base": {
+  "zonaMAE": 3,
+  "insMax": 6.4,
+  "canMax": 5.4,
+  "canMAE": 1.3
+ },
+ "base_cdf_exacta": {
+  "zonaMAE": 1.6,
+  "insMax": 5.7,
+  "canMax": 5.8,
+  "canMAE": 1.3
+ },
+ "condiciones": {
+  "c0.7 (1.1)": {
+   "semillas": 40,
+   "zonaMAE": {
+    "p10": 2.3,
+    "mediana": 2.7,
+    "p90": 3.1,
+    "pasa_pct": 83
+   },
+   "insMax": {
+    "p10": 4.5,
+    "mediana": 7.5,
+    "p90": 12.5,
+    "pasa_pct": 20
+   },
+   "canMax": {
+    "p10": 4.5,
+    "mediana": 6.1,
+    "p90": 7.6,
+    "pasa_pct": 25
+   },
+   "canMAE": {
+    "p10": 1.1,
+    "mediana": 1.3,
+    "p90": 1.5
+   },
+   "pasan_las_tres_pct": 3
+  },
+  "c0.7 CDF exacta": {
+   "semillas": 40,
+   "zonaMAE": {
+    "p10": 1.3,
+    "mediana": 1.7,
+    "p90": 2.1,
+    "pasa_pct": 100
+   },
+   "insMax": {
+    "p10": 5,
+    "mediana": 7.4,
+    "p90": 12.7,
+    "pasa_pct": 20
+   },
+   "canMax": {
+    "p10": 4.8,
+    "mediana": 5.8,
+    "p90": 7.8,
+    "pasa_pct": 13
+   },
+   "canMAE": {
+    "p10": 1.1,
+    "mediana": 1.3,
+    "p90": 1.5
+   },
+   "pasan_las_tres_pct": 3
+  },
+  "c0 (sin agrupar)": {
+   "semillas": 40,
+   "zonaMAE": {
+    "p10": 8.5,
+    "mediana": 9,
+    "p90": 9.4,
+    "pasa_pct": 0
+   },
+   "insMax": {
+    "p10": 5.3,
+    "mediana": 7.8,
+    "p90": 11.7,
+    "pasa_pct": 20
+   },
+   "canMax": {
+    "p10": 6,
+    "mediana": 7.5,
+    "p90": 9,
+    "pasa_pct": 0
+   },
+   "canMAE": {
+    "p10": 1.4,
+    "mediana": 1.6,
+    "p90": 1.8
+   },
+   "pasan_las_tres_pct": 0
+  },
+  "c0 CDF exacta": {
+   "semillas": 40,
+   "zonaMAE": {
+    "p10": 1.2,
+    "mediana": 1.4,
+    "p90": 1.7,
+    "pasa_pct": 100
+   },
+   "insMax": {
+    "p10": 4.9,
+    "mediana": 7.6,
+    "p90": 10.9,
+    "pasa_pct": 18
+   },
+   "canMax": {
+    "p10": 5,
+    "mediana": 6.1,
+    "p90": 7.6,
+    "pasa_pct": 10
+   },
+   "canMAE": {
+    "p10": 1.2,
+    "mediana": 1.3,
+    "p90": 1.4
+   },
+   "pasan_las_tres_pct": 3
+  }
+ },
+ "sesgo_triUnif_c07": {
+  "error_medio_puntos": 2.34,
+  "peor": {
+   "d": 8.1,
+   "l": "cdmx",
+   "decil": 4,
+   "zona": "3_medio_alto",
+   "ref": 45.6,
+   "simulada": 37.6
+  }
+ },
+ "sesgo_habitos_m06": {
+  "mezcla": 0.6,
+  "celdas": 859,
+  "error_medio_puntos": 0.89,
+  "peor": {
+   "d": 1.39,
+   "celda": "cdmx|18-29|estudia|segura",
+   "habito": "dejo_salir_noche",
+   "ref": 34
+  }
+ },
+ "hogares_por_zona": {
+  "enigh": {
+   "1_bajo": 15.58,
+   "2_medio_bajo": 46.35,
+   "3_medio_alto": 24.3,
+   "4_alto": 13.77
+  },
+  "actual_1_1": {
+   "1_bajo": 15.9,
+   "2_medio_bajo": 44.7,
+   "3_medio_alto": 23.2,
+   "4_alto": 16.2
+  },
+  "cdf_exacta": {
+   "1_bajo": 14.9,
+   "2_medio_bajo": 45.9,
+   "3_medio_alto": 24.4,
+   "4_alto": 14.8
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "format": "run-bundle-proposal-1",
+ "source": "experimento/mensajes.json",
+ "card": {
+  "name": "Bolsillo",
+  "brief": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+  "price_mxn": 149,
+  "cta": "Probar un presupuesto de ejemplo",
+  "promise": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+ },
+ "messages": [
+  {
+   "id": "m2_anuncioA",
+   "kind": "anuncio",
+   "author": "Anuncio patrocinado de Bolsillo",
+   "text": "¡Controla tus gastos ahora! Ahorro garantizado."
+  }
+ ],
+ "quotes": [
+  {
+   "field": "brief",
+   "text": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar."
+  },
+  {
+   "field": "promise",
+   "text": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+  },
+  {
+   "field": "message",
+   "text": "¡Controla tus gastos ahora! Ahorro garantizado."
+  }
+ ],
+ "objections": [
+  {
+   "id": "precio",
+   "field": "gap"
+  },
+  {
+   "id": "ingreso_irregular",
+   "field": "gap"
+  },
+  {
+   "id": "desconfianza_fraude",
+   "field": "gap"
+  },
+  {
+   "id": "promesa_exagerada",
+   "field": "gap"
+  },
+  {
+   "id": "sin_tarjeta_efectivo",
+   "field": "gap"
+  },
+  {
+   "id": "no_lo_necesita",
+   "field": "gap"
+  },
+  {
+   "id": "sin_tiempo",
+   "field": "gap"
+  },
+  {
+   "id": "complicado",
+   "field": "gap"
+  }
+ ]
+}

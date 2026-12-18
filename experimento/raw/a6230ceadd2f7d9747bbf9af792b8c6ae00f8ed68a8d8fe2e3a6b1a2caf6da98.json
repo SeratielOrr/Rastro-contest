@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "a6230ceadd2f7d9747bbf9af792b8c6ae00f8ed68a8d8fe2e3a6b1a2caf6da98",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-08899",
+ "ids": [
+  "MIN-0419-08899"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "0dcfdab8b6ecea365e46b2cd223264e7aacff7d02cfb635fe70d1333c7cb641c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:37.597Z",
+   "segundos": 7.096,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 504,
+    "total_tokens": 1166,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 415
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 662,
+  "completion_tokens": 504,
+  "total_tokens": 1166,
+  "reasoning_tokens": 415,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Le picó la curiosidad, pero es muy escéptico y prefiere comprobar detalles antes de recomendar; el mensaje solo muestra una frase sin explicar qué aporta."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-08899\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.12,\"reason\":\"Le picó la curiosidad, pero es muy escéptico y prefiere comprobar detalles antes de recomendar; el mensaje solo muestra una frase sin explicar qué aporta.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mqql_z29cta",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 662,
+  "completion_tokens": 504,
+  "total_tokens": 1166,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 415
+  }
+ }
+}

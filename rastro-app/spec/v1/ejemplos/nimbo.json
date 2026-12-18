@@ -1,0 +1,84 @@
+{
+  "id": "nimbo",
+  "version": "1.0",
+  "mode": "fixture",
+  "product": "Nimbo, álbum grupal ficticio para eventos.",
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Guardar fotos localmente funciona sin conexión."
+    },
+    {
+      "id": "f2",
+      "text": "Otras personas solo reciben las fotos después de sincronizar con internet."
+    },
+    {
+      "id": "f3",
+      "text": "El precio de 79 MXN corresponde a un álbum por evento."
+    }
+  ],
+  "seeds": [
+    419,
+    911,
+    2027,
+    4507,
+    8123
+  ],
+  "population": 300,
+  "exposed": 180,
+  "rounds": 4,
+  "budget": 700,
+  "communities": [
+    {
+      "id": "fest",
+      "name": "Festivales",
+      "count": 100,
+      "topics": [
+        "musica",
+        "eventos",
+        "fotos"
+      ]
+    },
+    {
+      "id": "foto",
+      "name": "Fotografía",
+      "count": 100,
+      "topics": [
+        "fotos",
+        "edicion",
+        "viajes"
+      ]
+    },
+    {
+      "id": "org",
+      "name": "Organización",
+      "count": 100,
+      "topics": [
+        "eventos",
+        "equipos",
+        "costos"
+      ]
+    }
+  ],
+  "shared": {
+    "ad": "Un álbum compartido para tu próximo evento.",
+    "visual": "Seis fotos agrupadas en una cuadrícula con un icono de nube.",
+    "value": "Cada invitado puede aportar fotos al mismo álbum.",
+    "problem": "Al terminar un evento las fotos quedan dispersas.",
+    "solution": "Guarda en el móvil. El álbum se sincroniza al recuperar internet.",
+    "features": "Invitación mediante enlace y vista de aportaciones.",
+    "demo": "Una foto queda en espera y aparece en el grupo al volver la conexión.",
+    "price": "79 MXN por álbum y evento.",
+    "cta": "Probar con un álbum de muestra"
+  },
+  "headlines": {
+    "A": "Las fotos de tu grupo, incluso sin internet.",
+    "B": "Guarda sin internet. Comparte al reconectarte."
+  },
+  "limits": {
+    "max_calls": 0,
+    "max_usd": 0,
+    "max_input_per_call": 250000,
+    "max_output_per_call": 20000
+  }
+}

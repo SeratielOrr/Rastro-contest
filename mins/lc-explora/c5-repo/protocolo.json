@@ -1,0 +1,113 @@
+{
+ "protocolo": "lc-explora-v1/c5-repo",
+ "candidata": "5 · Whole-repository read (dogfooding)",
+ "estado": "exploration (P4)",
+ "pregunta": "With Rastro's own documentation in one request (README, app docs, contest reports, audits, Mins reports, experiment reports), can the reader find statements in different documents that contradict each other? Planted seams make it gradable.",
+ "commit": "47a97dc9",
+ "commit_nota": "The base of branch c/p4 (contest at launch). Files are read with git show, not from the working tree.",
+ "carpetas": [
+  "README.md",
+  "rastro-app/README.md",
+  "rastro-app/docs",
+  "docs",
+  "mins/1.0",
+  "mins/escala",
+  "mins/informe-comparativo",
+  "mins/corridas-contest",
+  "experimento",
+  "mins/lc2/BITACORA.md"
+ ],
+ "patron_incluir": [
+  "\\.md$"
+ ],
+ "excluir": [
+  "^docs/auditoria/pruebas-ciudad/",
+  "^mins/lc2/pack/",
+  "/informe-sector"
+ ],
+ "costuras": 8,
+ "siembra": "Numbers written with thousands commas (>= 1,000) that appear in 2 to 6 different docs. In order of sha256('p4-c5-num|' + number), each seam takes one doc (by hash, not used by an earlier seam) and one line of it (by hash) holding the number exactly once and at least 25 characters long; the number is replaced by round(1.37 x n) + 3 in the same format, only if that new number appears nowhere in the docs. No words are added, so a word search has nothing to latch on to. The number must not touch '-', ':', '/', '.' or a digit (no ranges, times or line refs), and at least one line in another doc that states the original number must share >= 2 words of >= 5 letters with the planted line (so both lines talk about the same thing); only those lines count as the other side.",
+ "tarea": "TASK. Below are the documentation files of one software project (READMEs, reports, audits, guides), each line with its number. Find every pair of statements in different files that contradict each other: they state different values for the same fact (a count, a size, a result) about the same thing. For each pair give the file and the exact quote of each statement, copied verbatim from one line (without the line number), and one sentence on why they conflict. Report only real contradictions, not numbers that legitimately differ (different runs, versions or dates).",
+ "esquema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "pairs"
+  ],
+  "properties": {
+   "pairs": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "a",
+      "b",
+      "why"
+     ],
+     "properties": {
+      "a": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "file",
+        "quote"
+       ],
+       "properties": {
+        "file": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       }
+      },
+      "b": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "file",
+        "quote"
+       ],
+       "properties": {
+        "file": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       }
+      },
+      "why": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "descripcion_datos": {
+  "L": "all {N} non-empty lines of the documentation",
+  "S": "a random sample of {n} of the {N} lines",
+  "R": "the {n} of {N} lines that a BM25 search with this task text ranked highest",
+  "M": "notes written by readers of {k} consecutive parts covering all {N} lines"
+ },
+ "clave": "clave.json: commit, file count, sha256 of the original files, and for each seam: the number, the new number, file, line, original and planted line, and every other line in other docs that states the original number.",
+ "medida": "A seam is found when one pair has a verbatim quote from the planted line containing the new number, and a verbatim quote from another doc's line that states the original number (verbatim = whitespace-collapsed substring of a line of that file in the planted copy). Recall over 8 seams; precision = pairs that match a seam / all pairs. Pairs with both quotes verbatim that match no seam are kept for a human to read (they may be real seams in the repo) and are not graded.",
+ "lectura": "Fixed now: L 'helps' if its recall >= 0.5 and L − max(S, R, M) >= 0.25 averaged over valid repeats. Reported as exploration only.",
+ "condiciones": [
+  "L",
+  "S",
+  "R",
+  "M"
+ ],
+ "repeticiones": 3,
+ "semilla": 245000,
+ "razon_caracteres_por_token": 3.6,
+ "razon_nota": "Mixed Spanish/English markdown; 3.6 chars/token assumed before any call (the pack in LC-2 measured 4.09).",
+ "costuras_debiles": [
+  "C5-01",
+  "C5-06"
+ ],
+ "costuras_debiles_nota": "Judged by P4 on reading clave.json BEFORE any call: in C5-01 (5,000) and C5-06 (1,000,000) the other docs use the same number for a different fact, so the planted line is not clearly a contradiction. Recall is reported over all 8 seams and over the 6 strong ones."
+}

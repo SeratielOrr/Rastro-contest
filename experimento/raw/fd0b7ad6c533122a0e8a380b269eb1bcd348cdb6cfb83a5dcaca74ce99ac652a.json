@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "fd0b7ad6c533122a0e8a380b269eb1bcd348cdb6cfb83a5dcaca74ce99ac652a",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-00995",
+ "ids": [
+  "MIN-0419-00995"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "666594f90f7d67416043b2619a7a7cbfa663719d846d971a0ceb69a13c74c206",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:15.372Z",
+   "segundos": 6.721,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 386,
+    "total_tokens": 1050,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 285
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 664,
+  "completion_tokens": 386,
+  "total_tokens": 1050,
+  "reasoning_tokens": 285,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.38,
+   "reason": "Le atraen los ejemplos concretos y está en fase de aprendizaje, pero la publicación es vaga y su escepticismo y baja curiosidad la frenan; la lee sin comentar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-00995\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.38, \"reason\": \"Le atraen los ejemplos concretos y está en fase de aprendizaje, pero la publicación es vaga y su escepticismo y baja curiosidad la frenan; la lee sin comentar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5otw7_2b5jjq",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 664,
+  "completion_tokens": 386,
+  "total_tokens": 1050,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 285
+  }
+ }
+}

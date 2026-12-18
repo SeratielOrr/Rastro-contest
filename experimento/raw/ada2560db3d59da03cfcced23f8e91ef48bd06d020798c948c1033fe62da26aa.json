@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "ada2560db3d59da03cfcced23f8e91ef48bd06d020798c948c1033fe62da26aa",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-08883",
+ "ids": [
+  "MIN-0419-08883"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "edee16130a3e502f66b641d4e2b6ce42c1257bb5ed11166ff9e44808155395fb",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "b70694dc97f04910dee8a80fc377bc7836a24d0cf07b940e42195f8e1ea3a907",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:05.096Z",
+   "segundos": 3.391,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 157,
+    "total_tokens": 730,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 91
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 573,
+  "completion_tokens": 157,
+  "total_tokens": 730,
+  "reasoning_tokens": 91,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa probar el presupuesto de ejemplo, pero con alta sensibilidad al precio y escepticismo prefiere revisar los detalles por su cuenta antes de opinar o compartir; no comenta.",
+ "texto": "{\"min_id\": \"MIN-0419-08883\", \"reason\": \"Le interesa probar el presupuesto de ejemplo, pero con alta sensibilidad al precio y escepticismo prefiere revisar los detalles por su cuenta antes de opinar o compartir; no comenta.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ytrx_amkyz1",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 573,
+  "completion_tokens": 157,
+  "total_tokens": 730,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 91
+  }
+ }
+}

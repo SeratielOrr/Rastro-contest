@@ -1,0 +1,148 @@
+{
+ "protocolo": "T18-1.1mx",
+ "variante": "1.1mx-a",
+ "fijado": "2026-12-13T23:14:52.239Z",
+ "encargo": "task_fbb5d4bcdcc9 (T18, concurso #BuiltWithSavant, item 240 de the coordinator). Decisión D1 de Alan (13-dic): los roles se presentan como «un análisis que hicimos con México»; en el paquete de México va «como en México» por defecto y cada país carga sus datos. T18 pasa esa variante por la puerta completa; no decide nada por sí sola.",
+ "base": "reglas 1.1 (propuesta, variante 11a, protocolo.json → reglas_11). mins/protocolo.json no se edita: este archivo es el protocolo de 1.1mx y hereda de mins/protocolo.json todo lo que no cambia (mensajes, preguntas, sensibilidad_snap S1–S12, M4c, CA, umbrales, cuentas).",
+ "reglas": {
+  "archivo": "mins/propuestas-mx/roles-1.1mx/reglas-1.1mx.json",
+  "sha256": "759c6d3c24039a63fec3a73e3e9c8fc27aa919984549cdac1e95d7881553a8e2",
+  "paquete_pais": "mins/propuestas-mx/roles-1.1mx/datos-pais/mx-inegi-2024/calibracion-roles.json",
+  "paquete_sha256": "448c606323ee1997f52e90fe17527e03dfefd96b87391a81f598b3bb196f2759",
+  "modulo": "mins/propuestas-mx/roles-1.1mx/roles-mx.mjs",
+  "modulo_sha256": "c47162eef1de7ae7511bdd2f37c65264f46dac6330fe1be1b445e030e6ccdea7",
+  "parches": "mins/propuestas-mx/roles-1.1mx/aplicar.mjs (solo en la copia de laboratorio)",
+  "parches_sha256": "8b8b424a13d00c93af264c37803e6e1e70c046896c96615b0b50ec6732b04c60",
+  "cambio": "1.1 + bloque roles_mx en modo mx: arreglo de la pareja (los dos trabajan, uno y medio, solo uno, ninguno) por lugar, hijos y decil de la ENIGH 2024; en pareja de distinto sexo cuida (o trabaja menos) la mujer; quien solo cuida gana 0.04 (antes 0.4); tiempo y energía por horas del papel; quién cubre el cuidado (otro adulto, pagado, nadie) con costo para el hogar. La línea HOGAR de la ficha dice el papel nuevo («Rol en la casa: …», textos en roles_mx.ficha). Todo lo demás igual a 1.1: genotipos, composición de hogares, trabajo, zona, plantillas P3/P4, preguntas, b = 2, candado, sorteo fijo.",
+  "neutral": "Con MINS_ROLES=neutral (o con las reglas 1.1) el código parcheado da los mismos archivos que 1.1: comprobado antes de fijar (control-neutral y control-1.1 de laboratorio.ps1: 0 archivos de datos distintos; solo cambia la versión en los manifiestos)."
+ },
+ "medido_antes_de_la_puerta": "medir-roles.mjs (sin red, sobre la capa, no sobre la puerta): chequeos h, i, j, k de chequeo-roles de mexico-datos y m (genotipos y hogares iguales a 1.1): 5 de 5. En las muestras de la puerta cambia el fenotipo de 100 de 100 Mins (la recalibración por decil mueve el ingreso de todos), 69 y 66 tienen un papel mx, «le alcanza» cambia en 9 y 7, y la intención de la fórmula se mueve 0.041 y 0.028 de media. Resultados en resultados/medir-roles.json.",
+ "puerta": "La misma de reglas_10 y reglas_11, sin bajar umbrales ni quitar pruebas: N1 12 de 12 (S1 a S12; F1 se informa), N4 ≥ 1.7902, N5 100 % (dos construcciones sin red, mismos sha256), N6 0, M4c ≥ umbral (E del 235 sobre A − 0.10) con K = 1 y |A| ≥ 60 por mensaje, y CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0, en la muestra original (experimento/muestra.json) y en la réplica (mins/muestra-replica.json), forma GH-P34 con b = 2, MINS_JOV = 0.",
+ "como_se_corre": [
+  "pwsh -File mins/propuestas-mx/roles-1.1mx/laboratorio.ps1 -Red: copia del worktree fuera del repo (%TEMP%/opencode/t18/lab); mins/raw es un enlace a la caché del worktree; construir.mjs, parches de aplicar.mjs solo en la copia; controles 1.1 y neutral; harness 1.1mx sin red; zona, trabajo, medir-11, medir-roles.",
+  "Puerta: MINS_REGLAS=1.1mx MINS_PLANTILLA=P1 MINS_P03=P34 MINS_JOV=0 MINS_B=2 node mins/scripts/fase3-reglas03.mjs --red, y con MINS_MUESTRA=replica; luego sin --red para los números; concordancia-a.mjs mins/corridas-1.1mx --formas=P34-b2 (y --replica); puerta.mjs escribe resultados/.",
+  "N5: se repite laboratorio.ps1 sin -Red en una segunda carpeta y se comparan los sha256 de todas las salidas."
+ ],
+ "cuentas": {
+  "snap": [
+   {
+    "etiqueta": "SubQ 2",
+    "simultaneas": 10
+   },
+   {
+    "etiqueta": "SubQ 3",
+    "simultaneas": 10
+   }
+  ],
+  "prohibida": "SubQ"
+ },
+ "tope": "Encargo: unas 3,000 llamadas a Snap (Alan: Savant y Snap sin tope de gasto con SubQ 2 y SubQ 3). Pendientes medidos antes de fijar: 1,490 (original) + 1,486 (réplica) = 2,976. MINS_TOPE = 5000 solo para que el ejecutor no corte; no es un umbral. Dentro de la promoción gratis (hasta lunes 14-dic 01:59 CST); después, preguntar a the coordinator.",
+ "sin_ajuste": "No se ajusta nada mirando la puerta ni la réplica. Si 1.1mx-a no pasa, se informa como fallida y no se corre otra variante. No se cambia ninguna tolerancia de medir-10/11.",
+ "estado": "propuesta; no reemplaza a 1.1, a 1.1b ni a la oficial 0.8; no edita DECISION-forma-oficial.md",
+ "corrida_10000": {
+  "fijado": "2026-12-13T23:26:23.075Z",
+  "autorizacion": "the coordinator, [internal message] (13-dic, después de la puerta): «Sí, autorizado: corre bolsillo-a con 10,000 Mins en 1.1mx (unas 30,000 llamadas Snap con SubQ 2 y SubQ 3)… Regístrala antes de llamar, como corrida nueva, sin tocar las de 1.1.»",
+  "que": "bolsillo-a con reglas 1.1mx-a (modo mx): los 10,000 Mins frente a m2_anuncioA con la forma oficial (GH-P34, b = 2) y la crítica, igual que la corrida de 1.1 (mins/scripts/diez-mil.mjs); difusión (difusion-10.mjs) e informe por sector exacto (informe-sector-10.mjs), sin cambiar nada de esos scripts salvo el texto de los papeles en la ficha (aplicar.mjs).",
+  "como": "En el laboratorio de laboratorio.ps1: MINS_REGLAS=1.1mx MINS_PLANTILLA=P1 MINS_TOPE=31000 node mins/scripts/diez-mil.mjs --mensaje m2_anuncioA --red; luego sin --red; difusion-10.mjs; informe-sector-10.mjs. Salidas en mins/corridas-1.1mx/diez-mil/ y mins/1.0/informe-sector-1.1mx/ del laboratorio; las corridas de 1.1 del repo no se tocan. Comparación con 1.1 en resultados/sector-1.1-vs-1.1mx.json.",
+  "llamadas_estimadas": "unas 30,000 a Snap (3 por Min), SubQ 2 y SubQ 3; Savant 0",
+  "sin_ajuste": "Se corre una vez y se informa tal cual; no se repite para cambiar el resultado."
+ },
+ "variante_1_1c_mx": {
+  "fijado": "2026-12-14T00:37:09.905Z",
+  "encargo": "task_6ed31bea8586 (coordinador, 13-dic): «Contest rules are now 1.1c (1.1b + mezcla_miedo 0.5, contest b28a03a5)… build 1.1c+mx (your mx switch on top of 1.1c; neutral must give the same files as 1.1c), register the protocol before calls, and run the full gate in both samples, plus the bolsillo-a 10,000 run with 1.1c+mx if it passes. SubQ 2 and SubQ 3 only; no call cap now. Do not lower any threshold and do not re-run to win.»",
+  "variante": "1.1c-mx-a",
+  "base": "reglas 1.1c (contest b28a03a5, adoptadas por Alan; puerta en mins/mejoras/07-reglas-1.1c/protocolo-1.1c.json). Los cambios de 1.1b ya están en mins/scripts (zona.mjs, genotipo.mjs) y 1.1c es solo el archivo de reglas.",
+  "reglas": {
+   "archivo": "mins/propuestas-mx/roles-1.1mx/reglas-1.1c-mx.json",
+   "sha256": "3cb7ff3a4f295387e6cd7925e67a4c4a0dd547de621a329b9ba14930941b0071",
+   "roles_mx": "el mismo bloque roles_mx de 1.1mx-a, sin cambios (prueba-roles-mx.mjs lo comprueba)",
+   "paquete_sha256": "448c606323ee1997f52e90fe17527e03dfefd96b87391a81f598b3bb196f2759",
+   "modulo_sha256": "c47162eef1de7ae7511bdd2f37c65264f46dac6330fe1be1b445e030e6ccdea7",
+   "parches_sha256": "8b8b424a13d00c93af264c37803e6e1e70c046896c96615b0b50ec6732b04c60"
+  },
+  "neutral": "Comprobado antes de fijar (laboratorio.ps1 -Base 1.1c -SoloCapa): control-1.1c 24 archivos iguales y 0 distintos (scripts parcheados con reglas 1.1c = corridas-1.1c del repo); control-neutral 19 iguales + 5 manifiestos que solo cambian la versión, 0 distintos.",
+  "medido_antes": "medir-roles (capa, no puerta): 5 de 5 chequeos (h–k de mexico-datos y m). resultados/1.1c-mx/.",
+  "puerta": "La misma que 1.1mx-a y reglas_11 sin cambio de umbrales: N1 12 de 12 (S1–S12; F1 se informa), N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0, original y réplica, GH-P34 b = 2, MINS_JOV = 0. Se compara con la puerta de 1.1c del repo (corridas-1.1c/fase-3).",
+  "como": "pwsh -File mins/propuestas-mx/roles-1.1mx/laboratorio.ps1 -Base 1.1c -Red -DiezMil (laboratorio en %TEMP%/opencode/t18/labc; mins/raw enlazado). puerta.mjs <lab> 1.1c → resultados/1.1c-mx/. N5: segunda construcción sin red en otra carpeta y comparación de sha256.",
+  "pendientes_medidos": "fase 3 con 0.3: 1490 trabajos, 1490 pendientes | fase 3 con 0.3: 1486 trabajos, 1486 pendientes | ",
+  "corrida_10000": "Solo si la puerta pasa en las dos muestras: bolsillo-a, m2_anuncioA, 10,000 Mins con 1.1c-mx (diez-mil, difusión, informe por sector) y, como base, la misma corrida con 1.1c (no existe en el repo), en el laboratorio, sin tocar corridas del repo. Comparación en resultados/1.1c-mx/sector-1.1c-vs-1.1c-mx.json. Se informa tal cual, una sola vez.",
+  "cuentas": {
+   "snap": [
+    "SubQ 2",
+    "SubQ 3"
+   ],
+   "prohibida": "SubQ"
+  },
+  "tope": "Sin tope (orden del coordinador y de Alan). MINS_TOPE es solo para que el ejecutor no corte. Estimado: ≈ 2,976 Snap para la puerta y hasta ≈ 60,000 para las dos corridas de 10,000 (menos lo que ya esté en caché).",
+  "sin_ajuste": "No se ajusta nada mirando la puerta. Si 1.1c-mx-a no pasa, se informa como fallida, no se corre la de 10,000 ni otra variante. El margen fino de M4c en la réplica de 1.1mx se informa tal cual.",
+  "resultado": {
+   "fecha": "2026-12-14T00:45:27.482Z",
+   "fijado_en_commit": "e51f35de",
+   "pasa": false,
+   "original": {
+    "N1_S": "11 de 12",
+    "N1_falla": [
+     "S10 sensibilidad al precio +0.3 → baja la intención en Bolsillo (anuncio A)"
+    ],
+    "F1": false,
+    "N4": 1.937,
+    "N6": 0,
+    "M4c": 0.741,
+    "umbral": 0.694,
+    "K": 1,
+    "A": 73,
+    "CA": 0.779,
+    "indice": 0.632,
+    "CA_menos_indice_ic95": [
+     0.088,
+     0.211
+    ],
+    "pasa_por_metrica": {
+     "N1": false,
+     "N4": true,
+     "N6": true,
+     "M4c": true,
+     "CA": true
+    },
+    "pasa": false
+   },
+   "replica": {
+    "N1_S": "12 de 12",
+    "N1_falla": [],
+    "F1": false,
+    "N4": 1.894,
+    "N6": 0,
+    "M4c": 0.698,
+    "umbral": 0.68,
+    "K": 1,
+    "A": 75,
+    "CA": 0.786,
+    "indice": 0.607,
+    "CA_menos_indice_ic95": [
+     0.11,
+     0.244
+    ],
+    "pasa_por_metrica": {
+     "N1": true,
+     "N4": true,
+     "N6": true,
+     "M4c": true,
+     "CA": true
+    },
+    "pasa": true
+   },
+   "motivo": "N1 11 de 12 en la muestra original: S10 con IC95 [−0.002, 0.000] (toca 0).",
+   "llamadas": {
+    "snap": 2976,
+    "malas": 0,
+    "cuentas": [
+     "SubQ 2",
+     "SubQ 3"
+    ],
+    "savant": 0
+   },
+   "N5": "43 de 43 archivos de corridas-1.1c-mx iguales en dos construcciones sin red (labc, labc2)",
+   "corrida_10000": "no se corre: la puerta no pasó (protocolo)"
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g03",
+ "ids": [
+  "MIN-0419-02435",
+  "MIN-0419-03983",
+  "MIN-0419-03660",
+  "MIN-0419-02478",
+  "MIN-0419-01616",
+  "MIN-0419-01045",
+  "MIN-0419-00428",
+  "MIN-0419-03554",
+  "MIN-0419-03007",
+  "MIN-0419-03006"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "60afb9a738de5da12de4ff5d88ebd5682c6bc76c8bda2c494cb9bb1783c09c5a",
+ "bytes_prompt": 7644,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 56.092,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2610,
+    "output": 661,
+    "reasoning": 3353,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0022744,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-02435\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le atrae aprender y la presión social la anima a comentar; el ejemplo de presupuesto le parece claro y simple.\"},{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa ahorrar y colaborar; baja desconfianza y buena afinidad la llevan a compartir el ejemplo con su red.\"},{\"min_id\":\"MIN-0419-03660\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Alta afinidad y poca desconfianza, pero prefiere comprobar detalles: comenta con interés pidiendo más información.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Es muy escéptica y valora su privacidad; duda de la app y de lo que hará con sus datos antes de probar.\"},{\"min_id\":\"MIN-0419-01616\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Curioso y abierto, pero su alto escepticismo lo hace cuestionar qué tan útil es el presupuesto de ejemplo.\"},{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Muy sensible al precio y con baja presión social: lee la publicación sin interés suficiente para probar o comentar.\"},{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curiosidad alta pero poca apertura y recursos limitados: cuestiona si vale la pena el gasto.\"},{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"Poca curiosidad y bajo interés social: probablemente pasa de largo sin abrir la app.\"},{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le atrae el ahorro y es abierta, pero el precio la frena y no suele actuar en público.\"},{\"min_id\":\"MIN-0419-03006\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Muy sensible al precio y poco abierto: probablemente critique el costo de 149 pesos.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le atrae aprender y la presión social la anima a comentar; el ejemplo de presupuesto le parece claro y simple."
+  },
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le interesa ahorrar y colaborar; baja desconfianza y buena afinidad la llevan a compartir el ejemplo con su red."
+  },
+  {
+   "min_id": "MIN-0419-03660",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Alta afinidad y poca desconfianza, pero prefiere comprobar detalles: comenta con interés pidiendo más información."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Es muy escéptica y valora su privacidad; duda de la app y de lo que hará con sus datos antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-01616",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Curioso y abierto, pero su alto escepticismo lo hace cuestionar qué tan útil es el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Muy sensible al precio y con baja presión social: lee la publicación sin interés suficiente para probar o comentar."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curiosidad alta pero poca apertura y recursos limitados: cuestiona si vale la pena el gasto."
+  },
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Poca curiosidad y bajo interés social: probablemente pasa de largo sin abrir la app."
+  },
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le atrae el ahorro y es abierta, pero el precio la frena y no suele actuar en público."
+  },
+  {
+   "min_id": "MIN-0419-03006",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy sensible al precio y poco abierto: probablemente critique el costo de 149 pesos."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "31abfd8b35bb71854312388088aefa4eb764bb62787f020190d55fa7e2111f5a",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-04033",
+ "ids": [
+  "MIN-0419-04033"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "f4b1bec92beabc7ec3888d58a8eb580e03074023180607b3b480fb69e0c7262d",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "f84f5498f895ae6ac5b4d348535f7c84703316e30687fffa91a54c0a1900422b",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:22.315Z",
+   "segundos": 4.798,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 139,
+    "total_tokens": 709,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 69
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 570,
+  "completion_tokens": 139,
+  "total_tokens": 709,
+  "reasoning_tokens": 69,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Curiosa pero prudente: lee el anuncio y prefiere comprobar los detalles de Bolsillo antes de actuar; el eslogan de «ahorro garantizado» no la impulsa a comentar ni compartir.",
+ "texto": "{\"min_id\": \"MIN-0419-04033\", \"reason\": \"Curiosa pero prudente: lee el anuncio y prefiere comprobar los detalles de Bolsillo antes de actuar; el eslogan de «ahorro garantizado» no la impulsa a comentar ni compartir.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5z85a_dblusx",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 570,
+  "completion_tokens": 139,
+  "total_tokens": 709,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 69
+  }
+ }
+}

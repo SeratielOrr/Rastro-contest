@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "99cf9dbb8de077f27a061f66de5ea19a6bd2542c237038ae0678ff26b84bd93c",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-09358",
+ "ids": [
+  "MIN-0419-09358"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "285617388e8fe43bcfdd6a0b7c9d6f7bf0667fe9270cc5040c6dd743f1ba7c7d",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:43.592Z",
+   "segundos": 5.83,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 559,
+    "total_tokens": 1214,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 473
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 655,
+  "completion_tokens": 559,
+  "total_tokens": 1214,
+  "reasoning_tokens": 473,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.08,
+   "reason": "Le interesa evaluar herramientas, pero el mensaje es vago y su presupuesto disponible (124 MXN) no cubre el precio; probablemente solo lo lea."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09358\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.08,\"reason\":\"Le interesa evaluar herramientas, pero el mensaje es vago y su presupuesto disponible (124 MXN) no cubre el precio; probablemente solo lo lea.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mudx_xdi8wc",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 655,
+  "completion_tokens": 559,
+  "total_tokens": 1214,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 473
+  }
+ }
+}

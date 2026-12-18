@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "9de4a1e3b3408c5a60dc10b54af43f4ccdadd4e694dd7bc3d8f502f87bf4bf92",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-04740",
+ "ids": [
+  "MIN-0419-04740"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "89416f02046af0462b6aa7dbb9962e06ea64811d9a0b8e7f8c8a0640e451fca8",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "20fc93bd49b0322385169a54eec36572aeea141796a20817d20ad98a48afcf3d",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:43.642Z",
+   "segundos": 1.938,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 115,
+    "total_tokens": 686,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 48
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 571,
+  "completion_tokens": 115,
+  "total_tokens": 686,
+  "reasoning_tokens": 48,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Curiosidad alta pero apertura baja y escepticismo medio: prefiere comprobar detalles antes de opinar, sin presión social para comentar. Lee el mensaje y sigue evaluando en silencio.",
+ "texto": "{\"min_id\": \"MIN-0419-04740\", \"reason\": \"Curiosidad alta pero apertura baja y escepticismo medio: prefiere comprobar detalles antes de opinar, sin presión social para comentar. Lee el mensaje y sigue evaluando en silencio.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zme8_2c8wdm",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 571,
+  "completion_tokens": 115,
+  "total_tokens": 686,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 48
+  }
+ }
+}

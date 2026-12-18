@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "1345673ff82a0a997d263f7a4f41026fd86ea9cb9aa9443a4652ea2940d693d7",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-06876",
+ "ids": [
+  "MIN-0419-06876"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "583c8966d605cbde914f2bdd2ea81b9970e95888ff4abc20e536a26d7986bbd6",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:11.093Z",
+   "segundos": 3.902,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 331,
+    "total_tokens": 990,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 229
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 659,
+  "completion_tokens": 331,
+  "total_tokens": 990,
+  "reasoning_tokens": 229,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.28,
+   "reason": "Curiosidad muy baja (0.02): le interesa el ahorro, pero el mensaje es vago y no le motiva a comentar ni compartir; lo lee y sigue."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-06876\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.28, \"reason\": \"Curiosidad muy baja (0.02): le interesa el ahorro, pero el mensaje es vago y no le motiva a comentar ni compartir; lo lee y sigue.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ktiv_yubcjg",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 659,
+  "completion_tokens": 331,
+  "total_tokens": 990,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 229
+  }
+ }
+}

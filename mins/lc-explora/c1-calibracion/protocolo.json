@@ -1,0 +1,108 @@
+{
+ "protocolo": "lc-explora-v1/c1-calibracion",
+ "candidata": "1 · Calibration read (PLAN.md §4.3, audit gap §5.3-3)",
+ "estado": "exploration (P4)",
+ "pregunta": "With the country table, the check rule and every Min's row in one request, can the reader say where the simulated people drift from the country?",
+ "datos": {
+  "tabla": "mins/datos-pais/mx-inegi-2024/calibracion-1.1.json",
+  "zona": "mins/corridas-1.1/bolsillo-10000/zona.jsonl",
+  "nota": "World of rules 1.1 (seed 419); channel layer used by medir-11. No ad results, so bolsillo-b is not involved. The country table is a COPY with planted drifts; the repo file is not changed."
+ },
+ "zonas": [
+  "1_bajo",
+  "2_medio_bajo",
+  "3_medio_alto",
+  "4_alto"
+ ],
+ "tramos": [
+  "18-29",
+  "30-59",
+  "60+"
+ ],
+ "canales": [
+  "tv",
+  "radio",
+  "internet",
+  "whatsapp",
+  "facebook",
+  "youtube",
+  "tiktok",
+  "instagram"
+ ],
+ "n_min": 100,
+ "tolerancia": 0.05,
+ "casi": 0.03,
+ "regla_texto": "A cell (zone x age band x channel) with 100 or more Mins fails when the Mins' share using the channel differs from the country table by more than 5 percentage points.",
+ "siembra": {
+  "n": 6,
+  "que": "6 cells chosen by sha256('p4-c1-siembra|' + id) among cells whose current error is <= 2 points; the country value is moved by the listed amount (or the opposite sign if it would leave [0.02, 0.98])",
+  "desplazamientos": [
+   0.15,
+   -0.12,
+   0.2,
+   -0.18,
+   0.13,
+   -0.16
+  ]
+ },
+ "tarea": "TASK. Below are a country table (the share of adults who use each media channel, by zone and age band), the rule of a calibration check, and the rows of the synthetic people (Mins) of a simulation, one row per Min with 1 if they use each channel. Apply the rule: list every cell (zone, age band, channel) where the Mins differ from the country table by more than 5 percentage points, with the Mins' share as you read it and the country value.",
+ "esquema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "cells"
+  ],
+  "properties": {
+   "cells": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "zone",
+      "age_band",
+      "channel",
+      "mins_share",
+      "country_share"
+     ],
+     "properties": {
+      "zone": {
+       "type": "string"
+      },
+      "age_band": {
+       "type": "string"
+      },
+      "channel": {
+       "type": "string"
+      },
+      "mins_share": {
+       "type": "number"
+      },
+      "country_share": {
+       "type": "number"
+      }
+     }
+    }
+   }
+  }
+ },
+ "descripcion_datos": {
+  "L": "the country table, the rule and all Min rows: {N} lines",
+  "S": "a random sample of {n} of the {N} lines (table, rule and Min rows)",
+  "R": "the {n} of {N} lines that a BM25 search with this task text ranked highest",
+  "M": "notes written by readers of {k} consecutive parts covering all {N} lines"
+ },
+ "clave": "clave.json: the planted cells, 'fuera' = every cell outside ±5 points against the planted copy (the key), 'casi' = cells between 3 and 5 points, and the cells failing against the original table.",
+ "medida": "Recall of 'fuera' cells (zone, age band and channel must all match), recall on the 6 planted ones, precision of the listed cells.",
+ "lectura": "Fixed now: L 'helps' only if recall >= 0.6 with precision >= 0.6 and L − max(S, R, M) >= 0.3 in recall. Expected (stated before running): a loss, because the key is a count over 10,000 rows, which medir-11 computes exactly (design rule 'numbers by script').",
+ "condiciones": [
+  "L",
+  "S",
+  "R",
+  "M"
+ ],
+ "repeticiones": 3,
+ "semilla": 241000,
+ "razon_caracteres_por_token": 2.4,
+ "razon_nota": "Rows of short codes and digits; 2.4 chars/token assumed before any call."
+}

@@ -1,0 +1,111 @@
+{
+	"case": "nimbo",
+	"arm": "A",
+	"seed": 419,
+	"run": "nimbo419",
+	"unit": "synthetic",
+	"mode": "template",
+	"traces": [
+		{
+			"bridges": true,
+			"world": "80b7e6d358ae330408b432f08ba6b1104e6d511ba7647906821fed72845030a4",
+			"hash": "ada9b968a72f5cea44583f9fac06a7123ab3395d1424cd102f2c270dfc03e814",
+			"stop": "inactive",
+			"blocks": [
+				{
+					"round": 1,
+					"count": 520,
+					"hash": "f8ba559024a22006dbe8a3b4d50784034b0cf67382be31019ad3fafbbd13fd12"
+				},
+				{
+					"round": 2,
+					"count": 67,
+					"hash": "c9fb3b7a192ec68e08078b97aec5cd1c91b4add42cab28fd83a449490dd17a55"
+				},
+				{
+					"round": 3,
+					"count": 0,
+					"hash": "ada9b968a72f5cea44583f9fac06a7123ab3395d1424cd102f2c270dfc03e814"
+				}
+			],
+			"events": 587,
+			"threads": 14,
+			"impressions": 210,
+			"unique_exposed": 188,
+			"initial": 180,
+			"first_social": 8,
+			"cross_first": 0,
+			"never_public": 171,
+			"external": [
+				{
+					"post": {
+						"id": "a311",
+						"run": "nimbo419",
+						"arm": "A",
+						"seq": 311,
+						"round": 1,
+						"person": "p175",
+						"community": "foto",
+						"action": "criticize",
+						"stage": null,
+						"thread": "ha311",
+						"parent": "a309",
+						"text": "Esto no termina de convencerme «Cada invitado puede aportar fotos al mismo álbum.»",
+						"origin": "template",
+						"stance": -0.6808264436947673,
+						"reason": "social_choice"
+					},
+					"delivery": {
+						"id": "a574",
+						"run": "nimbo419",
+						"arm": "A",
+						"seq": 574,
+						"round": 2,
+						"person": "p244",
+						"community": "org",
+						"action": "expose",
+						"stage": null,
+						"thread": "ha311",
+						"parent": "a311",
+						"text": "",
+						"origin": "engine",
+						"stance": 0.13600086322705884,
+						"reason": "social"
+					}
+				}
+			]
+		},
+		{
+			"bridges": false,
+			"world": "a2ce2c9b4a5302a51e5054a7a86be28b51d311a6a8a9b6dca57938877be3f812",
+			"hash": "45c7c3814dedd2bd590488b49c10f2096992cc1231a7b7713235472db22caccd",
+			"stop": "inactive",
+			"blocks": [
+				{
+					"round": 1,
+					"count": 520,
+					"hash": "260b9278c1edd45db8a466455d0b0b60e9a1d085681f7637c7a8d1bb900f9e83"
+				},
+				{
+					"round": 2,
+					"count": 68,
+					"hash": "479deefb012630642c12f63143ba71fde8950736b91e24342ff2baab6de54e3c"
+				},
+				{
+					"round": 3,
+					"count": 0,
+					"hash": "45c7c3814dedd2bd590488b49c10f2096992cc1231a7b7713235472db22caccd"
+				}
+			],
+			"events": 588,
+			"threads": 14,
+			"impressions": 210,
+			"unique_exposed": 189,
+			"initial": 180,
+			"first_social": 9,
+			"cross_first": 0,
+			"never_public": 172,
+			"external": []
+		}
+	]
+}

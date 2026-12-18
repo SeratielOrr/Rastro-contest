@@ -1,0 +1,125 @@
+- 2026-12-14T00:44:58.611Z · c1-calibracion · simples: {"hechos":9,"llamadas":24,"malos":7,"sin_hacer":0}
+- 2026-12-14T00:44:58.622Z · c1-calibracion · simples: reintento 1 de 7 sin respuesta, espera 30s
+- 2026-12-14T00:44:59.670Z · c5-repo · simples: {"hechos":9,"llamadas":25,"malos":7,"sin_hacer":0}
+- 2026-12-14T00:44:59.684Z · c5-repo · simples: reintento 1 de 7 sin respuesta, espera 30s
+- 2026-12-14T00:45:08.188Z · c2-reglas · simples: {"hechos":9,"llamadas":17,"malos":3,"sin_hacer":0}
+- 2026-12-14T00:45:08.210Z · c2-reglas · simples: reintento 1 de 3 sin respuesta, espera 30s
+- 2026-12-14T00:46:46.999Z · c1-calibracion · simples: {"hechos":7,"llamadas":10,"malos":1,"sin_hacer":0}
+- 2026-12-14T00:46:47.011Z · c1-calibracion · simples: reintento 2 de 1 sin respuesta, espera 60s
+- 2026-12-14T00:46:50.874Z · c2-reglas · simples: {"hechos":3,"llamadas":5,"malos":0,"sin_hacer":0}
+- 2026-12-14T00:48:25.733Z · c1-calibracion · simples: {"hechos":1,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T00:53:12.195Z · c7-posicion · simples: {"hechos":15,"llamadas":30,"malos":7,"sin_hacer":0}
+- 2026-12-14T00:53:12.290Z · c7-posicion · simples: reintento 1 de 6 sin respuesta, espera 30s
+- 2026-12-14T00:53:52.058Z · c7-posicion · simples: {"hechos":6,"llamadas":18,"malos":6,"sin_hacer":0}
+- 2026-12-14T00:53:52.064Z · c7-posicion · simples: reintento 2 de 6 sin respuesta, espera 60s
+- 2026-12-14T01:00:00.974Z · c4-hogar · simples: {"hechos":9,"llamadas":25,"malos":7,"sin_hacer":0}
+- 2026-12-14T01:00:00.986Z · c4-hogar · simples: reintento 1 de 7 sin respuesta, espera 30s
+- 2026-12-14T01:00:21.864Z · c3-ab · simples: {"hechos":9,"llamadas":13,"malos":2,"sin_hacer":0}
+- 2026-12-14T01:00:21.947Z · c3-ab · simples: reintento 1 de 2 sin respuesta, espera 30s
+- 2026-12-14T01:01:29.462Z · c1-calibracion · M-mapas: {"hechos":27,"llamadas":43,"malos":13,"sin_hacer":0}
+- 2026-12-14T01:01:29.480Z · c1-calibracion · M-mapas: reintento 1 de 6 sin respuesta, espera 30s
+- 2026-12-14T01:03:47.800Z · c3-ab · simples: {"hechos":2,"llamadas":4,"malos":1,"sin_hacer":0}
+- 2026-12-14T01:03:47.803Z · c3-ab · simples: reintento 2 de 1 sin respuesta, espera 60s
+- 2026-12-14T01:04:45.599Z · c1-calibracion · M-mapas: {"hechos":6,"llamadas":17,"malos":5,"sin_hacer":0}
+- 2026-12-14T01:04:45.606Z · c1-calibracion · M-mapas: reintento 2 de 4 sin respuesta, espera 60s
+- 2026-12-14T01:04:52.099Z · c3-ab · simples: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T01:04:52.100Z · c3-ab · simples: reintento 3 de 1 sin respuesta, espera 120s
+- 2026-12-14T01:05:01.874Z · c7-posicion · simples: {"hechos":6,"llamadas":18,"malos":6,"sin_hacer":0}
+- 2026-12-14T01:05:01.882Z · c7-posicion · simples: reintento 3 de 6 sin respuesta, espera 120s
+- 2026-12-14T01:05:14.850Z · c2-reglas · M-mapas: {"hechos":27,"llamadas":44,"malos":16,"sin_hacer":0}
+- 2026-12-14T01:05:14.882Z · c2-reglas · M-mapas: reintento 1 de 6 sin respuesta, espera 30s
+- 2026-12-14T01:08:48.318Z · c2-reglas · M-mapas: {"hechos":6,"llamadas":12,"malos":4,"sin_hacer":0}
+- 2026-12-14T01:08:48.325Z · c2-reglas · M-mapas: reintento 2 de 1 sin respuesta, espera 60s
+- 2026-12-14T01:09:20.527Z · c3-ab · simples: {"hechos":1,"llamadas":2,"malos":0,"sin_hacer":0}
+- 2026-12-14T01:09:24.350Z · c1-calibracion · M-mapas: {"hechos":4,"llamadas":8,"malos":3,"sin_hacer":0}
+- 2026-12-14T01:09:24.353Z · c1-calibracion · M-mapas: reintento 3 de 1 sin respuesta, espera 120s
+- 2026-12-14T01:09:29.055Z · c5-repo · simples: {"hechos":7,"llamadas":14,"malos":3,"sin_hacer":0}
+- 2026-12-14T01:09:29.075Z · c5-repo · simples: reintento 2 de 3 sin respuesta, espera 60s
+- 2026-12-14T01:09:52.868Z · c2-reglas · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T01:09:52.870Z · c2-reglas · M-mapas: reintento 3 de 1 sin respuesta, espera 120s
+- 2026-12-14T01:11:29.232Z · c1-calibracion · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T01:11:29.234Z · c1-calibracion · M-mapas: reintento 4 de 1 sin respuesta, espera 240s
+- 2026-12-14T01:11:57.503Z · c2-reglas · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T01:11:57.505Z · c2-reglas · M-mapas: reintento 4 de 1 sin respuesta, espera 240s
+- 2026-12-14T01:15:36.746Z · c5-repo · simples: {"hechos":3,"llamadas":9,"malos":2,"sin_hacer":0}
+- 2026-12-14T01:15:36.754Z · c5-repo · simples: reintento 3 de 2 sin respuesta, espera 120s
+- 2026-12-14T01:16:11.485Z · c2-reglas · M-mapas: {"hechos":1,"llamadas":1,"malos":0,"sin_hacer":0}
+- 2026-12-14T01:17:20.348Z · c1-calibracion · M-mapas: {"hechos":1,"llamadas":1,"malos":0,"sin_hacer":0}
+- 2026-12-14T01:18:17.003Z · c1-calibracion · M-final: {"hechos":3,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T01:19:57.542Z · c2-reglas · M-final: {"hechos":3,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T01:22:20.017Z · c7-posicion · simples: {"hechos":6,"llamadas":18,"malos":6,"sin_hacer":0}
+- 2026-12-14T01:22:20.025Z · c7-posicion · simples: reintento 4 de 6 sin respuesta, espera 240s
+- 2026-12-14T01:32:55.966Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T01:32:55.972Z · c5-repo · simples: reintento 4 de 2 sin respuesta, espera 240s
+- 2026-12-14T01:41:41.088Z · c7-posicion · simples: {"hechos":6,"llamadas":18,"malos":5,"sin_hacer":0}
+- 2026-12-14T01:41:41.097Z · c7-posicion · simples: reintento 5 de 5 sin respuesta, espera 480s
+- 2026-12-14T01:52:11.126Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T01:52:11.136Z · c5-repo · simples: reintento 5 de 2 sin respuesta, espera 480s
+- 2026-12-14T02:04:08.076Z · c4-hogar · simples: {"hechos":3,"llamadas":9,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:04:08.080Z · c4-hogar · simples: reintento 1 de 3 sin respuesta, espera 30s
+- 2026-12-14T02:04:58.803Z · c7-posicion · simples: {"hechos":5,"llamadas":15,"malos":5,"sin_hacer":0}
+- 2026-12-14T02:05:21.725Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T02:09:47.333Z · c4-hogar · simples: {"hechos":3,"llamadas":9,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:09:47.337Z · c4-hogar · simples: reintento 2 de 3 sin respuesta, espera 60s
+- 2026-12-14T02:10:55.135Z · c4-hogar · simples: {"hechos":3,"llamadas":9,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:10:55.139Z · c4-hogar · simples: reintento 3 de 3 sin respuesta, espera 120s
+- 2026-12-14T02:17:13.379Z · c5-repo · M-mapas: {"hechos":21,"llamadas":44,"malos":21,"sin_hacer":0}
+- 2026-12-14T02:17:13.407Z · c5-repo · M-mapas: reintento 1 de 10 sin respuesta, espera 30s
+- 2026-12-14T02:17:34.532Z · c7-posicion · M-mapas: {"hechos":29,"llamadas":50,"malos":22,"sin_hacer":0}
+- 2026-12-14T02:17:34.558Z · c7-posicion · M-mapas: reintento 1 de 7 sin respuesta, espera 30s
+- 2026-12-14T02:18:06.968Z · c4-hogar · simples: {"hechos":3,"llamadas":9,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:18:06.970Z · c4-hogar · simples: reintento 4 de 3 sin respuesta, espera 240s
+- 2026-12-14T02:21:13.720Z · c7-posicion · M-mapas: {"hechos":7,"llamadas":17,"malos":7,"sin_hacer":0}
+- 2026-12-14T02:21:13.727Z · c7-posicion · M-mapas: reintento 2 de 5 sin respuesta, espera 60s
+- 2026-12-14T02:26:09.921Z · c7-posicion · M-mapas: {"hechos":5,"llamadas":13,"malos":5,"sin_hacer":0}
+- 2026-12-14T02:26:09.928Z · c7-posicion · M-mapas: reintento 3 de 4 sin respuesta, espera 120s
+- 2026-12-14T02:28:21.232Z · c7-posicion · M-mapas: {"hechos":4,"llamadas":11,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:28:21.236Z · c7-posicion · M-mapas: reintento 4 de 3 sin respuesta, espera 240s
+- 2026-12-14T02:29:10.256Z · c5-repo · M-mapas: {"hechos":10,"llamadas":14,"malos":10,"sin_hacer":0}
+- 2026-12-14T02:29:10.270Z · c5-repo · M-mapas: reintento 2 de 1 sin respuesta, espera 60s
+- 2026-12-14T02:30:15.221Z · c5-repo · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T02:30:15.224Z · c5-repo · M-mapas: reintento 3 de 1 sin respuesta, espera 120s
+- 2026-12-14T02:32:19.423Z · c4-hogar · simples: {"hechos":3,"llamadas":9,"malos":3,"sin_hacer":0}
+- 2026-12-14T02:32:19.427Z · c4-hogar · simples: reintento 5 de 3 sin respuesta, espera 480s
+- 2026-12-14T02:32:19.801Z · c5-repo · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T02:32:19.804Z · c5-repo · M-mapas: reintento 4 de 1 sin respuesta, espera 240s
+- 2026-12-14T02:33:51.310Z · c7-posicion · M-mapas: {"hechos":3,"llamadas":7,"malos":2,"sin_hacer":0}
+- 2026-12-14T02:33:51.314Z · c7-posicion · M-mapas: reintento 5 de 1 sin respuesta, espera 480s
+- 2026-12-14T02:36:24.248Z · c5-repo · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T02:36:24.250Z · c5-repo · M-mapas: reintento 5 de 1 sin respuesta, espera 480s
+- 2026-12-14T02:44:16.275Z · c7-posicion · M-mapas: {"hechos":1,"llamadas":1,"malos":1,"sin_hacer":0}
+- 2026-12-14T02:44:28.285Z · c7-posicion · M-final: {"hechos":1,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T02:46:53.896Z · c5-repo · M-mapas: {"hechos":1,"llamadas":3,"malos":1,"sin_hacer":0}
+- 2026-12-14T02:47:13.984Z · c5-repo · M-final: {"hechos":3,"llamadas":4,"malos":0,"sin_hacer":0}
+- 2026-12-14T02:47:58.274Z · c4-hogar · simples: {"hechos":3,"llamadas":6,"malos":1,"sin_hacer":0}
+- 2026-12-14T03:07:13.507Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T03:07:13.521Z · c5-repo · simples: reintento 1 de 2 sin respuesta, espera 30s
+- 2026-12-14T03:07:15.573Z · c4-hogar · M-mapas: {"hechos":27,"llamadas":43,"malos":27,"sin_hacer":0}
+- 2026-12-14T03:07:15.604Z · c4-hogar · M-mapas: reintento 1 de 5 sin respuesta, espera 30s
+- 2026-12-14T03:08:56.822Z · c4-hogar · M-mapas: {"hechos":5,"llamadas":13,"malos":5,"sin_hacer":0}
+- 2026-12-14T03:08:56.828Z · c4-hogar · M-mapas: reintento 2 de 4 sin respuesta, espera 60s
+- 2026-12-14T03:14:03.228Z · c3-ab · M-mapas: {"hechos":174,"llamadas":260,"malos":119,"sin_hacer":0}
+- 2026-12-14T03:14:03.406Z · c3-ab · M-mapas: reintento 1 de 33 sin respuesta, espera 30s
+- 2026-12-14T03:14:41.887Z · c4-hogar · M-mapas: {"hechos":4,"llamadas":6,"malos":3,"sin_hacer":0}
+- 2026-12-14T03:14:47.729Z · c4-hogar · M-final: {"hechos":3,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T03:22:59.305Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T03:22:59.320Z · c5-repo · simples: reintento 2 de 2 sin respuesta, espera 60s
+- 2026-12-14T03:27:34.412Z · c7-posicion · simples: {"hechos":5,"llamadas":15,"malos":5,"sin_hacer":0}
+- 2026-12-14T03:27:34.419Z · c7-posicion · simples: reintento 1 de 5 sin respuesta, espera 30s
+- 2026-12-14T03:38:20.884Z · c7-posicion · simples: {"hechos":5,"llamadas":14,"malos":4,"sin_hacer":0}
+- 2026-12-14T03:38:20.890Z · c7-posicion · simples: reintento 2 de 4 sin respuesta, espera 60s
+- 2026-12-14T03:39:15.262Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T03:39:15.272Z · c5-repo · simples: reintento 3 de 2 sin respuesta, espera 120s
+- 2026-12-14T03:43:23.172Z · c3-ab · M-mapas: {"hechos":33,"llamadas":45,"malos":23,"sin_hacer":0}
+- 2026-12-14T03:43:23.214Z · c3-ab · M-mapas: reintento 2 de 2 sin respuesta, espera 60s
+- 2026-12-14T03:46:38.689Z · c3-ab · M-mapas: {"hechos":2,"llamadas":2,"malos":1,"sin_hacer":0}
+- 2026-12-14T03:48:54.458Z · c3-ab · M-final: {"hechos":3,"llamadas":3,"malos":0,"sin_hacer":0}
+- 2026-12-14T03:54:37.703Z · c7-posicion · simples: {"hechos":4,"llamadas":12,"malos":4,"sin_hacer":0}
+- 2026-12-14T03:54:37.707Z · c7-posicion · simples: reintento 3 de 4 sin respuesta, espera 120s
+- 2026-12-14T03:56:32.640Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T03:56:32.647Z · c5-repo · simples: reintento 4 de 2 sin respuesta, espera 240s
+- 2026-12-14T04:15:48.694Z · c5-repo · simples: {"hechos":2,"llamadas":6,"malos":2,"sin_hacer":0}
+- 2026-12-14T04:15:48.701Z · c5-repo · simples: reintento 5 de 2 sin respuesta, espera 480s
+- 2026-12-14T04:17:02.019Z · c7-posicion · simples: {"hechos":4,"llamadas":12,"malos":4,"sin_hacer":0}
+- 2026-12-14T04:17:02.024Z · c7-posicion · simples: reintento 4 de 4 sin respuesta, espera 240s
+- 2026-12-14T04:39:04.914Z · c5-repo · simples: {"hechos":2,"llamadas":4,"malos":1,"sin_hacer":0}

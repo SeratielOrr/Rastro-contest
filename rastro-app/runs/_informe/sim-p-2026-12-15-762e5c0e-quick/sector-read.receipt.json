@@ -1,0 +1,64 @@
+{
+ "name": "sector-read",
+ "prompt_version": "sector-read-v5",
+ "run": "sim-p-2026-12-15-762e5c0e-quick",
+ "model": "subq-savant-1.4",
+ "model_returned": "subq-savant-1.4",
+ "account_label": "SubQ 3",
+ "fingerprint": "1c21162f3a69843e166b26f3c1130b08db97037ec3098c52afe75ffaedb9c8e2",
+ "sha256_request": "b26ec994d4ca7067cff6a81851bafe0a45085aa4b920b422273698b9d371b048",
+ "sha256_input": "d1c8960126486eb4415408c47de331a6f6256c39948d036c77f15a1720fbf212",
+ "sha256_response": "6a369d5d7c30c278467f93aa96a50cc73ce83cb01fb45fb0e4c427a9527edf41",
+ "input_chars": 81285,
+ "rows": 300,
+ "usage": {
+  "prompt_tokens": 33907,
+  "completion_tokens": 13678,
+  "total_tokens": 47585,
+  "prompt_tokens_details": {
+   "cached_tokens": 33792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11959
+  }
+ },
+ "reasoning_effort": "medium",
+ "finish_reason": "stop",
+ "status": "ok",
+ "attempts": [
+  {
+   "n": 0,
+   "started": "2026-12-15T09:35:43.522Z",
+   "seconds": 306.134,
+   "http": 0,
+   "error": "error_transporte",
+   "usage": null
+  },
+  {
+   "n": 1,
+   "started": "2026-12-15T09:40:50.931Z",
+   "seconds": 305.152,
+   "http": 0,
+   "error": "error_transporte",
+   "usage": null
+  },
+  {
+   "n": 2,
+   "started": "2026-12-15T09:45:58.200Z",
+   "seconds": 246.421,
+   "http": 200,
+   "error": null,
+   "usage": {
+    "prompt_tokens": 33907,
+    "completion_tokens": 13678,
+    "total_tokens": 47585,
+    "prompt_tokens_details": {
+     "cached_tokens": 33792
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11959
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09752",
+ "ids": [
+  "MIN-0419-09752"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "f2d716f793da181a17c5dd6ac383b13acd1bf8eae00e76d396128e5daed8fcfb",
+ "bytes_prompt": 2124,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 15,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 78,
+    "reasoning": 681,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000461,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.24,\"reason\":\"Le interesa revisar herramientas, pero el mensaje no da detalles y su escepticismo es alto; pediría más información antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.24,
+   "reason": "Le interesa revisar herramientas, pero el mensaje no da detalles y su escepticismo es alto; pediría más información antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,82 @@
+// Parque central v1. Identidades de trabajo y muestra social independientes.
+node Task {
+  slug: String @key
+  title: String
+  phase: String
+  state: String
+  low: F64
+  high: F64
+  ticket: String
+  goal: String
+}
+node Worker { slug: String @key label: String }
+node Deliverable { slug: String @key area: String evidence: String }
+node Review { slug: String @key state: String proof: String checks: [String] }
+node Component { slug: String @key label: String }
+node Decision { slug: String @key rationale: String source: String }
+node Rule { slug: String @key criterion: String }
+node Scale {
+  slug: String @key
+  label: String
+  level: I32
+  minPx: I32
+  example: String
+  visible: I32
+  asset: String
+  digest: String
+  @range(level, 1..4)
+  @range(minPx, 0..)
+}
+node Run { slug: String @key seed: I32 population: I32 turns: I32 digest: String }
+node World { slug: String @key variant: String headline: String }
+node Community { slug: String @key label: String people: I32 }
+node Person {
+  slug: String @key
+  alias: String
+  budget: I32
+  traits: [I32]
+  names: [String]
+  @range(traits, 10..100)
+}
+node Thread { slug: String @key closed: Bool }
+node Event {
+  slug: String @key
+  ordinal: I32
+  turn: I32
+  action: String
+  stage: String?
+  body: String
+  origin: String
+  stance: F64
+  reason: String
+  posted: Bool
+  @range(turn, 1..)
+  @range(ordinal, 1..)
+}
+node Fact { slug: String @key body: String }
+node Finding { slug: String @key claim: String alternative: String nextTest: String origin: String }
+
+edge DependsOn: Task -> Task { @key(@src, @dst) }
+edge Produces: Task -> Deliverable { @key(@src, @dst) }
+edge Reviews: Review -> Task { @key(@src, @dst) }
+edge AssignedTo: Task -> Worker { @key(@src, @dst) }
+edge Implements: Task -> Component { @key(@src, @dst) }
+edge Governs: Decision -> Component { @key(@src, @dst) }
+edge Enforces: Component -> Rule { @key(@src, @dst) }
+edge Covers: Rule -> Scale { @key(@src, @dst) }
+edge Refines: Scale -> Scale { @key(@src, @dst) }
+edge TestsRun: Review -> Run { @key(@src, @dst) }
+edge VariantOf: World -> Run { @key(@src, @dst) }
+edge Home: Person -> Community { @key(@src, @dst) }
+edge AlsoIn: Person -> Community { @key(@src, @dst) }
+edge CanReach: Person -> Person { weight: F64 @key(@src, @dst) }
+edge BasedOn: Run -> Fact { @key(@src, @dst) }
+edge InWorld: Event -> World { @key(@src, @dst) }
+edge ByPerson: Event -> Person { @key(@src, @dst) }
+edge Located: Event -> Community { @key(@src, @dst) }
+edge Parent: Event -> Event { @key(@src, @dst) }
+edge InThread: Event -> Thread { @key(@src, @dst) }
+edge BelongsTo: Thread -> World { @key(@src, @dst) }
+edge Cites: Finding -> Event { position: I32 @key(@src, @dst) }
+edge Counters: Finding -> Event { @key(@src, @dst) }
+edge ChecksFact: Finding -> Fact { @key(@src, @dst) }

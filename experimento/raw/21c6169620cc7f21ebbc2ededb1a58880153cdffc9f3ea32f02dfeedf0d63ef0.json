@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "21c6169620cc7f21ebbc2ededb1a58880153cdffc9f3ea32f02dfeedf0d63ef0",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-04857",
+ "ids": [
+  "MIN-0419-04857"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "c6b9e0582b1a9b653c97f6534930a113d4f844528ec37434a53fe7c618a14a30",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:31.267Z",
+   "segundos": 6.643,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 372,
+    "total_tokens": 1039,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 269
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 667,
+  "completion_tokens": 372,
+  "total_tokens": 1039,
+  "reasoning_tokens": 269,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Muy escéptico y con poca curiosidad: el mensaje vago de Hugo no le muestra detalles ni privacidad, y el precio le pesa. Lo lee y pasa de largo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-04857\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.12, \"reason\": \"Muy escéptico y con poca curiosidad: el mensaje vago de Hugo no le muestra detalles ni privacidad, y el precio le pesa. Lo lee y pasa de largo.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5lb7a_mlpk0e",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 667,
+  "completion_tokens": 372,
+  "total_tokens": 1039,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 269
+  }
+ }
+}

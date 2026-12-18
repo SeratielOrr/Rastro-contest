@@ -1,0 +1,157 @@
+{
+ "protocolo": "P1-1.1b",
+ "fijado": "2026-12-13T22:24:06.649Z",
+ "encargo": "task_01fefdfb1910 (P1, concurso #BuiltWithSavant). the coordinator, 13-dic: «Tienes mi OK para P1-1: arma la variante 1.1b, con el sorteo de zona corregido y la escolaridad por edad, fíjala en un protocolo nuevo antes de correr, y pasa su puerta completa en las dos muestras con SubQ 2 y SubQ 3. Es solo una propuesta: no reemplaza a la 1.1 ni toca los archivos de otros.» Alan, 13-dic: Savant y Snap sin tope de gasto con SubQ 2 y SubQ 3; se registran tokens y costo; «SubQ» prohibida.",
+ "base": "reglas 1.1 (propuesta, variante 11a). mins/protocolo.json no se edita: este archivo es el protocolo de 1.1b y hereda de mins/protocolo.json todo lo que no cambia (mensajes, preguntas, sensibilidad_snap, M4c, CA, umbrales).",
+ "reglas": {
+  "archivo": "mins/mejoras/05-reglas-1.1b/reglas-1.1b.json",
+  "calibracion_nueva": "mins/mejoras/05-reglas-1.1b/calibracion-escolaridad-edad.json",
+  "cambios": [
+   "(a) zona.copula = exacta: x = F(c·U_cuadra + (1−c)·U_hogar) con la CDF exacta (P1-1)",
+   "(b) escolaridad.por_edad: P(escolaridad | lugar, tramo de edad) de la ENIGH 2024 (P1-2)"
+  ],
+  "igual": "todo lo demás de reglas-1.1.json: pesos, plantillas P3/P4, preguntas, b = 2, candado, sorteo fijo, claves de sorteo, mezcla_cuadra 0.7, mezcla_suerte 0.5"
+ },
+ "consecuencias_esperadas": "La escolaridad cambia en ~4,951 de 10,000 Mins y multiplica el ingreso (reglas.escolaridad.ingreso), así que cambian ingreso, deciles, hogares, fenotipo, oficio, zona y las líneas de la ficha (HOGAR, TRABAJO, SEGURIDAD, ZONA, MEDIOS, recursos). Por eso la puerta se corre completa, no solo las capas nuevas.",
+ "puerta": "La misma de reglas_10, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2).",
+ "puerta_detalle": "Igual que reglas_10 y reglas_11: N1 12 de 12 (S1 a S12 de protocolo.json → sensibilidad_snap; F1 se informa, como en 0.8 a 1.1), N4 ≥ 1.7902, N5 100 % (dos construcciones sin red, mismos sha256), N6 0, M4c ≥ umbral (E del 235 sobre A − 0.10) con K = 1 y |A| ≥ 60 por mensaje, y CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0, en la muestra original (experimento/muestra.json) y en la réplica (mins/muestra-replica.json), forma GH-P34 con b = 2, MINS_JOV = 0.",
+ "como_se_corre": [
+  "Laboratorio: copia del worktree c/p1 fuera del repo (%TEMP%/opencode/p1/lab); mins/raw es un enlace a la caché del worktree (caché por huella; las respuestas nuevas se guardan ahí y no van a git). Se aplican los parches de aplicar.mjs a zona.mjs y genotipo.mjs SOLO en la copia; con reglas 1.1 el laboratorio da los mismos sha256 que 1.1 (comprobado: zona.jsonl 1c438f69…).",
+  "reglas-1.1b.json se copia a lab/mins/reglas-1.1b.json; MINS_REGLAS=1.1b node mins/harness.mjs --reglas 1.1b; luego zona.mjs, trabajo.mjs, medir-10 y medir-11 (se informan, sus tolerancias no cambian).",
+  "Puerta: MINS_REGLAS=1.1b MINS_PLANTILLA=P1 MINS_P03=P34 MINS_JOV=0 MINS_B=2 node mins/scripts/fase3-reglas03.mjs --red, y con MINS_MUESTRA=replica; luego sin --red para los números; concordancia-a.mjs mins/corridas-1.1b --formas=P34-b2 (y --replica).",
+  "N5: se repite la construcción y la puerta sin red en una segunda copia y se comparan los sha256 de los archivos de la puerta."
+ ],
+ "cuentas": {
+  "snap": [
+   {
+    "etiqueta": "SubQ 2",
+    "simultaneas": 10
+   },
+   {
+    "etiqueta": "SubQ 3",
+    "simultaneas": 10
+   }
+  ],
+  "prohibida": "SubQ"
+ },
+ "tope": "Sin tope de gasto (Alan, 13-dic). MINS_TOPE se sube solo para que el ejecutor no corte la corrida; no es un umbral. Se registran llamadas, tokens y costo desde mins/raw.",
+ "llamadas_estimadas": "unas 3,000 a Snap (≈ 1,490 por muestra en 1.1); Savant 0",
+ "sin_ajuste": "No se ajusta nada mirando la puerta ni la réplica. Si 1.1b no pasa, se informa tal cual y no se corre otra variante hasta que the coordinator lo pida (fijada aquí antes de correrla). No se cambia ninguna tolerancia de medir-10/11.",
+ "resultado": {
+  "fecha": "2026-12-13T22:37:32.477Z",
+  "fijado_en_commit": "1a7659ff (antes de la primera llamada, 16:25 CST)",
+  "pasa": true,
+  "original": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.973,
+   "N6": 0,
+   "M4c": 0.773,
+   "umbral": 0.705,
+   "K": 1,
+   "A": 76,
+   "CA": 0.778,
+   "indice": 0.633,
+   "CA_menos_indice_ic95": [
+    0.099,
+    0.192
+   ],
+   "pasa": true
+  },
+  "replica": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.89,
+   "N6": 0,
+   "M4c": 0.663,
+   "umbral": 0.614,
+   "K": 1,
+   "A": 73,
+   "CA": 0.795,
+   "indice": 0.604,
+   "CA_menos_indice_ic95": [
+    0.125,
+    0.265
+   ],
+   "pasa": true
+  },
+  "N5": "43 de 43 archivos de mins/corridas-1.1b iguales en tres construcciones sin red (laboratorio, lab2 con caché copiada, laboratorio.ps1); sha256 en resultados/sha256-corridas-1.1b.txt",
+  "F1": "no pasa (igual que 0.8 a 1.1; se informa, no está en N1 12 de 12)",
+  "llamadas": {
+   "snap": 2976,
+   "ok": 2976,
+   "malas": 0,
+   "por_cuenta": {
+    "SubQ 2": 1491,
+    "SubQ 3": 1485
+   },
+   "modelo": "subq-snap-1.3",
+   "tokens_entrada": 2844645,
+   "tokens_salida": 0,
+   "costo_usd_tarifa": 0.11,
+   "nota_costo": "2.84 M × 0.04 USD por millón de entrada (precio después de la promoción, INFORME-1.0 §10); dentro de la promoción gratis, terminada antes de las 01:59 del 14-dic",
+   "savant": 0
+  },
+  "frente_a_11": {
+   "original": {
+    "mins": 100,
+    "reaccion_cambia": 4,
+    "snap_mueve_media": 0.023
+   },
+   "replica": {
+    "mins": 100,
+    "reaccion_cambia": 8,
+    "snap_mueve_media": 0.029
+   }
+  },
+  "medir_11": "8 de 10 (la que falla de más es la de «igual a 1.0», esperada porque 1.1b cambia el genotipo a propósito; canales: TV 18-29 zona baja a 8.1 puntos)",
+  "estado": "propuesta; no reemplaza a 1.1, 1.0, 0.9 ni a la oficial 0.8"
+ },
+ "bolsillo_10000": {
+  "fijado": "2026-12-13T22:42:46.825Z",
+  "antes_de_correr": true,
+  "que": "Corrida de Bolsillo (m2_anuncioA) con los 10,000 Mins de 1.1b, igual a la de 1.1 (diez-mil.mjs: P4 reacción, P3 intención, crítica; b = 2), luego difusion-10.mjs e informe-sector-10.mjs. No es parte de la puerta; sirve para comparar el informe por sector 1.1 → 1.1b.",
+  "llamadas": "29,600 a Snap pendientes (30,000 trabajos; 400 ya en caché); SubQ 2 y SubQ 3; sin tope de gasto (Alan, 13-dic); MINS_TOPE 31000 es el del script",
+  "costo_estimado": "≈ 29 M tokens de entrada × 0.04 USD por millón ≈ 1.2 USD si ya no aplica la promoción",
+  "comparacion_fijada": [
+   "adopción total",
+   "adopción por zona (4), por quintil de ingreso (5), por escolaridad (7) y por edad (3)",
+   "hueco y cambio principal por zona",
+   "segmentos de 1.1 cuyo valor cambia más de 3 puntos (con IC95 bootstrap)"
+  ],
+  "sin_ajuste": "Solo se informa; no cambia la puerta ni se ajusta nada mirando el resultado. No se usa bolsillo-b.",
+  "resultado": {
+   "fecha": "2026-12-13T23:45:14.449Z",
+   "llamadas_snap": 29600,
+   "malas": 0,
+   "por_cuenta": {
+    "SubQ 2": 14800,
+    "SubQ 3": 14800
+   },
+   "tokens_entrada": 31371656,
+   "costo_usd": 1.25,
+   "sha256_decisiones": "05e75865461fd36d…",
+   "exacto": {
+    "1.1": {
+     "adopcion": 0.282,
+     "critica": 0.335,
+     "le_alcanza": 0.731,
+     "hueco": "promesa_exagerada",
+     "cambio": "promesa_honesta",
+     "sin_tarjeta_efectivo": 0.028,
+     "precio": 0.238
+    },
+    "1.1b": {
+     "adopcion": 0.289,
+     "critica": 0.333,
+     "le_alcanza": 0.746,
+     "hueco": "promesa_exagerada",
+     "cambio": "promesa_honesta",
+     "sin_tarjeta_efectivo": 0.028,
+     "precio": 0.226
+    }
+   },
+   "por_dimension": "comparacion-10k.json"
+  }
+ }
+}

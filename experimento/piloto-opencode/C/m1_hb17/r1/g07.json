@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g07",
+ "ids": [
+  "MIN-0419-06881",
+  "MIN-0419-04676",
+  "MIN-0419-07100",
+  "MIN-0419-04383",
+  "MIN-0419-04033",
+  "MIN-0419-04770",
+  "MIN-0419-05637",
+  "MIN-0419-05598",
+  "MIN-0419-06701",
+  "MIN-0419-05857"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "b3da4c22962d8aa9a7f601c150bede3f5d83e5cc3478d932446c1b3ab31ed8ed",
+ "bytes_prompt": 7683,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 122.515,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2608,
+    "output": 765,
+    "reasoning": 8441,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0048702,
+   "errores": [],
+   "texto": "[\n  {\"min_id\": \"MIN-0419-06881\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Le interesa aprender, pero prefiere revisar los detalles antes de opinar; lee la publicación sin comentar.\"},\n  {\"min_id\": \"MIN-0419-04676\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Curiosidad alta y puede pagarlo: comenta con interés, aunque pregunta cuánto cuesta tras la prueba.\"},\n  {\"min_id\": \"MIN-0419-07100\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.05, \"reason\": \"Muy escéptica y con poco margen mensual: duda que otra app de finanzas valga 149 MXN.\"},\n  {\"min_id\": \"MIN-0419-04383\", \"reaction\": \"share\", \"would_share\": true, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Le interesa ahorrar y comparte el enlace para que otros prueben el presupuesto; el precio le frena.\"},\n  {\"min_id\": \"MIN-0419-04033\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Curiosa pero reservada; prefiere revisar la app por su cuenta sin interactuar en la red.\"},\n  {\"min_id\": \"MIN-0419-04770\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"El mensaje es vago: sin paciencia, pide una explicación breve y desconfía del precio.\"},\n  {\"min_id\": \"MIN-0419-05637\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Abierto a probarlo, pero 149 MXN le parece caro y lo cuestiona antes de recomendarlo.\"},\n  {\"min_id\": \"MIN-0419-05598\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Muy escéptica: pide un ejemplo concreto y desconfía de la promesa de ahorro.\"},\n  {\"min_id\": \"MIN-0419-06701\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Curiosa y sin desconfianza; comenta que le gustaría ver el presupuesto de ejemplo.\"},\n  {\"min_id\": \"MIN-0419-05857\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.4, \"reason\": \"Abierto y sin desconfianza, guarda la publicación para probarlo después sin comentar.\"}\n]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06881",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa aprender, pero prefiere revisar los detalles antes de opinar; lee la publicación sin comentar."
+  },
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Curiosidad alta y puede pagarlo: comenta con interés, aunque pregunta cuánto cuesta tras la prueba."
+  },
+  {
+   "min_id": "MIN-0419-07100",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Muy escéptica y con poco margen mensual: duda que otra app de finanzas valga 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le interesa ahorrar y comparte el enlace para que otros prueben el presupuesto; el precio le frena."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curiosa pero reservada; prefiere revisar la app por su cuenta sin interactuar en la red."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "El mensaje es vago: sin paciencia, pide una explicación breve y desconfía del precio."
+  },
+  {
+   "min_id": "MIN-0419-05637",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Abierto a probarlo, pero 149 MXN le parece caro y lo cuestiona antes de recomendarlo."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptica: pide un ejemplo concreto y desconfía de la promesa de ahorro."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Curiosa y sin desconfianza; comenta que le gustaría ver el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Abierto y sin desconfianza, guarda la publicación para probarlo después sin comentar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

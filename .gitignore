@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.runs/
+*.log
+*.omni/
+*.omni
+.DS_Store
+Thumbs.db
+
+# Caché de respuestas de la API (Snap/Savant): se regenera con --red; no va a git (item 242).
+mins/raw/
+__pycache__/

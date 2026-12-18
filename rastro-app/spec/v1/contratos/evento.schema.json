@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/evento.schema.json",
+  "title": "Rastro v1 / evento",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "run": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "person": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "community": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "expose",
+        "ignore",
+        "observe",
+        "read",
+        "leave",
+        "like",
+        "dislike",
+        "comment",
+        "criticize",
+        "ask",
+        "defend",
+        "reply",
+        "share",
+        "recommend",
+        "shift",
+        "intent"
+      ]
+    },
+    "stage": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "ad",
+            "visual",
+            "headline",
+            "value",
+            "problem",
+            "solution",
+            "features",
+            "demo",
+            "price",
+            "cta"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "thread": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "parent": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 240
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "engine",
+        "template",
+        "savant",
+        "fixture"
+      ]
+    },
+    "stance": {
+      "type": "number",
+      "minimum": -1,
+      "maximum": 1
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    }
+  },
+  "required": [
+    "id",
+    "run",
+    "arm",
+    "seq",
+    "round",
+    "person",
+    "community",
+    "action",
+    "stage",
+    "thread",
+    "parent",
+    "text",
+    "origin",
+    "stance",
+    "reason"
+  ],
+  "additionalProperties": false
+}

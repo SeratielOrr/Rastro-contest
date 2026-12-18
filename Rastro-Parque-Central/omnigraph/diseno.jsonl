@@ -1,0 +1,394 @@
+{"type":"Component","data":{"slug":"base","label":"Contratos y audiencia"}}
+{"type":"Decision","data":{"slug":"d-base","rationale":"El caso manual fija el significado de cada métrica.","source":"plan/02-arquitectura.md"}}
+{"type":"Rule","data":{"slug":"conteo","criterion":"Separar impresiones y personas. Proteger la identidad de A y B."}}
+{"type":"Component","data":{"slug":"sociedad","label":"Población y motor"}}
+{"type":"Decision","data":{"slug":"d-sociedad","rationale":"La semilla y la exposición se fijan antes de comparar.","source":"plan/03-sociedad.md"}}
+{"type":"Rule","data":{"slug":"simetria","criterion":"Mismos vecinos, mismos destinatarios y memorias independientes."}}
+{"type":"Component","data":{"slug":"voces","label":"Lenguaje y colas"}}
+{"type":"Decision","data":{"slug":"d-voces","rationale":"Solo se redactan acciones ya decididas.","source":"plan/04-subq.md"}}
+{"type":"Rule","data":{"slug":"cupo","criterion":"Nunca crear acciones por haber solicitado una frase."}}
+{"type":"Component","data":{"slug":"critica","label":"Evaluación y crítica"}}
+{"type":"Decision","data":{"slug":"d-critica","rationale":"Separar al autor de quien busca la refutación.","source":"plan/09-elephant-goldfish.md"}}
+{"type":"Rule","data":{"slug":"citas","criterion":"Descartar afirmaciones sin recorrido público. Conservar la objeción."}}
+{"type":"Component","data":{"slug":"grafo","label":"Instantáneas y relaciones"}}
+{"type":"Decision","data":{"slug":"d-grafo","rationale":"Un escritor por versión y lectura coherente de la ronda.","source":"plan/10-omnigraph.md"}}
+{"type":"Rule","data":{"slug":"version","criterion":"Todo resultado tiene mundo, corte y origen comprobables."}}
+{"type":"Component","data":{"slug":"camara","label":"Cámara y visibilidad"}}
+{"type":"Decision","data":{"slug":"d-camara","rationale":"Solo se dibuja el espacio visible. Una ficha no escribe eventos.","source":"plan/11-parque-central.md"}}
+{"type":"Rule","data":{"slug":"conservacion","criterion":"Mantener identidad y recuentos aunque se agreguen figuras."}}
+{"type":"Component","data":{"slug":"campana","label":"Promoción e intervención"}}
+{"type":"Decision","data":{"slug":"d-campana","rationale":"Una campaña tiene identidad y presupuesto propios.","source":"plan/08-mundo-visual.md"}}
+{"type":"Rule","data":{"slug":"origen","criterion":"Nunca sumar una exposición pagada al alcance orgánico."}}
+{"type":"Scale","data":{"slug":"01-supermacro","label":"Súper macro","level":1,"minPx":0,"example":"10 000 personas · 144 hilos · 3 distritos","visible":0,"asset":"visual/01-supermacro.png","digest":"8c3fdac5fd701315c63b009928762635c76c5b8e2433c2d85a8efd2a580f51a1"}}
+{"type":"Scale","data":{"slug":"02-macro","label":"Macro","level":2,"minPx":14,"example":"240 presentes · 8 corrillos · 3 voces abiertas","visible":8,"asset":"visual/02-macro.png","digest":"0732116c91b224d138bb6e3b00e72481a09b14675347968322887be86f85d62d"}}
+{"type":"Scale","data":{"slug":"03-micro","label":"Micro","level":3,"minPx":36,"example":"12 en el grupo · 1 voz · 8 oyentes · 3 de paso","visible":12,"asset":"visual/03-micro.png","digest":"c80669f2e6bc530d1e8c2a852c1e3c463201c7b47458f54887cd8aab2a2d83d3"}}
+{"type":"Scale","data":{"slug":"04-individual","label":"Individual","level":4,"minPx":72,"example":"Lía y ocho oyentes visibles · 3 fuera de cuadro","visible":9,"asset":"visual/04-individual.png","digest":"7e951fbee9b4737b43b43c4e158d982d51edea0c83f7952ea65b73190ba0520d"}}
+{"type":"Worker","data":{"slug":"Arquitectura","label":"Arquitectura"}}
+{"type":"Worker","data":{"slug":"Calidad visual","label":"Calidad visual"}}
+{"type":"Worker","data":{"slug":"Ciencia de datos","label":"Ciencia de datos"}}
+{"type":"Worker","data":{"slug":"Colas y rendimiento","label":"Colas y rendimiento"}}
+{"type":"Worker","data":{"slug":"Comportamiento","label":"Comportamiento"}}
+{"type":"Worker","data":{"slug":"Consultas y caché","label":"Consultas y caché"}}
+{"type":"Worker","data":{"slug":"Datos","label":"Datos"}}
+{"type":"Worker","data":{"slug":"Dirección de arte","label":"Dirección de arte"}}
+{"type":"Worker","data":{"slug":"Evaluación","label":"Evaluación"}}
+{"type":"Worker","data":{"slug":"Evaluación semántica","label":"Evaluación semántica"}}
+{"type":"Worker","data":{"slug":"Integración","label":"Integración"}}
+{"type":"Worker","data":{"slug":"Integración de modelos","label":"Integración de modelos"}}
+{"type":"Worker","data":{"slug":"Interacción","label":"Interacción"}}
+{"type":"Worker","data":{"slug":"Interfaz","label":"Interfaz"}}
+{"type":"Worker","data":{"slug":"Investigación con usuarios","label":"Investigación con usuarios"}}
+{"type":"Worker","data":{"slug":"Investigación de producto","label":"Investigación de producto"}}
+{"type":"Worker","data":{"slug":"Investigación de redes","label":"Investigación de redes"}}
+{"type":"Worker","data":{"slug":"Mecánica social","label":"Mecánica social"}}
+{"type":"Worker","data":{"slug":"Medición","label":"Medición"}}
+{"type":"Worker","data":{"slug":"Modelado","label":"Modelado"}}
+{"type":"Worker","data":{"slug":"Motor","label":"Motor"}}
+{"type":"Worker","data":{"slug":"Multimodal","label":"Multimodal"}}
+{"type":"Worker","data":{"slug":"Persistencia","label":"Persistencia"}}
+{"type":"Worker","data":{"slug":"Producto y calidad","label":"Producto y calidad"}}
+{"type":"Worker","data":{"slug":"Producto y datos","label":"Producto y datos"}}
+{"type":"Worker","data":{"slug":"Redes","label":"Redes"}}
+{"type":"Worker","data":{"slug":"Renderizado","label":"Renderizado"}}
+{"type":"Worker","data":{"slug":"Rendimiento","label":"Rendimiento"}}
+{"type":"Worker","data":{"slug":"Revisión independiente","label":"Revisión independiente"}}
+{"type":"Worker","data":{"slug":"Semántica","label":"Semántica"}}
+{"type":"Worker","data":{"slug":"Simulación","label":"Simulación"}}
+{"type":"Task","data":{"slug":"R01","title":"Inicializar el paquete TypeScript con validación local","phase":"P0","state":"verificada","low":1,"high":1.5,"ticket":"tareas/R01.md","goal":"Preparar una raíz de trabajo independiente y una primera prueba ejecutable sin credenciales."}}
+{"type":"Deliverable","data":{"slug":"out-R01","area":"rastro-app · package.json, src/, tests/, docs/, .gitignore, spec/v1/","evidence":"Versiones, árbol creado, resultados de los tres comandos y ruta de trabajo."}}
+{"type":"Review","data":{"slug":"rev-R01","state":"verificada","proof":"evidencia/pruebas-app.json","checks":["Desde una instalación limpia con npm ci pasan check, test y build.","La prueba verifica el precio y que A y B sean distintos. La suite no consume API.","Se identifica claramente qué existe y qué queda pendiente. Ningún archivo del plan o de otros proyectos fue modificado."]}}
+{"type":"Task","data":{"slug":"R02","title":"Validar contratos y reconstruir la mesa de seis","phase":"P0","state":"verificada","low":1,"high":2,"ticket":"tareas/R02.md","goal":"Probar que el equipo interpreta igual cada evento antes de programar el generador."}}
+{"type":"Deliverable","data":{"slug":"out-R02","area":"rastro-app · src/contracts/, tests/mesa.test.ts, src/metrics/audience.ts, src/mesa.ts","evidence":"Pruebas positivas y negativas con mensaje de error y ruta al campo."}}
+{"type":"Review","data":{"slug":"rev-R02","state":"verificada","proof":"evidencia/subq.json","checks":["Pasan ambos conjuntos de 20 eventos y los dos hilos. Aparecen 7 impresiones y 6 personas en cada brazo.","Rechaza un rasgo 9, una suma 699 con presupuesto 700, una referencia futura y una respuesta cruzada entre mundos.","Ningún dato se corrige o completa de forma silenciosa."]}}
+{"type":"Task","data":{"slug":"R03","title":"Validar el adaptador de Savant con transporte simulado","phase":"P0","state":"verificada","low":1,"high":2,"ticket":"tareas/R03.md","goal":"Probar el contrato del servidor sin requerir una clave. R11 debe verificar la compatibilidad efectiva de cuenta y medir la lectura real."}}
+{"type":"Deliverable","data":{"slug":"out-R03","area":"rastro-app · src/provider/, tests/provider/, docs/proveedor.md","evidence":"Registro reducido de estados, consumo cuando exista y estado independiente de la prueba real."}}
+{"type":"Review","data":{"slug":"rev-R03","state":"verificada","proof":"evidencia/motor.json","checks":["En fixture y replay no hay conexiones salientes. Replay incompleto falla sin recurrir a live.","Live sin presupuesto, clave o modelo falla antes de la solicitud de generación. Máximo dos reintentos controlados en 429.","La prueba separa compatibilidad local del resultado real y no filtra secretos."]}}
+{"type":"Task","data":{"slug":"R04","title":"Congelar una población y su red","phase":"P0","state":"verificada","low":1.5,"high":2.5,"ticket":"tareas/R04.md","goal":"Obtener una sociedad idéntica para dos textos distintos."}}
+{"type":"Deliverable","data":{"slug":"out-R04","area":"rastro-app · src/world/, tests/world/","evidence":"Dos hashes coincidentes, uno distinto y distribución por grupo y puentes."}}
+{"type":"Review","data":{"slug":"rev-R04","state":"verificada","proof":"evidencia/cinco-semillas.json","checks":["Para B = 140, 400, 550, 700, 850, 1000 y 1400, al menos 100 perfiles por valor conservan rango y suma. Rechaza 139 y 1401.","Cada mundo tiene 300 IDs únicos y 180 destinatarios directos idénticos. No hay bucles ni aristas repetidas.","Misma semilla conserva huella, otra cambia el mundo y permutar el orden de construcción conserva los sorteos por ID.","Se verifica el hash y el sorteo del vector aritmético de referencia."]}}
+{"type":"Task","data":{"slug":"R05","title":"Completar el recorrido de atención y silencio","phase":"P0","state":"verificada","low":2,"high":3,"ticket":"tareas/R05.md","goal":"Permitir que cada destinatario se detenga sin forzarlo a opinar."}}
+{"type":"Deliverable","data":{"slug":"out-R05","area":"rastro-app · src/engine/funnel.ts, src/engine/rules.ts, tests/funnel/","evidence":"Traza de un abandono, una observación y una lectura completa mediante entradas de ensayo."}}
+{"type":"Review","data":{"slug":"rev-R05","state":"verificada","proof":"evidencia/motor.json","checks":["Cada primera exposición tiene una única decisión de inicio. Nadie llega a una etapa sin pasar por la anterior.","Las probabilidades son finitas y acotadas. No hay intención sin precio y llamada.","Cambiar solo el precio no altera las etapas anteriores. No se invoca un modelo para decidir silencio."]}}
+{"type":"Task","data":{"slug":"R06","title":"Propagar mensajes sin escribir el desenlace","phase":"P0","state":"verificada","low":1.5,"high":2.5,"ticket":"tareas/R06.md","goal":"Construir conversaciones con una relación auditable entre entrega y respuesta."}}
+{"type":"Deliverable","data":{"slug":"out-R06","area":"rastro-app · src/engine/social.ts, src/engine/rounds.ts, tests/social/","evidence":"Dos trazas de control, una con puente habilitado y otra sin enlaces externos."}}
+{"type":"Review","data":{"slug":"rev-R06","state":"verificada","proof":"evidencia/motor.json","checks":["Una entrega social siempre procede de una publicación visible en una ronda anterior. No aparecen padres futuros ni autorreenvíos.","Sin aristas externas hay cero saltos externos. Sin publicaciones se puede cerrar sin cascada.","Con lotes recibidos en orden inverso se obtiene la misma huella. Cada agente ve entre cero y tres hilos por turno, a lo sumo uno por comunidad de origen."]}}
+{"type":"Task","data":{"slug":"R07","title":"Calcular la comparación A/B y probar A/A","phase":"P0","state":"verificada","low":1,"high":2,"ticket":"tareas/R07.md","goal":"Entregar cifras auditables y ver cuándo los datos no justifican un ganador."}}
+{"type":"Deliverable","data":{"slug":"out-R07","area":"rastro-app · src/metrics/, src/runs/compare.ts, tests/metrics/","evidence":"Tabla de cinco pares, salida A/A y pruebas de denominadores."}}
+{"type":"Review","data":{"slug":"rev-R07","state":"verificada","proof":"evidencia/cinco-semillas.json","checks":["Se reproducen los recuentos del oráculo de mesa, incluido null al no llegar al precio. La atribución de error semántico se revisa aparte.","A/A local produce diferencia cero y el intercambio A/B invierte el signo de la diferencia.","Las parejas incompletas no entran en el resumen. Sin etiquetas exhaustivas se omite la tasa global de error."]}}
+{"type":"Task","data":{"slug":"R08","title":"Enlazar las voces y la lectura de historia completa","phase":"P0","state":"lista","low":2,"high":3,"ticket":"tareas/R08.md","goal":"Hacer que Savant produzca una interpretación contrastable con los registros originales."}}
+{"type":"Deliverable","data":{"slug":"out-R08","area":"rastro-app · src/provider/, src/reading/, tests/reading/, src/critique/, src/runs/reading.ts","evidence":"Hash del expediente, cobertura, recibo de uso o marca de doble y casos de rechazo."}}
+{"type":"Review","data":{"slug":"rev-R08","state":"pendiente","proof":"pendiente","checks":["Rechaza un ID inventado, un evento privado, una ruta desconectada y un cruce entre brazos.","Acompaña cada interpretación con la frase exacta y la fuente. Una abstención válida se muestra sin error.","Una respuesta defectuosa no modifica métricas. El modo replay no ejecuta HTTP."]}}
+{"type":"Task","data":{"slug":"R09","title":"Mostrar el recorrido de una frase","phase":"P0","state":"bloqueada","low":2,"high":4,"ticket":"tareas/R09.md","goal":"Permitir que una persona explore una simulación sin interpretar archivos JSON."}}
+{"type":"Deliverable","data":{"slug":"out-R09","area":"rastro-app · src/web/viewer/, tests/ui/","evidence":"Capturas de ancho normal y móvil, y prueba de abrir una cita desde el resumen."}}
+{"type":"Review","data":{"slug":"rev-R09","state":"pendiente","proof":"pendiente","checks":["En A de la mesa se abre ae10, ae13 y ae18. En ronda 3 no se ve el cambio privado de ronda 4.","Una exposición repetida conserva seis personas únicas. Con cero puentes no hay flechas de salto.","Prueba en 1280 y 390 px, navegación por teclado y sin movimiento. Ninguna métrica sale de texto del modelo.","El visor mínimo respeta el arte aprobado y diferencia promotor, oyente y transeúnte. La ficha incluye los catorce rasgos del genotipo."]}}
+{"type":"Task","data":{"slug":"R10","title":"Cerrar el recorrido reproducible de extremo a extremo","phase":"P0","state":"bloqueada","low":1,"high":2,"ticket":"tareas/R10.md","goal":"Conseguir que otra persona ejecute, abra y restaure el caso de demostración."}}
+{"type":"Deliverable","data":{"slug":"out-R10","area":"rastro-app · src/runs/, src/cli.ts, tests/e2e/, docs/operacion.md","evidence":"Pasos reproducidos, hashes, informe de prueba y paquete de ejemplo depurado."}}
+{"type":"Review","data":{"slug":"rev-R10","state":"pendiente","proof":"pendiente","checks":["En una instalación limpia y sin la carpeta de planificación, la demo local abre sin clave. Replay coincide en huella y no llama al proveedor.","Al cancelar no se aceptan solicitudes nuevas. Un expediente parcial se identifica y no declara ganador.","El paquete depurado no contiene credenciales, rutas privadas ni entrada confidencial."]}}
+{"type":"Task","data":{"slug":"R11","title":"Medir contexto completo frente a recuperación breve","phase":"P0","state":"bloqueada","low":1,"high":2,"ticket":"tareas/R11.md","goal":"Verificar con datos reales del proveedor qué aporta el contexto largo y qué sigue incierto."}}
+{"type":"Deliverable","data":{"slug":"out-R11","area":"rastro-app · eval/context/, docs/evaluacion.md","evidence":"Tabla por condición, expedientes depurados, cobertura y decisión explícita sobre la ventaja del contexto."}}
+{"type":"Review","data":{"slug":"rev-R11","state":"pendiente","proof":"pendiente","checks":["El conjunto anotado no aparece como solución en los prompts. Se identifica por hash cada entrada y salida.","Se informan aciertos, errores, abstenciones, tiempo y tokens reales cuando existen. Si todo cabe en el control, se declara no concluyente.","Para cerrar como prueba real se necesitan recibos de ambas condiciones. Con dobles queda pendiente, sin simular éxito.","No declarar un ganador de comprensión con plantillas que codifiquen el error. El control solo acepta citas entre los mensajes que recibió."]}}
+{"type":"Task","data":{"slug":"R12","title":"Preparar una entrega candidata revisable","phase":"P0","state":"bloqueada","low":1,"high":2,"ticket":"tareas/R12.md","goal":"Dejar listo el material para que la persona responsable decida si quiere presentarlo."}}
+{"type":"Deliverable","data":{"slug":"out-R12","area":"rastro-app · README.md, docs/demo/, docs/revision.md","evidence":"Lista de revisión, material local, riesgos residuales y pasos manuales separados."}}
+{"type":"Review","data":{"slug":"rev-R12","state":"pendiente","proof":"pendiente","checks":["Check, test, build, demo y replay tienen salida comprobada. Una segunda apertura encuentra todas las referencias.","Ningún texto promete ventas ni aporta métricas ficticias. Los datos y licencias permiten revisión.","Un requisito pendiente de R11 bloquea la etiqueta de candidata verificada. El responsable conserva el control de la publicación.","Los recursos artísticos privados no se incluyen automáticamente en un repositorio público. Si no hay permiso de redistribución, acompañar la demo de formas propias y un paquete local opcional."]}}
+{"type":"Task","data":{"slug":"R13","title":"Comparar tres formas de crear personalidades","phase":"P1","state":"condicionada","low":4,"high":7,"ticket":"tareas/R13.md","goal":"Cuantificar cuánto dependen las conclusiones del presupuesto fijo."}}
+{"type":"Deliverable","data":{"slug":"out-R13","area":"rastro-app · src/world/samplers/, eval/population/","evidence":"Distribuciones, matrices y diferencias por método."}}
+{"type":"Review","data":{"slug":"rev-R13","state":"pendiente","proof":"pendiente","checks":["La suma exacta solo se exige en budget. Los otros métodos conservan marginales en la prueba por permutación.","Hay una tabla de quince escenarios y advertencia por sensibilidad."]}}
+{"type":"Task","data":{"slug":"R14","title":"Permitir mercados descritos por el usuario","phase":"P1","state":"bloqueada","low":4,"high":8,"ticket":"tareas/R14.md","goal":"Editar la composición de comunidades sin atribuir rasgos a grupos reales."}}
+{"type":"Deliverable","data":{"slug":"out-R14","area":"rastro-app · src/world/markets/, src/web/markets/","evidence":"Dos mercados ficticios y un ensayo de invariancia."}}
+{"type":"Review","data":{"slug":"rev-R14","state":"pendiente","proof":"pendiente","checks":["Los conteos cuadran, no hay duplicados y el borrador es reproducible por hash.","Cambiar solo etiquetas demográficas no altera acciones."]}}
+{"type":"Task","data":{"slug":"R15","title":"Ampliar el recorrido a diez etapas","phase":"P1","state":"bloqueada","low":4,"high":7,"ticket":"tareas/R15.md","goal":"Detectar el punto de fuga al leer una oferta completa."}}
+{"type":"Deliverable","data":{"slug":"out-R15","area":"rastro-app · src/engine/journey/, src/web/journey/","evidence":"Embudo segmentado y caso de abandono antes del precio."}}
+{"type":"Review","data":{"slug":"rev-R15","state":"pendiente","proof":"pendiente","checks":["Nadie salta etapas obligatorias. La retención acumulada nunca crece.","Cambiar el precio oculto no afecta eventos previos. Se conserva la compatibilidad del caso de cinco etapas."]}}
+{"type":"Task","data":{"slug":"R16","title":"Contrastar imágenes y texto con consentimiento","phase":"P1","state":"bloqueada","low":3,"high":6,"ticket":"tareas/R16.md","goal":"Aislar la contribución del material visual sin exponer fotografías privadas."}}
+{"type":"Deliverable","data":{"slug":"out-R16","area":"rastro-app · src/provider/visual/, tests/visual/","evidence":"Registro de procedencia y dos comparaciones de control."}}
+{"type":"Review","data":{"slug":"rev-R16","state":"pendiente","proof":"pendiente","checks":["Se distingue entre imagen evaluada y texto aportado.","El rechazo o indisponibilidad no activa cargas externas ni altera otras etapas."]}}
+{"type":"Task","data":{"slug":"R17","title":"Ensayar la influencia semántica entre rondas","phase":"P1","state":"bloqueada","low":5,"high":9,"ticket":"tareas/R17.md","goal":"Probar si una interpretación del texto mejora la explicación de las revisiones."}}
+{"type":"Deliverable","data":{"slug":"out-R17","area":"rastro-app · src/provider/labels/, src/engine/semantic/, eval/semantic/","evidence":"Tasas de acuerdo y sensibilidad al retirar la etiqueta."}}
+{"type":"Review","data":{"slug":"rev-R17","state":"pendiente","proof":"pendiente","checks":["No se usa el brazo ni el resultado final como señal. La confianza de clasificación no se interpreta como acción.","Un error del proveedor no pasa por una opinión. El modo inicial sigue siendo reproducible."]}}
+{"type":"Task","data":{"slug":"R18","title":"Medir estabilidad y objeciones minoritarias","phase":"P1","state":"bloqueada","low":5,"high":10,"ticket":"tareas/R18.md","goal":"Separar los efectos del azar de la red, el modelo y los supuestos."}}
+{"type":"Deliverable","data":{"slug":"out-R18","area":"rastro-app · eval/replicas/, src/metrics/arguments/","evidence":"Tabla de sensibilidad, rutas y categorías auditables."}}
+{"type":"Review","data":{"slug":"rev-R18","state":"pendiente","proof":"pendiente","checks":["Cada intervalo tiene unidad de remuestreo y tamaño. Todo grupo pequeño se identifica.","Las conclusiones frágiles quedan marcadas y las opiniones minoritarias tienen evidencia."]}}
+{"type":"Task","data":{"slug":"R19","title":"Probar Umbral como experimento de orden","phase":"P2","state":"bloqueada","low":6,"high":12,"ticket":"tareas/R19.md","goal":"Decidir si mostrar antes una demostración altera el avance."}}
+{"type":"Deliverable","data":{"slug":"out-R19","area":"rastro-app · experiments/umbral/","evidence":"Dos embudos y registro de sensibilidad."}}
+{"type":"Review","data":{"slug":"rev-R19","state":"pendiente","proof":"pendiente","checks":["Mismas personas, precio, textos y exposiciones. Solo cambia el orden.","Hay un informe de abandono por transición y una propuesta de prueba con usuarios."]}}
+{"type":"Task","data":{"slug":"R20","title":"Probar Contrapeso con puentes de control","phase":"P2","state":"bloqueada","low":6,"high":12,"ticket":"tareas/R20.md","goal":"Medir cuánto alcance depende de enlaces concretos."}}
+{"type":"Deliverable","data":{"slug":"out-R20","area":"rastro-app · experiments/contrapeso/","evidence":"Informe por pareja y por semilla con control de grado."}}
+{"type":"Review","data":{"slug":"rev-R20","state":"pendiente","proof":"pendiente","checks":["Se guarda la lista de aristas alteradas. La exposición directa es idéntica.","Si la retirada aleatoria explica el efecto, se informa explícitamente."]}}
+{"type":"Task","data":{"slug":"R21","title":"Perfilar 1 000, 10 000 y 100 000 individuos","phase":"P2","state":"bloqueada","low":6,"high":14,"ticket":"tareas/R21.md","goal":"Buscar el cuello de botella antes de añadir infraestructura."}}
+{"type":"Deliverable","data":{"slug":"out-R21","area":"rastro-app · bench/engine/, docs/capacidad.md","evidence":"Informe de capacidad y propuesta de optimización basada en el perfil."}}
+{"type":"Review","data":{"slug":"rev-R21","state":"pendiente","proof":"pendiente","checks":["Se publican equipo, versiones, carga, repeticiones y límites. Distinguir CPU, proveedor y visor.","No se anuncia una escala no observada ni se presupone una lectura conjunta al particionar."]}}
+{"type":"Task","data":{"slug":"R22","title":"Contrastar hipótesis con personas voluntarias","phase":"P2","state":"bloqueada","low":8,"high":16,"ticket":"tareas/R22.md","goal":"Diseñar una comprobación externa de comprensión, con consentimiento y datos mínimos."}}
+{"type":"Deliverable","data":{"slug":"out-R22","area":"rastro-app · research/protocolo/, research/agregados/","evidence":"Protocolo, plantilla de resultados agregados y criterios para detener o repetir."}}
+{"type":"Review","data":{"slug":"rev-R22","state":"pendiente","proof":"pendiente","checks":["No se contacta a nadie ni se almacena información identificable sin autorización. El protocolo distingue un piloto de una estimación representativa.","Una discrepancia se documenta incluso si contradice la propuesta favorita."]}}
+{"type":"Task","data":{"slug":"V01","title":"Convertir Parque central en terreno y poses de juego","phase":"Visual","state":"bloqueada","low":2,"high":4,"ticket":"tareas/V01.md","goal":"Convertir la lámina aprobada en decisiones de cámara, terreno, color y legibilidad."}}
+{"type":"Deliverable","data":{"slug":"out-V01","area":"rastro-app · design/, src/web/art/, tests/art/","evidence":"Comparativa de la escena con la dirección aprobada y lista de recursos."}}
+{"type":"Review","data":{"slug":"rev-V01","state":"pendiente","proof":"pendiente","checks":["Coinciden las 128 huellas o se documentan los cambios aprobados.","La pose no altera la identidad o el genotipo. La selección puede distinguirse sin depender del color."]}}
+{"type":"Task","data":{"slug":"V02","title":"Resolver zoom, agrupación y recorte","phase":"Visual","state":"bloqueada","low":4,"high":8,"ticket":"tareas/V02.md","goal":"Conservar la identidad de cada personaje al pasar del distrito al detalle sin dibujar la ciudad completa."}}
+{"type":"Deliverable","data":{"slug":"out-V02","area":"rastro-app · src/web/world/camera/, src/web/world/layers/, tests/camera/","evidence":"Vídeo de prueba, conteos y prueba de conservación."}}
+{"type":"Review","data":{"slug":"rev-V02","state":"pendiente","proof":"pendiente","checks":["Al acercar y alejar se conservan los totales de personas distintas.","Ningún sprite situado completamente fuera de la vista genera trabajo de dibujo individual. Sin temporizadores por persona.","La huella de eventos es idéntica con cámara fija y en movimiento."]}}
+{"type":"Task","data":{"slug":"V03","title":"Representar corrillos y abrir el genotipo","phase":"Visual","state":"bloqueada","low":3,"high":6,"ticket":"tareas/V03.md","goal":"Seguir a una persona desde un parque hasta su historia y volver al mismo lugar."}}
+{"type":"Deliverable","data":{"slug":"out-V03","area":"rastro-app · src/web/world/groups/, src/web/person/, tests/selection/","evidence":"Recorrido grabado desde sociedad a persona y comprobación de p3."}}
+{"type":"Review","data":{"slug":"rev-V03","state":"pendiente","proof":"pendiente","checks":["Una sola posición por persona y subturno. Un personaje silencioso no tiene parlamentos creados por la vista.","La suma coincide con el perfil y se distinguen estado y rasgos. Ficha utilizable en móvil y sin movimiento.","Al cambiar a una ronda anterior no se ven acciones futuras."]}}
+{"type":"Task","data":{"slug":"V04","title":"Separar campaña, escucha y difusión espontánea","phase":"Visual","state":"bloqueada","low":3,"high":6,"ticket":"tareas/V04.md","goal":"Permitir colocar un emisor de una idea en una plaza y observar la diferencia entre oír, atender y recomendar."}}
+{"type":"Deliverable","data":{"slug":"out-V04","area":"rastro-app · src/engine/campaign/, src/web/world/promotion/, tests/campaign/","evidence":"Caso sin difusión, caso de retransmisión crítica y recuentos auditados."}}
+{"type":"Review","data":{"slug":"rev-V04","state":"pendiente","proof":"pendiente","checks":["Los emisores promocionales no inflan autores espontáneos. La mera proximidad gráfica no incrementa el alcance.","Con cero recomendaciones pueden existir atenciones iniciales. Mover la cámara no modifica entregas.","Un cupo de 10 y 8 asistentes distintos solo contabiliza 8 personas únicas."]}}
+{"type":"Task","data":{"slug":"V05","title":"Verificar fluidez y accesibilidad del mundo","phase":"Visual","state":"bloqueada","low":2,"high":4,"ticket":"tareas/V05.md","goal":"Confirmar con mediciones que el visor responde y conserva la información relevante."}}
+{"type":"Deliverable","data":{"slug":"out-V05","area":"rastro-app · bench/viewport/, tests/a11y/, docs/perfil-visual.md","evidence":"Informe con hardware, navegador, tamaño de pantalla y límites observados."}}
+{"type":"Review","data":{"slug":"rev-V05","state":"pendiente","proof":"pendiente","checks":["Comparar contra 16.7 ms de escritorio y 33.3 ms en móvil, sin afirmar metas que no se midieron.","La misma secuencia de cámara conserva personas y eventos al agrupar y desagrupar.","Todas las acciones esenciales se pueden completar sin animación ni ratón."]}}
+{"type":"Task","data":{"slug":"G01","title":"Construir y consultar el grafo de diseño","phase":"Grafo","state":"verificada","low":2,"high":4,"ticket":"tareas/G01.md","goal":"Relacionar tareas, decisiones, escalas y pruebas con una mesa auditable."}}
+{"type":"Deliverable","data":{"slug":"out-G01","area":"repositorio · Rastro-Parque-Central/omnigraph/, Rastro-Parque-Central/evidencia/omnigraph.json","evidence":"Versión de la CLI, SHA de fuentes, recibos por lote y filas de control."}}
+{"type":"Review","data":{"slug":"rev-G01","state":"verificada","proof":"evidencia/omnigraph.json","checks":["La CLI real valida el esquema y las consultas. El número de tareas coincide con el tablero y ninguna dependencia es cíclica.","Los cuarenta eventos se distribuyen en dos mundos y hay seis mensajes públicos. El último cambio privado de A nunca aparece como voz.","Una mutación de prueba en una rama no contamina main."]}}
+{"type":"Task","data":{"slug":"G02","title":"Proyectar ejecuciones sin duplicar eventos","phase":"Grafo","state":"lista","low":3,"high":5,"ticket":"tareas/G02.md","goal":"Pasar del lote ejemplo a una proyección repetible, con recuperación ante fallos."}}
+{"type":"Deliverable","data":{"slug":"out-G02","area":"rastro-app · src/graph/writer/, tests/graph/writer/","evidence":"Comparación de instantáneas, bitácora de reintento y prueba de conflicto de versión."}}
+{"type":"Review","data":{"slug":"rev-G02","state":"pendiente","proof":"pendiente","checks":["Reintentar el mismo lote deja el total intacto. La misma identidad con otra huella falla.","Los datos sin marcador quedan fuera de la vista. No aparece un mundo A con padres de B.","La mesa reconstruida conserva 20 eventos por lado y las métricas del oráculo."]}}
+{"type":"Task","data":{"slug":"G03","title":"Entregar una vista espacial de solo lectura","phase":"Grafo","state":"bloqueada","low":3,"high":6,"ticket":"tareas/G03.md","goal":"Preparar las vistas por celda y ronda sin exigir que la interfaz conozca el motor de almacenamiento."}}
+{"type":"Deliverable","data":{"slug":"out-G03","area":"rastro-app · src/graph/read/, tests/graph/read/","evidence":"Traza de solicitudes, visitas de celdas y comparación antes y después."}}
+{"type":"Review","data":{"slug":"rev-G03","state":"pendiente","proof":"pendiente","checks":["Los recuentos coinciden al cambiar el zoom. Reproducir el pasado no filtra movimientos futuros.","Con una respuesta retrasada de A y foco en B, la vista conserva B.","Cero escrituras sociales por encuadre. Ninguna lectura remota por fotograma."]}}
+{"type":"Task","data":{"slug":"H01","title":"Revisar el primer bloque con contexto independiente","phase":"Control","state":"verificada","low":0.5,"high":1.5,"ticket":"tareas/H01.md","goal":"Buscar comparaciones inválidas que conservan las mismas métricas."}}
+{"type":"Deliverable","data":{"slug":"out-H01","area":"repositorio · rastro-app/tests/mesa.test.ts, Rastro-Parque-Central/evidencia/revision.md","evidence":"Informe de revisión y pruebas automáticas."}}
+{"type":"Review","data":{"slug":"rev-H01","state":"verificada","proof":"evidencia/revision.md","checks":["Se conserva la salida de SubQ con huella comprobable y se distinguen los cambios del integrador.","Falla cada mutación adversa, pasan los datos de referencia y queda registrado quién corrigió qué."]}}
+{"type":"Task","data":{"slug":"H02","title":"Contrastar cada crítica con una lectura rival","phase":"Control","state":"bloqueada","low":2,"high":4,"ticket":"tareas/H02.md","goal":"Descartar críticas sin sustento y retener correcciones o voces minoritarias."}}
+{"type":"Deliverable","data":{"slug":"out-H02","area":"rastro-app · src/critique/, tests/critique/","evidence":"Corpus sellado, versiones de instrucciones, uso, falsos positivos y falsos negativos."}}
+{"type":"Review","data":{"slug":"rev-H02","state":"pendiente","proof":"pendiente","checks":["Se rechazan citas de otro mundo, cambios privados como citas y afirmaciones sin soporte.","La réplica ae18 queda ligada a f2 incluso si la mayoría repite ae13. Un hilo neutro termina sin hallazgo.","La crítica no puede crear un evento. Un presupuesto agotado deja constancia de revisión pendiente."]}}
+{"type":"Task","data":{"slug":"S01","title":"Acotar las voces y mantener la simulación completa","phase":"Escala","state":"lista","low":3,"high":5,"ticket":"tareas/S01.md","goal":"Usar órdenes compactas para que las personas inactivas no requieran inferencia."}}
+{"type":"Deliverable","data":{"slug":"out-S01","area":"rastro-app · src/scheduler/, tests/scheduler/","evidence":"Registro de estrés reproducible con configuración y semillas."}}
+{"type":"Review","data":{"slug":"rev-S01","state":"pendiente","proof":"pendiente","checks":["Los mundos de 300, 1 000 y 10 000 conservan decisiones con red apagada y con respuestas en distinto orden.","Una respuesta repetida, tardía o de otra variante no consume dos veces el mismo turno ni modifica el pasado.","La cuota cero bloquea toda salida de red. Se publica latencia p95, tamaño de cola y porcentaje de voces locales por grupo."]}}
+{"edge":"Governs","from":"d-base","to":"base","data":{}}
+{"edge":"Enforces","from":"base","to":"conteo","data":{}}
+{"edge":"Governs","from":"d-sociedad","to":"sociedad","data":{}}
+{"edge":"Enforces","from":"sociedad","to":"simetria","data":{}}
+{"edge":"Governs","from":"d-voces","to":"voces","data":{}}
+{"edge":"Enforces","from":"voces","to":"cupo","data":{}}
+{"edge":"Governs","from":"d-critica","to":"critica","data":{}}
+{"edge":"Enforces","from":"critica","to":"citas","data":{}}
+{"edge":"Governs","from":"d-grafo","to":"grafo","data":{}}
+{"edge":"Enforces","from":"grafo","to":"version","data":{}}
+{"edge":"Governs","from":"d-camara","to":"camara","data":{}}
+{"edge":"Enforces","from":"camara","to":"conservacion","data":{}}
+{"edge":"Governs","from":"d-campana","to":"campana","data":{}}
+{"edge":"Enforces","from":"campana","to":"origen","data":{}}
+{"edge":"Covers","from":"conservacion","to":"01-supermacro","data":{}}
+{"edge":"Covers","from":"version","to":"01-supermacro","data":{}}
+{"edge":"Covers","from":"conteo","to":"01-supermacro","data":{}}
+{"edge":"Covers","from":"origen","to":"01-supermacro","data":{}}
+{"edge":"Covers","from":"conservacion","to":"02-macro","data":{}}
+{"edge":"Covers","from":"version","to":"02-macro","data":{}}
+{"edge":"Covers","from":"conteo","to":"02-macro","data":{}}
+{"edge":"Covers","from":"origen","to":"02-macro","data":{}}
+{"edge":"Covers","from":"cupo","to":"02-macro","data":{}}
+{"edge":"Covers","from":"citas","to":"02-macro","data":{}}
+{"edge":"Covers","from":"simetria","to":"02-macro","data":{}}
+{"edge":"Refines","from":"02-macro","to":"01-supermacro","data":{}}
+{"edge":"Covers","from":"conservacion","to":"03-micro","data":{}}
+{"edge":"Covers","from":"version","to":"03-micro","data":{}}
+{"edge":"Covers","from":"conteo","to":"03-micro","data":{}}
+{"edge":"Covers","from":"origen","to":"03-micro","data":{}}
+{"edge":"Covers","from":"cupo","to":"03-micro","data":{}}
+{"edge":"Covers","from":"citas","to":"03-micro","data":{}}
+{"edge":"Covers","from":"simetria","to":"03-micro","data":{}}
+{"edge":"Refines","from":"03-micro","to":"02-macro","data":{}}
+{"edge":"Covers","from":"conservacion","to":"04-individual","data":{}}
+{"edge":"Covers","from":"version","to":"04-individual","data":{}}
+{"edge":"Covers","from":"conteo","to":"04-individual","data":{}}
+{"edge":"Covers","from":"origen","to":"04-individual","data":{}}
+{"edge":"Covers","from":"cupo","to":"04-individual","data":{}}
+{"edge":"Covers","from":"citas","to":"04-individual","data":{}}
+{"edge":"Covers","from":"simetria","to":"04-individual","data":{}}
+{"edge":"Refines","from":"04-individual","to":"03-micro","data":{}}
+{"edge":"AssignedTo","from":"R01","to":"Integración","data":{}}
+{"edge":"Produces","from":"R01","to":"out-R01","data":{}}
+{"edge":"Reviews","from":"rev-R01","to":"R01","data":{}}
+{"edge":"Implements","from":"R01","to":"base","data":{}}
+{"edge":"AssignedTo","from":"R02","to":"Datos","data":{}}
+{"edge":"Produces","from":"R02","to":"out-R02","data":{}}
+{"edge":"Reviews","from":"rev-R02","to":"R02","data":{}}
+{"edge":"Implements","from":"R02","to":"base","data":{}}
+{"edge":"DependsOn","from":"R02","to":"R01","data":{}}
+{"edge":"AssignedTo","from":"R03","to":"Integración de modelos","data":{}}
+{"edge":"Produces","from":"R03","to":"out-R03","data":{}}
+{"edge":"Reviews","from":"rev-R03","to":"R03","data":{}}
+{"edge":"Implements","from":"R03","to":"voces","data":{}}
+{"edge":"DependsOn","from":"R03","to":"R02","data":{}}
+{"edge":"AssignedTo","from":"R04","to":"Simulación","data":{}}
+{"edge":"Produces","from":"R04","to":"out-R04","data":{}}
+{"edge":"Reviews","from":"rev-R04","to":"R04","data":{}}
+{"edge":"Implements","from":"R04","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R04","to":"R02","data":{}}
+{"edge":"DependsOn","from":"R04","to":"H01","data":{}}
+{"edge":"AssignedTo","from":"R05","to":"Motor","data":{}}
+{"edge":"Produces","from":"R05","to":"out-R05","data":{}}
+{"edge":"Reviews","from":"rev-R05","to":"R05","data":{}}
+{"edge":"Implements","from":"R05","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R05","to":"R04","data":{}}
+{"edge":"AssignedTo","from":"R06","to":"Redes","data":{}}
+{"edge":"Produces","from":"R06","to":"out-R06","data":{}}
+{"edge":"Reviews","from":"rev-R06","to":"R06","data":{}}
+{"edge":"Implements","from":"R06","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R06","to":"R05","data":{}}
+{"edge":"AssignedTo","from":"R07","to":"Medición","data":{}}
+{"edge":"Produces","from":"R07","to":"out-R07","data":{}}
+{"edge":"Reviews","from":"rev-R07","to":"R07","data":{}}
+{"edge":"Implements","from":"R07","to":"base","data":{}}
+{"edge":"DependsOn","from":"R07","to":"R06","data":{}}
+{"edge":"AssignedTo","from":"R08","to":"Semántica","data":{}}
+{"edge":"Produces","from":"R08","to":"out-R08","data":{}}
+{"edge":"Reviews","from":"rev-R08","to":"R08","data":{}}
+{"edge":"Implements","from":"R08","to":"voces","data":{}}
+{"edge":"DependsOn","from":"R08","to":"R03","data":{}}
+{"edge":"DependsOn","from":"R08","to":"R06","data":{}}
+{"edge":"AssignedTo","from":"R09","to":"Interfaz","data":{}}
+{"edge":"Produces","from":"R09","to":"out-R09","data":{}}
+{"edge":"Reviews","from":"rev-R09","to":"R09","data":{}}
+{"edge":"Implements","from":"R09","to":"camara","data":{}}
+{"edge":"DependsOn","from":"R09","to":"R02","data":{}}
+{"edge":"DependsOn","from":"R09","to":"R07","data":{}}
+{"edge":"DependsOn","from":"R09","to":"G01","data":{}}
+{"edge":"DependsOn","from":"R09","to":"R10","data":{}}
+{"edge":"AssignedTo","from":"R10","to":"Integración","data":{}}
+{"edge":"Produces","from":"R10","to":"out-R10","data":{}}
+{"edge":"Reviews","from":"rev-R10","to":"R10","data":{}}
+{"edge":"Implements","from":"R10","to":"base","data":{}}
+{"edge":"DependsOn","from":"R10","to":"R07","data":{}}
+{"edge":"DependsOn","from":"R10","to":"R08","data":{}}
+{"edge":"DependsOn","from":"R10","to":"G02","data":{}}
+{"edge":"AssignedTo","from":"R11","to":"Evaluación","data":{}}
+{"edge":"Produces","from":"R11","to":"out-R11","data":{}}
+{"edge":"Reviews","from":"rev-R11","to":"R11","data":{}}
+{"edge":"Implements","from":"R11","to":"critica","data":{}}
+{"edge":"DependsOn","from":"R11","to":"R07","data":{}}
+{"edge":"DependsOn","from":"R11","to":"R08","data":{}}
+{"edge":"AssignedTo","from":"R12","to":"Producto y calidad","data":{}}
+{"edge":"Produces","from":"R12","to":"out-R12","data":{}}
+{"edge":"Reviews","from":"rev-R12","to":"R12","data":{}}
+{"edge":"Implements","from":"R12","to":"critica","data":{}}
+{"edge":"DependsOn","from":"R12","to":"R10","data":{}}
+{"edge":"DependsOn","from":"R12","to":"R11","data":{}}
+{"edge":"DependsOn","from":"R12","to":"R09","data":{}}
+{"edge":"DependsOn","from":"R12","to":"H01","data":{}}
+{"edge":"AssignedTo","from":"R13","to":"Modelado","data":{}}
+{"edge":"Produces","from":"R13","to":"out-R13","data":{}}
+{"edge":"Reviews","from":"rev-R13","to":"R13","data":{}}
+{"edge":"Implements","from":"R13","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R13","to":"R07","data":{}}
+{"edge":"AssignedTo","from":"R14","to":"Producto y datos","data":{}}
+{"edge":"Produces","from":"R14","to":"out-R14","data":{}}
+{"edge":"Reviews","from":"rev-R14","to":"R14","data":{}}
+{"edge":"Implements","from":"R14","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R14","to":"R04","data":{}}
+{"edge":"DependsOn","from":"R14","to":"R10","data":{}}
+{"edge":"AssignedTo","from":"R15","to":"Comportamiento","data":{}}
+{"edge":"Produces","from":"R15","to":"out-R15","data":{}}
+{"edge":"Reviews","from":"rev-R15","to":"R15","data":{}}
+{"edge":"Implements","from":"R15","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R15","to":"R10","data":{}}
+{"edge":"AssignedTo","from":"R16","to":"Multimodal","data":{}}
+{"edge":"Produces","from":"R16","to":"out-R16","data":{}}
+{"edge":"Reviews","from":"rev-R16","to":"R16","data":{}}
+{"edge":"Implements","from":"R16","to":"voces","data":{}}
+{"edge":"DependsOn","from":"R16","to":"R03","data":{}}
+{"edge":"DependsOn","from":"R16","to":"R15","data":{}}
+{"edge":"AssignedTo","from":"R17","to":"Ciencia de datos","data":{}}
+{"edge":"Produces","from":"R17","to":"out-R17","data":{}}
+{"edge":"Reviews","from":"rev-R17","to":"R17","data":{}}
+{"edge":"Implements","from":"R17","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R17","to":"R08","data":{}}
+{"edge":"DependsOn","from":"R17","to":"R13","data":{}}
+{"edge":"DependsOn","from":"R17","to":"H02","data":{}}
+{"edge":"AssignedTo","from":"R18","to":"Evaluación","data":{}}
+{"edge":"Produces","from":"R18","to":"out-R18","data":{}}
+{"edge":"Reviews","from":"rev-R18","to":"R18","data":{}}
+{"edge":"Implements","from":"R18","to":"critica","data":{}}
+{"edge":"DependsOn","from":"R18","to":"R11","data":{}}
+{"edge":"DependsOn","from":"R18","to":"R13","data":{}}
+{"edge":"DependsOn","from":"R18","to":"R15","data":{}}
+{"edge":"AssignedTo","from":"R19","to":"Investigación de producto","data":{}}
+{"edge":"Produces","from":"R19","to":"out-R19","data":{}}
+{"edge":"Reviews","from":"rev-R19","to":"R19","data":{}}
+{"edge":"Implements","from":"R19","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R19","to":"R15","data":{}}
+{"edge":"DependsOn","from":"R19","to":"R18","data":{}}
+{"edge":"AssignedTo","from":"R20","to":"Investigación de redes","data":{}}
+{"edge":"Produces","from":"R20","to":"out-R20","data":{}}
+{"edge":"Reviews","from":"rev-R20","to":"R20","data":{}}
+{"edge":"Implements","from":"R20","to":"sociedad","data":{}}
+{"edge":"DependsOn","from":"R20","to":"R14","data":{}}
+{"edge":"DependsOn","from":"R20","to":"R18","data":{}}
+{"edge":"AssignedTo","from":"R21","to":"Rendimiento","data":{}}
+{"edge":"Produces","from":"R21","to":"out-R21","data":{}}
+{"edge":"Reviews","from":"rev-R21","to":"R21","data":{}}
+{"edge":"Implements","from":"R21","to":"camara","data":{}}
+{"edge":"DependsOn","from":"R21","to":"R10","data":{}}
+{"edge":"DependsOn","from":"R21","to":"R13","data":{}}
+{"edge":"DependsOn","from":"R21","to":"S01","data":{}}
+{"edge":"DependsOn","from":"R21","to":"V05","data":{}}
+{"edge":"AssignedTo","from":"R22","to":"Investigación con usuarios","data":{}}
+{"edge":"Produces","from":"R22","to":"out-R22","data":{}}
+{"edge":"Reviews","from":"rev-R22","to":"R22","data":{}}
+{"edge":"Implements","from":"R22","to":"critica","data":{}}
+{"edge":"DependsOn","from":"R22","to":"R18","data":{}}
+{"edge":"AssignedTo","from":"V01","to":"Dirección de arte","data":{}}
+{"edge":"Produces","from":"V01","to":"out-V01","data":{}}
+{"edge":"Reviews","from":"rev-V01","to":"V01","data":{}}
+{"edge":"Implements","from":"V01","to":"camara","data":{}}
+{"edge":"DependsOn","from":"V01","to":"R02","data":{}}
+{"edge":"DependsOn","from":"V01","to":"R10","data":{}}
+{"edge":"AssignedTo","from":"V02","to":"Renderizado","data":{}}
+{"edge":"Produces","from":"V02","to":"out-V02","data":{}}
+{"edge":"Reviews","from":"rev-V02","to":"V02","data":{}}
+{"edge":"Implements","from":"V02","to":"camara","data":{}}
+{"edge":"DependsOn","from":"V02","to":"V01","data":{}}
+{"edge":"DependsOn","from":"V02","to":"R09","data":{}}
+{"edge":"DependsOn","from":"V02","to":"G03","data":{}}
+{"edge":"AssignedTo","from":"V03","to":"Interacción","data":{}}
+{"edge":"Produces","from":"V03","to":"out-V03","data":{}}
+{"edge":"Reviews","from":"rev-V03","to":"V03","data":{}}
+{"edge":"Implements","from":"V03","to":"camara","data":{}}
+{"edge":"DependsOn","from":"V03","to":"V02","data":{}}
+{"edge":"DependsOn","from":"V03","to":"R06","data":{}}
+{"edge":"AssignedTo","from":"V04","to":"Mecánica social","data":{}}
+{"edge":"Produces","from":"V04","to":"out-V04","data":{}}
+{"edge":"Reviews","from":"rev-V04","to":"V04","data":{}}
+{"edge":"Implements","from":"V04","to":"campana","data":{}}
+{"edge":"DependsOn","from":"V04","to":"V03","data":{}}
+{"edge":"DependsOn","from":"V04","to":"R07","data":{}}
+{"edge":"AssignedTo","from":"V05","to":"Calidad visual","data":{}}
+{"edge":"Produces","from":"V05","to":"out-V05","data":{}}
+{"edge":"Reviews","from":"rev-V05","to":"V05","data":{}}
+{"edge":"Implements","from":"V05","to":"camara","data":{}}
+{"edge":"DependsOn","from":"V05","to":"V04","data":{}}
+{"edge":"DependsOn","from":"V05","to":"R10","data":{}}
+{"edge":"DependsOn","from":"V05","to":"S01","data":{}}
+{"edge":"AssignedTo","from":"G01","to":"Arquitectura","data":{}}
+{"edge":"Produces","from":"G01","to":"out-G01","data":{}}
+{"edge":"Reviews","from":"rev-G01","to":"G01","data":{}}
+{"edge":"Implements","from":"G01","to":"grafo","data":{}}
+{"edge":"DependsOn","from":"G01","to":"R02","data":{}}
+{"edge":"AssignedTo","from":"G02","to":"Persistencia","data":{}}
+{"edge":"Produces","from":"G02","to":"out-G02","data":{}}
+{"edge":"Reviews","from":"rev-G02","to":"G02","data":{}}
+{"edge":"Implements","from":"G02","to":"grafo","data":{}}
+{"edge":"DependsOn","from":"G02","to":"G01","data":{}}
+{"edge":"DependsOn","from":"G02","to":"R02","data":{}}
+{"edge":"AssignedTo","from":"G03","to":"Consultas y caché","data":{}}
+{"edge":"Produces","from":"G03","to":"out-G03","data":{}}
+{"edge":"Reviews","from":"rev-G03","to":"G03","data":{}}
+{"edge":"Implements","from":"G03","to":"grafo","data":{}}
+{"edge":"DependsOn","from":"G03","to":"G02","data":{}}
+{"edge":"DependsOn","from":"G03","to":"R06","data":{}}
+{"edge":"AssignedTo","from":"H01","to":"Revisión independiente","data":{}}
+{"edge":"Produces","from":"H01","to":"out-H01","data":{}}
+{"edge":"Reviews","from":"rev-H01","to":"H01","data":{}}
+{"edge":"Implements","from":"H01","to":"critica","data":{}}
+{"edge":"DependsOn","from":"H01","to":"R02","data":{}}
+{"edge":"AssignedTo","from":"H02","to":"Evaluación semántica","data":{}}
+{"edge":"Produces","from":"H02","to":"out-H02","data":{}}
+{"edge":"Reviews","from":"rev-H02","to":"H02","data":{}}
+{"edge":"Implements","from":"H02","to":"critica","data":{}}
+{"edge":"DependsOn","from":"H02","to":"R08","data":{}}
+{"edge":"DependsOn","from":"H02","to":"H01","data":{}}
+{"edge":"AssignedTo","from":"S01","to":"Colas y rendimiento","data":{}}
+{"edge":"Produces","from":"S01","to":"out-S01","data":{}}
+{"edge":"Reviews","from":"rev-S01","to":"S01","data":{}}
+{"edge":"Implements","from":"S01","to":"voces","data":{}}
+{"edge":"DependsOn","from":"S01","to":"R06","data":{}}
+{"edge":"DependsOn","from":"S01","to":"R03","data":{}}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-04740",
+ "ids": [
+  "MIN-0419-04740"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "678200b837f2dce96340281472e7bd680b389c9961347c0822ff61fc828ff264",
+ "bytes_prompt": 2137,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 49.5,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1137,
+    "output": 85,
+    "reasoning": 329,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00032325999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-04740\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.38, \"reason\": \"Le llama la atención, pero desconfía y prefiere comprobar detalles antes de probar; el precio cabe en su presupuesto.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.38,
+   "reason": "Le llama la atención, pero desconfía y prefiere comprobar detalles antes de probar; el precio cabe en su presupuesto."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,124 @@
+{
+ "umbrales": "protocolo.json → reglas_11 (iguales a reglas_10): N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0",
+ "puerta": {
+  "1.1c|original": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.969,
+   "N6": 0,
+   "M4c": 0.774,
+   "umbral": 0.705,
+   "K": 1,
+   "A": 76,
+   "CA": 0.775,
+   "indice": 0.633,
+   "CA_menos_indice_ic95": [
+    0.096,
+    0.191
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  },
+  "1.1c|replica": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.888,
+   "N6": 0,
+   "M4c": 0.66,
+   "umbral": 0.614,
+   "K": 1,
+   "A": 73,
+   "CA": 0.797,
+   "indice": 0.604,
+   "CA_menos_indice_ic95": [
+    0.124,
+    0.27
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  },
+  "1.1c-mx|original": {
+   "N1_S": "11 de 12",
+   "N1_falla": [
+    "S10 sensibilidad al precio +0.3 → baja la intención en Bolsillo (anuncio A)"
+   ],
+   "F1": false,
+   "N4": 1.937,
+   "N6": 0,
+   "M4c": 0.741,
+   "umbral": 0.694,
+   "K": 1,
+   "A": 73,
+   "CA": 0.779,
+   "indice": 0.632,
+   "CA_menos_indice_ic95": [
+    0.088,
+    0.211
+   ],
+   "pasa_por_metrica": {
+    "N1": false,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": false
+  },
+  "1.1c-mx|replica": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.894,
+   "N6": 0,
+   "M4c": 0.698,
+   "umbral": 0.68,
+   "K": 1,
+   "A": 75,
+   "CA": 0.786,
+   "indice": 0.607,
+   "CA_menos_indice_ic95": [
+    0.11,
+    0.244
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  }
+ },
+ "reacciones": {
+  "original": {
+   "mins": 100,
+   "reaccion_cambia": 5,
+   "intencion_mueve_media": 0.052000394295446374,
+   "snap_mueve_media": 0.027589373029768466
+  },
+  "replica": {
+   "mins": 100,
+   "reaccion_cambia": 7,
+   "intencion_mueve_media": 0.07288131294556073,
+   "snap_mueve_media": 0.037829551305621864
+  }
+ },
+ "llamadas": null,
+ "variante": "1.1c-mx",
+ "pasa": false
+}

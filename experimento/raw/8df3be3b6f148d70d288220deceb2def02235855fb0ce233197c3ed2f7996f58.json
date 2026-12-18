@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "8df3be3b6f148d70d288220deceb2def02235855fb0ce233197c3ed2f7996f58",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-07456",
+ "ids": [
+  "MIN-0419-07456"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "5d24a84d7048794bdc173d83fee0401c14dd434dcc25d32ae9ec3fa38417528d",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:50.551Z",
+   "segundos": 5.67,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 525,
+    "total_tokens": 1217,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 430
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 692,
+  "completion_tokens": 525,
+  "total_tokens": 1217,
+  "reasoning_tokens": 430,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Es escéptico y poco curioso; el tono dubitativo del contacto no lo motiva a interactuar, aunque podría leerlo por ser principiante."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-07456\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.12, \"reason\": \"Es escéptico y poco curioso; el tono dubitativo del contacto no lo motiva a interactuar, aunque podría leerlo por ser principiante.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hug1_1885oe",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 692,
+  "completion_tokens": 525,
+  "total_tokens": 1217,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 430
+  }
+ }
+}

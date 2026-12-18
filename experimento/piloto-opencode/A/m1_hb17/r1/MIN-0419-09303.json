@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09303",
+ "ids": [
+  "MIN-0419-09303"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "a6ac7fea968afd10b87399ece44c29e84d635f1c4e8cbd94dc68920a19d95aa4",
+ "bytes_prompt": 2130,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 66.759,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 80,
+    "reasoning": 534,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00038889999999999997,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Escéptica y cauta; prefiere comprobar detalles antes de confiar. El mensaje es vago y no muestra qué aporta la app.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Escéptica y cauta; prefiere comprobar detalles antes de confiar. El mensaje es vago y no muestra qué aporta la app."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

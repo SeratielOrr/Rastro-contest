@@ -1,0 +1,250 @@
+{
+ "format": "run-bundle-proposal-1",
+ "source": "rastro-app/src/intake/evidence/r10/plausible/proposal.json",
+ "card": {
+  "name": "Plausible Analytics",
+  "brief": "Easy to use, privacy-friendly Google Analytics alternative with no cookies and EU hosting.",
+  "price_mxn": 162,
+  "cta": "Probarlo",
+  "promise": "Easy to use, privacy-friendly Google Analytics alternative with no cookies and EU hosting."
+ },
+ "price": {
+  "amount": 9,
+  "currency": "USD",
+  "mxn": 162,
+  "rate": 18,
+  "asks_money": true,
+  "text": "Starter $9/month, Growth $14/month, Business $19/month, Enterprise custom; 30-day free trial."
+ },
+ "messages": [
+  {
+   "id": "sim_8c61d72a2a",
+   "kind": "anuncio",
+   "author": "Anuncio patrocinado de Plausible Analytics",
+   "text": "Easy to use and privacy-friendly Google Analytics alternative."
+  }
+ ],
+ "quotes": [],
+ "objections": [
+  {
+   "id": "o01",
+   "label": "Not free like GA",
+   "quote": {
+    "file": "README.md",
+    "line": 69,
+    "text": "We charge a subscription to sustainably develop, maintain and improve the product over the long term."
+   }
+  },
+  {
+   "id": "o02",
+   "label": "Self-hosting is real work",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 106,
+    "text": "When you self-host, the work we do for cloud customers becomes your work."
+   }
+  },
+  {
+   "id": "o03",
+   "label": "CE lacks key features",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 98,
+    "text": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+   }
+  },
+  {
+   "id": "o04",
+   "label": "No official CE support",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 102,
+    "text": "Self-hosting is community supported only."
+   }
+  },
+  {
+   "id": "o05",
+   "label": "Twice-yearly CE releases",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 97,
+    "text": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+   }
+  },
+  {
+   "id": "o06",
+   "label": "No raw data in cloud",
+   "quote": {
+    "file": "README.md",
+    "line": 105,
+    "text": "You can only see the stats aggregated in the dashboard."
+   }
+  },
+  {
+   "id": "o07",
+   "label": "Still records city",
+   "quote": {
+    "file": "data-policy.html",
+    "line": 110,
+    "text": "Location is recorded only as country, region and city, never as an exact location."
+   }
+  },
+  {
+   "id": "o08",
+   "label": "IPs are still processed",
+   "quote": {
+    "file": "data-policy.html",
+    "line": 119,
+    "text": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+   }
+  },
+  {
+   "id": "o09",
+   "label": "Too few bells and whistles",
+   "quote": {
+    "file": "landing.html",
+    "line": 133,
+    "text": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+   }
+  },
+  {
+   "id": "o10",
+   "label": "SSO only on Enterprise",
+   "quote": {
+    "file": "landing.html",
+    "line": 260,
+    "text": "Single Sign-On (SSO)"
+   }
+  },
+  {
+   "id": "o11",
+   "label": "Security fixes lag self-hosted",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 108,
+    "text": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+   }
+  },
+  {
+   "id": "no-need",
+   "label": "Does not need it"
+  },
+  {
+   "id": "none",
+   "label": "None"
+  }
+ ],
+ "changes": [
+  {
+   "id": "k01",
+   "label": "Add a free entry tier",
+   "quote": {
+    "file": "landing.html",
+    "line": 174,
+    "text": "$9 /month"
+   }
+  },
+  {
+   "id": "k02",
+   "label": "Offer managed self-hosting",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 106,
+    "text": "When you self-host, the work we do for cloud customers becomes your work."
+   }
+  },
+  {
+   "id": "k03",
+   "label": "Unlock CE premium features",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 98,
+    "text": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+   }
+  },
+  {
+   "id": "k04",
+   "label": "Paid CE support plan",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 102,
+    "text": "Self-hosting is community supported only."
+   }
+  },
+  {
+   "id": "k05",
+   "label": "Ship CE more often",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 97,
+    "text": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+   }
+  },
+  {
+   "id": "k06",
+   "label": "Raw event export on cloud",
+   "quote": {
+    "file": "README.md",
+    "line": 105,
+    "text": "You can only see the stats aggregated in the dashboard."
+   }
+  },
+  {
+   "id": "k07",
+   "label": "Drop city-level location",
+   "quote": {
+    "file": "data-policy.html",
+    "line": 110,
+    "text": "Location is recorded only as country, region and city, never as an exact location."
+   }
+  },
+  {
+   "id": "k08",
+   "label": "Publish the identifier audit",
+   "quote": {
+    "file": "data-policy.html",
+    "line": 119,
+    "text": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+   }
+  },
+  {
+   "id": "k09",
+   "label": "Show advanced features first",
+   "quote": {
+    "file": "landing.html",
+    "line": 133,
+    "text": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+   }
+  },
+  {
+   "id": "k10",
+   "label": "SSO in Business tier",
+   "quote": {
+    "file": "landing.html",
+    "line": 260,
+    "text": "Single Sign-On (SSO)"
+   }
+  },
+  {
+   "id": "k11",
+   "label": "Security release alerts",
+   "quote": {
+    "file": "self-hosted.html",
+    "line": 108,
+    "text": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+   }
+  },
+  {
+   "id": "no-change",
+   "label": "No change would help"
+  },
+  {
+   "id": "as-is",
+   "label": "Would try it as it is"
+  }
+ ],
+ "warnings": [
+  "Price converted to MXN at a fixed rate of 18 per USD (an assumption, not an official rate).",
+  "The formula axes (what the offer gives and asks: time, effort, risk, clarity, proof) are Bolsillo's hand-written values with this proposal's price."
+ ]
+}

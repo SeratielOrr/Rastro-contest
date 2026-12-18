@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/comunidad.schema.json",
+  "title": "Rastro v1 / comunidad",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+      },
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true
+    },
+    "primary_count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "bridges": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+      },
+      "minItems": 0,
+      "maxItems": 1000000,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "topics",
+    "primary_count",
+    "bridges"
+  ],
+  "additionalProperties": false
+}

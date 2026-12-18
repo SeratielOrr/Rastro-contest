@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03696",
+ "ids": [
+  "MIN-0419-03696"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "99d5a3081456c83c4606b53c5763741ba51cc8421fc5abd40db4048f33eea099",
+ "bytes_prompt": 2136,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 11.091,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 758,
+    "output": 97,
+    "reasoning": 513,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003872,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-03696\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.72, \"reason\": \"Le interesan los hábitos y el ahorro, y 149 MXN cabe en su disponible; pero su baja curiosidad y presión social lo llevan solo a leer, sin comentar ni compartir.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 44.893,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 758,
+    "output": 95,
+    "reasoning": 715,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00048719999999999997,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-03696\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.62, \"reason\": \"Le interesan el ahorro y los ejemplos concretos, y el precio le pesa poco; pero su baja curiosidad lo deja solo leyendo, sin comentar ni compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Le interesan el ahorro y los ejemplos concretos, y el precio le pesa poco; pero su baja curiosidad lo deja solo leyendo, sin comentar ni compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

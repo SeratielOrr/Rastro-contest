@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "c6e793b189a6a6887d40099df1bea2caba40983108f0ff626da74700f118fc2f",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 3,
+ "llamada": "g10",
+ "ids": [
+  "MIN-0419-02002",
+  "MIN-0419-07539",
+  "MIN-0419-06286",
+  "MIN-0419-02786",
+  "MIN-0419-07162",
+  "MIN-0419-07100",
+  "MIN-0419-08626",
+  "MIN-0419-00441",
+  "MIN-0419-03183",
+  "MIN-0419-05902"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "67a02499008a01b62956d03bb56ff0020d0bd52ba2faad9e66a67cbb38f52eac",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:35.205Z",
+   "segundos": 4.244,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2518,
+    "completion_tokens": 653,
+    "total_tokens": 3171,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2518,
+  "completion_tokens": 653,
+  "total_tokens": 3171,
+  "reasoning_tokens": 8,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Muy escéptico y con curiosidad casi nula; el mensaje vago no le dice nada útil."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Principiante con dinero suficiente, pero escéptico y el mensaje no explica qué hace la app."
+  },
+  {
+   "min_id": "MIN-0419-06286",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Curioso pero sensible al precio y con poco margen; duda antes de probar otra app de gastos."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "comment_support",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Buena afinidad, curioso y abierto; le sirven ejemplos concretos y comparte lo interesante."
+  },
+  {
+   "min_id": "MIN-0419-07162",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.16,
+   "reason": "Sensible al precio y con poca curiosidad; el mensaje no aporta detalle ni ejemplo visible."
+  },
+  {
+   "min_id": "MIN-0419-07100",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Escepticismo extremo y poco dinero disponible; desconfía de que sea otra app de gastos."
+  },
+  {
+   "min_id": "MIN-0419-08626",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Baja afinidad con la oferta y prefiere comprobar detalles; el mensaje no los da."
+  },
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Curiosidad mínima y alto escepticismo; un texto suelto sin explicación no le atrae."
+  },
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_support",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Muy curiosa y con ingresos altos; le interesa practicar hábitos de ahorro y lo comparte."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Abierta pero escéptica y con poco margen; quiere ver detalles antes de confiar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Muy escéptico y con curiosidad casi nula; el mensaje vago no le dice nada útil.\"},{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Principiante con dinero suficiente, pero escéptico y el mensaje no explica qué hace la app.\"},{\"min_id\":\"MIN-0419-06286\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Curioso pero sensible al precio y con poco margen; duda antes de probar otra app de gastos.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"comment_support\",\"would_share\":true,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Buena afinidad, curioso y abierto; le sirven ejemplos concretos y comparte lo interesante.\"},{\"min_id\":\"MIN-0419-07162\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.16,\"reason\":\"Sensible al precio y con poca curiosidad; el mensaje no aporta detalle ni ejemplo visible.\"},{\"min_id\":\"MIN-0419-07100\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Escepticismo extremo y poco dinero disponible; desconfía de que sea otra app de gastos.\"},{\"min_id\":\"MIN-0419-08626\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Baja afinidad con la oferta y prefiere comprobar detalles; el mensaje no los da.\"},{\"min_id\":\"MIN-0419-00441\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Curiosidad mínima y alto escepticismo; un texto suelto sin explicación no le atrae.\"},{\"min_id\":\"MIN-0419-03183\",\"reaction\":\"comment_support\",\"would_share\":true,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Muy curiosa y con ingresos altos; le interesa practicar hábitos de ahorro y lo comparte.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Abierta pero escéptica y con poco margen; quiere ver detalles antes de confiar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5k23i_v1nsqh",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2518,
+  "completion_tokens": 653,
+  "total_tokens": 3171,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8
+  }
+ }
+}

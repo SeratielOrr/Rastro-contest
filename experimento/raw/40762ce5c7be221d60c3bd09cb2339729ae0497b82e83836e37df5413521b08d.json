@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "40762ce5c7be221d60c3bd09cb2339729ae0497b82e83836e37df5413521b08d",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-00917",
+ "ids": [
+  "MIN-0419-00917"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "44b3f19de1c178d8cb5c61e018c3e4e45ccbd92f58e7abb53e1355a5e04a70a3",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "e3c761bd453d834a33f6b8cbaa19f4005348e8c006a72dbef4c780e3796690f9",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:26:53.847Z",
+   "segundos": 5.182,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": "reason",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 357,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 285
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 599,
+  "completion_tokens": 357,
+  "total_tokens": 956,
+  "reasoning_tokens": 285,
+  "cached_tokens": 256
+ },
+ "estado_final": "invalido",
+ "motivo": "reason",
+ "reason": null,
+ "texto": "{\"min_id\": \"MIN-0419-00917\", \"reason\": \"Le interesan el ahorro y los hábitos y es muy curioso, pero su escepticismo y la falta de una explicación breve lo frenan; prefiere evaluar en silencio antes de comentar o compartir.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ymh8_1wkevd",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 599,
+  "completion_tokens": 357,
+  "total_tokens": 956,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 285
+  }
+ }
+}

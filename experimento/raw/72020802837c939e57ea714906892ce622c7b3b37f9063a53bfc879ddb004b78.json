@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "72020802837c939e57ea714906892ce622c7b3b37f9063a53bfc879ddb004b78",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-00428",
+ "ids": [
+  "MIN-0419-00428"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "8c1998800c4504371a774ee0e949eac829ae49ecf8f35395a56db021a3394032",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "67c651756a501692023910ae0572e1d864f56edeb95bc6f4a876701bbddcca85",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:10.218Z",
+   "segundos": 1.922,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 138,
+    "total_tokens": 702,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 68
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 564,
+  "completion_tokens": 138,
+  "total_tokens": 702,
+  "reasoning_tokens": 68,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa aprender finanzas y el tema le resulta curioso, pero su escepticismo y baja apertura frenan el «ahorro garantizado»; con 175 MXN disponibles lee el anuncio y no actúa.",
+ "texto": "{\"min_id\": \"MIN-0419-00428\", \"reason\": \"Le interesa aprender finanzas y el tema le resulta curioso, pero su escepticismo y baja apertura frenan el «ahorro garantizado»; con 175 MXN disponibles lee el anuncio y no actúa.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ywlh_8do82r",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 564,
+  "completion_tokens": 138,
+  "total_tokens": 702,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 68
+  }
+ }
+}

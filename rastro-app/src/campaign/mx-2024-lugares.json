@@ -1,0 +1,2409 @@
+{
+ "formato": "mx-lugares-1",
+ "nota": "Parámetros de México 2024 por tamaño de lugar, generados por datos/mexico/scripts/parametros_mins.py desde datos/mexico/tablas. Fuentes en datos/mexico/fuentes.md.",
+ "precios": {
+  "pesos_de": "2024-08",
+  "inpc_dato": 136.013,
+  "inpc_destino": 148.176,
+  "mes_destino": "2026-11",
+  "factor": 1.0894
+ },
+ "lugares": [
+  "cdmx",
+  "ciudad_grande",
+  "ciudad_chica",
+  "rural"
+ ],
+ "nombres": {
+  "cdmx": "Ciudad de México",
+  "ciudad_grande": "Ciudad grande",
+  "ciudad_chica": "Ciudad chica",
+  "rural": "Rural"
+ },
+ "mezcla_pais": {
+  "cdmx": 0.0819,
+  "ciudad_grande": 0.4284,
+  "ciudad_chica": 0.2915,
+  "rural": 0.1982
+ },
+ "deciles_nacionales": {
+  "ingreso_corriente_mes": [
+   5598,
+   9432,
+   12281,
+   15081,
+   18102,
+   21533,
+   25816,
+   31763,
+   41237,
+   78697
+  ],
+  "ingreso_monetario_mes": [
+   3988,
+   7339,
+   9741,
+   12192,
+   14749,
+   17752,
+   21541,
+   26847,
+   34914,
+   66497
+  ],
+  "gasto_monetario_mes": [
+   5652,
+   7778,
+   9443,
+   10939,
+   12489,
+   14343,
+   16280,
+   19164,
+   23497,
+   39329
+  ],
+  "integrantes": [
+   2.49,
+   2.77,
+   3.02,
+   3.21,
+   3.34,
+   3.54,
+   3.64,
+   3.82,
+   3.91,
+   3.81
+  ],
+  "n_muestra": [
+   10774,
+   9938,
+   9726,
+   9331,
+   9166,
+   8903,
+   9020,
+   8659,
+   8329,
+   7568
+  ]
+ },
+ "por_lugar": {
+  "cdmx": {
+   "deciles": {
+    "ingreso_corriente_mes": [
+     8270,
+     13435,
+     17153,
+     20818,
+     25211,
+     29903,
+     36516,
+     45271,
+     59188,
+     112962
+    ],
+    "ingreso_monetario_mes": [
+     5795,
+     10148,
+     13038,
+     15774,
+     19380,
+     23974,
+     29852,
+     37222,
+     48508,
+     90798
+    ],
+    "gasto_monetario_mes": [
+     7574,
+     10188,
+     11866,
+     14693,
+     15727,
+     19092,
+     23274,
+     28233,
+     32581,
+     57945
+    ],
+    "integrantes": [
+     1.92,
+     2.52,
+     2.83,
+     3.1,
+     3.18,
+     3.52,
+     3.53,
+     3.32,
+     3.32,
+     3.08
+    ],
+    "n_muestra": [
+     300,
+     307,
+     287,
+     279,
+     270,
+     246,
+     235,
+     223,
+     219,
+     210
+    ]
+   },
+   "margen_cuantiles": [
+    {
+     "pct_gasto_mayor": 0.6896,
+     "p05": -1.2816,
+     "p10": -1.0442,
+     "p25": -0.4367,
+     "p50": -0.1437,
+     "p75": 0.0447,
+     "p90": 0.1948,
+     "p95": 0.2625
+    },
+    {
+     "pct_gasto_mayor": 0.4508,
+     "p05": -0.5545,
+     "p10": -0.3578,
+     "p25": -0.1632,
+     "p50": 0.0339,
+     "p75": 0.1848,
+     "p90": 0.3458,
+     "p95": 0.4003
+    },
+    {
+     "pct_gasto_mayor": 0.3545,
+     "p05": -0.2884,
+     "p10": -0.2166,
+     "p25": -0.0727,
+     "p50": 0.0758,
+     "p75": 0.2239,
+     "p90": 0.3519,
+     "p95": 0.4453
+    },
+    {
+     "pct_gasto_mayor": 0.333,
+     "p05": -0.5251,
+     "p10": -0.2382,
+     "p25": -0.0437,
+     "p50": 0.0821,
+     "p75": 0.2773,
+     "p90": 0.3784,
+     "p95": 0.4376
+    },
+    {
+     "pct_gasto_mayor": 0.2182,
+     "p05": -0.2968,
+     "p10": -0.1496,
+     "p25": 0.016,
+     "p50": 0.1585,
+     "p75": 0.3341,
+     "p90": 0.4236,
+     "p95": 0.4883
+    },
+    {
+     "pct_gasto_mayor": 0.2253,
+     "p05": -0.2642,
+     "p10": -0.1363,
+     "p25": 0.0118,
+     "p50": 0.1971,
+     "p75": 0.3008,
+     "p90": 0.4317,
+     "p95": 0.5163
+    },
+    {
+     "pct_gasto_mayor": 0.1959,
+     "p05": -0.347,
+     "p10": -0.1917,
+     "p25": 0.0472,
+     "p50": 0.2249,
+     "p75": 0.3804,
+     "p90": 0.4984,
+     "p95": 0.5647
+    },
+    {
+     "pct_gasto_mayor": 0.2168,
+     "p05": -0.2466,
+     "p10": -0.146,
+     "p25": 0.0517,
+     "p50": 0.2184,
+     "p75": 0.4021,
+     "p90": 0.534,
+     "p95": 0.5925
+    },
+    {
+     "pct_gasto_mayor": 0.1148,
+     "p05": -0.1496,
+     "p10": -0.0481,
+     "p25": 0.1259,
+     "p50": 0.2873,
+     "p75": 0.4636,
+     "p90": 0.5867,
+     "p95": 0.6331
+    },
+    {
+     "pct_gasto_mayor": 0.1311,
+     "p05": -0.2013,
+     "p10": -0.0465,
+     "p25": 0.1297,
+     "p50": 0.3039,
+     "p75": 0.4399,
+     "p90": 0.5842,
+     "p95": 0.66
+    }
+   ],
+   "mezcla_deciles_nacionales": [
+    0.0396,
+    0.0494,
+    0.0699,
+    0.0705,
+    0.0935,
+    0.0875,
+    0.1084,
+    0.1207,
+    0.1435,
+    0.2171
+   ],
+   "edad": {
+    "tramos": [
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      24
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      35,
+      39
+     ],
+     [
+      40,
+      44
+     ],
+     [
+      45,
+      49
+     ],
+     [
+      50,
+      54
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      65,
+      69
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "p": [
+     0.0385,
+     0.1057,
+     0.1113,
+     0.11,
+     0.1044,
+     0.0992,
+     0.099,
+     0.0922,
+     0.0779,
+     0.0695,
+     0.0527,
+     0.0396
+    ],
+    "p_mujer": [
+     0.4909,
+     0.4976,
+     0.5054,
+     0.5112,
+     0.5175,
+     0.5266,
+     0.5308,
+     0.5407,
+     0.5448,
+     0.5547,
+     0.5586,
+     0.57
+    ]
+   },
+   "ocupacion": {
+    "ambos": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.3717,
+       "estudia": 0.4401,
+       "hogar": 0.0966,
+       "independiente": 0.0217,
+       "limitacion": 0.0118,
+       "sin_empleo": 0.058
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.6649,
+       "estudia": 0.0237,
+       "hogar": 0.136,
+       "independiente": 0.1281,
+       "limitacion": 0.0124,
+       "retiro": 0.0124,
+       "sin_empleo": 0.0225
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.3627,
+       "estudia": 0.0016,
+       "hogar": 0.2557,
+       "independiente": 0.151,
+       "limitacion": 0.0281,
+       "retiro": 0.2009,
+       "sin_empleo": 0.0
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1137,
+       "hogar": 0.2963,
+       "independiente": 0.0723,
+       "limitacion": 0.0661,
+       "retiro": 0.448,
+       "sin_empleo": 0.0037
+      }
+     }
+    ],
+    "mujer": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.3298,
+       "estudia": 0.4463,
+       "hogar": 0.1623,
+       "independiente": 0.0235,
+       "limitacion": 0.0074,
+       "sin_empleo": 0.0306
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.5995,
+       "estudia": 0.0222,
+       "hogar": 0.2344,
+       "independiente": 0.1058,
+       "limitacion": 0.0108,
+       "retiro": 0.0114,
+       "sin_empleo": 0.016
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.3056,
+       "estudia": 0.0029,
+       "hogar": 0.396,
+       "independiente": 0.1042,
+       "limitacion": 0.0105,
+       "retiro": 0.1808
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.0776,
+       "hogar": 0.4223,
+       "independiente": 0.0386,
+       "limitacion": 0.065,
+       "retiro": 0.3965,
+       "sin_empleo": 0.0
+      }
+     }
+    ],
+    "hombre": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.4123,
+       "estudia": 0.4341,
+       "hogar": 0.033,
+       "independiente": 0.0199,
+       "limitacion": 0.0161,
+       "sin_empleo": 0.0846
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.741,
+       "estudia": 0.0255,
+       "hogar": 0.0215,
+       "independiente": 0.154,
+       "limitacion": 0.0143,
+       "retiro": 0.0136,
+       "sin_empleo": 0.0301
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.437,
+       "hogar": 0.073,
+       "independiente": 0.2118,
+       "limitacion": 0.0511,
+       "retiro": 0.227,
+       "sin_empleo": 0.0001
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1672,
+       "hogar": 0.1095,
+       "independiente": 0.1222,
+       "limitacion": 0.0677,
+       "retiro": 0.5243,
+       "sin_empleo": 0.0091
+      }
+     }
+    ]
+   },
+   "parejas": {
+    "todas": {
+     "los_dos": {
+      "p": 0.557,
+      "aporte_ella": 0.411,
+      "horas_pagadas_ella": 38.3,
+      "horas_pagadas_el": 47.6,
+      "horas_no_pagadas_ella": 20.6,
+      "horas_no_pagadas_el": 6.8
+     },
+     "solo_el": {
+      "p": 0.348,
+      "aporte_ella": 0.041,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 48.9,
+      "horas_no_pagadas_ella": 36.3,
+      "horas_no_pagadas_el": 6.8
+     },
+     "solo_ella": {
+      "p": 0.051,
+      "aporte_ella": 0.665,
+      "horas_pagadas_ella": 35.4,
+      "horas_pagadas_el": 4.5,
+      "horas_no_pagadas_ella": 22.2,
+      "horas_no_pagadas_el": 14.1
+     },
+     "ninguno": {
+      "p": 0.044,
+      "aporte_ella": 0.303,
+      "horas_pagadas_ella": 3.6,
+      "horas_pagadas_el": 1.1,
+      "horas_no_pagadas_ella": 36.2,
+      "horas_no_pagadas_el": 13.6
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.5115,
+      "aporte_ella": 0.38,
+      "horas_pagadas_ella": 36.5,
+      "horas_pagadas_el": 48.2,
+      "horas_no_pagadas_ella": 28.0,
+      "horas_no_pagadas_el": 9.3
+     },
+     "solo_el": {
+      "p": 0.4316,
+      "aporte_ella": 0.024,
+      "horas_pagadas_ella": 0.3,
+      "horas_pagadas_el": 49.6,
+      "horas_no_pagadas_ella": 42.8,
+      "horas_no_pagadas_el": 7.8
+     },
+     "solo_ella": {
+      "p": 0.038,
+      "aporte_ella": 0.709,
+      "horas_pagadas_ella": 39.6,
+      "horas_pagadas_el": 1.9,
+      "horas_no_pagadas_ella": 17.4,
+      "horas_no_pagadas_el": 23.7
+     },
+     "ninguno": {
+      "p": 0.019,
+      "aporte_ella": 0.346,
+      "horas_pagadas_ella": 7.3,
+      "horas_pagadas_el": 0.0,
+      "horas_no_pagadas_ella": 45.4,
+      "horas_no_pagadas_el": 14.6
+     }
+    }
+   },
+   "quien_cuida_si_los_dos_trabajan": {
+    "I-III": {
+     "otro_adulto": 0.423,
+     "pagado": 0.0,
+     "nadie": 0.577,
+     "n_muestra": 25
+    },
+    "IV-VII": {
+     "otro_adulto": 0.224,
+     "pagado": 0.0,
+     "nadie": 0.775,
+     "n_muestra": 102
+    },
+    "VIII-X": {
+     "otro_adulto": 0.157,
+     "pagado": 0.216,
+     "nadie": 0.627,
+     "n_muestra": 114
+    }
+   },
+   "empleo_mujer_en_pareja_por_menores_6": {
+    "0": 0.674,
+    "1": 0.515,
+    "2+": 0.609
+   },
+   "internet_por_edad": [
+    {
+     "hasta": 24,
+     "p_usa": 1.0,
+     "horas_dia": 6.9
+    },
+    {
+     "hasta": 34,
+     "p_usa": 0.976,
+     "horas_dia": 6.3
+    },
+    {
+     "hasta": 44,
+     "p_usa": 0.968,
+     "horas_dia": 6.2
+    },
+    {
+     "hasta": 54,
+     "p_usa": 0.947,
+     "horas_dia": 5.1
+    },
+    {
+     "hasta": 64,
+     "p_usa": 0.827,
+     "horas_dia": 4.0
+    },
+    {
+     "hasta": 999,
+     "p_usa": 0.538,
+     "horas_dia": 3.1
+    }
+   ],
+   "tamano_hogar": {
+    "1": 0.2002,
+    "2": 0.2416,
+    "3": 0.2045,
+    "4": 0.1807,
+    "5": 0.0987,
+    "6": 0.0391,
+    "7+": 0.0351
+   },
+   "pct_hogares_alcanza": {
+    "sin_costo_0": 0.707,
+    "bolsillo_149": 0.696,
+    "compras_249": 0.692,
+    "servicio_399": 0.685,
+    "curso_1500": 0.624
+   }
+  },
+  "ciudad_grande": {
+   "deciles": {
+    "ingreso_corriente_mes": [
+     8028,
+     12623,
+     15885,
+     19016,
+     22289,
+     26206,
+     30994,
+     37370,
+     47517,
+     88895
+    ],
+    "ingreso_monetario_mes": [
+     5982,
+     9976,
+     12706,
+     15359,
+     18240,
+     21730,
+     25949,
+     31534,
+     40203,
+     74893
+    ],
+    "gasto_monetario_mes": [
+     7490,
+     9899,
+     11533,
+     13287,
+     14854,
+     16647,
+     18924,
+     21731,
+     26922,
+     43324
+    ],
+    "integrantes": [
+     2.1,
+     2.56,
+     2.81,
+     3.05,
+     3.27,
+     3.45,
+     3.6,
+     3.75,
+     3.83,
+     3.87
+    ],
+    "n_muestra": [
+     3121,
+     3135,
+     3086,
+     3150,
+     3216,
+     3352,
+     3303,
+     3416,
+     3291,
+     3265
+    ]
+   },
+   "margen_cuantiles": [
+    {
+     "pct_gasto_mayor": 0.603,
+     "p05": -1.3984,
+     "p10": -0.8576,
+     "p25": -0.4093,
+     "p50": -0.0779,
+     "p75": 0.1275,
+     "p90": 0.2885,
+     "p95": 0.3686
+    },
+    {
+     "pct_gasto_mayor": 0.4175,
+     "p05": -0.5791,
+     "p10": -0.3793,
+     "p25": -0.1381,
+     "p50": 0.0555,
+     "p75": 0.2205,
+     "p90": 0.3629,
+     "p95": 0.4385
+    },
+    {
+     "pct_gasto_mayor": 0.3264,
+     "p05": -0.4761,
+     "p10": -0.2898,
+     "p25": -0.0597,
+     "p50": 0.1145,
+     "p75": 0.2799,
+     "p90": 0.4112,
+     "p95": 0.4923
+    },
+    {
+     "pct_gasto_mayor": 0.2822,
+     "p05": -0.4323,
+     "p10": -0.2456,
+     "p25": -0.0262,
+     "p50": 0.1522,
+     "p75": 0.3059,
+     "p90": 0.4308,
+     "p95": 0.5089
+    },
+    {
+     "pct_gasto_mayor": 0.2242,
+     "p05": -0.3546,
+     "p10": -0.1616,
+     "p25": 0.026,
+     "p50": 0.1898,
+     "p75": 0.3368,
+     "p90": 0.4535,
+     "p95": 0.5281
+    },
+    {
+     "pct_gasto_mayor": 0.1894,
+     "p05": -0.2839,
+     "p10": -0.1301,
+     "p25": 0.0596,
+     "p50": 0.2406,
+     "p75": 0.3801,
+     "p90": 0.4964,
+     "p95": 0.562
+    },
+    {
+     "pct_gasto_mayor": 0.1491,
+     "p05": -0.2216,
+     "p10": -0.0734,
+     "p25": 0.1035,
+     "p50": 0.2619,
+     "p75": 0.4051,
+     "p90": 0.5118,
+     "p95": 0.5725
+    },
+    {
+     "pct_gasto_mayor": 0.1331,
+     "p05": -0.1874,
+     "p10": -0.0394,
+     "p25": 0.1307,
+     "p50": 0.2975,
+     "p75": 0.4399,
+     "p90": 0.5517,
+     "p95": 0.6069
+    },
+    {
+     "pct_gasto_mayor": 0.1284,
+     "p05": -0.1867,
+     "p10": -0.0353,
+     "p25": 0.142,
+     "p50": 0.3194,
+     "p75": 0.4663,
+     "p90": 0.5696,
+     "p95": 0.634
+    },
+    {
+     "pct_gasto_mayor": 0.1057,
+     "p05": -0.141,
+     "p10": -0.0141,
+     "p25": 0.1823,
+     "p50": 0.3569,
+     "p75": 0.515,
+     "p90": 0.6268,
+     "p95": 0.6863
+    }
+   ],
+   "mezcla_deciles_nacionales": [
+    0.0402,
+    0.062,
+    0.0772,
+    0.0922,
+    0.1007,
+    0.1119,
+    0.1166,
+    0.1261,
+    0.1338,
+    0.1391
+   ],
+   "edad": {
+    "tramos": [
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      24
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      35,
+      39
+     ],
+     [
+      40,
+      44
+     ],
+     [
+      45,
+      49
+     ],
+     [
+      50,
+      54
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      65,
+      69
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "p": [
+     0.0483,
+     0.1252,
+     0.1201,
+     0.1118,
+     0.1074,
+     0.1019,
+     0.0975,
+     0.0867,
+     0.0694,
+     0.0588,
+     0.0426,
+     0.0303
+    ],
+    "p_mujer": [
+     0.4934,
+     0.4993,
+     0.5055,
+     0.5121,
+     0.5151,
+     0.5223,
+     0.5219,
+     0.5296,
+     0.5317,
+     0.5403,
+     0.5429,
+     0.5498
+    ]
+   },
+   "ocupacion": {
+    "ambos": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.5219,
+       "estudia": 0.2677,
+       "hogar": 0.1203,
+       "independiente": 0.0299,
+       "limitacion": 0.0108,
+       "sin_empleo": 0.0494
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.659,
+       "estudia": 0.0072,
+       "hogar": 0.1684,
+       "independiente": 0.1191,
+       "limitacion": 0.0109,
+       "retiro": 0.0126,
+       "sin_empleo": 0.0229
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.2866,
+       "estudia": 0.0026,
+       "hogar": 0.2794,
+       "independiente": 0.1496,
+       "limitacion": 0.0282,
+       "retiro": 0.244,
+       "sin_empleo": 0.0096
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.0986,
+       "estudia": 0.0034,
+       "hogar": 0.3575,
+       "independiente": 0.0858,
+       "limitacion": 0.0772,
+       "retiro": 0.3702,
+       "sin_empleo": 0.0072
+      }
+     }
+    ],
+    "mujer": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.428,
+       "estudia": 0.2868,
+       "hogar": 0.2039,
+       "independiente": 0.0329,
+       "limitacion": 0.0076,
+       "sin_empleo": 0.0408
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.5506,
+       "estudia": 0.008,
+       "hogar": 0.2982,
+       "independiente": 0.107,
+       "limitacion": 0.0084,
+       "retiro": 0.0123,
+       "sin_empleo": 0.0155
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.1841,
+       "estudia": 0.0047,
+       "hogar": 0.46,
+       "independiente": 0.1154,
+       "limitacion": 0.0264,
+       "retiro": 0.2077,
+       "sin_empleo": 0.0017
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.0537,
+       "estudia": 0.0051,
+       "hogar": 0.5351,
+       "independiente": 0.0605,
+       "limitacion": 0.0815,
+       "retiro": 0.2638,
+       "sin_empleo": 0.0003
+      }
+     }
+    ],
+    "hombre": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.6165,
+       "estudia": 0.2485,
+       "hogar": 0.0361,
+       "independiente": 0.0269,
+       "limitacion": 0.014,
+       "sin_empleo": 0.058
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.7803,
+       "estudia": 0.0063,
+       "hogar": 0.0229,
+       "independiente": 0.1327,
+       "limitacion": 0.0136,
+       "retiro": 0.013,
+       "sin_empleo": 0.0312
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.4134,
+       "hogar": 0.0561,
+       "independiente": 0.1918,
+       "limitacion": 0.0304,
+       "retiro": 0.289,
+       "sin_empleo": 0.0194
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1571,
+       "estudia": 0.0013,
+       "hogar": 0.1264,
+       "independiente": 0.1187,
+       "limitacion": 0.0717,
+       "retiro": 0.5087,
+       "sin_empleo": 0.0161
+      }
+     }
+    ]
+   },
+   "parejas": {
+    "todas": {
+     "los_dos": {
+      "p": 0.522,
+      "aporte_ella": 0.394,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 48.0,
+      "horas_no_pagadas_ella": 25.2,
+      "horas_no_pagadas_el": 8.7
+     },
+     "solo_el": {
+      "p": 0.402,
+      "aporte_ella": 0.031,
+      "horas_pagadas_ella": 1.0,
+      "horas_pagadas_el": 48.3,
+      "horas_no_pagadas_ella": 42.0,
+      "horas_no_pagadas_el": 7.1
+     },
+     "solo_ella": {
+      "p": 0.036,
+      "aporte_ella": 0.639,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 3.3,
+      "horas_no_pagadas_ella": 22.5,
+      "horas_no_pagadas_el": 16.4
+     },
+     "ninguno": {
+      "p": 0.04,
+      "aporte_ella": 0.154,
+      "horas_pagadas_ella": 0.6,
+      "horas_pagadas_el": 3.1,
+      "horas_no_pagadas_ella": 37.4,
+      "horas_no_pagadas_el": 12.2
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.503,
+      "aporte_ella": 0.378,
+      "horas_pagadas_ella": 35.9,
+      "horas_pagadas_el": 48.5,
+      "horas_no_pagadas_ella": 32.1,
+      "horas_no_pagadas_el": 11.5
+     },
+     "solo_el": {
+      "p": 0.448,
+      "aporte_ella": 0.024,
+      "horas_pagadas_ella": 1.0,
+      "horas_pagadas_el": 49.7,
+      "horas_no_pagadas_ella": 49.1,
+      "horas_no_pagadas_el": 9.0
+     },
+     "solo_ella": {
+      "p": 0.026,
+      "aporte_ella": 0.698,
+      "horas_pagadas_ella": 39.9,
+      "horas_pagadas_el": 4.6,
+      "horas_no_pagadas_ella": 26.7,
+      "horas_no_pagadas_el": 21.3
+     },
+     "ninguno": {
+      "p": 0.023,
+      "aporte_ella": 0.117,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 7.0,
+      "horas_no_pagadas_ella": 45.5,
+      "horas_no_pagadas_el": 13.4
+     }
+    }
+   },
+   "quien_cuida_si_los_dos_trabajan": {
+    "I-III": {
+     "otro_adulto": 0.092,
+     "pagado": 0.008,
+     "nadie": 0.9,
+     "n_muestra": 231
+    },
+    "IV-VII": {
+     "otro_adulto": 0.15,
+     "pagado": 0.03,
+     "nadie": 0.819,
+     "n_muestra": 1450
+    },
+    "VIII-X": {
+     "otro_adulto": 0.183,
+     "pagado": 0.124,
+     "nadie": 0.692,
+     "n_muestra": 2234
+    }
+   },
+   "empleo_mujer_en_pareja_por_menores_6": {
+    "0": 0.638,
+    "1": 0.517,
+    "2+": 0.449
+   },
+   "internet_por_edad": [
+    {
+     "hasta": 24,
+     "p_usa": 0.987,
+     "horas_dia": 6.7
+    },
+    {
+     "hasta": 34,
+     "p_usa": 0.975,
+     "horas_dia": 6.5
+    },
+    {
+     "hasta": 44,
+     "p_usa": 0.957,
+     "horas_dia": 5.6
+    },
+    {
+     "hasta": 54,
+     "p_usa": 0.925,
+     "horas_dia": 4.6
+    },
+    {
+     "hasta": 64,
+     "p_usa": 0.823,
+     "horas_dia": 3.7
+    },
+    {
+     "hasta": 999,
+     "p_usa": 0.524,
+     "horas_dia": 3.1
+    }
+   ],
+   "tamano_hogar": {
+    "1": 0.1463,
+    "2": 0.2288,
+    "3": 0.2174,
+    "4": 0.2105,
+    "5": 0.118,
+    "6": 0.0434,
+    "7+": 0.0357
+   },
+   "pct_hogares_alcanza": {
+    "sin_costo_0": 0.744,
+    "bolsillo_149": 0.737,
+    "compras_249": 0.732,
+    "servicio_399": 0.724,
+    "curso_1500": 0.665
+   }
+  },
+  "ciudad_chica": {
+   "deciles": {
+    "ingreso_corriente_mes": [
+     5852,
+     9320,
+     11776,
+     14187,
+     16772,
+     19706,
+     23204,
+     27983,
+     35622,
+     64649
+    ],
+    "ingreso_monetario_mes": [
+     4165,
+     7273,
+     9353,
+     11550,
+     13844,
+     16420,
+     19624,
+     23962,
+     30684,
+     56228
+    ],
+    "gasto_monetario_mes": [
+     5933,
+     7929,
+     9192,
+     10468,
+     12007,
+     13405,
+     15512,
+     17220,
+     20926,
+     31903
+    ],
+    "integrantes": [
+     2.23,
+     2.77,
+     3.09,
+     3.36,
+     3.39,
+     3.69,
+     3.9,
+     3.98,
+     4.04,
+     4.13
+    ],
+    "n_muestra": [
+     2240,
+     2082,
+     2092,
+     2106,
+     2114,
+     2066,
+     2054,
+     2221,
+     2105,
+     2156
+    ]
+   },
+   "margen_cuantiles": [
+    {
+     "pct_gasto_mayor": 0.6526,
+     "p05": -1.7941,
+     "p10": -1.1542,
+     "p25": -0.5513,
+     "p50": -0.1481,
+     "p75": 0.0865,
+     "p90": 0.2637,
+     "p95": 0.3736
+    },
+    {
+     "pct_gasto_mayor": 0.4966,
+     "p05": -0.7949,
+     "p10": -0.5187,
+     "p25": -0.2241,
+     "p50": 0.0025,
+     "p75": 0.195,
+     "p90": 0.3346,
+     "p95": 0.4168
+    },
+    {
+     "pct_gasto_mayor": 0.4131,
+     "p05": -0.5646,
+     "p10": -0.3533,
+     "p25": -0.1491,
+     "p50": 0.064,
+     "p75": 0.2245,
+     "p90": 0.3757,
+     "p95": 0.4495
+    },
+    {
+     "pct_gasto_mayor": 0.3324,
+     "p05": -0.4503,
+     "p10": -0.2686,
+     "p25": -0.0902,
+     "p50": 0.1118,
+     "p75": 0.2861,
+     "p90": 0.421,
+     "p95": 0.4934
+    },
+    {
+     "pct_gasto_mayor": 0.2776,
+     "p05": -0.4409,
+     "p10": -0.2522,
+     "p25": -0.027,
+     "p50": 0.134,
+     "p75": 0.3066,
+     "p90": 0.4306,
+     "p95": 0.5054
+    },
+    {
+     "pct_gasto_mayor": 0.2276,
+     "p05": -0.3247,
+     "p10": -0.1856,
+     "p25": 0.0203,
+     "p50": 0.1894,
+     "p75": 0.3415,
+     "p90": 0.4675,
+     "p95": 0.5385
+    },
+    {
+     "pct_gasto_mayor": 0.2003,
+     "p05": -0.3089,
+     "p10": -0.1818,
+     "p25": 0.0521,
+     "p50": 0.205,
+     "p75": 0.3634,
+     "p90": 0.4782,
+     "p95": 0.5699
+    },
+    {
+     "pct_gasto_mayor": 0.1499,
+     "p05": -0.2071,
+     "p10": -0.0986,
+     "p25": 0.1081,
+     "p50": 0.2801,
+     "p75": 0.4229,
+     "p90": 0.5375,
+     "p95": 0.5963
+    },
+    {
+     "pct_gasto_mayor": 0.1218,
+     "p05": -0.1594,
+     "p10": -0.0504,
+     "p25": 0.1516,
+     "p50": 0.3128,
+     "p75": 0.4489,
+     "p90": 0.546,
+     "p95": 0.6039
+    },
+    {
+     "pct_gasto_mayor": 0.1064,
+     "p05": -0.1719,
+     "p10": -0.0135,
+     "p25": 0.1983,
+     "p50": 0.3896,
+     "p75": 0.5435,
+     "p90": 0.6597,
+     "p95": 0.7188
+    }
+   ],
+   "mezcla_deciles_nacionales": [
+    0.0968,
+    0.1162,
+    0.1157,
+    0.1132,
+    0.1098,
+    0.1052,
+    0.1024,
+    0.0936,
+    0.0834,
+    0.0637
+   ],
+   "edad": {
+    "tramos": [
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      24
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      35,
+      39
+     ],
+     [
+      40,
+      44
+     ],
+     [
+      45,
+      49
+     ],
+     [
+      50,
+      54
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      65,
+      69
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "p": [
+     0.0548,
+     0.1275,
+     0.1218,
+     0.1165,
+     0.1118,
+     0.104,
+     0.0937,
+     0.0817,
+     0.0651,
+     0.0538,
+     0.0403,
+     0.0288
+    ],
+    "p_mujer": [
+     0.496,
+     0.508,
+     0.5195,
+     0.5276,
+     0.527,
+     0.5274,
+     0.5237,
+     0.5294,
+     0.5275,
+     0.5283,
+     0.528,
+     0.5294
+    ]
+   },
+   "ocupacion": {
+    "ambos": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.538,
+       "estudia": 0.2102,
+       "hogar": 0.1498,
+       "independiente": 0.0396,
+       "limitacion": 0.0137,
+       "sin_empleo": 0.0487
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.5971,
+       "estudia": 0.0049,
+       "hogar": 0.1932,
+       "independiente": 0.1712,
+       "limitacion": 0.0117,
+       "retiro": 0.0063,
+       "sin_empleo": 0.0156
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.2896,
+       "estudia": 0.0033,
+       "hogar": 0.2868,
+       "independiente": 0.2393,
+       "limitacion": 0.0303,
+       "retiro": 0.1429,
+       "sin_empleo": 0.0079
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1064,
+       "estudia": 0.0033,
+       "hogar": 0.3859,
+       "independiente": 0.158,
+       "limitacion": 0.1086,
+       "retiro": 0.232,
+       "sin_empleo": 0.0057
+      }
+     }
+    ],
+    "mujer": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.4291,
+       "estudia": 0.2291,
+       "hogar": 0.2474,
+       "independiente": 0.0461,
+       "limitacion": 0.0078,
+       "sin_empleo": 0.0405
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.4671,
+       "estudia": 0.0064,
+       "hogar": 0.3389,
+       "independiente": 0.1622,
+       "limitacion": 0.0091,
+       "retiro": 0.0055,
+       "sin_empleo": 0.0109
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.1825,
+       "estudia": 0.0053,
+       "hogar": 0.4853,
+       "independiente": 0.2057,
+       "limitacion": 0.0226,
+       "retiro": 0.0982,
+       "sin_empleo": 0.0003
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.071,
+       "estudia": 0.0046,
+       "hogar": 0.5796,
+       "independiente": 0.1199,
+       "limitacion": 0.0962,
+       "retiro": 0.1285,
+       "sin_empleo": 0.0002
+      }
+     }
+    ],
+    "hombre": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.6561,
+       "estudia": 0.1898,
+       "hogar": 0.0439,
+       "independiente": 0.0326,
+       "limitacion": 0.0201,
+       "sin_empleo": 0.0575
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.7494,
+       "estudia": 0.0032,
+       "hogar": 0.0226,
+       "independiente": 0.1818,
+       "limitacion": 0.0147,
+       "retiro": 0.0072,
+       "sin_empleo": 0.0211
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.4183,
+       "estudia": 0.001,
+       "hogar": 0.0479,
+       "independiente": 0.2796,
+       "limitacion": 0.0395,
+       "retiro": 0.1967,
+       "sin_empleo": 0.017
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1473,
+       "estudia": 0.0018,
+       "hogar": 0.1621,
+       "independiente": 0.2021,
+       "limitacion": 0.123,
+       "retiro": 0.3517,
+       "sin_empleo": 0.0121
+      }
+     }
+    ]
+   },
+   "parejas": {
+    "todas": {
+     "los_dos": {
+      "p": 0.5205,
+      "aporte_ella": 0.368,
+      "horas_pagadas_ella": 35.2,
+      "horas_pagadas_el": 48.2,
+      "horas_no_pagadas_ella": 29.8,
+      "horas_no_pagadas_el": 8.3
+     },
+     "solo_el": {
+      "p": 0.4176,
+      "aporte_ella": 0.033,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 48.6,
+      "horas_no_pagadas_ella": 45.6,
+      "horas_no_pagadas_el": 7.4
+     },
+     "solo_ella": {
+      "p": 0.029,
+      "aporte_ella": 0.665,
+      "horas_pagadas_ella": 37.3,
+      "horas_pagadas_el": 4.0,
+      "horas_no_pagadas_ella": 26.3,
+      "horas_no_pagadas_el": 16.3
+     },
+     "ninguno": {
+      "p": 0.033,
+      "aporte_ella": 0.128,
+      "horas_pagadas_ella": 0.5,
+      "horas_pagadas_el": 3.4,
+      "horas_no_pagadas_ella": 38.1,
+      "horas_no_pagadas_el": 11.7
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.499,
+      "aporte_ella": 0.355,
+      "horas_pagadas_ella": 34.0,
+      "horas_pagadas_el": 48.9,
+      "horas_no_pagadas_ella": 35.7,
+      "horas_no_pagadas_el": 10.5
+     },
+     "solo_el": {
+      "p": 0.464,
+      "aporte_ella": 0.031,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 49.6,
+      "horas_no_pagadas_ella": 50.9,
+      "horas_no_pagadas_el": 8.9
+     },
+     "solo_ella": {
+      "p": 0.02,
+      "aporte_ella": 0.692,
+      "horas_pagadas_ella": 34.7,
+      "horas_pagadas_el": 4.2,
+      "horas_no_pagadas_ella": 33.6,
+      "horas_no_pagadas_el": 20.6
+     },
+     "ninguno": {
+      "p": 0.017,
+      "aporte_ella": 0.077,
+      "horas_pagadas_ella": 0.3,
+      "horas_pagadas_el": 4.3,
+      "horas_no_pagadas_ella": 50.6,
+      "horas_no_pagadas_el": 14.5
+     }
+    }
+   },
+   "quien_cuida_si_los_dos_trabajan": {
+    "I-III": {
+     "otro_adulto": 0.118,
+     "pagado": 0.01,
+     "nadie": 0.871,
+     "n_muestra": 594
+    },
+    "IV-VII": {
+     "otro_adulto": 0.169,
+     "pagado": 0.031,
+     "nadie": 0.8,
+     "n_muestra": 1397
+    },
+    "VIII-X": {
+     "otro_adulto": 0.181,
+     "pagado": 0.141,
+     "nadie": 0.678,
+     "n_muestra": 1033
+    }
+   },
+   "empleo_mujer_en_pareja_por_menores_6": {
+    "0": 0.615,
+    "1": 0.49,
+    "2+": 0.404
+   },
+   "internet_por_edad": [
+    {
+     "hasta": 24,
+     "p_usa": 0.969,
+     "horas_dia": 5.1
+    },
+    {
+     "hasta": 34,
+     "p_usa": 0.951,
+     "horas_dia": 5.4
+    },
+    {
+     "hasta": 44,
+     "p_usa": 0.94,
+     "horas_dia": 4.1
+    },
+    {
+     "hasta": 54,
+     "p_usa": 0.834,
+     "horas_dia": 3.3
+    },
+    {
+     "hasta": 64,
+     "p_usa": 0.696,
+     "horas_dia": 2.8
+    },
+    {
+     "hasta": 999,
+     "p_usa": 0.37,
+     "horas_dia": 2.2
+    }
+   ],
+   "tamano_hogar": {
+    "1": 0.1246,
+    "2": 0.2048,
+    "3": 0.2088,
+    "4": 0.2194,
+    "5": 0.132,
+    "6": 0.0595,
+    "7+": 0.051
+   },
+   "pct_hogares_alcanza": {
+    "sin_costo_0": 0.702,
+    "bolsillo_149": 0.693,
+    "compras_249": 0.686,
+    "servicio_399": 0.676,
+    "curso_1500": 0.597
+   }
+  },
+  "rural": {
+   "deciles": {
+    "ingreso_corriente_mes": [
+     3661,
+     6056,
+     7862,
+     9534,
+     11352,
+     13424,
+     15984,
+     19549,
+     25229,
+     47243
+    ],
+    "ingreso_monetario_mes": [
+     2500,
+     4437,
+     6017,
+     7514,
+     9084,
+     10897,
+     13168,
+     16489,
+     21574,
+     41373
+    ],
+    "gasto_monetario_mes": [
+     4482,
+     5432,
+     6430,
+     7272,
+     8605,
+     9533,
+     10792,
+     12289,
+     14939,
+     22979
+    ],
+    "integrantes": [
+     2.72,
+     2.92,
+     3.07,
+     3.27,
+     3.46,
+     3.67,
+     3.82,
+     4.08,
+     4.25,
+     4.54
+    ],
+    "n_muestra": [
+     2847,
+     2838,
+     3025,
+     3117,
+     3339,
+     3460,
+     3767,
+     4013,
+     4382,
+     4479
+    ]
+   },
+   "margen_cuantiles": [
+    {
+     "pct_gasto_mayor": 0.7527,
+     "p05": -2.7602,
+     "p10": -1.8388,
+     "p25": -0.8982,
+     "p50": -0.3556,
+     "p75": -0.0021,
+     "p90": 0.2501,
+     "p95": 0.3983
+    },
+    {
+     "pct_gasto_mayor": 0.5661,
+     "p05": -1.1752,
+     "p10": -0.8454,
+     "p25": -0.3911,
+     "p50": -0.0631,
+     "p75": 0.1913,
+     "p90": 0.3652,
+     "p95": 0.4574
+    },
+    {
+     "pct_gasto_mayor": 0.4558,
+     "p05": -0.8386,
+     "p10": -0.5633,
+     "p25": -0.2535,
+     "p50": 0.0402,
+     "p75": 0.2379,
+     "p90": 0.3937,
+     "p95": 0.4899
+    },
+    {
+     "pct_gasto_mayor": 0.3951,
+     "p05": -0.6338,
+     "p10": -0.4246,
+     "p25": -0.1629,
+     "p50": 0.0797,
+     "p75": 0.2711,
+     "p90": 0.432,
+     "p95": 0.5206
+    },
+    {
+     "pct_gasto_mayor": 0.3755,
+     "p05": -0.5932,
+     "p10": -0.4025,
+     "p25": -0.1285,
+     "p50": 0.1016,
+     "p75": 0.2845,
+     "p90": 0.4368,
+     "p95": 0.5087
+    },
+    {
+     "pct_gasto_mayor": 0.3019,
+     "p05": -0.452,
+     "p10": -0.2654,
+     "p25": -0.0469,
+     "p50": 0.1498,
+     "p75": 0.3255,
+     "p90": 0.4626,
+     "p95": 0.5418
+    },
+    {
+     "pct_gasto_mayor": 0.2611,
+     "p05": -0.399,
+     "p10": -0.2369,
+     "p25": -0.0103,
+     "p50": 0.1853,
+     "p75": 0.3639,
+     "p90": 0.4958,
+     "p95": 0.5693
+    },
+    {
+     "pct_gasto_mayor": 0.1794,
+     "p05": -0.274,
+     "p10": -0.115,
+     "p25": 0.0607,
+     "p50": 0.2459,
+     "p75": 0.4089,
+     "p90": 0.5341,
+     "p95": 0.5928
+    },
+    {
+     "pct_gasto_mayor": 0.1361,
+     "p05": -0.2369,
+     "p10": -0.0818,
+     "p25": 0.1253,
+     "p50": 0.3064,
+     "p75": 0.4587,
+     "p90": 0.5795,
+     "p95": 0.6446
+    },
+    {
+     "pct_gasto_mayor": 0.0848,
+     "p05": -0.1244,
+     "p10": 0.035,
+     "p25": 0.1979,
+     "p50": 0.3903,
+     "p75": 0.5616,
+     "p90": 0.6862,
+     "p95": 0.75
+    }
+   ],
+   "mezcla_deciles_nacionales": [
+    0.251,
+    0.1743,
+    0.1357,
+    0.1082,
+    0.087,
+    0.0728,
+    0.0591,
+    0.0475,
+    0.0377,
+    0.0268
+   ],
+   "edad": {
+    "tramos": [
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      24
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      35,
+      39
+     ],
+     [
+      40,
+      44
+     ],
+     [
+      45,
+      49
+     ],
+     [
+      50,
+      54
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      65,
+      69
+     ],
+     [
+      70,
+      74
+     ]
+    ],
+    "p": [
+     0.0607,
+     0.1282,
+     0.1192,
+     0.1109,
+     0.1055,
+     0.0998,
+     0.0905,
+     0.0796,
+     0.0662,
+     0.0564,
+     0.0472,
+     0.0358
+    ],
+    "p_mujer": [
+     0.4962,
+     0.5137,
+     0.5282,
+     0.5293,
+     0.5229,
+     0.5152,
+     0.5075,
+     0.5103,
+     0.5104,
+     0.5075,
+     0.5044,
+     0.4962
+    ]
+   },
+   "ocupacion": {
+    "ambos": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.5639,
+       "estudia": 0.1037,
+       "hogar": 0.2228,
+       "independiente": 0.0641,
+       "limitacion": 0.0113,
+       "sin_empleo": 0.0342
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.4815,
+       "estudia": 0.0026,
+       "hogar": 0.2264,
+       "independiente": 0.2616,
+       "limitacion": 0.0157,
+       "retiro": 0.0029,
+       "sin_empleo": 0.0092
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.2404,
+       "estudia": 0.0009,
+       "hogar": 0.2964,
+       "independiente": 0.3686,
+       "limitacion": 0.0394,
+       "retiro": 0.0476,
+       "sin_empleo": 0.0067
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.0912,
+       "estudia": 0.0015,
+       "hogar": 0.4006,
+       "independiente": 0.3059,
+       "limitacion": 0.1262,
+       "retiro": 0.0693,
+       "sin_empleo": 0.0052
+      }
+     }
+    ],
+    "mujer": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.3763,
+       "estudia": 0.1185,
+       "hogar": 0.3981,
+       "independiente": 0.0731,
+       "limitacion": 0.0088,
+       "sin_empleo": 0.0252
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.3271,
+       "estudia": 0.0038,
+       "hogar": 0.4063,
+       "independiente": 0.2445,
+       "limitacion": 0.0112,
+       "retiro": 0.0022,
+       "sin_empleo": 0.0049
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.1508,
+       "estudia": 0.0013,
+       "hogar": 0.5197,
+       "independiente": 0.2749,
+       "limitacion": 0.0249,
+       "retiro": 0.0271,
+       "sin_empleo": 0.0013
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.0464,
+       "estudia": 0.0026,
+       "hogar": 0.6106,
+       "independiente": 0.1961,
+       "limitacion": 0.1029,
+       "retiro": 0.0411,
+       "sin_empleo": 0.0003
+      }
+     }
+    ],
+    "hombre": [
+     {
+      "hasta": 24,
+      "p": {
+       "empleo": 0.769,
+       "estudia": 0.0875,
+       "hogar": 0.0312,
+       "independiente": 0.0542,
+       "limitacion": 0.014,
+       "sin_empleo": 0.0441
+      }
+     },
+     {
+      "hasta": 59,
+      "p": {
+       "empleo": 0.6569,
+       "estudia": 0.0013,
+       "hogar": 0.022,
+       "independiente": 0.281,
+       "limitacion": 0.0209,
+       "retiro": 0.0038,
+       "sin_empleo": 0.0141
+      }
+     },
+     {
+      "hasta": 66,
+      "p": {
+       "empleo": 0.3396,
+       "estudia": 0.0005,
+       "hogar": 0.0494,
+       "independiente": 0.4722,
+       "limitacion": 0.0554,
+       "retiro": 0.0702,
+       "sin_empleo": 0.0127
+      }
+     },
+     {
+      "hasta": 999,
+      "p": {
+       "empleo": 0.1354,
+       "estudia": 0.0005,
+       "hogar": 0.1935,
+       "independiente": 0.4142,
+       "limitacion": 0.1492,
+       "retiro": 0.0971,
+       "sin_empleo": 0.01
+      }
+     }
+    ]
+   },
+   "parejas": {
+    "todas": {
+     "los_dos": {
+      "p": 0.494,
+      "aporte_ella": 0.307,
+      "horas_pagadas_ella": 27.1,
+      "horas_pagadas_el": 45.2,
+      "horas_no_pagadas_ella": 34.2,
+      "horas_no_pagadas_el": 6.9
+     },
+     "solo_el": {
+      "p": 0.456,
+      "aporte_ella": 0.057,
+      "horas_pagadas_ella": 0.8,
+      "horas_pagadas_el": 45.3,
+      "horas_no_pagadas_ella": 46.3,
+      "horas_no_pagadas_el": 6.3
+     },
+     "solo_ella": {
+      "p": 0.025,
+      "aporte_ella": 0.632,
+      "horas_pagadas_ella": 30.5,
+      "horas_pagadas_el": 4.2,
+      "horas_no_pagadas_ella": 30.1,
+      "horas_no_pagadas_el": 13.1
+     },
+     "ninguno": {
+      "p": 0.025,
+      "aporte_ella": 0.189,
+      "horas_pagadas_ella": 0.7,
+      "horas_pagadas_el": 4.5,
+      "horas_no_pagadas_ella": 39.8,
+      "horas_no_pagadas_el": 9.7
+     }
+    },
+    "con_menores_12": {
+     "los_dos": {
+      "p": 0.4825,
+      "aporte_ella": 0.288,
+      "horas_pagadas_ella": 25.6,
+      "horas_pagadas_el": 46.0,
+      "horas_no_pagadas_ella": 39.1,
+      "horas_no_pagadas_el": 8.3
+     },
+     "solo_el": {
+      "p": 0.4845,
+      "aporte_ella": 0.056,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 46.1,
+      "horas_no_pagadas_ella": 50.9,
+      "horas_no_pagadas_el": 7.5
+     },
+     "solo_ella": {
+      "p": 0.018,
+      "aporte_ella": 0.667,
+      "horas_pagadas_ella": 32.3,
+      "horas_pagadas_el": 5.8,
+      "horas_no_pagadas_ella": 34.8,
+      "horas_no_pagadas_el": 17.6
+     },
+     "ninguno": {
+      "p": 0.015,
+      "aporte_ella": 0.224,
+      "horas_pagadas_ella": 0.9,
+      "horas_pagadas_el": 7.0,
+      "horas_no_pagadas_ella": 44.7,
+      "horas_no_pagadas_el": 13.3
+     }
+    }
+   },
+   "quien_cuida_si_los_dos_trabajan": {
+    "I-III": {
+     "otro_adulto": 0.131,
+     "pagado": 0.005,
+     "nadie": 0.863,
+     "n_muestra": 1787
+    },
+    "IV-VII": {
+     "otro_adulto": 0.198,
+     "pagado": 0.021,
+     "nadie": 0.781,
+     "n_muestra": 2113
+    },
+    "VIII-X": {
+     "otro_adulto": 0.242,
+     "pagado": 0.099,
+     "nadie": 0.659,
+     "n_muestra": 1007
+    }
+   },
+   "empleo_mujer_en_pareja_por_menores_6": {
+    "0": 0.57,
+    "1": 0.457,
+    "2+": 0.429
+   },
+   "internet_por_edad": [
+    {
+     "hasta": 24,
+     "p_usa": 0.928,
+     "horas_dia": 4.0
+    },
+    {
+     "hasta": 34,
+     "p_usa": 0.893,
+     "horas_dia": 3.7
+    },
+    {
+     "hasta": 44,
+     "p_usa": 0.812,
+     "horas_dia": 3.0
+    },
+    {
+     "hasta": 54,
+     "p_usa": 0.643,
+     "horas_dia": 2.5
+    },
+    {
+     "hasta": 64,
+     "p_usa": 0.452,
+     "horas_dia": 2.0
+    },
+    {
+     "hasta": 999,
+     "p_usa": 0.187,
+     "horas_dia": 2.0
+    }
+   ],
+   "tamano_hogar": {
+    "1": 0.1119,
+    "2": 0.2021,
+    "3": 0.2061,
+    "4": 0.2089,
+    "5": 0.1391,
+    "6": 0.0686,
+    "7+": 0.0632
+   },
+   "pct_hogares_alcanza": {
+    "sin_costo_0": 0.649,
+    "bolsillo_149": 0.635,
+    "compras_249": 0.626,
+    "servicio_399": 0.612,
+    "curso_1500": 0.518
+   }
+  }
+ },
+ "parejas_con_menores_por_decil_nacional": [
+  {
+   "los_dos": 0.415,
+   "solo_el": 0.545,
+   "solo_ella": 0.016,
+   "ninguno": 0.024
+  },
+  {
+   "los_dos": 0.383,
+   "solo_el": 0.59,
+   "solo_ella": 0.011,
+   "ninguno": 0.016
+  },
+  {
+   "los_dos": 0.37,
+   "solo_el": 0.6,
+   "solo_ella": 0.019,
+   "ninguno": 0.012
+  },
+  {
+   "los_dos": 0.413,
+   "solo_el": 0.543,
+   "solo_ella": 0.02,
+   "ninguno": 0.024
+  },
+  {
+   "los_dos": 0.444,
+   "solo_el": 0.52,
+   "solo_ella": 0.017,
+   "ninguno": 0.018
+  },
+  {
+   "los_dos": 0.517,
+   "solo_el": 0.438,
+   "solo_ella": 0.029,
+   "ninguno": 0.016
+  },
+  {
+   "los_dos": 0.543,
+   "solo_el": 0.409,
+   "solo_ella": 0.03,
+   "ninguno": 0.018
+  },
+  {
+   "los_dos": 0.57,
+   "solo_el": 0.388,
+   "solo_ella": 0.023,
+   "ninguno": 0.019
+  },
+  {
+   "los_dos": 0.632,
+   "solo_el": 0.315,
+   "solo_ella": 0.029,
+   "ninguno": 0.023
+  },
+  {
+   "los_dos": 0.661,
+   "solo_el": 0.295,
+   "solo_ella": 0.027,
+   "ninguno": 0.018
+  }
+ ],
+ "trabajo_domestico_pagado_por_decil": [
+  {
+   "p": 0.012,
+   "gasto_mes": 387.0
+  },
+  {
+   "p": 0.013,
+   "gasto_mes": 700.0
+  },
+  {
+   "p": 0.018,
+   "gasto_mes": 600.0
+  },
+  {
+   "p": 0.023,
+   "gasto_mes": 500.0
+  },
+  {
+   "p": 0.028,
+   "gasto_mes": 1006.0
+  },
+  {
+   "p": 0.031,
+   "gasto_mes": 968.0
+  },
+  {
+   "p": 0.046,
+   "gasto_mes": 1161.0
+  },
+  {
+   "p": 0.063,
+   "gasto_mes": 1355.0
+  },
+  {
+   "p": 0.113,
+   "gasto_mes": 1548.0
+  },
+  {
+   "p": 0.269,
+   "gasto_mes": 2419.0
+  }
+ ],
+ "internet_por_estrato_adultos": {
+  "1_bajo": {
+   "p_usa": 0.6601,
+   "horas_dia_por_persona": 2.06
+  },
+  "2_medio_bajo": {
+   "p_usa": 0.8107,
+   "horas_dia_por_persona": 3.41
+  },
+  "3_medio_alto": {
+   "p_usa": 0.8782,
+   "horas_dia_por_persona": 4.67
+  },
+  "4_alto": {
+   "p_usa": 0.9397,
+   "horas_dia_por_persona": 5.76
+  }
+ }
+}

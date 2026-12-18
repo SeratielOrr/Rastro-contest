@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "5afec74d6cef7dff6f4f5b8f4958afe2a5728b2c5019067bb0fef25bc7111aa7",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-08899",
+ "ids": [
+  "MIN-0419-08899"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "a79b5501abf52bc5ace061b8ac5127b407f81e39c90261deefa8ee9f963da7a3",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "b29967725433e9f6128d092096d69b0a25abcb1d51b3b84ebd32a69e7fb4ed08",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:10.763Z",
+   "segundos": 1.691,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 90,
+    "total_tokens": 659,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 569,
+  "completion_tokens": 90,
+  "total_tokens": 659,
+  "reasoning_tokens": 14,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa el tema pero su escepticismo y cautela pesan: «ahorro garantizado» le suena exagerado. Con 74 años y presupuesto ajustado, lee el anuncio y no actúa sin comprobar detalles.",
+ "texto": "{\"min_id\": \"MIN-0419-08899\", \"reason\": \"Le interesa el tema pero su escepticismo y cautela pesan: «ahorro garantizado» le suena exagerado. Con 74 años y presupuesto ajustado, lee el anuncio y no actúa sin comprobar detalles.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl6074w_v2o8up",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 569,
+  "completion_tokens": 90,
+  "total_tokens": 659,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14
+  }
+ }
+}

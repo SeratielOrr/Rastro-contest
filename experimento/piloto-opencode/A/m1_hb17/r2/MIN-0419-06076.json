@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-06076",
+ "ids": [
+  "MIN-0419-06076"
+ ],
+ "huella": "c5c828d6751b9d320ebabec3a1da8f5f1222dce6660a0b714022be882e3df83d",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8451fe16d7e20f5f4c9755822d6d55c0e04d0a032e4c688551a434a30cda6b18",
+ "bytes_prompt": 2140,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 8.088,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 83,
+    "reasoning": 158,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00020200000000000003,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-06076\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.18, \"reason\": \"Le llama la atención el ejemplo gratuito, pero su baja apertura y escepticismo lo frenan; no interactúa públicamente.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.18,
+   "reason": "Le llama la atención el ejemplo gratuito, pero su baja apertura y escepticismo lo frenan; no interactúa públicamente."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

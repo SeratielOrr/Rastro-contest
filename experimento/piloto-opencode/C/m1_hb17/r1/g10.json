@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g10",
+ "ids": [
+  "MIN-0419-09303",
+  "MIN-0419-09837",
+  "MIN-0419-09326",
+  "MIN-0419-09358",
+  "MIN-0419-09090",
+  "MIN-0419-08883",
+  "MIN-0419-09752",
+  "MIN-0419-08356",
+  "MIN-0419-09290",
+  "MIN-0419-09317"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "5ff3a7ec6ef5a3be4fa09655861084148a28be61049e365366fc330608687cc6",
+ "bytes_prompt": 7601,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 51.964,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2576,
+    "output": 666,
+    "reasoning": 5005,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0030995,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.04,\"reason\":\"Mensaje vago y sin detalles; su escepticismo y baja curiosidad hacen que no le preste atención.\"},{\"min_id\":\"MIN-0419-09837\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Le gusta lo breve, pero su escepticismo y sensibilidad al precio piden saber si la prueba es realmente gratis.\"},{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.08,\"reason\":\"Le interesan los ejemplos concretos, pero el mensaje no muestra ninguno; lo lee sin actuar.\"},{\"min_id\":\"MIN-0419-09358\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Con ingresos ajustados, le atrae ordenar gastos; la presión social y su curiosidad la llevan a comentar con interés.\"},{\"min_id\":\"MIN-0419-09090\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Joven, abierto y con poco peso al precio; el ejemplo de presupuesto le parece útil para probar.\"},{\"min_id\":\"MIN-0419-08883\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Valora la autonomía y desconfía del costo: quiere comprobar el ejemplo antes de aceptar los 149 MXN.\"},{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Curiosidad moderada y baja presión social; revisa el mensaje, pero no comenta ni comparte.\"},{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Aunque le atrae la idea, su cautela y alta sensibilidad al precio lo hacen dudar de pagar 149 MXN.\"},{\"min_id\":\"MIN-0419-09290\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.55,\"reason\":\"Muy abierto, curioso y con alta presión social; si el ejemplo es gratis, lo comparte con su red.\"},{\"min_id\":\"MIN-0419-09317\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Su escepticismo pide detalles concretos; el mensaje no muestra el presupuesto y no lo convence.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.04,
+   "reason": "Mensaje vago y sin detalles; su escepticismo y baja curiosidad hacen que no le preste atención."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Le gusta lo breve, pero su escepticismo y sensibilidad al precio piden saber si la prueba es realmente gratis."
+  },
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.08,
+   "reason": "Le interesan los ejemplos concretos, pero el mensaje no muestra ninguno; lo lee sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Con ingresos ajustados, le atrae ordenar gastos; la presión social y su curiosidad la llevan a comentar con interés."
+  },
+  {
+   "min_id": "MIN-0419-09090",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Joven, abierto y con poco peso al precio; el ejemplo de presupuesto le parece útil para probar."
+  },
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Valora la autonomía y desconfía del costo: quiere comprobar el ejemplo antes de aceptar los 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curiosidad moderada y baja presión social; revisa el mensaje, pero no comenta ni comparte."
+  },
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Aunque le atrae la idea, su cautela y alta sensibilidad al precio lo hacen dudar de pagar 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.55,
+   "reason": "Muy abierto, curioso y con alta presión social; si el ejemplo es gratis, lo comparte con su red."
+  },
+  {
+   "min_id": "MIN-0419-09317",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Su escepticismo pide detalles concretos; el mensaje no muestra el presupuesto y no lo convence."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

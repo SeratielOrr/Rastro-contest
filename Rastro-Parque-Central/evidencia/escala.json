@@ -1,0 +1,56 @@
+{
+  "entorno": "Windows · Node 24.12.0 · motor 0.1 · proceso nuevo por tamaño",
+  "pruebas": [
+    {
+      "population": 300,
+      "seed": 419,
+      "initial": 180,
+      "edges": 1800,
+      "A": {
+        "events": 587,
+        "reach": 188
+      },
+      "B": {
+        "events": 599,
+        "reach": 190
+      },
+      "wall_ms": 191,
+      "peak_process_rss_kib": 90792,
+      "measure": "Una pareja A/B en memoria, con validación. Sin arranque de Node, disco, grafo, UI ni inferencia. Muestra única, no un percentil."
+    },
+    {
+      "population": 1000,
+      "seed": 419,
+      "initial": 600,
+      "edges": 6000,
+      "A": {
+        "events": 1957,
+        "reach": 636
+      },
+      "B": {
+        "events": 1955,
+        "reach": 636
+      },
+      "wall_ms": 536,
+      "peak_process_rss_kib": 117324,
+      "measure": "Una pareja A/B en memoria, con validación. Sin arranque de Node, disco, grafo, UI ni inferencia. Muestra única, no un percentil."
+    },
+    {
+      "population": 10000,
+      "seed": 419,
+      "initial": 6000,
+      "edges": 60000,
+      "A": {
+        "events": 20073,
+        "reach": 6528
+      },
+      "B": {
+        "events": 20019,
+        "reach": 6523
+      },
+      "wall_ms": 4867,
+      "peak_process_rss_kib": 349432,
+      "measure": "Una pareja A/B en memoria, con validación. Sin arranque de Node, disco, grafo, UI ni inferencia. Muestra única, no un percentil."
+    }
+  ]
+}

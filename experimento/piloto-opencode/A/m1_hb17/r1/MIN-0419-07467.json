@@ -1,0 +1,76 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07467",
+ "ids": [
+  "MIN-0419-07467"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "2e958fbf28519c6488a4ce41bc4273fb0835cf2a6093969230072c1b4c4f7fab",
+ "bytes_prompt": 2133,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 53.692,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 756,
+    "output": 90,
+    "reasoning": 642,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000448,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-07467\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Le atrae ahorrar, pero desconfía de un mensaje vago sin detalles; prefiere verificar antes de actuar y no comparte sin información clara.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 7.173,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797123018624,\"sessionID\":\"\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNREFUSED: Unable to connect. Is the computer able to access the url?\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 3,
+   "segundos": 11.596,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1140,
+    "output": 97,
+    "reasoning": 0,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00016506,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-07467\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Le interesa el ahorro y la claridad, pero su alto escepticismo y cautela la frenan; preferiría revisar los detalles y la privacidad antes de probar algo.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  }
+ ],
+ "reintentos": 2,
+ "fallo": true,
+ "items": [],
+ "faltantes": [
+  "MIN-0419-07467"
+ ],
+ "invalidos": [],
+ "extras": []
+}

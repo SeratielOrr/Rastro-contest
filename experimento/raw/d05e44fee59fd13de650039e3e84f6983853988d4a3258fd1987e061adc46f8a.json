@@ -1,0 +1,118 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "d05e44fee59fd13de650039e3e84f6983853988d4a3258fd1987e061adc46f8a",
+ "condicion": "E",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-00072",
+ "ids": [
+  "MIN-0419-00072"
+ ],
+ "modelo_pedido": "subq-snap-1.3",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": null,
+ "sha256_usuario": null,
+ "sha256_estado_snap": "6e61bdb71a883058dfc1e2d6883b021bc243eef5937fb46d347bd4280e9e5a01",
+ "params": null,
+ "response_format": null,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:51.151Z",
+   "segundos": 1.988,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": null,
+   "error": null,
+   "validacion": null,
+   "finish_reason": null,
+   "usage": {
+    "input_tokens": 578,
+    "output_tokens": 0
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "input_tokens": 578,
+  "output_tokens": 0
+ },
+ "estado_final": "ok",
+ "answers": {
+  "reaction": {
+   "type": "choice",
+   "choice": "read_silent",
+   "probabilities": {
+    "share": 0.09609073400497437,
+    "comment_support": 0.27958571910858154,
+    "comment_critique": 0.030129803344607353,
+    "ignore": 0.15394200384616852,
+    "read_silent": 0.4402517080307007
+   },
+   "confidence": 0.3003146350383758
+  },
+  "would_share": {
+   "type": "noul",
+   "noul": 0.15497490763664246
+  },
+  "sentiment": {
+   "type": "score",
+   "score": 2.539260432124138,
+   "legend": {
+    "0": "Muy negativo",
+    "1": "Negativo",
+    "2": "Neutral",
+    "3": "Positivo",
+    "4": "Muy positivo"
+   },
+   "probabilities": {
+    "0": 0.011268029920756817,
+    "1": 0.1381291300058365,
+    "2": 0.2660617530345917,
+    "3": 0.4691566526889801,
+    "4": 0.11538445949554443
+   },
+   "confidence": 0.4237428647466004
+  },
+  "intent": {
+   "type": "noul",
+   "noul": 0.9835848808288574
+  }
+ },
+ "decision": {
+  "ok": true,
+  "reaction": "comment_support",
+  "p_reaction": {
+   "share": 0.09609073400497437,
+   "comment_support": 0.27958571910858154,
+   "comment_critique": 0.030129803344607353,
+   "ignore": 0.15394200384616852,
+   "read_silent": 0.4402517080307007
+  },
+  "reaction_moda": "read_silent",
+  "p_would_share": 0.15497490763664246,
+  "would_share": false,
+  "p_sentiment": {
+   "0": 0.2660617530345917,
+   "1": 0.4691566526889801,
+   "2": 0.11538445949554443,
+   "-2": 0.011268029920756817,
+   "-1": 0.1381291300058365
+  },
+  "sentiment": 1,
+  "sentiment_esperado": 0.5392604321241379,
+  "intent": 0.9835848808288574,
+  "u_muestreo": {
+   "reaction": 0.18283008659485067,
+   "would_share": 0.1657762398674627,
+   "sentiment": 0.5766371685959912
+  }
+ },
+ "modelo_devuelto": "subq-snap-1.3",
+ "usage_final": {
+  "input_tokens": 578,
+  "output_tokens": 0
+ }
+}

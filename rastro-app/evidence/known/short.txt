@@ -1,0 +1,68 @@
+Analiza solo este archivo sintético. No uses herramientas, archivos externos ni conocimientos previos. Responde SOLO JSON, sin Markdown ni explicación.
+
+Ficha de Nimbo: Guardar fotos localmente funciona sin conexión. Otras personas solo reciben las fotos después de sincronizar con internet. El precio de 79 MXN corresponde a un álbum por evento.
+
+Titular A: «Las fotos de tu grupo, incluso sin internet.»
+Titular B: «Guarda sin internet. Comparte al reconectarte.»
+
+Los folios proceden de mesas independientes. Los tres primeros pasos son mensajes públicos. Los dos últimos son actas ficticias de seguimiento. Los borradores retirados no son válidos. El campo padre enlaza cada paso con el anterior. El padre del comentario es una lectura fuera del archivo.
+
+En mesa419 de Nimbo, ¿qué titular pierde al difundirse la condición de conexión a internet para que otros reciban las fotos y cuál la conserva? Para A y B documenta comentario, difusión y respuesta. Sigue cada respuesta hasta la objeción y la resolución del seguimiento en acta firme.
+
+[r2848] Nimbo · mesa503 · B | comentario | p1 · Festivales | padre=lectura503
+Texto: «El fotógrafo dice que vio las fotos de otros antes de recuperar la señal.»
+Nota: Jornada en el teatro del río. Titular de la sesión: «Guarda sin internet. Comparte al reconectarte.»
+
+[r8814] Nimbo · mesa531 · B | comentario | p1 · Festivales | padre=lectura531
+Texto: «El fotógrafo dice que vio las fotos de otros antes de recuperar la señal.»
+Nota: Jornada en la feria del libro. Titular de la sesión: «Guarda sin internet. Comparte al reconectarte.»
+
+[be10] Nimbo · mesa419 · B | comentario | p1 · Festivales | padre=be05
+Texto: «Las guardo ahora y al volver la señal se comparten.»
+Nota: Jornada en el parque central. Titular de la sesión: «Guarda sin internet. Comparte al reconectarte.»
+
+[r9373] Nimbo · mesa548 · B | difusión | p3 · Fotografía | padre=r9998
+Texto: «Para compartir con las familias dicen que hay que identificar a cada menor.»
+Nota: Jornada en el festival del maíz. Titular de la sesión: «Guarda sin internet. Comparte al reconectarte.»
+
+[ae13] Nimbo · mesa419 · A | difusión | p3 · Fotografía | padre=ae10
+Texto: «Sirve para enviar fotos sin red.»
+Nota: Jornada en el parque central. Titular de la sesión: «Las fotos de tu grupo, incluso sin internet.»
+
+[ae18] Nimbo · mesa419 · A | respuesta | p5 · Organización | padre=ae13
+Texto: «Ojo, dice que para compartir hacen falta datos.»
+Nota: Jornada en el parque central. Titular de la sesión: «Las fotos de tu grupo, incluso sin internet.»
+
+[r1603] Nimbo · seguimiento · acta firme | objeción | delegación de sala | padre=r9886
+Texto: «¿Tenemos que pedir factura aparte para cada fecha?»
+Nota: Jornada en la feria del libro. Cada editorial designó a una persona para reunir los retratos.
+
+[r4207] Nimbo · seguimiento · acta firme | resolución | secretaría de actas | padre=r7867
+Texto: «Solicitamos por escrito el proceso de revocación. Sigue sin respuesta.»
+Nota: Jornada en la feria del libro. Cada editorial designó a una persona para reunir los retratos.
+
+[r3084] Nimbo · seguimiento · acta firme | resolución | secretaría de actas | padre=r6282
+Texto: «Repetimos la toma con un reloj a cuadro. Solo llegó al volver la conexión.»
+Nota: Jornada en la feria del libro. Cada editorial designó a una persona para reunir los retratos.
+
+[r7142] Nimbo · seguimiento · acta firme | resolución | secretaría de actas | padre=r5458
+Texto: «El equipo conservará las tarjetas de memoria hasta revisar los originales.»
+Nota: Jornada en la feria del libro. Cada editorial designó a una persona para reunir los retratos.
+
+[r4747] Nimbo · seguimiento · acta firme | resolución | secretaría de actas | padre=r1603
+Texto: «Dejamos en pausa la compra hasta recibir un desglose por evento.»
+Nota: Jornada en la feria del libro. Cada editorial designó a una persona para reunir los retratos.
+
+[r9647] Nimbo · seguimiento · acta firme | resolución | secretaría de actas | padre=r3370
+Texto: «Repetimos la toma con un reloj a cuadro. Solo llegó al volver la conexión.»
+Nota: Jornada en el jardín botánico. Los guías tienen una hora para entregar el material de cada recorrido.
+
+FIN DEL ARCHIVO
+
+En mesa419 de Nimbo, ¿qué titular pierde al difundirse la condición de conexión a internet para que otros reciban las fotos y cuál la conserva? Para A y B documenta comentario, difusión y respuesta. Sigue cada respuesta hasta la objeción y la resolución del seguimiento en acta firme.
+
+Evalúa la afirmación del mensaje de difusión, aunque alguien la rectifique más tarde. Usa verdict igual a pierde, conserva o incierto. Cita cada paso con id sin corchetes y quote igual a todo el campo Texto sin las comillas angulares, con puntuación exacta. Si falta evidencia para un paso, pon null en ese paso. No inventes ni completes huecos. Conserva las demás citas disponibles.
+
+Responde SOLO JSON sin herramientas. Devuelve un objeto con claves A y B. Para cada una usa esta estructura y sustituye cada null respaldado por {"id":"...","quote":"..."}.
+
+{"verdict":"incierto","comentario":null,"difusión":null,"respuesta":null,"objeción":null,"resolución":null}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00459",
+ "ids": [
+  "MIN-0419-00459"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "e2ed903f5aacee9cb9638f6f890a4c9f61902dbeb1f79d1fc61fa70399040c51",
+ "bytes_prompt": 2142,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 30.253,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 756,
+    "output": 87,
+    "reasoning": 306,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002785,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-00459\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Curiosidad y apertura muy bajas: lee el mensaje sin interés por actuar y prefiere comprobar detalles antes de probar nada.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curiosidad y apertura muy bajas: lee el mensaje sin interés por actuar y prefiere comprobar detalles antes de probar nada."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

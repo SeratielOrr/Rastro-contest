@@ -1,0 +1,26 @@
+{
+  "name": "retrieval",
+  "provider": "subq",
+  "model": "subq-savant-1.4",
+  "client": "OpenCode 2.5.1",
+  "durationSeconds": 27.71,
+  "parts": [
+    "step_start",
+    "text",
+    "step_finish"
+  ],
+  "sha256_stdin": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+  "exit": 0,
+  "estimatedUSD": 0.00273486,
+  "tokens": {
+    "input": 12513,
+    "output": 299,
+    "reasoning": 2663,
+    "cache": {
+      "read": 256,
+      "write": 0
+    }
+  },
+  "finish": "stop",
+  "sha256_stdout_text": "6261e1d1bb96febc0c469ba1b09acdadc7263fd87ac2420e057b439c938fe792"
+}

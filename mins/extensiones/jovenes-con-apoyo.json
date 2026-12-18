@@ -1,0 +1,24 @@
+{
+ "tipo": "lente",
+ "id": "jovenes-con-apoyo",
+ "descripcion": "Jóvenes que viven con sus padres y reciben al menos un 25 % del disponible típico.",
+ "filtro": {
+  "todos": [
+   {
+    "campo": "edad",
+    "entre": [
+     18,
+     29
+    ]
+   },
+   {
+    "campo": "hogar.rol",
+    "es": "hijo"
+   },
+   {
+    "campo": "fenotipo.apoyo",
+    "mayor_o_igual": 0.25
+   }
+  ]
+ }
+}

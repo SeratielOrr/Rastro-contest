@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "ef75dfdc61d4fe9568d6b65286e1e43f0f493813add8942f1184fe6381c99405",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-08356",
+ "ids": [
+  "MIN-0419-08356"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "22d1eb82fc2a6375b2ee46019d1ebfd0d962e7328172ee7141d9b722d1dafcb5",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "a793e2c1e7e9e2e4ebc807a633a8fb7c1225f2f0fb6a4539d4a4ed94051d0134",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:00.377Z",
+   "segundos": 1.291,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 146,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 83
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 599,
+  "completion_tokens": 146,
+  "total_tokens": 745,
+  "reasoning_tokens": 83,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Lee la publicación con curiosidad, pero su cautela, baja afinidad y alta sensibilidad al precio lo frenan; prefiere observar sin opinar hasta ver una explicación más breve y clara.",
+ "texto": "{\"min_id\": \"MIN-0419-08356\", \"reason\": \"Lee la publicación con curiosidad, pero su cautela, baja afinidad y alta sensibilidad al precio lo frenan; prefiere observar sin opinar hasta ver una explicación más breve y clara.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5yoik_pjrcec",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 599,
+  "completion_tokens": 146,
+  "total_tokens": 745,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 83
+  }
+ }
+}

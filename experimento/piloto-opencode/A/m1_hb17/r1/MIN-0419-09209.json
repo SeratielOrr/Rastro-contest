@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09209",
+ "ids": [
+  "MIN-0419-09209"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "1211c3b4ec35cce1e63f02c054767a4ef339f9f502c841a6ac21e2c020cd7417",
+ "bytes_prompt": 2132,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 11.058,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 93,
+    "reasoning": 302,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00027939999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-09209\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Le interesan herramientas que evalúa y le sirven ejemplos concretos; con alta sensibilidad al precio, probaría el presupuesto de ejemplo antes de pagar 149 MXN.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Le interesan herramientas que evalúa y le sirven ejemplos concretos; con alta sensibilidad al precio, probaría el presupuesto de ejemplo antes de pagar 149 MXN."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

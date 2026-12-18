@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-08356",
+ "ids": [
+  "MIN-0419-08356"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "2dd3f2f35b9aaba7311919d6059008373c62bc77c4f5f4af9903114582c6a4f3",
+ "bytes_prompt": 2126,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 43.201,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 749,
+    "output": 86,
+    "reasoning": 519,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00038379999999999995,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-08356\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.12, \"reason\": \"Le llama la atención el tema, pero la publicación no explica nada; con baja apertura y alta sensibilidad al precio, solo lo lee y pasa.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Le llama la atención el tema, pero la publicación no explica nada; con baja apertura y alta sensibilidad al precio, solo lo lee y pasa."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

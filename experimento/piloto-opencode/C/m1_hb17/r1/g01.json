@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g01",
+ "ids": [
+  "MIN-0419-02795",
+  "MIN-0419-02052",
+  "MIN-0419-01949",
+  "MIN-0419-00383",
+  "MIN-0419-03183",
+  "MIN-0419-02628",
+  "MIN-0419-01331",
+  "MIN-0419-02041",
+  "MIN-0419-00072",
+  "MIN-0419-00261"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "aebb616dac0ac6c787d51d29eb4953d01f64619a75561ba9125d8bea9899a912",
+ "bytes_prompt": 7645,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 45.736,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2601,
+    "output": 815,
+    "reasoning": 3739,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0025435,
+   "errores": [],
+   "texto": "[\n  {\"min_id\": \"MIN-0419-02795\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Le interesa el ahorro y la oferta le encaja, pero su ingreso bajo y el precio la frenan; comenta por presión social.\"},\n  {\"min_id\": \"MIN-0419-02052\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.35, \"reason\": \"Curioso y con ganas de aprender, pide detalles antes de decidir; su disponible limitado frena pagar 149 pesos.\"},\n  {\"min_id\": \"MIN-0419-01949\", \"reaction\": \"share\", \"would_share\": true, \"sentiment\": 2, \"intent\": 0.6, \"reason\": \"Alta presión social y ánimo generoso: comparte la publicación; buena afinidad y precio manejable para su ingreso alto.\"},\n  {\"min_id\": \"MIN-0419-00383\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Máxima sensibilidad al precio con ingreso bajo y pereza dominante; lee sin actuar y difícilmente pagaría 149 pesos.\"},\n  {\"min_id\": \"MIN-0419-03183\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.45, \"reason\": \"Muy curiosa y abierta pero escéptica: duda de la app sin detalles; el precio no la frena, la falta de prueba.\"},\n  {\"min_id\": \"MIN-0419-02628\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"Prefiere comprobar detalles; comenta con interés moderado, aunque el precio y su disponible limitado lo frenan.\"},\n  {\"min_id\": \"MIN-0419-01331\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.03, \"reason\": \"Curiosidad casi nula y pereza dominante: no presta atención al mensaje ni a la oferta.\"},\n  {\"min_id\": \"MIN-0419-02041\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Curiosa pero escéptica y con poca presión social: lee, prefiere verificar por su cuenta y no interactúa públicamente.\"},\n  {\"min_id\": \"MIN-0419-00072\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.6, \"reason\": \"Afinidad alta, bajo escepticismo y precio poco relevante: muestra interés y probablemente pruebe el presupuesto de ejemplo.\"},\n  {\"min_id\": \"MIN-0419-00261\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptica y de apertura mínima: critica la vaguedad del mensaje; difícil que pague sin una explicación clara.\"}\n]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le interesa el ahorro y la oferta le encaja, pero su ingreso bajo y el precio la frenan; comenta por presión social."
+  },
+  {
+   "min_id": "MIN-0419-02052",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Curioso y con ganas de aprender, pide detalles antes de decidir; su disponible limitado frena pagar 149 pesos."
+  },
+  {
+   "min_id": "MIN-0419-01949",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.6,
+   "reason": "Alta presión social y ánimo generoso: comparte la publicación; buena afinidad y precio manejable para su ingreso alto."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Máxima sensibilidad al precio con ingreso bajo y pereza dominante; lee sin actuar y difícilmente pagaría 149 pesos."
+  },
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Muy curiosa y abierta pero escéptica: duda de la app sin detalles; el precio no la frena, la falta de prueba."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Prefiere comprobar detalles; comenta con interés moderado, aunque el precio y su disponible limitado lo frenan."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.03,
+   "reason": "Curiosidad casi nula y pereza dominante: no presta atención al mensaje ni a la oferta."
+  },
+  {
+   "min_id": "MIN-0419-02041",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curiosa pero escéptica y con poca presión social: lee, prefiere verificar por su cuenta y no interactúa públicamente."
+  },
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Afinidad alta, bajo escepticismo y precio poco relevante: muestra interés y probablemente pruebe el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptica y de apertura mínima: critica la vaguedad del mensaje; difícil que pague sin una explicación clara."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

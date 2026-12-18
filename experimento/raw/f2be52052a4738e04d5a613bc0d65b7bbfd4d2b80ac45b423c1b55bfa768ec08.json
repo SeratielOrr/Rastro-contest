@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "f2be52052a4738e04d5a613bc0d65b7bbfd4d2b80ac45b423c1b55bfa768ec08",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-02532",
+ "ids": [
+  "MIN-0419-02532"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "051d647154ce3fa29aa04cbb09febe7d96a7756ae0a58d85d4655bbcfed55f3f",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "5b4835d19835b38588f68afd5094f15385f742e091267ad1fbeeadbc39ac2f16",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:31.907Z",
+   "segundos": 1.844,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 123,
+    "total_tokens": 688,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 71
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 565,
+  "completion_tokens": 123,
+  "total_tokens": 688,
+  "reasoning_tokens": 71,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Con escepticismo muy alto y curiosidad baja, desconfía del mensaje «Ahorro garantizado» y no le presta atención.",
+ "texto": "{\"min_id\": \"MIN-0419-02532\", \"reason\": \"Con escepticismo muy alto y curiosidad baja, desconfía del mensaje «Ahorro garantizado» y no le presta atención.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zd9r_0zn9ul",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 565,
+  "completion_tokens": 123,
+  "total_tokens": 688,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 71
+  }
+ }
+}

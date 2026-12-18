@@ -1,0 +1,121 @@
+{
+ "puerta": {
+  "1.1|original": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.957,
+   "N6": 0,
+   "M4c": 0.786,
+   "umbral": 0.73,
+   "K": 1,
+   "A": 76,
+   "CA": 0.77,
+   "indice": 0.645,
+   "CA_menos_indice_ic95": [
+    0.079,
+    0.173
+   ],
+   "pasa": true
+  },
+  "1.1|replica": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.919,
+   "N6": 0,
+   "M4c": 0.683,
+   "umbral": 0.656,
+   "K": 1,
+   "A": 76,
+   "CA": 0.777,
+   "indice": 0.59,
+   "CA_menos_indice_ic95": [
+    0.122,
+    0.248
+   ],
+   "pasa": true
+  },
+  "1.1b|original": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.973,
+   "N6": 0,
+   "M4c": 0.773,
+   "umbral": 0.705,
+   "K": 1,
+   "A": 76,
+   "CA": 0.778,
+   "indice": 0.633,
+   "CA_menos_indice_ic95": [
+    0.099,
+    0.192
+   ],
+   "pasa": true
+  },
+  "1.1b|replica": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.89,
+   "N6": 0,
+   "M4c": 0.663,
+   "umbral": 0.614,
+   "K": 1,
+   "A": 73,
+   "CA": 0.795,
+   "indice": 0.604,
+   "CA_menos_indice_ic95": [
+    0.125,
+    0.265
+   ],
+   "pasa": true
+  }
+ },
+ "reacciones": {
+  "original": {
+   "mins": 100,
+   "reaccion_cambia": 4,
+   "snap_mueve_media": 0.023
+  },
+  "replica": {
+   "mins": 100,
+   "reaccion_cambia": 8,
+   "snap_mueve_media": 0.029
+  }
+ },
+ "poblacion": {
+  "1.1": {
+   "escolaridad_edad_mae": 7.1,
+   "posgrado_18_21": 25,
+   "superior_o_mas_60": 22.1,
+   "ingreso_mediano_min": 10794,
+   "hogares_por_zona": {
+    "1_bajo": 15.9,
+    "2_medio_bajo": 44.7,
+    "3_medio_alto": 23.2,
+    "4_alto": 16.2
+   },
+   "medir_11": "7 de 10",
+   "medir_11_fallan": [
+    "zona por lugar y decil = ENIGH 2024 (error absoluto medio <  · error medio 3 puntos en 48 celdas",
+    "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (c · 13 celdas; la más lejana ciudad_chica 1_bajo a 6.4 puntos",
+    "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos ( · error medio 1.3 puntos en 96 celdas; la más lejana 1_bajo 18-29 tiktok a 5.4"
+   ]
+  },
+  "1.1b": {
+   "escolaridad_edad_mae": 1,
+   "posgrado_18_21": 0,
+   "superior_o_mas_60": 12.1,
+   "ingreso_mediano_min": 10752,
+   "hogares_por_zona": {
+    "1_bajo": 14.7,
+    "2_medio_bajo": 45.7,
+    "3_medio_alto": 25.1,
+    "4_alto": 14.6
+   },
+   "medir_11": "8 de 10",
+   "medir_11_fallan": [
+    "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexio · genotipos.jsonl DISTINTO, fenotipos.jsonl DISTINTO, hogares.jsonl DISTINTO, grupos.jsonl D",
+    "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos ( · error medio 1.4 puntos en 96 celdas; la más lejana 1_bajo 18-29 tv a 8.1"
+   ]
+  }
+ }
+}

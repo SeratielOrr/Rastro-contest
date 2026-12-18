@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-03660",
+ "ids": [
+  "MIN-0419-03660"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "72a3bcaa6fc5734f6940c2e554c98c0e2695d586f2f161e321d9e2b222b243cf",
+ "bytes_prompt": 2141,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 93.481,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 72,
+    "reasoning": 427,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003316,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-03660\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.72,\"reason\":\"Le interesa practicar un presupuesto y el precio le resulta accesible; prefiere revisar detalles antes de compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03660",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.72,
+   "reason": "Le interesa practicar un presupuesto y el precio le resulta accesible; prefiere revisar detalles antes de compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

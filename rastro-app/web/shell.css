@@ -1,0 +1,367 @@
+/* Barra común de Rastro y tokens compartidos por las dos lentes (Historia y Ciudad). */
+:root {
+	--rastro-paper: #faf9f3;
+	--rastro-ink: #182e2b;
+	--rastro-teal: #08695f;
+	--rastro-line: #d6e1d9;
+	--rastro-dim: #4b625b;
+	--rastro-mint: #e1f0e8;
+	--rastro-amber: #9b4c07;
+	--rastro-soft: #f5e9cf;
+	--rastro-crit: #a2342b;
+	--rastro-focus: #d0891c;
+	--rastro-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+	--rastro-mono: "IBM Plex Mono", Consolas, monospace;
+	--rastro-title: Fraunces, Georgia, serif;
+	--sh-h: 2.75rem;
+}
+.sh-bar {
+	position: relative;
+	z-index: 30;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem 1rem;
+	min-height: var(--sh-h);
+	padding: 0.25rem clamp(0.6rem, 1.6vw, 2rem);
+	background: var(--rastro-ink);
+	color: #f4f7f2;
+	font: 500 0.95rem / 1.2 var(--rastro-sans);
+	box-sizing: border-box;
+}
+.sh-bar *,
+.sh-legend * {
+	box-sizing: border-box;
+}
+.sh-bar a {
+	color: inherit;
+	text-decoration: none;
+}
+.sh-bar :focus-visible,
+.sh-legend :focus-visible,
+.sh-skip:focus-visible {
+	outline: 3px solid var(--rastro-focus);
+	outline-offset: 2px;
+	border-radius: 0.3rem;
+}
+.sh-sr {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+.sh-skip {
+	position: absolute;
+	left: 0.5rem;
+	top: -3rem;
+	z-index: 40;
+	padding: 0.4rem 0.8rem;
+	background: #fffef8;
+	color: var(--rastro-ink);
+	border-radius: 0.3rem;
+}
+.sh-skip:focus {
+	top: 0.3rem;
+}
+.sh-nav {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	min-width: 0;
+	flex: 1 1 auto;
+}
+.sh-id {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	font: 700 1.15rem / 1 var(--rastro-title);
+	letter-spacing: -0.03em;
+	flex: none;
+}
+.sh-id img {
+	filter: brightness(0) invert(1);
+}
+.sh-rooms {
+	display: flex;
+	gap: 0.15rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	overflow-x: auto;
+	scrollbar-width: none;
+	min-width: 0;
+}
+.sh-room,
+.sh-lens,
+.sh-lang {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.25rem;
+	padding: 0 0.6rem;
+	border-radius: 0.35rem;
+	white-space: nowrap;
+}
+.sh-room:hover,
+.sh-lens:hover,
+.sh-lang:hover {
+	background: #ffffff1f;
+}
+.sh-room[aria-current="page"] {
+	background: #fffef8;
+	color: var(--rastro-ink);
+	font-weight: 700;
+}
+.sh-lenses {
+	display: flex;
+	align-items: center;
+	gap: 0.1rem;
+	padding: 0.15rem;
+	border: 1px solid #ffffff55;
+	border-radius: 0.45rem;
+	flex: none;
+}
+.sh-lens {
+	min-height: 2rem;
+}
+.sh-lens[aria-current="page"] {
+	background: var(--rastro-teal);
+	color: #fff;
+	font-weight: 700;
+}
+.sh-help {
+	min-width: 2rem;
+	min-height: 2rem;
+	padding: 0;
+	border: 1px solid #ffffff55;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	font: 700 0.9rem / 1 var(--rastro-sans);
+	cursor: pointer;
+	margin-left: 0.2rem;
+}
+.sh-tools {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	flex: none;
+}
+.sh-run {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	font-size: 0.85rem;
+	color: #d7e3dc;
+}
+.sh-run select {
+	max-width: 12rem;
+	min-height: 2rem;
+	padding: 0 0.4rem;
+	border: 1px solid #ffffff55;
+	border-radius: 0.35rem;
+	background: #23403b;
+	color: #fff;
+	font: inherit;
+}
+.sh-langs {
+	display: inline-flex;
+	gap: 0.1rem;
+}
+.sh-lang {
+	min-height: 2rem;
+	padding: 0 0.45rem;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #d7e3dc;
+}
+.sh-lang[aria-current="true"] {
+	background: #fffef8;
+	color: var(--rastro-ink);
+}
+.sh-synth-short {
+	display: none;
+}
+.sh-synth {
+	padding: 0.2rem 0.5rem;
+	border-radius: 1rem;
+	background: var(--rastro-soft);
+	color: #6b3606;
+	font-size: 0.8rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+/* Leyenda de las dos lentes */
+.sh-legend {
+	position: fixed;
+	z-index: 35;
+	top: calc(var(--sh-h) + 0.5rem);
+	left: 50%;
+	transform: translateX(-50%);
+	width: min(44rem, calc(100vw - 1rem));
+	max-height: calc(100dvh - var(--sh-h) - 1rem);
+	overflow: auto;
+	padding: 1rem 1.2rem;
+	background: #fffef8;
+	color: var(--rastro-ink);
+	border: 1px solid var(--rastro-line);
+	border-radius: 0.6rem;
+	box-shadow: 0 10px 30px #182e2b40;
+	font: 500 1rem / 1.4 var(--rastro-sans);
+}
+.sh-legend h2 {
+	margin: 0 0 0.6rem;
+	font: 700 1.25rem / 1.2 var(--rastro-title);
+}
+.sh-legend h3 {
+	margin: 0 0 0.3rem;
+	font-size: 1rem;
+}
+.sh-legend p {
+	margin: 0 0 0.4rem;
+	color: var(--rastro-dim);
+}
+.sh-legend a {
+	color: var(--rastro-teal);
+	font-weight: 700;
+}
+.sh-legend-cols {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1rem;
+}
+.sh-legend-close {
+	margin-top: 0.8rem;
+	min-height: 2.25rem;
+	padding: 0 1rem;
+	border: 0;
+	border-radius: 0.35rem;
+	background: var(--rastro-teal);
+	color: #fff;
+	font: 700 0.95rem var(--rastro-sans);
+	cursor: pointer;
+}
+/* Aviso "texto original en español" para datos que no se traducen */
+.sh-source-note {
+	font-size: 0.75rem;
+	color: var(--rastro-dim);
+	font-style: italic;
+}
+/* Página de las salas nuevas */
+body[data-shell-page] {
+	margin: 0;
+	min-height: 100vh;
+	background: var(--rastro-paper);
+	color: var(--rastro-ink);
+	font: 500 1rem / 1.4 var(--rastro-sans);
+}
+.sh-page {
+	display: block;
+	padding: clamp(1rem, 3vw, 2.5rem);
+	outline: none;
+}
+.sh-placeholder {
+	max-width: 40rem;
+	margin: 2rem auto;
+	padding: 1.5rem;
+	border: 1px dashed var(--rastro-line);
+	border-radius: 0.6rem;
+	background: #fffef8;
+}
+.sh-placeholder h1 {
+	margin: 0 0 0.5rem;
+	font: 700 1.8rem / 1.1 var(--rastro-title);
+}
+.sh-placeholder p {
+	margin: 0.3rem 0;
+	color: var(--rastro-dim);
+}
+/* Tableta: el selector de corrida se acorta */
+@media (max-width: 70rem) {
+	.sh-run-label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+	}
+	.sh-run select {
+		max-width: 8rem;
+	}
+	.sh-synth-long {
+		display: none;
+	}
+	.sh-synth-short {
+		display: inline;
+	}
+}
+/* Teléfono: dos filas fijas (salas arriba; lente, corrida e idioma abajo). */
+@media (max-width: 52rem) {
+	:root {
+		--sh-h: 5.6rem;
+	}
+	.sh-bar {
+		flex-wrap: wrap;
+		align-content: center;
+		min-height: var(--sh-h);
+		padding: 0.2rem 0.4rem;
+		gap: 0.2rem 0.3rem;
+	}
+	.sh-nav {
+		flex: 1 0 100%;
+		gap: 0.4rem;
+	}
+	.sh-id {
+		font-size: 1rem;
+	}
+	.sh-room {
+		padding: 0 0.45rem;
+		font-size: 0.9rem;
+	}
+	.sh-lenses {
+		order: 2;
+	}
+	.sh-tools {
+		order: 3;
+		margin-left: auto;
+		gap: 0.25rem;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		min-width: 0;
+	}
+	.sh-lens,
+	.sh-lang {
+		min-height: 1.9rem;
+		padding: 0 0.35rem;
+		font-size: 0.85rem;
+	}
+	.sh-lenses {
+		padding: 0.1rem;
+	}
+	.sh-lang {
+		min-height: 1.9rem;
+	}
+	.sh-help {
+		min-width: 1.8rem;
+		min-height: 1.8rem;
+	}
+	.sh-run select {
+		max-width: 4.8rem;
+		min-height: 1.9rem;
+		font-size: 0.8rem;
+	}
+	.sh-synth {
+		font-size: 0.72rem;
+		padding: 0.15rem 0.4rem;
+	}
+	.sh-legend-cols {
+		grid-template-columns: 1fr;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.sh-bar *,
+	.sh-legend * {
+		transition: none !important;
+		animation: none !important;
+	}
+}

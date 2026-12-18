@@ -1,0 +1,279 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Propuesta 236 (lo que ofrece y lo que pide un anuncio)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "ofrece",
+  "pide",
+  "mensaje"
+ ],
+ "properties": {
+  "ofrece": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "dinero",
+    "tiempo",
+    "energia",
+    "estatus"
+   ],
+   "properties": {
+    "dinero": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "tiempo": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "energia": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "estatus": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "pide": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "dineroMXN",
+    "tiempoMin",
+    "energia",
+    "riesgo"
+   ],
+   "properties": {
+    "dineroMXN": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "tiempoMin": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "energia": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "riesgo": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "mensaje": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "claridad",
+    "prueba",
+    "presion",
+    "temas"
+   ],
+   "properties": {
+    "claridad": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "prueba": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "presion": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "number"
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    },
+    "temas": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "valor",
+      "cita"
+     ],
+     "properties": {
+      "valor": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "cita": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "x-rangos": {
+  "ofrece.*": [
+   0,
+   1
+  ],
+  "pide.dineroMXN": [
+   0,
+   1000000
+  ],
+  "pide.tiempoMin": [
+   0,
+   10080
+  ],
+  "pide.energia": [
+   0,
+   1
+  ],
+  "pide.riesgo": [
+   0,
+   1
+  ],
+  "mensaje.claridad": [
+   0,
+   1
+  ],
+  "mensaje.prueba": [
+   0,
+   1
+  ],
+  "mensaje.presion": [
+   0,
+   1
+  ]
+ },
+ "x-cita": "Fragmento literal del texto del anuncio en que se basa el número. Cadena vacía = inferido (se guarda como null)."
+}

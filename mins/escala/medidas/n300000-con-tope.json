@@ -1,0 +1,40 @@
+{
+ "n": 300000,
+ "reglas": "1.1",
+ "sin_tope": false,
+ "max_old_space_MB": null,
+ "node": "v24.12.0",
+ "comando": "node mins/escala/probe.mjs --n 300000 --etiqueta con-tope --sin-medir",
+ "segundos_total": 0.4,
+ "segundos_construccion": 0.4,
+ "memoria_pico_MB": 69,
+ "fallo": {
+  "etapa": "mundo",
+  "salida": 1,
+  "error": "    at validate (mins/escala/salidas/n300000-con-tope/raiz/rastro-app/src/world/generator.ts:36:9)\r\n    at makeWorld (mins/escala/salidas/n300000-con-tope/raiz/rastro-app/src/world/generator.ts:115:2)\r\n    at generarMundo (mins/escala/salidas/n300000-con-tope/raiz/mins/scripts/mundo.mjs:13:16)\r\n    at mins/escala/salidas/n300000-con-tope/raiz/mins/scripts/mundo.mjs:30:16\r\n\r\nNode.js v24.12.0"
+ },
+ "etapas": [
+  {
+   "id": "mundo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/mundo.mjs",
+   "segundos": 0.4,
+   "salida": 1,
+   "senal": null,
+   "memoria_pico_MB": 69,
+   "heap_final_MB": 9,
+   "stderr": "    at validate (mins/escala/salidas/n300000-con-tope/raiz/rastro-app/src/world/generator.ts:36:9)\r\n    at makeWorld (mins/escala/salidas/n300000-con-tope/raiz/rastro-app/src/world/generator.ts:115:2)\r\n    at generarMundo (mins/escala/salidas/n300000-con-tope/raiz/mins/scripts/mundo.mjs:13:16)\r\n    at mins/escala/salidas/n300000-con-tope/raiz/mins/scripts/mundo.mjs:",
+   "stdout": ""
+  }
+ ],
+ "bytes_jsonl": 0,
+ "archivos": [
+  {
+   "archivo": "muestra-100/genotipos.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "pruebas": {},
+ "celdas_raras": null,
+ "igual_al_repo": null
+}

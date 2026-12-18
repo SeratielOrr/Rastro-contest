@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-03522",
+ "ids": [
+  "MIN-0419-03522"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "84e7bc4dd687b5423f190eb2dff8f46d6650f70f80484702c09630faa8b567fe",
+ "bytes_prompt": 2134,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 98.002,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 96,
+    "reasoning": 493,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000376,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-03522\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.42, \"reason\": \"Escéptico y poco abierto: el mensaje vago no le convence; probablemente critique que no expliquen qué es la app, aunque el tema de hábitos le interese.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.42,
+   "reason": "Escéptico y poco abierto: el mensaje vago no le convence; probablemente critique que no expliquen qué es la app, aunque el tema de hábitos le interese."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

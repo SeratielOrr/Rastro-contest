@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "58d55bf563976e7142b2cc53ed82c5d569f0955e3bf396e4d5f6ef49ed00b51c",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09090",
+ "ids": [
+  "MIN-0419-09090"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "4b2fa1428197f8a3d32380c8c4e68a07693466f1170a2d7bd5d271641d597ec9",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "b0e58adf18f89bab64e5dc44c710f3e9a1b9fe1d01b0846283068ea40e712703",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:44.799Z",
+   "segundos": 2.022,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 76,
+    "total_tokens": 644,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 568,
+  "completion_tokens": 76,
+  "total_tokens": 644,
+  "reasoning_tokens": 14,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Joel evalúa herramientas que recomienda: le interesa la prueba gratuita, pero su baja afinidad con la oferta y su cautela lo llevan a leer sin comentar ni compartir.",
+ "texto": "{\"min_id\": \"MIN-0419-09090\", \"reason\": \"Joel evalúa herramientas que recomienda: le interesa la prueba gratuita, pero su baja afinidad con la oferta y su cautela lo llevan a leer sin comentar ni compartir.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zncv_pgbkh0",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 568,
+  "completion_tokens": 76,
+  "total_tokens": 644,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14
+  }
+ }
+}

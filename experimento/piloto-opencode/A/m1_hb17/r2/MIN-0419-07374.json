@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-07374",
+ "ids": [
+  "MIN-0419-07374"
+ ],
+ "huella": "14d33a0235c216e89539dff4c946b8c145a099a44acca4fdcca7c26ba655a35b",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "f3a9b370c5a046eb7c11665bc25f5316a29127ca6379e17f7c6be02999d46469",
+ "bytes_prompt": 2143,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 11.827,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1135,
+    "output": 88,
+    "reasoning": 443,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00038156,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-07374\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.38, \"reason\": \"Su alto escepticismo y su hábito de comprobar detalles lo llevan a dudar y pedir más información antes de probar la app.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07374",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.38,
+   "reason": "Su alto escepticismo y su hábito de comprobar detalles lo llevan a dudar y pedir más información antes de probar la app."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

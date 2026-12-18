@@ -1,0 +1,69 @@
+{
+ "pruebas": [
+  {
+   "nombre": "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)",
+   "pasa": false,
+   "detalle": "genotipos.jsonl DISTINTO, fenotipos.jsonl DISTINTO, hogares.jsonl DISTINTO, grupos.jsonl DISTINTO"
+  },
+  {
+   "nombre": "posición de los ocupados con pago = ENIGH 2024 (fuente de la ocupación de los Mins) ±5 puntos",
+   "pasa": true,
+   "detalle": "asalariado 75.9 (ENIGH 77, ENOE 68.4); empleador 9.2 (ENIGH 8.9, ENOE 6.2); por_su_cuenta 14.9 (ENIGH 13.8, ENOE 22.2); sin pago 2.5 de todos los ocupados (ENOE 3.2)"
+  },
+  {
+   "nombre": "ningún Min gana (ingreso equivalente ENOE) más que el tope p99 de su oficio",
+   "pasa": true,
+   "detalle": "0 de 6274 sobre el tope; marcados «sobre el tope»: 0"
+  },
+  {
+   "nombre": "ingreso del Min más alto → mediana de su oficio más alta (ρ > 0.3)",
+   "pasa": true,
+   "detalle": "ρ de Spearman = 0.632"
+  },
+  {
+   "nombre": "ejemplo de Alan: ningún trabajador de limpieza (SINCO 962) está en el 1 % de ingreso de los Mins",
+   "pasa": true,
+   "detalle": "166 Mins de limpieza; el que más gana: 38,125 MXN; tope ENOE del oficio (asalariado): 23,005"
+  },
+  {
+   "nombre": "reparto por sector = ENOE ±3 puntos en cada sector",
+   "pasa": true,
+   "detalle": "peor: Comercio al por menor 15.4 (ENOE 16.9); Otros servicios (excepto gobierno) 10.8 (ENOE 9.6); Construcción 9 (ENOE 8.1)"
+  },
+  {
+   "nombre": "Mins por estado dentro de cada lugar = Censo 2020 (error absoluto medio < 1 punto)",
+   "pasa": true,
+   "detalle": "error medio 0.32 puntos; 32 estados con Mins: 32"
+  },
+  {
+   "nombre": "parte que siente insegura su colonia = ENVIPE 2026 por lugar ±4 puntos",
+   "pasa": true,
+   "detalle": "cdmx 45.4 (ENVIPE 45.1); ciudad_grande 38.1 (ENVIPE 39); ciudad_chica 35.2 (ENVIPE 34.3); rural 26.4 (ENVIPE 26.4)"
+  },
+  {
+   "nombre": "colonia segura → insegura → sube la parte que dejó de comprar en línea",
+   "pasa": true,
+   "detalle": "segura 20.3 %, insegura 32.1 % (ENVIPE nacional 21.1 y 30.7)"
+  },
+  {
+   "nombre": "hábitos por miedo (comprar en línea, salir de noche, efectivo) = ENVIPE 2026 nacional ±3 puntos (sin peso por edad)",
+   "pasa": true,
+   "detalle": "dejo_comprar_en_linea 24.5 (ENVIPE 24.6); dejo_salir_noche 43.4 (ENVIPE 44.7); dejo_efectivo 42.7 (ENVIPE 43.1)"
+  },
+  {
+   "nombre": "todo asalariado está en un centro; todo hogar con menores en una escuela si hay maestros en su lugar; todo hogar tiene tienda",
+   "pasa": true,
+   "detalle": "asalariados sin centro 0; hogares con menores sin escuela 0; sin tienda 0; centros 1603, escuelas 38"
+  },
+  {
+   "nombre": "con las capas de trabajo, escuela y comercio → suben los contactos por Min frente a 0.9",
+   "pasa": true,
+   "detalle": "aristas 0.9 (hogar y grupo): 52298; nuevas 1.0: 37273 (trabajo 9846, jefe 1133, comercio 10283, salud 5142, escuela 10869); contactos por Min: 5.23 → 12.68"
+  },
+  {
+   "nombre": "la capa 1.0 es determinista (dos construcciones, mismo sha256)",
+   "pasa": true,
+   "detalle": "d4a1f3a7e02a362a"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-06870",
+ "ids": [
+  "MIN-0419-06870"
+ ],
+ "huella": "bc98d583fd7fb0adc0314c2b077de172985adad26346028f541d6a0ef6949990",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4021b04ea7fb3adcdba15688039ccf6397fafa6281260770c435ce7cdbcf50f6",
+ "bytes_prompt": 2129,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 12.751,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 756,
+    "output": 97,
+    "reasoning": 687,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000474,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-06870\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Le interesan el ahorro y la curiosidad, pero prefiere revisar los detalles por su cuenta; su escepticismo y pereza lo frenan de comentar o compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06870",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesan el ahorro y la curiosidad, pero prefiere revisar los detalles por su cuenta; su escepticismo y pereza lo frenan de comentar o compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

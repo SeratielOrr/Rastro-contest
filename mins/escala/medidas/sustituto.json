@@ -1,0 +1,58 @@
+{
+ "advertencia": "Estimación, nunca resultado. Mide cuánto de la respuesta de Snap reproduce una tabla por campos del perfil, en 2,000 Mins apartados.",
+ "mensaje": "m2_anuncioA",
+ "corrida": "mins/corridas-1.0",
+ "ajuste": 8032,
+ "apartados": 1968,
+ "minimo_por_celda": 15,
+ "niveles_usados": {
+  "0": 437,
+  "1": 932,
+  "2": 594,
+  "3": 5
+ },
+ "acierto": {
+  "reaction": 0.395,
+  "hueco": 0.546,
+  "cambio": 0.354
+ },
+ "acierto_linea_base_moda_global": {
+  "reaction": 0.399,
+  "hueco": 0.271,
+  "cambio": 0.289
+ },
+ "MAE_intencion": 0.25,
+ "MAE_intencion_linea_base": 0.308,
+ "MAE_intent_snap": 0.225,
+ "adopcion_por_estrato": {
+  "1": {
+   "n": 404,
+   "adopcion_real": 0.12,
+   "adopcion_sustituto": 0.125
+  },
+  "2": {
+   "n": 409,
+   "adopcion_real": 0.242,
+   "adopcion_sustituto": 0.25
+  },
+  "3": {
+   "n": 406,
+   "adopcion_real": 0.337,
+   "adopcion_sustituto": 0.311
+  },
+  "4": {
+   "n": 355,
+   "adopcion_real": 0.309,
+   "adopcion_sustituto": 0.341
+  },
+  "5": {
+   "n": 394,
+   "adopcion_real": 0.34,
+   "adopcion_sustituto": 0.359
+  }
+ },
+ "adopcion_total": {
+  "real": 0.268,
+  "sustituto": 0.275
+ }
+}

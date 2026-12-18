@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "605924fae77a28d603c4697e6397d167d959fcff7f5a71856ce16d48f265c0c8",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-07984",
+ "ids": [
+  "MIN-0419-07984"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "68caa305e99627d182b96df9e63891dc6852f9e80731a805cf5f468b07ec0a2f",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:21.790Z",
+   "segundos": 3.696,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 333,
+    "total_tokens": 993,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 241
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 660,
+  "completion_tokens": 333,
+  "total_tokens": 993,
+  "reasoning_tokens": 241,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le llama poco la curiosidad y desconfía de 'ahorro garantizado' sin detalles; prefiere comprobar cifras antes de interesarse."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-07984\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Le llama poco la curiosidad y desconfía de 'ahorro garantizado' sin detalles; prefiere comprobar cifras antes de interesarse.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mbwu_aj2gds",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 660,
+  "completion_tokens": 333,
+  "total_tokens": 993,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 241
+  }
+ }
+}

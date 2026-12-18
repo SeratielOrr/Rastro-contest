@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00072",
+ "ids": [
+  "MIN-0419-00072"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "9335ee59082d27dd206cbaf01e3e0beae15e9bc557c175586ce09d963b51fb11",
+ "bytes_prompt": 2145,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 32.34,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1395,
+    "output": 79,
+    "reasoning": 433,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003955,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.78,\"reason\":\"Le interesa aprender y practicar; con baja desconfianza y buena afinidad, probaría el presupuesto de ejemplo y pediría detalles antes de decidir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.78,
+   "reason": "Le interesa aprender y practicar; con baja desconfianza y buena afinidad, probaría el presupuesto de ejemplo y pediría detalles antes de decidir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

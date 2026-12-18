@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-04033",
+ "ids": [
+  "MIN-0419-04033"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "5fa7fe05a65890975a5ad695342ce67de9c0ff4fb83aab35108a81efa3db48c9",
+ "bytes_prompt": 2136,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 37.605,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 92,
+    "reasoning": 240,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002481,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-04033\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.35, \"reason\": \"Curiosa pero reservada: abriría el enlace para comprobar detalles antes de opinar; su baja presión social y su privacidad la frenan a compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Curiosa pero reservada: abriría el enlace para comprobar detalles antes de opinar; su baja presión social y su privacidad la frenan a compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,49 @@
+{
+  "version": "nimbo-retrieval-1",
+  "question": "¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?",
+  "method": [
+    "BM25 global sobre el texto de cada publicación de ambos mundos, con la pregunta literal una vez por término distinto, sin acentos ni distinción de mayúsculas. k1=1.2, b=0.75. Sin eliminación de palabras frecuentes ni lematización.",
+    "Máximo 12 por mundo. Se priorizan hilos con enlaces públicos. Se parte de la publicación de mayor BM25 aún sin seleccionar y se añaden padres e hijos por distancia hasta agotar su componente o el cupo. Si quedan plazas se repite y al final se completa con mensajes aislados.",
+    "Cada capa se ordena por BM25 descendente con desempate por posición original. Presentación en orden de archivo. Sin filtros por acción, autor, barrio o ronda. Sin consultar respuestas."
+  ],
+  "sourceSha256": "c1a7f940600f90432d9878f219f5ad04813fc2da263ccd3667a797d9d28654bb",
+  "promptSha256": "c6f6fcf9ae992d2ca942d31fb0960d1ba92ce975adda093c7e9b44877e1c0c24",
+  "chars": 7408,
+  "bytes": 7575,
+  "A": {
+    "available": 12,
+    "total": 554,
+    "ids": [
+      "a789",
+      "a17465",
+      "a1032",
+      "a17039",
+      "a19844",
+      "a3570",
+      "a17673",
+      "a3905",
+      "a7378",
+      "a18792",
+      "a15843",
+      "a19671"
+    ]
+  },
+  "B": {
+    "available": 12,
+    "total": 551,
+    "ids": [
+      "b789",
+      "b17424",
+      "b1032",
+      "b17003",
+      "b19790",
+      "b3567",
+      "b17632",
+      "b3900",
+      "b7366",
+      "b18750",
+      "b15812",
+      "b19630"
+    ]
+  }
+}

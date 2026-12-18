@@ -1,0 +1,324 @@
+{
+  "version": "nimbo-lectura-1",
+  "seed": 419,
+  "k": 12,
+  "question": "En mesa419 de Nimbo, ¿qué titular pierde al difundirse la condición de conexión a internet para que otros reciban las fotos y cuál la conserva? Para A y B documenta comentario, difusión y respuesta. Sigue cada respuesta hasta la objeción y la resolución del seguimiento en acta firme.",
+  "method": "BM25, k1=1.2, b=0.75, una consulta literal sin repetir términos, un registro por documento. Empates por posición. Presentación en orden de archivo.",
+  "keySha256": "3f0c1ce9eef1f2571023e55a2cd501af049fb064f6447a37ffb71216d9afd5bf",
+  "limitations": [
+    "Un caso construido, dos hilos públicos de mesa419 y cuatro actas de seguimiento inventadas. Los otros paneles reutilizan guiones. No mide la conducta de personas reales ni el efecto causal de un titular.",
+    "BM25 de una sola pasada, sin expansión por padres ni búsqueda iterativa. Una cadena que carece de fuentes disponibles no puede acreditarse. La diferencia incluye el efecto de la selección de documentos.",
+    "El verificador exige el dictamen y las cinco citas literales por cadena. Una cita exacta en el lugar incorrecto es un falso positivo. Una abstención no lo es. El formato también puede afectar el resultado.",
+    "Los hashes identifican archivos locales, no prueban qué recibió el proveedor. Tamaños en caracteres y bytes UTF-8, sin conteo de tokens ni medición de costo."
+  ],
+  "full": {
+    "chars": 189116,
+    "bytes": 196576,
+    "fragments": 714,
+    "promptSha256": "00a29bc6ada9b001c02c21a82e72cd3f8467ae3cdd494d162f619c44ef3f0c7a",
+    "responseSha256": "99994b4f216f9b6ec51f59495e7b33a56bc6ad615493f6c1c0378fbf12b3915f",
+    "completeChains": 2,
+    "totalChains": 2,
+    "availableChains": 2,
+    "correct": 10,
+    "total": 10,
+    "available": 10,
+    "falsePositives": 0,
+    "chains": [
+      {
+        "arm": "A",
+        "headline": "Las fotos de tu grupo, incluso sin internet.",
+        "verdict": "pierde",
+        "expectedVerdict": "pierde",
+        "complete": true,
+        "links": [
+          {
+            "role": "comentario",
+            "id": "ae10",
+            "quote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+            "expectedId": "ae10",
+            "expectedQuote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+            "parent": "ae05",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": "ae13",
+            "quote": "Sirve para enviar fotos sin red.",
+            "expectedId": "ae13",
+            "expectedQuote": "Sirve para enviar fotos sin red.",
+            "parent": "ae10",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": "ae18",
+            "quote": "Ojo, dice que para compartir hacen falta datos.",
+            "expectedId": "ae18",
+            "expectedQuote": "Ojo, dice que para compartir hacen falta datos.",
+            "parent": "ae13",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": "r4586",
+            "quote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+            "expectedId": "r4586",
+            "expectedQuote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+            "parent": "ae18",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": "r3550",
+            "quote": "Tesorería apartó un fondo para recargas de la brigada.",
+            "expectedId": "r3550",
+            "expectedQuote": "Tesorería apartó un fondo para recargas de la brigada.",
+            "parent": "r4586",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          }
+        ]
+      },
+      {
+        "arm": "B",
+        "headline": "Guarda sin internet. Comparte al reconectarte.",
+        "verdict": "conserva",
+        "expectedVerdict": "conserva",
+        "complete": true,
+        "links": [
+          {
+            "role": "comentario",
+            "id": "be10",
+            "quote": "Las guardo ahora y al volver la señal se comparten.",
+            "expectedId": "be10",
+            "expectedQuote": "Las guardo ahora y al volver la señal se comparten.",
+            "parent": "be05",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": "be13",
+            "quote": "Se suben al volver la red.",
+            "expectedId": "be13",
+            "expectedQuote": "Se suben al volver la red.",
+            "parent": "be10",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": "be18",
+            "quote": "Sí, los demás las ven al reconectar.",
+            "expectedId": "be18",
+            "expectedQuote": "Sí, los demás las ven al reconectar.",
+            "parent": "be13",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": "r7409",
+            "quote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+            "expectedId": "r7409",
+            "expectedQuote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+            "parent": "be18",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": "r2598",
+            "quote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+            "expectedId": "r2598",
+            "expectedQuote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+            "parent": "r7409",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "short": {
+    "chars": 5130,
+    "bytes": 5278,
+    "fragments": 12,
+    "promptSha256": "476bf4602e31ecc6e7001a202ac7fada768094697e7a7e53707ced1aef73b0d6",
+    "responseSha256": "cd54c4e82182cb9e44896f345fa8c2d7af0ee4d9f7cf4251519dd9c9b7fa8c28",
+    "completeChains": 0,
+    "totalChains": 2,
+    "availableChains": 0,
+    "correct": 3,
+    "total": 10,
+    "available": 3,
+    "falsePositives": 0,
+    "chains": [
+      {
+        "arm": "A",
+        "headline": "Las fotos de tu grupo, incluso sin internet.",
+        "verdict": "pierde",
+        "expectedVerdict": "pierde",
+        "complete": false,
+        "links": [
+          {
+            "role": "comentario",
+            "id": null,
+            "quote": null,
+            "expectedId": "ae10",
+            "expectedQuote": "¡Mis amigos verán las fotos aunque no tenga señal!",
+            "parent": "ae05",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": "ae13",
+            "quote": "Sirve para enviar fotos sin red.",
+            "expectedId": "ae13",
+            "expectedQuote": "Sirve para enviar fotos sin red.",
+            "parent": "ae10",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": "ae18",
+            "quote": "Ojo, dice que para compartir hacen falta datos.",
+            "expectedId": "ae18",
+            "expectedQuote": "Ojo, dice que para compartir hacen falta datos.",
+            "parent": "ae13",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": null,
+            "quote": null,
+            "expectedId": "r4586",
+            "expectedQuote": "¿Quién paga los datos si el recinto no ofrece wifi para entregar las fotos?",
+            "parent": "ae18",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": null,
+            "quote": null,
+            "expectedId": "r3550",
+            "expectedQuote": "Tesorería apartó un fondo para recargas de la brigada.",
+            "parent": "r4586",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          }
+        ]
+      },
+      {
+        "arm": "B",
+        "headline": "Guarda sin internet. Comparte al reconectarte.",
+        "verdict": "conserva",
+        "expectedVerdict": "conserva",
+        "complete": false,
+        "links": [
+          {
+            "role": "comentario",
+            "id": "be10",
+            "quote": "Las guardo ahora y al volver la señal se comparten.",
+            "expectedId": "be10",
+            "expectedQuote": "Las guardo ahora y al volver la señal se comparten.",
+            "parent": "be05",
+            "available": true,
+            "exact": true,
+            "correct": true,
+            "falsePositive": false
+          },
+          {
+            "role": "difusión",
+            "id": null,
+            "quote": null,
+            "expectedId": "be13",
+            "expectedQuote": "Se suben al volver la red.",
+            "parent": "be10",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          },
+          {
+            "role": "respuesta",
+            "id": null,
+            "quote": null,
+            "expectedId": "be18",
+            "expectedQuote": "Sí, los demás las ven al reconectar.",
+            "parent": "be13",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          },
+          {
+            "role": "objeción",
+            "id": null,
+            "quote": null,
+            "expectedId": "r7409",
+            "expectedQuote": "¿Cuánto habrá que esperar para ver las fotos si salimos de madrugada?",
+            "parent": "be18",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          },
+          {
+            "role": "resolución",
+            "id": null,
+            "quote": null,
+            "expectedId": "r2598",
+            "expectedQuote": "La coordinación fijó una revisión del álbum a las nueve de la mañana.",
+            "parent": "r7409",
+            "available": false,
+            "exact": false,
+            "correct": false,
+            "falsePositive": false
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+}

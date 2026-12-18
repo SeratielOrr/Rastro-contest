@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g08",
+ "ids": [
+  "MIN-0419-05826",
+  "MIN-0419-06099",
+  "MIN-0419-05293",
+  "MIN-0419-05902",
+  "MIN-0419-07162",
+  "MIN-0419-04265",
+  "MIN-0419-07687",
+  "MIN-0419-07059",
+  "MIN-0419-06305",
+  "MIN-0419-07106"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "ca69f40c94d5b18e26052b42a669b255f5531f32dfbec1f2c4772ef1b411ac0f",
+ "bytes_prompt": 7734,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 114.11,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2615,
+    "output": 629,
+    "reasoning": 3714,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0024394,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-05826\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Le interesa el ahorro, pero con tanta sensibilidad al precio duda del costo de 149 MXN antes de probar.\"},{\"min_id\":\"MIN-0419-06099\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le sirven ejemplos concretos y con presión social alta comenta con interés para sumarse.\"},{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Poca curiosidad y apertura, con desconfianza alta: pasa de largo sin prestar atención.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Curioso y abierto, pero muy escéptico: quiere comprobar los detalles antes de confiar.\"},{\"min_id\":\"MIN-0419-07162\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Curiosidad y apertura bajas; lee el mensaje pero no hace nada visible.\"},{\"min_id\":\"MIN-0419-04265\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le llama la atención, pero su pereza y la sensibilidad al precio lo dejan solo mirando.\"},{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Sin curiosidad que la impulse, aunque con baja desconfianza; lee y sigue sin actuar.\"},{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Curioso y con alta presión social, comenta a favor para mostrarse interesado ante otros.\"},{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le atrae la idea, pero desconfía y prefiere verificar detalles antes de pagar.\"},{\"min_id\":\"MIN-0419-07106\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Muy escéptico y sensible al precio; critica la propuesta de pagar sin garantías claras.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro, pero con tanta sensibilidad al precio duda del costo de 149 MXN antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le sirven ejemplos concretos y con presión social alta comenta con interés para sumarse."
+  },
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Poca curiosidad y apertura, con desconfianza alta: pasa de largo sin prestar atención."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Curioso y abierto, pero muy escéptico: quiere comprobar los detalles antes de confiar."
+  },
+  {
+   "min_id": "MIN-0419-07162",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Curiosidad y apertura bajas; lee el mensaje pero no hace nada visible."
+  },
+  {
+   "min_id": "MIN-0419-04265",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le llama la atención, pero su pereza y la sensibilidad al precio lo dejan solo mirando."
+  },
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Sin curiosidad que la impulse, aunque con baja desconfianza; lee y sigue sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Curioso y con alta presión social, comenta a favor para mostrarse interesado ante otros."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le atrae la idea, pero desconfía y prefiere verificar detalles antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-07106",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Muy escéptico y sensible al precio; critica la propuesta de pagar sin garantías claras."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

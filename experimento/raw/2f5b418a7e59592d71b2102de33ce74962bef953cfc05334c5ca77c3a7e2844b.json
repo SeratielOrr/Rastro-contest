@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "2f5b418a7e59592d71b2102de33ce74962bef953cfc05334c5ca77c3a7e2844b",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-02002",
+ "ids": [
+  "MIN-0419-02002"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "f21726df1b7760f0c527c94e2e2ea045cd7389224d8d48f975535ed0b3f221bb",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:49.436Z",
+   "segundos": 8.761,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 645,
+    "total_tokens": 1307,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 567
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 662,
+  "completion_tokens": 645,
+  "total_tokens": 1307,
+  "reasoning_tokens": 567,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curiosidad muy baja y escepticismo alto; el mensaje es vago y no explica el beneficio, así que no le presta atención."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curiosidad muy baja y escepticismo alto; el mensaje es vago y no explica el beneficio, así que no le presta atención.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5n15r_ji3ox2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 662,
+  "completion_tokens": 645,
+  "total_tokens": 1307,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 567
+  }
+ }
+}

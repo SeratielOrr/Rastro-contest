@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b0c2a5b9ba1c6dd925a4af5aecb562fc3d83f6e4c64535945903a548486d7774",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "g05",
+ "ids": [
+  "MIN-0419-03183",
+  "MIN-0419-06701",
+  "MIN-0419-04770",
+  "MIN-0419-09752",
+  "MIN-0419-07467",
+  "MIN-0419-03522",
+  "MIN-0419-09303",
+  "MIN-0419-04975",
+  "MIN-0419-06076",
+  "MIN-0419-00129"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "353b7efbac5aecedb82956220ff2295cc63c128cf13aeb961205a074cabb08b9",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:19:47.361Z",
+   "segundos": 24.069,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2544,
+    "completion_tokens": 3086,
+    "total_tokens": 5630,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2351
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2544,
+  "completion_tokens": 3086,
+  "total_tokens": 5630,
+  "reasoning_tokens": 2351,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.5,
+   "reason": "Le interesa el tema, pero el mensaje escéptico y su alta desconfianza la llevan a pedir más detalles antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le interesa aprender, pero su presupuesto es muy limitado y el mensaje no le da suficiente información concreta para actuar."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Poca apertura y presupuesto ajustado; el mensaje escéptico no despierta suficiente interés como para probar o comentar."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Su afinidad con la oferta es baja y prefiere comprobar detalles; el tono escéptico del mensaje refuerza sus dudas."
+  },
+  {
+   "min_id": "MIN-0419-07467",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Alta desconfianza y sensibilidad al precio: el mensaje dubitativo la lleva a criticar antes que a probar la app."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le atrae el tema, pero su escepticismo y baja apertura lo inclinan a cuestionar la propuesta antes de dar sus datos o pagar."
+  },
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Afinidad mínima y escepticismo muy alto; el mensaje negativo confirma sus reservas y no ve motivos para probar la herramienta."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le sirven ejemplos concretos y no es muy escéptica; el presupuesto de prueba le parece un primer paso sencillo para evaluar la app."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Muy sensible al precio y con baja apertura; el mensaje escéptico lo frena, y 149 MXN le parece alto sin más prueba."
+  },
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Busca aprender y el ejemplo de presupuesto le resulta útil, aunque su sensibilidad al precio la hace prudente antes de pagar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-03183\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.5,\"reason\":\"Le interesa el tema, pero el mensaje escéptico y su alta desconfianza la llevan a pedir más detalles antes de probar.\"},{\"min_id\":\"MIN-0419-06701\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le interesa aprender, pero su presupuesto es muy limitado y el mensaje no le da suficiente información concreta para actuar.\"},{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Poca apertura y presupuesto ajustado; el mensaje escéptico no despierta suficiente interés como para probar o comentar.\"},{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Su afinidad con la oferta es baja y prefiere comprobar detalles; el tono escéptico del mensaje refuerza sus dudas.\"},{\"min_id\":\"MIN-0419-07467\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Alta desconfianza y sensibilidad al precio: el mensaje dubitativo la lleva a criticar antes que a probar la app.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.35,\"reason\":\"Le atrae el tema, pero su escepticismo y baja apertura lo inclinan a cuestionar la propuesta antes de dar sus datos o pagar.\"},{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Afinidad mínima y escepticismo muy alto; el mensaje negativo confirma sus reservas y no ve motivos para probar la herramienta.\"},{\"min_id\":\"MIN-0419-04975\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Le sirven ejemplos concretos y no es muy escéptica; el presupuesto de prueba le parece un primer paso sencillo para evaluar la app.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Muy sensible al precio y con baja apertura; el mensaje escéptico lo frena, y 149 MXN le parece alto sin más prueba.\"},{\"min_id\":\"MIN-0419-00129\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Busca aprender y el ejemplo de presupuesto le resulta útil, aunque su sensibilidad al precio la hace prudente antes de pagar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5pvyq_t2judi",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2544,
+  "completion_tokens": 3086,
+  "total_tokens": 5630,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2351
+  }
+ }
+}

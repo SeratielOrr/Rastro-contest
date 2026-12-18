@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03692",
+ "ids": [
+  "MIN-0419-03692"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "0d13c581503894fb0da97fc842a62aa19b4ed9b8ce51ea239fdbe92dc4cfb16f",
+ "bytes_prompt": 2121,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 9.347,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 85,
+    "reasoning": 760,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005041,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-03692\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Escéptico y sensible al precio: duda de una app de pago sin ver el ejemplo concreto; le interesa el ahorro pero desconfía del mensaje vago.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Escéptico y sensible al precio: duda de una app de pago sin ver el ejemplo concreto; le interesa el ahorro pero desconfía del mensaje vago."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

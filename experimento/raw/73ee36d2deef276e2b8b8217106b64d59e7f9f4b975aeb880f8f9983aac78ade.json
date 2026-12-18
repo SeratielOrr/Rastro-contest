@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "73ee36d2deef276e2b8b8217106b64d59e7f9f4b975aeb880f8f9983aac78ade",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-01681",
+ "ids": [
+  "MIN-0419-01681"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "84f6fc502336430853b9464f00ab7fb089a0f10562ff330e9e97d33c75156870",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:16.405Z",
+   "segundos": 6.204,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 466,
+    "total_tokens": 1160,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 366
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 694,
+  "completion_tokens": 466,
+  "total_tokens": 1160,
+  "reasoning_tokens": 366,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.5,
+   "reason": "Le interesa aprender pero el tono escéptico del mensaje y su desconfianza la frenan; probaría el presupuesto de ejemplo solo si aclaran privacidad."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-01681\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.5, \"reason\": \"Le interesa aprender pero el tono escéptico del mensaje y su desconfianza la frenan; probaría el presupuesto de ejemplo solo si aclaran privacidad.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5jp3q_62dxkc",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 694,
+  "completion_tokens": 466,
+  "total_tokens": 1160,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 366
+  }
+ }
+}

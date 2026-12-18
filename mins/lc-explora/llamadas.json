@@ -1,0 +1,98 @@
+{
+ "nota": "Savant subq-savant-1.4, accounts SubQ 3 and SubQ 2 only. Cost by the RUNS.md formula (0.10 uncached in + 0.01 cached in + 0.50 out per 1 M); the calls ran in the free window.",
+ "candidatas": {
+  "c1-calibracion": {
+   "trabajos": 39,
+   "ok": 29,
+   "truncado": 10,
+   "fallo_llamada": 0,
+   "intentos_http": 52,
+   "http_429": 13,
+   "largas_ok": 25,
+   "tokens_entrada": 2439631,
+   "tokens_cache": 764928,
+   "tokens_salida": 167213,
+   "usd_formula": 0.26
+  },
+  "c2-reglas": {
+   "trabajos": 39,
+   "ok": 26,
+   "truncado": 13,
+   "fallo_llamada": 0,
+   "intentos_http": 52,
+   "http_429": 13,
+   "largas_ok": 21,
+   "tokens_entrada": 1895891,
+   "tokens_cache": 695808,
+   "tokens_salida": 230049,
+   "usd_formula": 0.24
+  },
+  "c3-ab": {
+   "trabajos": 186,
+   "ok": 78,
+   "truncado": 108,
+   "fallo_llamada": 0,
+   "intentos_http": 214,
+   "http_429": 28,
+   "largas_ok": 3,
+   "tokens_entrada": 10436755,
+   "tokens_cache": 2800384,
+   "tokens_salida": 1417159,
+   "usd_formula": 1.5
+  },
+  "c4-hogar": {
+   "trabajos": 39,
+   "ok": 10,
+   "truncado": 27,
+   "fallo_llamada": 1,
+   "intentos_http": 50,
+   "http_429": 13,
+   "largas_ok": 7,
+   "tokens_entrada": 2113864,
+   "tokens_cache": 1261312,
+   "tokens_salida": 353608,
+   "en_escritura": 1,
+   "usd_formula": 0.27
+  },
+  "c5-repo": {
+   "trabajos": 33,
+   "ok": 11,
+   "truncado": 21,
+   "fallo_llamada": 1,
+   "intentos_http": 45,
+   "http_429": 13,
+   "largas_ok": 6,
+   "tokens_entrada": 1581857,
+   "tokens_cache": 791808,
+   "tokens_salida": 291279,
+   "usd_formula": 0.23
+  },
+  "c7-posicion": {
+   "trabajos": 45,
+   "ok": 19,
+   "truncado": 21,
+   "fallo_llamada": 5,
+   "intentos_http": 64,
+   "http_429": 24,
+   "largas_ok": 8,
+   "tokens_entrada": 8468361,
+   "tokens_cache": 3481728,
+   "tokens_salida": 287978,
+   "usd_formula": 0.68
+  }
+ },
+ "total": {
+  "trabajos": 381,
+  "ok": 173,
+  "truncado": 200,
+  "fallo_llamada": 7,
+  "intentos_http": 477,
+  "http_429": 104,
+  "largas_ok": 70,
+  "tokens_entrada": 26936359,
+  "tokens_cache": 9795968,
+  "tokens_salida": 2747286,
+  "usd_formula": 3.18,
+  "en_escritura": 1
+ }
+}

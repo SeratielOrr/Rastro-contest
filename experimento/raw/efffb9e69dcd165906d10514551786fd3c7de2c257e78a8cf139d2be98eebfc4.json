@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "efffb9e69dcd165906d10514551786fd3c7de2c257e78a8cf139d2be98eebfc4",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-03660",
+ "ids": [
+  "MIN-0419-03660"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "492ce0f5b10ce7ecf3da2b4997f9de65de55a6f55de94a2eae18c819b0fcb24e",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "25f44ff8b9d1eca919e7660a3878da5607faa840c7d24ce5cb502de518ca7c79",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:43.155Z",
+   "segundos": 1.573,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 117,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 47
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 567,
+  "completion_tokens": 117,
+  "total_tokens": 684,
+  "reasoning_tokens": 47,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Aprendiz activa y con alta afinidad por la oferta: valora la autonomía y la claridad, tiene poco escepticismo y le atrae compartir un recurso para practicar hábitos de ahorro.",
+ "texto": "{\"min_id\": \"MIN-0419-03660\", \"reason\": \"Aprendiz activa y con alta afinidad por la oferta: valora la autonomía y la claridad, tiene poco escepticismo y le atrae compartir un recurso para practicar hábitos de ahorro.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zlqq_iyebth",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 567,
+  "completion_tokens": 117,
+  "total_tokens": 684,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 47
+  }
+ }
+}

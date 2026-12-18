@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-08899",
+ "ids": [
+  "MIN-0419-08899"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "ba80a80e16c6759c93f6024a67bef8675c01cb396d78f0beac75f692046824e1",
+ "bytes_prompt": 2114,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 58.521,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1136,
+    "output": 103,
+    "reasoning": 329,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00033216,
+   "errores": [],
+   "texto": "[\n  {\n    \"min_id\": \"MIN-0419-08899\",\n    \"reaction\": \"comment_critique\",\n    \"would_share\": false,\n    \"sentiment\": -1,\n    \"intent\": 0.18,\n    \"reason\": \"Le intriga pero desconfía: quiere comprobar qué incluye el presupuesto de ejemplo antes de considerar los 149 MXN, que pesan en su ingreso bajo.\"\n  }\n]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Le intriga pero desconfía: quiere comprobar qué incluye el presupuesto de ejemplo antes de considerar los 149 MXN, que pesan en su ingreso bajo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

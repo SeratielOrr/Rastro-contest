@@ -1,0 +1,553 @@
+{
+ "nota": "Prototipo de fórmulas del plan 236. Sin modelos ni red. Los coeficientes son valores iniciales propuestos, no calibrados.",
+ "reglas": {
+  "version": "0.2-borrador",
+  "curvas": {
+   "edad": [
+    18,
+    25,
+    35,
+    45,
+    55,
+    65,
+    75,
+    90
+   ],
+   "tiempo": [
+    0.8,
+    0.65,
+    0.3,
+    0.25,
+    0.35,
+    0.7,
+    0.85,
+    0.9
+   ],
+   "energia": [
+    0.9,
+    0.9,
+    0.75,
+    0.65,
+    0.55,
+    0.4,
+    0.28,
+    0.15
+   ],
+   "ingreso": [
+    0.45,
+    0.7,
+    1.05,
+    1.25,
+    1.3,
+    1.1,
+    0.9,
+    0.8
+   ]
+  },
+  "ocupacion": {
+   "tramos": [
+    {
+     "hasta": 24,
+     "p": {
+      "estudia": 0.55,
+      "empleo": 0.3,
+      "independiente": 0.05,
+      "sin_empleo": 0.1
+     }
+    },
+    {
+     "hasta": 59,
+     "p": {
+      "empleo": 0.62,
+      "independiente": 0.18,
+      "hogar": 0.12,
+      "sin_empleo": 0.08
+     }
+    },
+    {
+     "hasta": 66,
+     "p": {
+      "empleo": 0.35,
+      "independiente": 0.15,
+      "hogar": 0.1,
+      "retiro": 0.4
+     }
+    },
+    {
+     "hasta": 200,
+     "p": {
+      "retiro": 0.8,
+      "independiente": 0.1,
+      "hogar": 0.1
+     }
+    }
+   ],
+   "tiempo": {
+    "estudia": 0.05,
+    "empleo": 0,
+    "independiente": -0.05,
+    "hogar": 0.05,
+    "sin_empleo": 0.3,
+    "retiro": 0.05
+   },
+   "ingreso": {
+    "estudia": 0.6,
+    "empleo": 1,
+    "independiente": 1.1,
+    "hogar": 0.7,
+    "sin_empleo": 0.35,
+    "retiro": 0.85
+   }
+  },
+  "a_cargo": {
+   "tramos": [
+    {
+     "hasta": 24,
+     "p": [
+      0.85,
+      0.12,
+      0.03,
+      0
+     ]
+    },
+    {
+     "hasta": 34,
+     "p": [
+      0.5,
+      0.28,
+      0.17,
+      0.05
+     ]
+    },
+    {
+     "hasta": 54,
+     "p": [
+      0.25,
+      0.3,
+      0.3,
+      0.15
+     ]
+    },
+    {
+     "hasta": 64,
+     "p": [
+      0.55,
+      0.28,
+      0.12,
+      0.05
+     ]
+    },
+    {
+     "hasta": 200,
+     "p": [
+      0.8,
+      0.15,
+      0.05,
+      0
+     ]
+    }
+   ],
+   "tiempo": -0.07,
+   "energia": -0.04,
+   "margen": -0.12
+  },
+  "ruido": {
+   "tiempo": 0.2,
+   "energia": 0.2,
+   "ingreso_log2": 1.5
+  },
+  "energia_rasgos": 0.12,
+  "escasez": {
+   "piso": 0.2,
+   "pendiente": 0.8
+  },
+  "apego": {
+   "dinero": {
+    "avaricia": 0.6,
+    "sensibilidad_precio": 0.4
+   }
+  },
+  "minutos_libres_semana": 600,
+  "credibilidad": {
+   "base": 0.35,
+   "prueba": 0.65,
+   "escepticismo": 0.35
+  },
+  "postura": {
+   "utilidad": 1.6,
+   "afinidad": 1.2
+  },
+  "atencion": {
+   "base": -0.3,
+   "afinidad": 1.4,
+   "gancho": 1.2,
+   "curiosidad": 0.8,
+   "tiempo": 0.8,
+   "energia": 0.5,
+   "falta_claridad": 0.6
+  },
+  "intencion": {
+   "base": -0.6,
+   "postura": 2.2,
+   "dolor_precio": 1
+  }
+ },
+ "poblacion": 10000,
+ "triangulo": {
+  "joven 18-29": {
+   "n": 1993,
+   "tiempo": 0.686,
+   "dinero": 0.273,
+   "energia": 0.867,
+   "disponibleMXN_mediana": 383
+  },
+  "adulto 30-59": {
+   "n": 5207,
+   "tiempo": 0.274,
+   "dinero": 0.454,
+   "energia": 0.611,
+   "disponibleMXN_mediana": 775
+  },
+  "mayor 60+": {
+   "n": 2800,
+   "tiempo": 0.724,
+   "dinero": 0.446,
+   "energia": 0.359,
+   "disponibleMXN_mediana": 750
+  }
+ },
+ "por_propuesta": {
+  "bolsillo": {
+   "nombre": "Bolsillo (app de ahorro, 149 MXN)",
+   "bandas": {
+    "joven 18-29": {
+     "interes_medio": -0.124,
+     "p_intencion": 0.251,
+     "p_atencion": 0.514,
+     "no_le_alcanza": "14 %",
+     "freno_principal": "dinero (68 %)",
+     "gancho_principal": "dinero (100 %)"
+    },
+    "adulto 30-59": {
+     "interes_medio": -0.307,
+     "p_intencion": 0.215,
+     "p_atencion": 0.391,
+     "no_le_alcanza": "2 %",
+     "freno_principal": "energia (45 %)",
+     "gancho_principal": "dinero (100 %)"
+    },
+    "mayor 60+": {
+     "interes_medio": -0.331,
+     "p_intencion": 0.209,
+     "p_atencion": 0.444,
+     "no_le_alcanza": "0 %",
+     "freno_principal": "energia (87 %)",
+     "gancho_principal": "dinero (100 %)"
+    }
+   }
+  },
+  "ingreso_extra": {
+   "nombre": "Ingreso extra repartiendo (gratis, pide tiempo y esfuerzo)",
+   "bandas": {
+    "joven 18-29": {
+     "interes_medio": -0.115,
+     "p_intencion": 0.324,
+     "p_atencion": 0.534,
+     "no_le_alcanza": "0 %",
+     "freno_principal": "tiempo (52 %)",
+     "gancho_principal": "dinero (100 %)"
+    },
+    "adulto 30-59": {
+     "interes_medio": -0.669,
+     "p_intencion": 0.129,
+     "p_atencion": 0.407,
+     "no_le_alcanza": "0 %",
+     "freno_principal": "tiempo (85 %)",
+     "gancho_principal": "dinero (100 %)"
+    },
+    "mayor 60+": {
+     "interes_medio": -0.538,
+     "p_intencion": 0.165,
+     "p_atencion": 0.461,
+     "no_le_alcanza": "0 %",
+     "freno_principal": "energia (86 %)",
+     "gancho_principal": "dinero (100 %)"
+    }
+   }
+  },
+  "ahorra_tiempo": {
+   "nombre": "Servicio que ahorra tiempo (399 MXN)",
+   "bandas": {
+    "joven 18-29": {
+     "interes_medio": -0.249,
+     "p_intencion": 0.16,
+     "p_atencion": 0.493,
+     "no_le_alcanza": "52 %",
+     "freno_principal": "dinero (92 %)",
+     "gancho_principal": "tiempo (99 %)"
+    },
+    "adulto 30-59": {
+     "interes_medio": 0.155,
+     "p_intencion": 0.36,
+     "p_atencion": 0.441,
+     "no_le_alcanza": "21 %",
+     "freno_principal": "dinero (69 %)",
+     "gancho_principal": "tiempo (100 %)"
+    },
+    "mayor 60+": {
+     "interes_medio": -0.113,
+     "p_intencion": 0.258,
+     "p_atencion": 0.44,
+     "no_le_alcanza": "20 %",
+     "freno_principal": "dinero (62 %)",
+     "gancho_principal": "tiempo (81 %)"
+    }
+   }
+  },
+  "sin_esfuerzo": {
+   "nombre": "Compras a domicilio sin esfuerzo (249 MXN)",
+   "bandas": {
+    "joven 18-29": {
+     "interes_medio": -0.174,
+     "p_intencion": 0.219,
+     "p_atencion": 0.469,
+     "no_le_alcanza": "31 %",
+     "freno_principal": "dinero (90 %)",
+     "gancho_principal": "energia (76 %)"
+    },
+    "adulto 30-59": {
+     "interes_medio": 0.171,
+     "p_intencion": 0.406,
+     "p_atencion": 0.394,
+     "no_le_alcanza": "7 %",
+     "freno_principal": "dinero (65 %)",
+     "gancho_principal": "energia (76 %)"
+    },
+    "mayor 60+": {
+     "interes_medio": 0.206,
+     "p_intencion": 0.42,
+     "p_atencion": 0.473,
+     "no_le_alcanza": "6 %",
+     "freno_principal": "dinero (64 %)",
+     "gancho_principal": "energia (100 %)"
+    }
+   }
+  },
+  "curso_largo": {
+   "nombre": "Curso largo con certificado (1,500 MXN)",
+   "bandas": {
+    "joven 18-29": {
+     "interes_medio": -0.643,
+     "p_intencion": 0.007,
+     "p_atencion": 0.509,
+     "no_le_alcanza": "96 %",
+     "freno_principal": "dinero (90 %)",
+     "gancho_principal": "estatus (55 %)"
+    },
+    "adulto 30-59": {
+     "interes_medio": -0.816,
+     "p_intencion": 0.02,
+     "p_atencion": 0.397,
+     "no_le_alcanza": "79 %",
+     "freno_principal": "tiempo (59 %)",
+     "gancho_principal": "estatus (68 %)"
+    },
+    "mayor 60+": {
+     "interes_medio": -0.738,
+     "p_intencion": 0.022,
+     "p_atencion": 0.451,
+     "no_le_alcanza": "81 %",
+     "freno_principal": "energia (48 %)",
+     "gancho_principal": "estatus (68 %)"
+    }
+   }
+  }
+ },
+ "casos_de_alan": {
+  "Poco dinero y avaricioso frente a holgado y desprendido · Bolsillo (pide 149 MXN)": {
+   "grupo_1": {
+    "n": 611,
+    "p_intencion": 0.186,
+    "dolor_del_precio": 0.458
+   },
+   "grupo_2": {
+    "n": 607,
+    "p_intencion": 0.208,
+    "dolor_del_precio": 0.027
+   }
+  },
+  "Poco dinero y avaricioso frente a holgado y desprendido · Servicio que ahorra tiempo (pide 399 MXN, no ofrece dinero)": {
+   "grupo_1": {
+    "n": 611,
+    "p_intencion": 0,
+    "interes": -0.546,
+    "no_le_alcanza": 1,
+    "dolor_del_precio": 0.72
+   },
+   "grupo_2": {
+    "n": 607,
+    "p_intencion": 0.517,
+    "interes": 0.33,
+    "no_le_alcanza": 0,
+    "dolor_del_precio": 0.062
+   }
+  },
+  "Ganar dinero: el 5 % con más dinero frente al 25 % con menos · Ingreso extra": {
+   "grupo_1": {
+    "n": 501,
+    "valor_de_ganar_dinero": 0.167,
+    "interes": -0.756
+   },
+   "grupo_2": {
+    "n": 2508,
+    "valor_de_ganar_dinero": 0.455,
+    "interes": -0.28
+   }
+  },
+  "Ahorrar tiempo: el 25 % con menos tiempo frente al 25 % con más · Servicio que ahorra tiempo": {
+   "grupo_1": {
+    "n": 2500,
+    "valor_de_ahorrar_tiempo": 0.504,
+    "interes": 0.216
+   },
+   "grupo_2": {
+    "n": 2501,
+    "valor_de_ahorrar_tiempo": 0.192,
+    "interes": -0.285
+   }
+  }
+ },
+ "sensibilidad": [
+  {
+   "prueba": "avaricia +30 puntos → baja la intención en el servicio de 399 MXN (no ofrece dinero)",
+   "mide": "p_intencion en ahorra_tiempo",
+   "cambio_medio": -0.019,
+   "en_el_sentido_esperado": 1291,
+   "sin_cambio": 709,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "avaricia +30 puntos → sube el dolor del precio en Bolsillo",
+   "mide": "cuesta_dinero en bolsillo",
+   "cambio_medio": 0.025,
+   "en_el_sentido_esperado": 1731,
+   "sin_cambio": 269,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "[caso ambiguo, sin signo exigido] avaricia +30 puntos en Bolsillo, que promete ahorrar dinero: intención",
+   "mide": "p_intencion en bolsillo",
+   "cambio_medio": 0.023,
+   "en_el_sentido_esperado": 12,
+   "sin_cambio": 328,
+   "al_reves": 1660,
+   "n": 2000
+  },
+  {
+   "prueba": "sensibilidad al precio +0.3 → baja la intención en Bolsillo",
+   "mide": "p_intencion en bolsillo",
+   "cambio_medio": -0.009,
+   "en_el_sentido_esperado": 1927,
+   "sin_cambio": 73,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "ingreso ×2 → sube la intención en el servicio de 399 MXN",
+   "mide": "p_intencion en ahorra_tiempo",
+   "cambio_medio": 0.123,
+   "en_el_sentido_esperado": 1867,
+   "sin_cambio": 133,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "ingreso ×2 → baja el interés por el ingreso extra",
+   "mide": "postura en ingreso_extra",
+   "cambio_medio": -0.072,
+   "en_el_sentido_esperado": 1984,
+   "sin_cambio": 16,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "pereza +30 puntos → baja el interés por el ingreso extra (pide esfuerzo)",
+   "mide": "postura en ingreso_extra",
+   "cambio_medio": -0.09,
+   "en_el_sentido_esperado": 1736,
+   "sin_cambio": 264,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "pereza +30 puntos → sube el interés por compras sin esfuerzo",
+   "mide": "postura en sin_esfuerzo",
+   "cambio_medio": 0.097,
+   "en_el_sentido_esperado": 1736,
+   "sin_cambio": 264,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "una persona más a cargo → sube el interés por el servicio que ahorra tiempo",
+   "mide": "gana_tiempo en ahorra_tiempo",
+   "cambio_medio": 0.031,
+   "en_el_sentido_esperado": 1969,
+   "sin_cambio": 31,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "escepticismo +0.3 → baja el interés en Bolsillo",
+   "mide": "postura en bolsillo",
+   "cambio_medio": -0.033,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "edad 25 → 45 → sube el valor de ahorrar tiempo",
+   "mide": "gana_tiempo en ahorra_tiempo",
+   "cambio_medio": 0.18,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "edad 45 → 70 → sube el valor de ahorrar esfuerzo",
+   "mide": "gana_energia en sin_esfuerzo",
+   "cambio_medio": 0.126,
+   "en_el_sentido_esperado": 2000,
+   "sin_cambio": 0,
+   "al_reves": 0,
+   "n": 2000
+  },
+  {
+   "prueba": "edad 25 → 45 → baja el valor de ganar dinero",
+   "mide": "gana_dinero en ingreso_extra",
+   "cambio_medio": -0.065,
+   "en_el_sentido_esperado": 1975,
+   "sin_cambio": 25,
+   "al_reves": 0,
+   "n": 2000
+  }
+ ],
+ "relacion": {
+  "antes_rho_edad_dinero_disponible": -0.004,
+  "ahora_rho_edad_dinero_disponible": 0.24,
+  "ahora_rho_edad_tiempo": 0.19,
+  "ahora_rho_edad_energia": -0.912,
+  "ocupaciones": {
+   "empleo": 4499,
+   "retiro": 1743,
+   "independiente": 1495,
+   "hogar": 978,
+   "sin_empleo": 652,
+   "estudia": 633
+  }
+ }
+}

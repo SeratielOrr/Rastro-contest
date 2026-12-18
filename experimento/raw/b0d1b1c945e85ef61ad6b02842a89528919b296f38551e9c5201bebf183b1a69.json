@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b0d1b1c945e85ef61ad6b02842a89528919b296f38551e9c5201bebf183b1a69",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-09290",
+ "ids": [
+  "MIN-0419-09290"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "8cbe19ba87b435ac6fc7bab8eb96442ddf6a0aaac79570055497cae4f8f1ac1a",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:01.089Z",
+   "segundos": 12.995,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 1164,
+    "total_tokens": 1819,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1079
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 655,
+  "completion_tokens": 1164,
+  "total_tokens": 1819,
+  "reasoning_tokens": 1079,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.52,
+   "reason": "Curioso y abierto, valora recomendar herramientas; el ejemplo gratuito le atrae, pero su alta sensibilidad al precio frena probar la versión de pago."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09290\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.52,\"reason\":\"Curioso y abierto, valora recomendar herramientas; el ejemplo gratuito le atrae, pero su alta sensibilidad al precio frena probar la versión de pago.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5m34c_jwwoof",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 655,
+  "completion_tokens": 1164,
+  "total_tokens": 1819,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1079
+  }
+ }
+}

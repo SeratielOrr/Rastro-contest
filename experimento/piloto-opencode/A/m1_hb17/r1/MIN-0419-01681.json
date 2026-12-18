@@ -1,0 +1,64 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-01681",
+ "ids": [
+  "MIN-0419-01681"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "ddb4770409f9369a9a3a38659927edea0600fe5b627f71047589b99692fa062a",
+ "bytes_prompt": 2128,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 58.623,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797122875978,\"sessionID\":\"ses_d9321fb73ffe34b5CiJgdMWtIW\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNREFUSED: Unable to connect. Is the computer able to access the url?\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 2,
+   "segundos": 21.749,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1394,
+    "output": 95,
+    "reasoning": 559,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00046639999999999995,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-01681\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.4, \"reason\": \"Le interesa aprender hábitos, pero el mensaje es vago y ella prefiere comprobar detalles; con curiosidad baja y escepticismo alto, lo lee sin responder.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Le interesa aprender hábitos, pero el mensaje es vago y ella prefiere comprobar detalles; con curiosidad baja y escepticismo alto, lo lee sin responder."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

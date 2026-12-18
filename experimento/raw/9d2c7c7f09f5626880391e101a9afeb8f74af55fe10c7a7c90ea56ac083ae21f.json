@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "9d2c7c7f09f5626880391e101a9afeb8f74af55fe10c7a7c90ea56ac083ae21f",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-02759",
+ "ids": [
+  "MIN-0419-02759"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "22d15013d4bdbe0a87d490f5407cc7c82d0e40bffc8e0a62d1b35bbcbbf7fc51",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:38.008Z",
+   "segundos": 5.735,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 529,
+    "total_tokens": 1190,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 448
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 661,
+  "completion_tokens": 529,
+  "total_tokens": 1190,
+  "reasoning_tokens": 448,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "Le interesa aprender y probar el presupuesto, pero el precio pesa y el mensaje no da detalles; prefiere comprobar antes."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"Le interesa aprender y probar el presupuesto, pero el precio pesa y el mensaje no da detalles; prefiere comprobar antes.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mq07_p5cyg5",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 661,
+  "completion_tokens": 529,
+  "total_tokens": 1190,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 448
+  }
+ }
+}

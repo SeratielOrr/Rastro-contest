@@ -1,0 +1,70 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-07436",
+ "ids": [
+  "MIN-0419-07436"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4e5bdbc823539d8eee8d00adba18e636da454aa3efd4ff38a166aacd6b2c3045",
+ "bytes_prompt": 2136,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 63.385,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 75,
+    "reasoning": 1187,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0007126,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797123018630,\"sessionID\":\"ses_d931fd4f0ffeCsNd14IO0HmaQB\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNREFUSED: Unable to connect. Is the computer able to access the url?\"}}"
+   ],
+   "stderr": "",
+   "texto": "[{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le atrae el primer paso sencillo y su baja desconfianza; quizá pida una explicación breve antes de probar el presupuesto.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  },
+  {
+   "intento": 2,
+   "segundos": 12.444,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 754,
+    "output": 76,
+    "reasoning": 653,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00044629999999999995,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Le interesa probar un presupuesto gratis, pero el mensaje no da detalles y prefiere algo simple; lo lee sin interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Le interesa probar un presupuesto gratis, pero el mensaje no da detalles y prefiere algo simple; lo lee sin interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

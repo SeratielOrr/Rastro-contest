@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "df14189b9d3a19128b7497316dcdc7e346b5ca86cecc854bcf650f6062dd34ec",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-03696",
+ "ids": [
+  "MIN-0419-03696"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "9ee419308d0374923beca8ca5ffe949f3a371aa74472334c3b6e35e3114c2e12",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "c3eb3035e82f6a716c476a435015d46a2671cd63ee023c017145f4425662412a",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:22.734Z",
+   "segundos": 1.195,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": "reason",
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 80,
+    "total_tokens": 686,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 606,
+  "completion_tokens": 80,
+  "total_tokens": 686,
+  "reasoning_tokens": 14,
+  "cached_tokens": 0
+ },
+ "estado_final": "invalido",
+ "motivo": "reason",
+ "reason": null,
+ "texto": "{\"min_id\": \"MIN-0419-03696\", \"reason\": \"Le interesa el ahorro y probar un presupuesto de ejemplo, pero su baja curiosidad y su avaricia lo llevan a leer sin actuar; el precio 149 MXN cabe en su disponible.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5z5ox_uwnrhl",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 606,
+  "completion_tokens": 80,
+  "total_tokens": 686,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14
+  }
+ }
+}

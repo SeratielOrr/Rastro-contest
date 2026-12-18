@@ -1,0 +1,243 @@
+{
+ "segmentos": [
+  {
+   "segmento": "Profesores (SINCO 232-234)",
+   "n10k": 166,
+   "n30k": 498,
+   "n100k": 1660,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Médicos (241-242)",
+   "n10k": 23,
+   "n30k": 69,
+   "n100k": 230,
+   "legible": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Enfermería y técnicos en medicina (281)",
+   "n10k": 23,
+   "n30k": 69,
+   "n100k": 230,
+   "legible": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Salud: médicos + enfermería + apoyo",
+   "n10k": 119,
+   "n30k": 357,
+   "n100k": 1190,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Atienden una farmacia (DENUE)",
+   "n10k": 26,
+   "n30k": 78,
+   "n100k": 260,
+   "legible": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Empleadores",
+   "n10k": 578,
+   "n30k": 1734,
+   "n100k": 5780,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Sin pago",
+   "n10k": 159,
+   "n30k": 477,
+   "n100k": 1590,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Desocupados",
+   "n10k": 182,
+   "n30k": 546,
+   "n100k": 1820,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Rico en zona baja",
+   "n10k": 56,
+   "n30k": 168,
+   "n100k": 560,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Pobre en zona alta",
+   "n10k": 10,
+   "n30k": 30,
+   "n100k": 100,
+   "legible": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Zona alta × rural",
+   "n10k": 40,
+   "n30k": 120,
+   "n100k": 400,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Zona baja × CDMX",
+   "n10k": 4,
+   "n30k": 12,
+   "n100k": 40,
+   "legible": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "segmento": "Sin internet ni TV",
+   "n10k": 280,
+   "n30k": 840,
+   "n100k": 2800,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "TikTok 60+",
+   "n10k": 89,
+   "n30k": 267,
+   "n100k": 890,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "segmento": "Víctima 2025 × zona alta",
+   "n10k": 418,
+   "n30k": 1254,
+   "n100k": 4180,
+   "legible": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "cruces": [
+  {
+   "cruce": "sector × lugar",
+   "celdas_posibles": 84,
+   "celdas_con_mins": 77,
+   "legibles": [
+    42,
+    60,
+    72
+   ]
+  },
+  {
+   "cruce": "división × zona",
+   "celdas_posibles": 36,
+   "celdas_con_mins": 36,
+   "legibles": [
+    33,
+    35,
+    36
+   ]
+  },
+  {
+   "cruce": "oficio (subgrupo SINCO)",
+   "celdas_posibles": 163,
+   "celdas_con_mins": 137,
+   "legibles": [
+    49,
+    90,
+    116
+   ]
+  },
+  {
+   "cruce": "estado (32)",
+   "celdas_posibles": 32,
+   "celdas_con_mins": 32,
+   "legibles": [
+    32,
+    32,
+    32
+   ]
+  },
+  {
+   "cruce": "estado × zona",
+   "celdas_posibles": 128,
+   "celdas_con_mins": 128,
+   "legibles": [
+    88,
+    122,
+    128
+   ]
+  }
+ ],
+ "ic95": [
+  {
+   "n": 10,
+   "ancho_puntos": 60
+  },
+  {
+   "n": 30,
+   "ancho_puntos": 30
+  },
+  {
+   "n": 100,
+   "ancho_puntos": 17
+  },
+  {
+   "n": 300,
+   "ancho_puntos": 10
+  },
+  {
+   "n": 1000,
+   "ancho_puntos": 5.5
+  }
+ ]
+}

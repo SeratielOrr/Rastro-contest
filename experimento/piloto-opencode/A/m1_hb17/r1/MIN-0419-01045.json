@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-01045",
+ "ids": [
+  "MIN-0419-01045"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "967fdf3de0da2ef42ccc5a2742dcb23892c7c33e45ce6bbf23d733c8146bc0d2",
+ "bytes_prompt": 2135,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 47.978,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1392,
+    "output": 92,
+    "reasoning": 748,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005592,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-01045\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.35, \"reason\": \"Le interesa aprender finanzas, pero su baja curiosidad y alta sensibilidad al precio la llevan a leer sin interactuar; quiere comprobar detalles antes de probar nada.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Le interesa aprender finanzas, pero su baja curiosidad y alta sensibilidad al precio la llevan a leer sin interactuar; quiere comprobar detalles antes de probar nada."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

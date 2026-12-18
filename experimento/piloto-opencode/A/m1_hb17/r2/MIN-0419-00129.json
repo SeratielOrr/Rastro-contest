@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-00129",
+ "ids": [
+  "MIN-0419-00129"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "dbf6b0cb5d7f4ef015d0dffec00533a97785826da881d1dc166c203c9182fe3c",
+ "bytes_prompt": 2124,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 21.179,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 754,
+    "output": 95,
+    "reasoning": 1487,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0008728,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-00129\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.62, \"reason\": \"Le atraen los ejemplos concretos y puede probar gratis, pero su baja curiosidad y presión social la frenan de comentar o compartir; quizá lo pruebe en silencio.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 11.416,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 750,
+    "output": 83,
+    "reasoning": 547,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003964,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-00129\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Le atraen los ejemplos concretos para aprender, pero su curiosidad moderada y alta sensibilidad al precio la frenan de actuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le atraen los ejemplos concretos para aprender, pero su curiosidad moderada y alta sensibilidad al precio la frenan de actuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

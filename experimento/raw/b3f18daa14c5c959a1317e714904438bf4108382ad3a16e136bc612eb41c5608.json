@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b3f18daa14c5c959a1317e714904438bf4108382ad3a16e136bc612eb41c5608",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 3,
+ "llamada": "g09",
+ "ids": [
+  "MIN-0419-06076",
+  "MIN-0419-03481",
+  "MIN-0419-04975",
+  "MIN-0419-03554",
+  "MIN-0419-02002",
+  "MIN-0419-09326",
+  "MIN-0419-06286",
+  "MIN-0419-07539",
+  "MIN-0419-02478",
+  "MIN-0419-09837"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "d07afc2aebcd82ba77851b597a661c6f2f71556c134e8aa3ef54ec95ef49ceee",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:10.509Z",
+   "segundos": 14.282,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2504,
+    "completion_tokens": 1666,
+    "total_tokens": 4170,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 985
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 1666,
+  "total_tokens": 4170,
+  "reasoning_tokens": 985,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Sensibilidad alta al precio y poca afinidad; el mensaje genérico no le da un primer paso claro."
+  },
+  {
+   "min_id": "MIN-0419-03481",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Busca practicar hábitos y valora claridad, aunque desconfía del «ahorro garantizado» y mira el precio."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Principiante abierta y poco escéptica; le atraen ejemplos concretos y el presupuesto de prueba."
+  },
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Le interesa ahorrar y la afinidad es alta, pero su dinero disponible es bajo y quiere ver detalles."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptico y poco abierto; la promesa de «ahorro garantizado» le suena a exageración publicitaria."
+  },
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curioso, pero su afinidad con la oferta es baja; como facilitador necesita ver qué aporta realmente."
+  },
+  {
+   "min_id": "MIN-0419-06286",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Escéptico y sensible al precio, con poco disponible; el mensaje no le explica el valor de la app."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Cauto y escéptico ante la garantía; valora privacidad y simplicidad, no un mensaje genérico de control."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Afinidad alta pero escepticismo extremo; prefiere comprobar detalles antes de creer la promesa de ahorro."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Abierto pero muy sensible al precio y con baja afinidad; probablemente revisa la herramienta sin probarla."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Sensibilidad alta al precio y poca afinidad; el mensaje genérico no le da un primer paso claro.\"},{\"min_id\":\"MIN-0419-03481\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Busca practicar hábitos y valora claridad, aunque desconfía del «ahorro garantizado» y mira el precio.\"},{\"min_id\":\"MIN-0419-04975\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Principiante abierta y poco escéptica; le atraen ejemplos concretos y el presupuesto de prueba.\"},{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.3,\"reason\":\"Le interesa ahorrar y la afinidad es alta, pero su dinero disponible es bajo y quiere ver detalles.\"},{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy escéptico y poco abierto; la promesa de «ahorro garantizado» le suena a exageración publicitaria.\"},{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curioso, pero su afinidad con la oferta es baja; como facilitador necesita ver qué aporta realmente.\"},{\"min_id\":\"MIN-0419-06286\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Escéptico y sensible al precio, con poco disponible; el mensaje no le explica el valor de la app.\"},{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Cauto y escéptico ante la garantía; valora privacidad y simplicidad, no un mensaje genérico de control.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Afinidad alta pero escepticismo extremo; prefiere comprobar detalles antes de creer la promesa de ahorro.\"},{\"min_id\":\"MIN-0419-09837\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Abierto pero muy sensible al precio y con baja afinidad; probablemente revisa la herramienta sin probarla.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ighj_vbiq8r",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 1666,
+  "total_tokens": 4170,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 985
+  }
+ }
+}

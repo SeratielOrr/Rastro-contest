@@ -1,0 +1,979 @@
+{
+ "protocolo": "lc2-v2",
+ "datos": {
+  "corrida": "mins/corridas-contest/bolsillo-placebo",
+  "mundo": "mins/corridas-1.1/bolsillo-10000",
+  "pack": "mins/lc2/pack/confirmar-v2",
+  "sha256": {
+   "decisiones": "25230dcb2bdb02234da4d58837202ab063ca75f658a61a1fb5d316e8d2ea3a2a",
+   "difusion": "0e56a63f40c2d3864b3bc0cfd7403bf9abda50d4f1db17a5570f36e144a8e7e0",
+   "trabajo": "18bb76d69bf92efc0a9e303a6c09777cfe6e6a36b4d3e4be89409d47cf6d9ffc"
+  }
+ },
+ "condiciones": {},
+ "tareas": {
+  "K0": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     1676864,
+     1676864,
+     1676864,
+     1676864,
+     1676864
+    ],
+    "est_tokens": [
+     1629475,
+     1629475,
+     1629475,
+     1629475,
+     1629475
+    ],
+    "diferencias": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": 0
+   }
+  },
+  "BAR": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 4,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "truncado",
+     "ok"
+    ],
+    "tokens_entrada": [
+     838893,
+     838893,
+     838893,
+     838893,
+     838893
+    ],
+    "est_tokens": [
+     815358,
+     815358,
+     815358,
+     815358,
+     815358
+    ],
+    "a_cita2": 0.747,
+    "b_mae": 0.223,
+    "hueco": 0.16,
+    "por_rep": [
+     {
+      "a": 1,
+      "b": 0.159,
+      "hueco": 0.067,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.933,
+      "b": 0.165,
+      "hueco": 0.267,
+      "invalidas": 2,
+      "inventadas": 0
+     },
+     {
+      "a": 0.8,
+      "b": 0.128,
+      "hueco": 0.333,
+      "invalidas": 14,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.163,
+      "hueco": 0.133,
+      "invalidas": 5,
+      "inventadas": 0
+     }
+    ]
+   }
+  },
+  "K1": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 3,
+    "estados": [
+     "ok",
+     "ok",
+     "truncado",
+     "ok",
+     "fallo_llamada"
+    ],
+    "tokens_entrada": [
+     838893,
+     838893,
+     838893,
+     838893,
+     null
+    ],
+    "est_tokens": [
+     815358,
+     815358,
+     815358,
+     815358,
+     815358
+    ],
+    "a_cita2": 0.587,
+    "b_mae": 0.27,
+    "hueco": 0.333,
+    "por_rep": [
+     {
+      "a": 0.933,
+      "b": 0.114,
+      "hueco": 0.6,
+      "invalidas": 10,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.112,
+      "hueco": 0.533,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.123,
+      "hueco": 0.533,
+      "invalidas": 1,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "S": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     30902,
+     30871,
+     31009,
+     31131,
+     31026
+    ],
+    "est_tokens": [
+     30398,
+     30403,
+     30412,
+     30368,
+     30367
+    ],
+    "a_cita2": 0.533,
+    "b_mae": 0.192,
+    "hueco": 0.493,
+    "por_rep": [
+     {
+      "a": 0.667,
+      "b": 0.19,
+      "hueco": 0.733,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.533,
+      "b": 0.232,
+      "hueco": 0.467,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.533,
+      "b": 0.189,
+      "hueco": 0.4,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.4,
+      "b": 0.114,
+      "hueco": 0.6,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.533,
+      "b": 0.236,
+      "hueco": 0.267,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "R": {
+    "repeticiones": 5,
+    "validas": 4,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "fallo_llamada",
+     "ok"
+    ],
+    "tokens_entrada": [
+     29083,
+     29083,
+     29083,
+     null,
+     29083
+    ],
+    "est_tokens": [
+     30425,
+     30425,
+     30425,
+     30425,
+     30425
+    ],
+    "a_cita2": 0.64,
+    "b_mae": 0.259,
+    "hueco": 0.507,
+    "por_rep": [
+     {
+      "a": 0.8,
+      "b": 0.201,
+      "hueco": 0.667,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.8,
+      "b": 0.228,
+      "hueco": 0.667,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.8,
+      "b": 0.17,
+      "hueco": 0.6,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.8,
+      "b": 0.194,
+      "hueco": 0.6,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "R+": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     30316,
+     30316,
+     30316,
+     30316,
+     30316
+    ],
+    "est_tokens": [
+     30377,
+     30377,
+     30377,
+     30377,
+     30377
+    ],
+    "a_cita2": 1,
+    "b_mae": 0.039,
+    "hueco": 0.84,
+    "por_rep": [
+     {
+      "a": 1,
+      "b": 0.036,
+      "hueco": 0.867,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.037,
+      "hueco": 0.8,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.043,
+      "hueco": 0.867,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.036,
+      "hueco": 0.867,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.041,
+      "hueco": 0.8,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "M": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     17440,
+     9405,
+     7989,
+     8349,
+     14581
+    ],
+    "est_tokens": [
+     11438,
+     6073,
+     5554,
+     5601,
+     9608
+    ],
+    "a_cita2": 0.96,
+    "b_mae": 0.071,
+    "hueco": 0.693,
+    "por_rep": [
+     {
+      "a": 1,
+      "b": 0.078,
+      "hueco": 0.867,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0.867,
+      "b": 0.07,
+      "hueco": 0.6,
+      "invalidas": 34,
+      "inventadas": 33
+     },
+     {
+      "a": 1,
+      "b": 0.074,
+      "hueco": 0.667,
+      "invalidas": 4,
+      "inventadas": 4
+     },
+     {
+      "a": 0.933,
+      "b": 0.073,
+      "hueco": 0.533,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 1,
+      "b": 0.059,
+      "hueco": 0.8,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "_linea_base": {
+    "media_general": {
+     "valor": 0.271,
+     "mae": 0.062
+    },
+    "hueco_mas_comun": {
+     "valor": "sin_tiempo",
+     "acierto": 0.533
+    }
+   }
+  },
+  "K2": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     838638,
+     838638,
+     838638,
+     838638,
+     838638
+    ],
+    "est_tokens": [
+     814972,
+     814972,
+     814972,
+     814972,
+     814972
+    ],
+    "exacta": 1,
+    "sufijo": 1,
+    "por_rep": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "S": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     31075,
+     31221,
+     31119,
+     31155,
+     31074
+    ],
+    "est_tokens": [
+     30364,
+     30428,
+     30434,
+     30415,
+     30410
+    ],
+    "exacta": 0,
+    "sufijo": 0,
+    "por_rep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "R": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     32478,
+     32478,
+     32478,
+     32478,
+     32478
+    ],
+    "est_tokens": [
+     30425,
+     30425,
+     30425,
+     30425,
+     30425
+    ],
+    "exacta": 0,
+    "sufijo": 0.8,
+    "por_rep": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "R+": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     15412,
+     15412,
+     15412,
+     15412,
+     15412
+    ],
+    "est_tokens": [
+     14685,
+     14685,
+     14685,
+     14685,
+     14685
+    ],
+    "exacta": 1,
+    "sufijo": 1,
+    "por_rep": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "M": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     15029,
+     19565,
+     14347,
+     15573,
+     20182
+    ],
+    "est_tokens": [
+     9705,
+     11712,
+     9033,
+     9970,
+     12411
+    ],
+    "exacta": 0.283,
+    "sufijo": 0.983,
+    "por_rep": [
+     0,
+     0.167,
+     0.25,
+     0.25,
+     0.75
+    ]
+   }
+  },
+  "K3": {
+   "L": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     223509,
+     223509,
+     223509,
+     223509,
+     223509
+    ],
+    "est_tokens": [
+     230675,
+     230675,
+     230675,
+     230675,
+     230675
+    ],
+    "recall": 1,
+    "precision": 1,
+    "precision_media_rep": 1,
+    "por_rep": [
+     {
+      "recall": 1,
+      "pares": 12,
+      "buenos": 12
+     },
+     {
+      "recall": 1,
+      "pares": 12,
+      "buenos": 12
+     },
+     {
+      "recall": 1,
+      "pares": 12,
+      "buenos": 12
+     },
+     {
+      "recall": 1,
+      "pares": 12,
+      "buenos": 12
+     },
+     {
+      "recall": 1,
+      "pares": 12,
+      "buenos": 12
+     }
+    ]
+   },
+   "S": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     29693,
+     29746,
+     29616,
+     29648,
+     29685
+    ],
+    "est_tokens": [
+     30549,
+     30587,
+     30566,
+     30551,
+     30558
+    ],
+    "recall": 0.033,
+    "precision": 0.667,
+    "precision_media_rep": 0.4,
+    "por_rep": [
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0,
+      "pares": 0,
+      "buenos": 0
+     },
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0,
+      "pares": 1,
+      "buenos": 0
+     },
+     {
+      "recall": 0,
+      "pares": 0,
+      "buenos": 0
+     }
+    ]
+   },
+   "R": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     29557,
+     29557,
+     29557,
+     29557,
+     29557
+    ],
+    "est_tokens": [
+     30502,
+     30502,
+     30502,
+     30502,
+     30502
+    ],
+    "recall": 0.083,
+    "precision": 1,
+    "precision_media_rep": 1,
+    "por_rep": [
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     },
+     {
+      "recall": 0.083,
+      "pares": 1,
+      "buenos": 1
+     }
+    ]
+   },
+   "R+": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     28979,
+     28979,
+     28979,
+     28979,
+     28979
+    ],
+    "est_tokens": [
+     30487,
+     30487,
+     30487,
+     30487,
+     30487
+    ],
+    "recall": 0.25,
+    "precision": 1,
+    "precision_media_rep": 1,
+    "por_rep": [
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     },
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     },
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     },
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     },
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     }
+    ]
+   },
+   "M": {
+    "repeticiones": 5,
+    "validas": 5,
+    "estados": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "tokens_entrada": [
+     3527,
+     3229,
+     3176,
+     3830,
+     3959
+    ],
+    "est_tokens": [
+     3414,
+     2989,
+     3021,
+     3683,
+     3986
+    ],
+    "recall": 0.767,
+    "precision": 1,
+    "precision_media_rep": 1,
+    "por_rep": [
+     {
+      "recall": 0.917,
+      "pares": 11,
+      "buenos": 11
+     },
+     {
+      "recall": 0.25,
+      "pares": 3,
+      "buenos": 3
+     },
+     {
+      "recall": 0.917,
+      "pares": 11,
+      "buenos": 11
+     },
+     {
+      "recall": 0.833,
+      "pares": 10,
+      "buenos": 10
+     },
+     {
+      "recall": 0.917,
+      "pares": 11,
+      "buenos": 11
+     }
+    ]
+   }
+  }
+ },
+ "umbrales": {
+  "K1": {
+   "comparacion_a": "R",
+   "a": false,
+   "comparacion_b": "S",
+   "b": false,
+   "pasa": false,
+   "reclamo": "ninguno",
+   "ic_a": {
+    "dif": -0.053,
+    "ic95": [
+     -0.213,
+     0.12
+    ]
+   },
+   "ic_b": {
+    "dif": 0.078,
+    "ic95": [
+     0.034,
+     0.119
+    ]
+   }
+  },
+  "K2": {
+   "comparacion": "S",
+   "pasa": true,
+   "ic": {
+    "dif": 1,
+    "ic95": [
+     1,
+     1
+    ]
+   }
+  },
+  "K3": {
+   "comparacion": "R",
+   "pasa": true,
+   "ic": {
+    "dif": 0.917,
+    "ic95": [
+     0.75,
+     1
+    ]
+   }
+  },
+  "K0": {
+   "total": 0,
+   "validas": 5,
+   "pasa": true
+  },
+  "barajado": {
+   "hueco_vs_original": 0.16,
+   "citas_ligadas": 0,
+   "azar": {
+    "permutaciones": 1000,
+    "hueco": {
+     "p025": 0.133,
+     "p975": 0.6
+    },
+    "citas_ligadas": {
+     "p025": 0,
+     "p975": 0.2
+    }
+   },
+   "validas": 4,
+   "medido": true,
+   "pasa": true
+  }
+ },
+ "nivel": {
+  "nivel": "A",
+  "pasan": 2,
+  "valido": true,
+  "motivo": "controls pass"
+ }
+}

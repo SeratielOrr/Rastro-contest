@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-02478",
+ "ids": [
+  "MIN-0419-02478"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "3bff196a5f25cbd440fa0775c1b47776152f0bad56e45868d2018b43e12b75e0",
+ "bytes_prompt": 2136,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 22.193,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 96,
+    "reasoning": 560,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00041009999999999994,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-02478\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.55, \"reason\": \"Escéptica y detallista: le interesa el ahorro, pero el mensaje vago la hace dudar; pediría ver el presupuesto antes de probarlo.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.55,
+   "reason": "Escéptica y detallista: le interesa el ahorro, pero el mensaje vago la hace dudar; pediría ver el presupuesto antes de probarlo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

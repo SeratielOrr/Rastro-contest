@@ -1,0 +1,1400 @@
+{
+ "meta": {
+  "branch": "c/funciones",
+  "commit": "1a587ceb",
+  "exampleRun": "bolsillo-a-1.1c",
+  "userRun": "sim-p-2026-12-15-33230bd8-formula",
+  "date": "2026-12-15T13:41:05.918Z"
+ },
+ "results": [
+  {
+   "id": "G02",
+   "name": "EN/ES de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/start?run=bolsillo-a-1.1c&lang=en",
+   "detail": "ES: «Inicio, Proyecto, Datos del país, Ciudad, Informe, Prueba Savant» (lang es-MX); EN: «Start, Project, Country data, City, Report, Savant proof» (lang en)",
+   "result": "funciona",
+   "shot": "G02-ejemplo.png",
+   "errors": [],
+   "ms": 668
+  },
+  {
+   "id": "G03",
+   "name": "Enlaces entre vistas de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "las seis salas enlazan con run=bolsillo-a-1.1c; «Informe» abre /report y pinta el informe",
+   "result": "funciona",
+   "shot": "G03-ejemplo.png",
+   "errors": [],
+   "ms": 8839
+  },
+  {
+   "id": "D01",
+   "name": "Datos del país: la sala completa",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/data?run=bolsillo-a-1.1c",
+   "detail": "secciones fuentes / quiénes son / pruebas / seguridad / supuestos; reglas 1.1 (corrida bolsillo-a-1.1c); 45 checks · 3 red: Zone by place and decile = ENIGH 2024 (mean absolute error < 3 points); Unsafe n…",
+   "result": "funciona",
+   "shot": "D01-ejemplo.png",
+   "errors": [],
+   "ms": 272
+  },
+  {
+   "id": "D02",
+   "name": "Datos del país: ancla #checks",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/data?run=bolsillo-a-1.1c#checks",
+   "detail": "la sección de pruebas de calibración tiene id checks y la URL conserva #checks",
+   "result": "funciona",
+   "shot": "D02-ejemplo.png",
+   "errors": [],
+   "ms": 91
+  },
+  {
+   "id": "D03",
+   "name": "Datos del país: cambiar versión de reglas",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/data?run=bolsillo-a-1.1c",
+   "detail": "de 1.1 a 0.7: la tabla se vuelve a pintar y la URL lo conserva",
+   "result": "funciona",
+   "shot": "D03-ejemplo.png",
+   "errors": [],
+   "ms": 222
+  },
+  {
+   "id": "H01",
+   "name": "Historia: abre la corrida elegida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "proyecto «Bolsillo»; Story · 6 Mins out of 10,000; titular «¡Controla tus gastos ahora! Ahorro garantizado.»; Day 1 of 6",
+   "result": "funciona",
+   "shot": "H01-ejemplo.png",
+   "errors": [],
+   "ms": 661
+  },
+  {
+   "id": "H02",
+   "name": "Historia: panel Hilo / Mins / Datos",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "las tres pestañas cambian el panel: people→«RUN CHAIN 6 Mins Bolsillo · a…» data→«STORY · DAY 1 OF 6 Bolsillo ·…» thread→«LARGE CITY Message chain 1 me…»",
+   "result": "funciona",
+   "shot": "H02-ejemplo.png",
+   "errors": [],
+   "ms": 569
+  },
+  {
+   "id": "H03",
+   "name": "Historia: titular A/B",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "A «¡Controla tus gastos ahora! Ahorro gara…» ↔ B «Prueba un plan de ahorro de 7 días con …»",
+   "result": "funciona",
+   "shot": "H03-ejemplo.png",
+   "errors": [],
+   "ms": 530
+  },
+  {
+   "id": "H04",
+   "name": "Historia: Comparar A y B",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "abre «Two ads, two chains of the same run» con 8 filas de señales y 0 casos que cambiaron",
+   "result": "funciona",
+   "shot": "H04-ejemplo.png",
+   "errors": [],
+   "ms": 610
+  },
+  {
+   "id": "H06",
+   "name": "Historia: escalas y zooms del parque",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "cuatro escalas (Súper macro → Individual), activa la 2: The run | Large city | Large city | Large city",
+   "result": "funciona",
+   "shot": "H06-ejemplo.png",
+   "errors": [],
+   "ms": 641
+  },
+  {
+   "id": "H07",
+   "name": "Historia: ficha de un Min",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "abre la ficha de «Min 00289» con Run card | What they decided | How it reached them and what they did y «Volver al hilo»",
+   "result": "funciona",
+   "shot": "H07-ejemplo.png",
+   "errors": [],
+   "ms": 697
+  },
+  {
+   "id": "H09",
+   "name": "Historia: «Prueba Savant» abre la prueba de la corrida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/proof?run=bolsillo-a-1.1c",
+   "detail": "abre /proof?run=bolsillo-a-1.1c con su lectura",
+   "result": "funciona",
+   "shot": "H09-ejemplo.png",
+   "errors": [],
+   "ms": 510
+  },
+  {
+   "id": "H10",
+   "name": "Historia: «Campaña» lleva a Inicio con la corrida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/start?run=bolsillo-a-1.1c",
+   "detail": "«Campaña» abre /start?run=bolsillo-a-1.1c",
+   "result": "funciona",
+   "shot": "H10-ejemplo.png",
+   "errors": [],
+   "ms": 392
+  },
+  {
+   "id": "H11",
+   "name": "Historia: retratos sin recursos rotos",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/story?run=bolsillo-a-1.1c",
+   "detail": "sin 404 de sprites en la lista de Mins",
+   "result": "funciona",
+   "shot": "H11-ejemplo.png",
+   "errors": [],
+   "ms": 1502
+  },
+  {
+   "id": "C01",
+   "name": "Ciudad: se dibuja la corrida elegida",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "1000 casas dibujadas, 0 figuras, lienzo 1008x716; ubicación «Bolsillo · ad A · 10,000 Mins · rules 1.1c (contest) · Round 5 of 5 (0 = the ad…»",
+   "result": "funciona",
+   "shot": "C01-ejemplo.png",
+   "errors": [],
+   "ms": 330
+  },
+  {
+   "id": "C02",
+   "name": "Ciudad: zooms y volver",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "Ciudad/Barrio/Manzana encuadran; +/− cambian el nivel; «Volver» queda activo",
+   "result": "funciona",
+   "shot": "C02-ejemplo.png",
+   "errors": [],
+   "ms": 2458
+  },
+  {
+   "id": "C03",
+   "name": "Ciudad: reproductor de días",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "reloj Round 5 of 5 (0 = the ad) → Round 4 of 5 (0 = the ad) → Round 5 of 5 (0 = the ad); play arranca y para",
+   "result": "funciona",
+   "shot": "C03-ejemplo.png",
+   "errors": [],
+   "ms": 1973
+  },
+  {
+   "id": "C04",
+   "name": "Ciudad: panel y pestañas",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "las cinco pestañas (Lugar, Min, Hilo, Ruta, Mercado) cambian el panel; Min abre la ficha de MIN-0419-00001",
+   "result": "funciona",
+   "shot": "C04-ejemplo.png",
+   "errors": [],
+   "ms": 767
+  },
+  {
+   "id": "C05",
+   "name": "Ciudad: ficha del Min desde el código",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "buscar «MIN-0419-00001» abre su ficha: 17 filas de perfil, 6 de decisión y enlace a /api/runs/bolsillo-a-1.1c/min/MIN-0419-00001",
+   "result": "funciona",
+   "shot": "C05-ejemplo.png",
+   "errors": [],
+   "ms": 485
+  },
+  {
+   "id": "C06",
+   "name": "Ciudad: selector de caso y segmento",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c",
+   "detail": "caso incluye «run»; 273 segmentos y 7 capas para elegir",
+   "result": "funciona",
+   "shot": "C06-ejemplo.png",
+   "errors": [],
+   "ms": 309
+  },
+  {
+   "id": "C07",
+   "name": "Ciudad: enlace desde el informe",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-a-1.1c&dia=6&capa=llegada&min=MIN-0419-00010&pestana=min",
+   "detail": "«Ver en la Ciudad» (/city?run=bolsillo-a-1.1c&min=MIN-0419-00010) abre la ciudad con la ficha de MIN-0419-00010",
+   "result": "funciona",
+   "shot": "C07-ejemplo.png",
+   "errors": [],
+   "ms": 544
+  },
+  {
+   "id": "R01",
+   "name": "Reporte: el informe de la corrida",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "«Sector report · Bolsillo» · 36 afirmaciones, 9 tablas exactas, 6 límites declarados",
+   "result": "funciona",
+   "shot": "R01-ejemplo.png",
+   "errors": [],
+   "ms": 264
+  },
+  {
+   "id": "R02",
+   "name": "Reporte: números exactos por tipo de persona",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "9 dimensiones, 63 filas y 252 celdas de métricas exactas",
+   "result": "funciona",
+   "shot": "R02-ejemplo.png",
+   "errors": [],
+   "ms": 264
+  },
+  {
+   "id": "R03",
+   "name": "Reporte: enlaces a Min y a su dato",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "el enlace MIN-0419-00010 devuelve su ficha con 5 segmentos",
+   "result": "funciona",
+   "shot": "R03-ejemplo.png",
+   "errors": [],
+   "ms": 273
+  },
+  {
+   "id": "R04",
+   "name": "Reporte: exportar un HTML",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "el botón arma y descarga «rastro-bolsillo-a-1.1c-report.html» (blob local, sin red)",
+   "result": "funciona",
+   "shot": "R04-ejemplo.png",
+   "errors": [],
+   "ms": 412
+  },
+  {
+   "id": "R05",
+   "name": "Reporte: «What is not proven»",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report?run=bolsillo-a-1.1c",
+   "detail": "6 límites declarados en #not-proven",
+   "result": "funciona",
+   "shot": "R05-ejemplo.png",
+   "errors": [],
+   "ms": 268
+  },
+  {
+   "id": "R06",
+   "name": "Reporte: «Full report» desde el informe",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report/full?run=bolsillo-a-1.1c",
+   "detail": "«Full report» abre /report/full?run=bolsillo-a-1.1c con R·A·S·T·R·O y vuelta a /report?run=bolsillo-a-1.1c",
+   "result": "funciona",
+   "shot": "R06-ejemplo.png",
+   "errors": [],
+   "ms": 429
+  },
+  {
+   "id": "R07",
+   "name": "Reporte completo: sigue la corrida elegida",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report/full?run=bolsillo-a-1.1c",
+   "detail": "«Bolsillo» · corrida bolsillo-a-1.1c",
+   "result": "funciona",
+   "shot": "R07-ejemplo.png",
+   "errors": [],
+   "ms": 250
+  },
+  {
+   "id": "R08",
+   "name": "Reporte completo: «Generate the Savant reading» sin llave",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report/full?run=bolsillo-a-1.1c",
+   "detail": "el botón no aparece: esta corrida ya tiene lectura (o la vista no lo muestra)",
+   "result": "se quitó",
+   "shot": "R08-ejemplo.png",
+   "errors": [],
+   "ms": 253
+  },
+  {
+   "id": "R09",
+   "name": "Reporte completo: «Try again»",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report/full?run=bolsillo-a-1.1c",
+   "detail": "no aparece en esta corrida: «Try again» solo se muestra cuando hay lectura sin recomendaciones verificadas",
+   "result": "se quitó",
+   "shot": "R09-ejemplo.png",
+   "errors": [],
+   "ms": 249
+  },
+  {
+   "id": "R10",
+   "name": "Reporte completo: imprimir",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/report/full?run=bolsillo-a-1.1c",
+   "detail": "«Print or save as PDF» llama a window.print() una vez",
+   "result": "funciona",
+   "shot": "R10-ejemplo.png",
+   "errors": [],
+   "ms": 267
+  },
+  {
+   "id": "V01",
+   "name": "Prueba Savant: la sala abre",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/proof?run=bolsillo-a-1.1c",
+   "detail": "36 afirmaciones verificadas de bolsillo-a-1.1c; la sala identifica la corrida por id («Run bolsillo-a-1.1c · 36 claims, each checked against the exact numbers of the run.»), no por el nombre del proyecto; enlace al informe: /report?run=bolsillo-a-1.1c",
+   "result": "funciona",
+   "shot": "V01-ejemplo.png",
+   "errors": [],
+   "ms": 264
+  },
+  {
+   "id": "V02",
+   "name": "Prueba Savant: cada número con su fuente (ejemplo incluido)",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/proof",
+   "detail": "las 948 cifras llevan data-at con su archivo y campo",
+   "result": "funciona",
+   "shot": "V02-ejemplo.png",
+   "errors": [],
+   "ms": 284
+  },
+  {
+   "id": "V03",
+   "name": "Prueba Savant: enlaces a la Ciudad (ejemplo incluido)",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-b&dia=5&capa=llegada&min=MIN-0419-00773&pestana=min",
+   "detail": "«/city?run=bolsillo-b&min=MIN-0419-00773» abre la Ciudad",
+   "result": "funciona",
+   "shot": "V03-ejemplo.png",
+   "errors": [],
+   "ms": 843
+  },
+  {
+   "id": "S01",
+   "name": "Inicio · paso 1: las tres puertas",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "6 pasos; tres modos (replay, quick, full); al elegir «Try your own idea, quick» aparece idea + precio",
+   "result": "funciona",
+   "shot": "S01-usuario.png",
+   "errors": [],
+   "ms": 426
+  },
+  {
+   "id": "S02",
+   "name": "Inicio · paso 1: idea y precio cargan el proyecto",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "la frase y el precio se cargan como proyecto y el paso 2 ofrece leer o llenar a mano (sin llave lo avisa)",
+   "result": "funciona",
+   "shot": "S02-usuario.png",
+   "errors": [],
+   "ms": 197
+  },
+  {
+   "id": "S03",
+   "name": "Inicio · paso 2: ficha a mano (sin modelo)",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "«Fill it by hand» trae la ficha editable; se llenan nombre, promesa, precio y mensaje; «Next» la guarda y pasa al paso 3",
+   "result": "funciona",
+   "shot": "S03-usuario.png",
+   "errors": [],
+   "ms": 408
+  },
+  {
+   "id": "S04",
+   "name": "Inicio · paso 3: elegir gente",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "país marcado, tamaño 300, vista previa de Mins con contenido y «Next» habilitado",
+   "result": "funciona",
+   "shot": "S04-usuario.png",
+   "errors": [],
+   "ms": 213
+  },
+  {
+   "id": "S05",
+   "name": "Inicio · paso 4: modelo sin llave",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "sin llave avisa «No key yet», el panel pide base URL / modelo / contexto / llave y deja seguir al paso 5",
+   "result": "funciona",
+   "shot": "S05-usuario.png",
+   "errors": [],
+   "ms": 224
+  },
+  {
+   "id": "S06",
+   "name": "Inicio · paso 5: correr sin llave (fórmula)",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "«Formula only» corre sin llave: 300 Mins, corrida sim-p-2026-12-15-33230bd8-formula («Caja Verde · ad A · 300 Mins · Formula · rules 1.1c»)",
+   "result": "funciona",
+   "shot": "S06-usuario.png",
+   "errors": [],
+   "ms": 6806
+  },
+  {
+   "id": "S07",
+   "name": "Inicio · paso 6: informe del caso",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "informe pintado: «Sector report · Caja Verde» con 9 tablas exactas",
+   "result": "funciona",
+   "shot": "S07-usuario.png",
+   "errors": [],
+   "ms": 47
+  },
+  {
+   "id": "S08",
+   "name": "Inicio · stepper y «Back»",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start",
+   "detail": "6 pasos con el actual marcado; un paso alcanzado es enlace y «Back» regresa",
+   "result": "funciona",
+   "shot": "S08-usuario.png",
+   "errors": [],
+   "ms": 351
+  },
+  {
+   "id": "S09",
+   "name": "Inicio · «Start again» reinicia",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start?run=sim-p-2026-12-15-33230bd8-formula&step=6",
+   "detail": "«Start again» abre un recorrido nuevo en el paso 1",
+   "result": "funciona",
+   "shot": "S09-usuario.png",
+   "errors": [],
+   "ms": 429
+  },
+  {
+   "id": "S10",
+   "name": "Inicio: la corrida respeta el tamaño elegido",
+   "group": "Inicio",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start?run=sim-p-2026-12-15-33230bd8-formula&step=6",
+   "detail": "la corrida de fórmula usó los 300 Mins elegidos en el paso 3",
+   "result": "funciona",
+   "shot": "S10-usuario.png",
+   "errors": [],
+   "ms": 61
+  },
+  {
+   "id": "G01",
+   "name": "Selector de corrida de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "muestra «sim-p-2026-12-15-33230bd8-formula», cambia a «bolsillo-a-1.1c» y la sala recarga con run=bolsillo-a-1.1c",
+   "result": "funciona",
+   "shot": "G01-usuario.png",
+   "errors": [],
+   "ms": 495
+  },
+  {
+   "id": "G02",
+   "name": "EN/ES de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start?run=sim-p-2026-12-15-33230bd8-formula&lang=en",
+   "detail": "ES: «Inicio, Proyecto, Datos del país, Ciudad, Informe, Prueba Savant» (lang es-MX); EN: «Start, Project, Country data, City, Report, Savant proof» (lang en)",
+   "result": "funciona",
+   "shot": "G02-usuario.png",
+   "errors": [],
+   "ms": 507
+  },
+  {
+   "id": "G03",
+   "name": "Enlaces entre vistas de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "las seis salas enlazan con run=sim-p-2026-12-15-33230bd8-formula; «Informe» abre /report y pinta el informe",
+   "result": "funciona",
+   "shot": "G03-usuario.png",
+   "errors": [],
+   "ms": 362
+  },
+  {
+   "id": "P01",
+   "name": "Proyecto: cargar texto",
+   "group": "Proyecto",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/project",
+   "detail": "el texto pegado se carga como proyecto y ofrece leer o llenar a mano; panel de modelo con 2 papeles",
+   "result": "funciona",
+   "shot": "P01-usuario.png",
+   "errors": [],
+   "ms": 392
+  },
+  {
+   "id": "P02",
+   "name": "Proyecto: ficha editable y guardar",
+   "group": "Proyecto",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/project?id=p-2026-12-15-33230bd8",
+   "detail": "abre el proyecto por ?id=, la ficha se edita y «Save proposal.json» responde «Saved. Every quote still matches its file.»",
+   "result": "funciona",
+   "shot": "P02-usuario.png",
+   "errors": [],
+   "ms": 565
+  },
+  {
+   "id": "P03",
+   "name": "Proyecto: ajustes de modelo sin llave",
+   "group": "Proyecto",
+   "scenarios": [
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/project?id=p-2026-12-15-33230bd8",
+   "detail": "Base URL, modelo, contexto y llave presentes; «Test connection» sin llave responde «No key: manual form and Replay still work.» sin llamar a la red",
+   "result": "funciona",
+   "shot": "P03-usuario.png",
+   "errors": [],
+   "ms": 120
+  },
+  {
+   "id": "D01",
+   "name": "Datos del país: la sala completa",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/data?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "secciones fuentes / quiénes son / pruebas / seguridad / supuestos; reglas 1.1 (corrida sim-p-2026-12-15-33230bd8-formula); 45 checks · 3 red: Zone by place and decile = ENIGH 2024 (mean absolute error < 3 points); Unsafe n…",
+   "result": "funciona",
+   "shot": "D01-usuario.png",
+   "errors": [],
+   "ms": 271
+  },
+  {
+   "id": "D02",
+   "name": "Datos del país: ancla #checks",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/data?run=sim-p-2026-12-15-33230bd8-formula#checks",
+   "detail": "la sección de pruebas de calibración tiene id checks y la URL conserva #checks",
+   "result": "funciona",
+   "shot": "D02-usuario.png",
+   "errors": [],
+   "ms": 92
+  },
+  {
+   "id": "D03",
+   "name": "Datos del país: cambiar versión de reglas",
+   "group": "Datos del país",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/data?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "de 1.1 a 0.7: la tabla se vuelve a pintar y la URL lo conserva",
+   "result": "funciona",
+   "shot": "D03-usuario.png",
+   "errors": [],
+   "ms": 107
+  },
+  {
+   "id": "H01",
+   "name": "Historia: abre la corrida elegida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "proyecto «Caja Verde»; Story · 10 Mins out of 300; titular «Tu caja de verduras del barrio, cada semana»; Day 1 of 1",
+   "result": "funciona",
+   "shot": "H01-usuario.png",
+   "errors": [],
+   "ms": 472
+  },
+  {
+   "id": "H02",
+   "name": "Historia: panel Hilo / Mins / Datos",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "las tres pestañas cambian el panel: people→«THE RUN 10 Mins Caja Verde · …» data→«STORY · DAY 1 OF 1 Caja Verde…» thread→«SMALL CITY Direct ad 0 messag…»",
+   "result": "funciona",
+   "shot": "H02-usuario.png",
+   "errors": [],
+   "ms": 631
+  },
+  {
+   "id": "H03",
+   "name": "Historia: titular A/B",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la corrida elegida no tiene segundo anuncio (B): los botones B y Comparar se ocultan",
+   "result": "se quitó",
+   "shot": "H03-usuario.png",
+   "errors": [],
+   "ms": 459
+  },
+  {
+   "id": "H04",
+   "name": "Historia: Comparar A y B",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "sin segundo anuncio no hay comparación que mostrar",
+   "result": "se quitó",
+   "shot": "H04-usuario.png",
+   "errors": [],
+   "ms": 464
+  },
+  {
+   "id": "H06",
+   "name": "Historia: escalas y zooms del parque",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "cuatro escalas (Súper macro → Individual), activa la 2: The run | Small city | Small city | Small city",
+   "result": "funciona",
+   "shot": "H06-usuario.png",
+   "errors": [],
+   "ms": 558
+  },
+  {
+   "id": "H07",
+   "name": "Historia: ficha de un Min",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "abre la ficha de «Min 00112» con Run card | What they decided | How it reached them and what they did y «Volver al hilo»",
+   "result": "funciona",
+   "shot": "H07-usuario.png",
+   "errors": [],
+   "ms": 548
+  },
+  {
+   "id": "H09",
+   "name": "Historia: «Prueba Savant» abre la prueba de la corrida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/proof?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "abre /proof?run=sim-p-2026-12-15-33230bd8-formula sin lectura para esta corrida: lo avisa («Built-in example This run has no reading: sim-p-2026-12-15-33230bd8-formula. The proof be…») y muestra la prueba incluida · errores en consola: log: Failed to load resource: the server responded with a status of 404 (Not Found) (http://127.0.0.1:63147/api/runs/sim-p-2026-12-15-33230bd8-formula/readings/sector-read)",
+   "result": "funciona",
+   "shot": "H09-usuario.png",
+   "errors": [
+    "log: Failed to load resource: the server responded with a status of 404 (Not Found) (http://127.0.0.1:63147/api/runs/sim-p-2026-12-15-33230bd8-formula/readings/sector-read)"
+   ],
+   "ms": 599
+  },
+  {
+   "id": "H10",
+   "name": "Historia: «Campaña» lleva a Inicio con la corrida",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/start?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "«Campaña» abre /start?run=sim-p-2026-12-15-33230bd8-formula",
+   "result": "funciona",
+   "shot": "H10-usuario.png",
+   "errors": [],
+   "ms": 517
+  },
+  {
+   "id": "H11",
+   "name": "Historia: retratos sin recursos rotos",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "sin 404 de sprites en la lista de Mins",
+   "result": "funciona",
+   "shot": "H11-usuario.png",
+   "errors": [],
+   "ms": 1555
+  },
+  {
+   "id": "C01",
+   "name": "Ciudad: se dibuja la corrida elegida",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto · errores en consola: log: Failed to load resource: the server responded with a status of 400 (Bad Request) (http://127.0.0.1:63147/api/city/run/summary?arm=B&run=sim-p-2026-12-15-33230bd8-formula)",
+   "result": "se quitó",
+   "shot": "C01-usuario.png",
+   "errors": [
+    "log: Failed to load resource: the server responded with a status of 400 (Bad Request) (http://127.0.0.1:63147/api/city/run/summary?arm=B&run=sim-p-2026-12-15-33230bd8-formula)"
+   ],
+   "ms": 296
+  },
+  {
+   "id": "C02",
+   "name": "Ciudad: zooms y volver",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto",
+   "result": "se quitó",
+   "shot": "C02-usuario.png",
+   "errors": [],
+   "ms": 53
+  },
+  {
+   "id": "C03",
+   "name": "Ciudad: reproductor de días",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto",
+   "result": "se quitó",
+   "shot": "C03-usuario.png",
+   "errors": [],
+   "ms": 43
+  },
+  {
+   "id": "C04",
+   "name": "Ciudad: panel y pestañas",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto",
+   "result": "se quitó",
+   "shot": "C04-usuario.png",
+   "errors": [],
+   "ms": 49
+  },
+  {
+   "id": "C05",
+   "name": "Ciudad: ficha del Min desde el código",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto",
+   "result": "se quitó",
+   "shot": "C05-usuario.png",
+   "errors": [],
+   "ms": 50
+  },
+  {
+   "id": "C06",
+   "name": "Ciudad: selector de caso y segmento",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la Ciudad solo dibuja corridas de 10,000 Mins; con esta lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in the city When the server is back, reload the page.») y no deja botón muerto",
+   "result": "se quitó",
+   "shot": "C06-usuario.png",
+   "errors": [],
+   "ms": 48
+  },
+  {
+   "id": "C07",
+   "name": "Ciudad: enlace desde el informe",
+   "group": "Ciudad",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "el informe de esta corrida no cita Mins (sin lectura verificada): no hay enlace a la Ciudad que probar",
+   "result": "se quitó",
+   "shot": "C07-usuario.png",
+   "errors": [],
+   "ms": 256
+  },
+  {
+   "id": "R01",
+   "name": "Reporte: el informe de la corrida",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "«Sector report · Caja Verde» · sin lectura verificada (0 afirmaciones), 9 tablas exactas, 6 límites declarados",
+   "result": "funciona",
+   "shot": "R01-usuario.png",
+   "errors": [],
+   "ms": 252
+  },
+  {
+   "id": "R02",
+   "name": "Reporte: números exactos por tipo de persona",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "9 dimensiones, 60 filas y 240 celdas de métricas exactas",
+   "result": "funciona",
+   "shot": "R02-usuario.png",
+   "errors": [],
+   "ms": 248
+  },
+  {
+   "id": "R03",
+   "name": "Reporte: enlaces a Min y a su dato",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "el informe de esta corrida no cita Mins (sin lectura verificada): no hay enlace de Min que probar",
+   "result": "se quitó",
+   "shot": "R03-usuario.png",
+   "errors": [],
+   "ms": 249
+  },
+  {
+   "id": "R04",
+   "name": "Reporte: exportar un HTML",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "el botón arma y descarga «rastro-sim-p-2026-12-15-33230bd8-formula-report.html» (blob local, sin red)",
+   "result": "funciona",
+   "shot": "R04-usuario.png",
+   "errors": [],
+   "ms": 400
+  },
+  {
+   "id": "R05",
+   "name": "Reporte: «What is not proven»",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "6 límites declarados en #not-proven",
+   "result": "funciona",
+   "shot": "R05-usuario.png",
+   "errors": [],
+   "ms": 259
+  },
+  {
+   "id": "R06",
+   "name": "Reporte: «Full report» desde el informe",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report/full?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "«Full report» abre /report/full?run=sim-p-2026-12-15-33230bd8-formula con R·A·S·T·R·O y vuelta a /report?run=sim-p-2026-12-15-33230bd8-formula",
+   "result": "funciona",
+   "shot": "R06-usuario.png",
+   "errors": [],
+   "ms": 636
+  },
+  {
+   "id": "R07",
+   "name": "Reporte completo: sigue la corrida elegida",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report/full?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "«Caja Verde» · corrida sim-p-2026-12-15-33230bd8-formula",
+   "result": "funciona",
+   "shot": "R07-usuario.png",
+   "errors": [],
+   "ms": 420
+  },
+  {
+   "id": "R09",
+   "name": "Reporte completo: «Try again»",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report/full?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "no aparece en esta corrida: «Try again» solo se muestra cuando hay lectura sin recomendaciones verificadas",
+   "result": "se quitó",
+   "shot": "R09-usuario.png",
+   "errors": [],
+   "ms": 419
+  },
+  {
+   "id": "R10",
+   "name": "Reporte completo: imprimir",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/report/full?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "«Print or save as PDF» llama a window.print() una vez",
+   "result": "funciona",
+   "shot": "R10-usuario.png",
+   "errors": [],
+   "ms": 416
+  },
+  {
+   "id": "V01",
+   "name": "Prueba Savant: la sala abre",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/proof?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "esta corrida no tiene lectura: la sala lo avisa («Built-in example This run has no reading: sim-p-2026-12-15-33230bd8-formula. The proof be…») y muestra la prueba incluida; no identifica el proyecto por su nombre · errores en consola: log: Failed to load resource: the server responded with a status of 404 (Not Found) (http://127.0.0.1:63147/api/runs/sim-p-2026-12-15-33230bd8-formula/readings/sector-read)",
+   "result": "funciona",
+   "shot": "V01-usuario.png",
+   "errors": [
+    "log: Failed to load resource: the server responded with a status of 404 (Not Found) (http://127.0.0.1:63147/api/runs/sim-p-2026-12-15-33230bd8-formula/readings/sector-read)"
+   ],
+   "ms": 255
+  },
+  {
+   "id": "V02",
+   "name": "Prueba Savant: cada número con su fuente (ejemplo incluido)",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/proof",
+   "detail": "las 948 cifras llevan data-at con su archivo y campo",
+   "result": "funciona",
+   "shot": "V02-usuario.png",
+   "errors": [],
+   "ms": 252
+  },
+  {
+   "id": "V03",
+   "name": "Prueba Savant: enlaces a la Ciudad (ejemplo incluido)",
+   "group": "Prueba Savant",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:63147/city?run=bolsillo-b&dia=5&capa=llegada&min=MIN-0419-00773&pestana=min",
+   "detail": "«/city?run=bolsillo-b&min=MIN-0419-00773» abre la Ciudad",
+   "result": "funciona",
+   "shot": "V03-usuario.png",
+   "errors": [],
+   "ms": 573
+  },
+  {
+   "id": "G01",
+   "name": "Selector de corrida de la barra",
+   "group": "Barra común",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63405/start?run=bolsillo-a-1.1c",
+   "detail": "muestra «bolsillo-a-1.1c», cambia a «bolsillo-b-1.1c» y la sala recarga con run=bolsillo-b-1.1c",
+   "result": "funciona",
+   "shot": "G01-ejemplo.png",
+   "errors": [],
+   "ms": 892
+  },
+  {
+   "id": "H05",
+   "name": "Historia: reproductor por días",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63405/story?run=bolsillo-a-1.1c",
+   "detail": "día Day 1 of 6 → Day 2 of 6 → Day 1 of 6; play alterna Reproducir/Pausar; velocidad 2×",
+   "result": "funciona",
+   "shot": "H05-ejemplo.png",
+   "errors": [],
+   "ms": 780
+  },
+  {
+   "id": "H08",
+   "name": "Historia: enlace a la Ciudad",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "ejemplo",
+   "route": "http://127.0.0.1:63405/ciudad?run=bolsillo-a-1.1c&dia=6&capa=llegada",
+   "detail": "«City of 10,000 Mins →» → /ciudad?run=bolsillo-a-1.1c y la ciudad abre",
+   "result": "funciona",
+   "shot": "H08-ejemplo.png",
+   "errors": [],
+   "ms": 5936
+  },
+  {
+   "id": "H05",
+   "name": "Historia: reproductor por días",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:52160/story?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "la corrida tiene un solo día: anterior/siguiente/reproducir quedan deshabilitados (no hay botón muerto)",
+   "result": "funciona",
+   "shot": "H05-usuario.png",
+   "errors": [],
+   "ms": 575
+  },
+  {
+   "id": "H08",
+   "name": "Historia: enlace a la Ciudad",
+   "group": "Historia",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:52160/ciudad?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "el enlace «City of 300 Mins →» → /ciudad?run=sim-p-2026-12-15-33230bd8-formula lleva bien la corrida, pero la Ciudad solo dibuja 10,000 hogares y lo dice claro («The city could not be opened The run sim-p-2026-12-15-33230bd8-formula does not describe the people of this city: 300 Mins in the run, 10000 homes in…») · errores en consola: log: Failed to load resource: the server responded with a status of 400 (Bad Request) (http://127.0.0.1:52160/api/city/run/summary?arm=B&run=sim-p-2026-12-15-33230bd8-formula)",
+   "result": "se quitó",
+   "shot": "H08-usuario.png",
+   "errors": [
+    "log: Failed to load resource: the server responded with a status of 400 (Bad Request) (http://127.0.0.1:52160/api/city/run/summary?arm=B&run=sim-p-2026-12-15-33230bd8-formula)"
+   ],
+   "ms": 4997
+  },
+  {
+   "id": "R08",
+   "name": "Reporte completo: «Generate the Savant reading» sin llave",
+   "group": "Reporte",
+   "scenarios": [
+    "ejemplo",
+    "usuario"
+   ],
+   "scenario": "usuario",
+   "route": "http://127.0.0.1:62383/report/full?run=sim-p-2026-12-15-33230bd8-formula",
+   "detail": "sin llave el botón responde «No Savant key: add it in /start step 4 (Connect your model) or set SUBQ_API_KEY, then try again.» y queda activo como «Try again» · errores en consola: log: Failed to load resource: the server responded with a status of 409 (Conflict) (http://127.0.0.1:62383/api/report/sim-p-2026-12-15-33230bd8-formula/read)",
+   "result": "funciona",
+   "shot": "R08-usuario.png",
+   "errors": [
+    "log: Failed to load resource: the server responded with a status of 409 (Conflict) (http://127.0.0.1:62383/api/report/sim-p-2026-12-15-33230bd8-formula/read)"
+   ],
+   "ms": 900
+  }
+ ]
+}

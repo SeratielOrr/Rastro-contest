@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-05902",
+ "ids": [
+  "MIN-0419-05902"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8461c16f48a5d767e64e6b023e6f914497eca25f007d2b9c4b2ac4b6e27e4e7a",
+ "bytes_prompt": 2150,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 56.581,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 758,
+    "output": 87,
+    "reasoning": 597,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004242,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-05902\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.5, \"reason\": \"Le interesa el ahorro, pero su alto escepticismo y la falta de detalles lo llevan a pedir más información antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.5,
+   "reason": "Le interesa el ahorro, pero su alto escepticismo y la falta de detalles lo llevan a pedir más información antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

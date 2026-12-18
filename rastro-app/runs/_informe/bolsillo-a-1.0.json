@@ -1,0 +1,2083 @@
+{
+ "format": "full-report-1",
+ "run": {
+  "id": "bolsillo-a-1.0",
+  "title": "Bolsillo · m2_anuncioA · 10,000 Mins · rules 1.0",
+  "size": 10000,
+  "mode": "full",
+  "seed": 419,
+  "rules": "1.0"
+ },
+ "project_source": "fixture: src/report/fixtures/bolsillo/project",
+ "proposal": {
+  "format": "report-proposal-fixture-1",
+  "fixture": true,
+  "note": "Hand-made for Bolsillo by T08 until T09 produces proposal.json. Objection and change ids are the gap and change lists of mins/scripts/informe-sector-10.mjs. Quotes point at project/anuncio-A.txt.",
+  "card": {
+   "name": "Bolsillo",
+   "brief": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+   "price_mxn": 149,
+   "cta": "Probar un presupuesto de ejemplo",
+   "promise": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+  },
+  "messages": [
+   {
+    "id": "m2_anuncioA",
+    "text": "¡Controla tus gastos ahora! Ahorro garantizado."
+   }
+  ],
+  "objections": [
+   {
+    "id": "precio",
+    "label": "Price",
+    "quote": {
+     "file": "anuncio-A.txt",
+     "line": 4,
+     "text": "Precio: 149 MXN"
+    }
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income, nothing left to save"
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Fear of fraud or of giving data"
+   },
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "quote": {
+     "file": "anuncio-A.txt",
+     "line": 1,
+     "text": "Ahorro garantizado."
+    }
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "Lives on cash, no card or bank"
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it"
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time to log expenses"
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated"
+   }
+  ],
+  "changes": [
+   {
+    "id": "mas_barato",
+    "label": "Cheaper or free",
+    "addresses": [
+     "precio",
+     "ingreso_irregular"
+    ]
+   },
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Free trial without card or data",
+    "addresses": [
+     "precio",
+     "desconfianza_fraude",
+     "sin_tarjeta_efectivo"
+    ]
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Pay in cash",
+    "addresses": [
+     "sin_tarjeta_efectivo"
+    ]
+   },
+   {
+    "id": "recomendacion",
+    "label": "Recommended by someone they trust",
+    "addresses": [
+     "desconfianza_fraude"
+    ]
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "A more honest, concrete promise",
+    "addresses": [
+     "promesa_exagerada"
+    ]
+   },
+   {
+    "id": "version_negocio",
+    "label": "A version for a small business",
+    "addresses": [
+     "no_lo_necesita"
+    ]
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler and faster",
+    "addresses": [
+     "sin_tiempo",
+     "complicado"
+    ]
+   }
+  ]
+ },
+ "read": {
+  "tokens_in": null,
+  "model": null,
+  "finish": null,
+  "receipt": null,
+  "rows": 10000,
+  "events": 5026,
+  "project_files": [
+   {
+    "path": "anuncio-A.txt",
+    "lines": 6
+   }
+  ],
+  "claims": 0,
+  "verified": 0,
+  "withheld": 0,
+  "rate": null
+ },
+ "audience": {
+  "totals": [
+   {
+    "id": "adoption",
+    "label": "Would adopt (intent ≥ half)",
+    "n": 10000,
+    "share": 0.282
+   },
+   {
+    "id": "can_afford",
+    "label": "Can afford it",
+    "n": 10000,
+    "share": 0.731
+   },
+   {
+    "id": "recommend",
+    "label": "Would recommend it",
+    "n": 10000,
+    "share": 0.389
+   },
+   {
+    "id": "critique",
+    "label": "Criticises in public",
+    "n": 10000,
+    "share": 0.355
+   },
+   {
+    "id": "share",
+    "label": "Shares or supports",
+    "n": 10000,
+    "share": 0.091
+   },
+   {
+    "id": "reached",
+    "label": "Reached through a contact",
+    "n": 10000,
+    "share": 0.115
+   }
+  ],
+  "reactions": [
+   {
+    "id": "read_silent",
+    "label": "read silent",
+    "n": 3940,
+    "share": 0.394
+   },
+   {
+    "id": "comment_critique",
+    "label": "comment critique",
+    "n": 3508,
+    "share": 0.3508
+   },
+   {
+    "id": "ignore",
+    "label": "ignore",
+    "n": 1668,
+    "share": 0.1668
+   },
+   {
+    "id": "comment_support",
+    "label": "comment support",
+    "n": 649,
+    "share": 0.0649
+   },
+   {
+    "id": "share",
+    "label": "share",
+    "n": 235,
+    "share": 0.0235
+   }
+  ],
+  "intent": [
+   {
+    "label": "0–20%",
+    "n": 6305,
+    "share": 0.6305
+   },
+   {
+    "label": "20–40%",
+    "n": 815,
+    "share": 0.0815
+   },
+   {
+    "label": "40–60%",
+    "n": 614,
+    "share": 0.0614
+   },
+   {
+    "label": "60–80%",
+    "n": 605,
+    "share": 0.0605
+   },
+   {
+    "label": "80–100%",
+    "n": 1661,
+    "share": 0.1661
+   }
+  ],
+  "gaps": [
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 10000,
+    "share": 0.267
+   },
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 10000,
+    "share": 0.244
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time to log expenses",
+    "n": 10000,
+    "share": 0.21
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Fear of fraud or of giving data",
+    "n": 10000,
+    "share": 0.19
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "Lives on cash, no card or bank",
+    "n": 10000,
+    "share": 0.024
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income, nothing left to save",
+    "n": 10000,
+    "share": 0.019
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 10000,
+    "share": 0.002
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 10000,
+    "share": 0
+   }
+  ],
+  "changes": [
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Free trial without card or data",
+    "n": 10000,
+    "share": 0.289
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "A more honest, concrete promise",
+    "n": 10000,
+    "share": 0.277
+   },
+   {
+    "id": "mas_barato",
+    "label": "Cheaper or free",
+    "n": 10000,
+    "share": 0.134
+   },
+   {
+    "id": "recomendacion",
+    "label": "Recommended by someone they trust",
+    "n": 10000,
+    "share": 0.112
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler and faster",
+    "n": 10000,
+    "share": 0.099
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Pay in cash",
+    "n": 10000,
+    "share": 0.001
+   },
+   {
+    "id": "version_negocio",
+    "label": "A version for a small business",
+    "n": 10000,
+    "share": 0
+   }
+  ]
+ },
+ "segments": {
+  "dims": [
+   {
+    "dim": "sector",
+    "label": "Economic sector",
+    "official": "SCIAN",
+    "rows": [
+     {
+      "id": "SEC01",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "(no trabaja por pago)",
+      "en": "Not in paid work",
+      "n": 3567,
+      "small": false,
+      "adoption": 0.277,
+      "afford": 0.682,
+      "recommend": 0.395,
+      "ci": [
+       0.2622,
+       0.291
+      ],
+      "diff": -0.0068,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC11",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Industrias manufactureras",
+      "en": "Manufacturing",
+      "n": 1058,
+      "small": false,
+      "adoption": 0.282,
+      "afford": 0.792,
+      "recommend": 0.378,
+      "ci": [
+       0.2621,
+       0.3044
+      ],
+      "diff": 0.0008,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC05",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por menor",
+      "en": "Retail trade",
+      "n": 961,
+      "small": false,
+      "adoption": 0.296,
+      "afford": 0.747,
+      "recommend": 0.387,
+      "ci": [
+       0.2707,
+       0.321
+      ],
+      "diff": 0.0162,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC03",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Agricultura, ganadería, forestal, pesca y caza",
+      "en": "Agriculture, livestock, forestry, fishing and hunting",
+      "n": 794,
+      "small": false,
+      "adoption": 0.245,
+      "afford": 0.57,
+      "recommend": 0.4,
+      "ci": [
+       0.2178,
+       0.2711
+      ],
+      "diff": -0.0398,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC14",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Otros servicios (excepto gobierno)",
+      "en": "Other services (except government)",
+      "n": 736,
+      "small": false,
+      "adoption": 0.262,
+      "afford": 0.694,
+      "recommend": 0.39,
+      "ci": [
+       0.2354,
+       0.2882
+      ],
+      "diff": -0.0216,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC06",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Construcción",
+      "en": "Construction",
+      "n": 522,
+      "small": false,
+      "adoption": 0.238,
+      "afford": 0.728,
+      "recommend": 0.372,
+      "ci": [
+       0.2067,
+       0.2689
+      ],
+      "diff": -0.046,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC10",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Hospedaje y preparación de alimentos",
+      "en": "Lodging and food service",
+      "n": 478,
+      "small": false,
+      "adoption": 0.287,
+      "afford": 0.715,
+      "recommend": 0.394,
+      "ci": [
+       0.2501,
+       0.3228
+      ],
+      "diff": 0.0052,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC21",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Transportes, correos y almacenamiento",
+      "en": "Transport, mail and storage",
+      "n": 341,
+      "small": false,
+      "adoption": 0.282,
+      "afford": 0.804,
+      "recommend": 0.366,
+      "ci": [
+       0.2414,
+       0.3209
+      ],
+      "diff": -0.0001,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC17",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios educativos",
+      "en": "Education",
+      "n": 290,
+      "small": false,
+      "adoption": 0.336,
+      "afford": 0.899,
+      "recommend": 0.409,
+      "ci": [
+       0.292,
+       0.3818
+      ],
+      "diff": 0.0566,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC02",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Actividades gubernamentales",
+      "en": "Government",
+      "n": 240,
+      "small": false,
+      "adoption": 0.343,
+      "afford": 0.899,
+      "recommend": 0.401,
+      "ci": [
+       0.2965,
+       0.3904
+      ],
+      "diff": 0.0627,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC20",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios profesionales, científicos y técnicos",
+      "en": "Professional, scientific and technical services",
+      "n": 209,
+      "small": false,
+      "adoption": 0.38,
+      "afford": 0.928,
+      "recommend": 0.403,
+      "ci": [
+       0.3208,
+       0.4363
+      ],
+      "diff": 0.1007,
+      "noise": true,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC15",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de apoyo a los negocios y desechos",
+      "en": "Business support and waste services",
+      "n": 206,
+      "small": false,
+      "adoption": 0.268,
+      "afford": 0.752,
+      "recommend": 0.368,
+      "ci": [
+       0.2186,
+       0.3152
+      ],
+      "diff": -0.0139,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC16",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de salud y asistencia social",
+      "en": "Health and social assistance",
+      "n": 183,
+      "small": false,
+      "adoption": 0.336,
+      "afford": 0.86,
+      "recommend": 0.398,
+      "ci": [
+       0.2772,
+       0.3955
+      ],
+      "diff": 0.0554,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC04",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por mayor",
+      "en": "Wholesale trade",
+      "n": 168,
+      "small": false,
+      "adoption": 0.245,
+      "afford": 0.775,
+      "recommend": 0.366,
+      "ci": [
+       0.191,
+       0.2954
+      ],
+      "diff": -0.0378,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC18",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios financieros y de seguros",
+      "en": "Finance and insurance",
+      "n": 69,
+      "small": false,
+      "adoption": 0.329,
+      "afford": 0.914,
+      "recommend": 0.377,
+      "ci": [
+       0.2426,
+       0.4216
+      ],
+      "diff": 0.0476,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC09",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Esparcimiento, cultura y deporte",
+      "en": "Leisure, culture and sport",
+      "n": 58,
+      "small": false,
+      "adoption": 0.372,
+      "afford": 0.831,
+      "recommend": 0.398,
+      "ci": [
+       0.263,
+       0.4802
+      ],
+      "diff": 0.091,
+      "noise": false,
+      "main_gap": "Fear of fraud or of giving data",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC19",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios inmobiliarios y de alquiler",
+      "en": "Real estate and rental",
+      "n": 46,
+      "small": false,
+      "adoption": 0.204,
+      "afford": 0.731,
+      "recommend": 0.33,
+      "ci": [
+       0.123,
+       0.2974
+      ],
+      "diff": -0.0782,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC12",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Información en medios masivos",
+      "en": "Media and information",
+      "n": 35,
+      "small": false,
+      "adoption": 0.373,
+      "afford": 0.906,
+      "recommend": 0.419,
+      "ci": [
+       0.2494,
+       0.5067
+      ],
+      "diff": 0.0914,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "SEC08",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Electricidad, agua y gas",
+      "en": "Electricity, water and gas",
+      "n": 20,
+      "small": true,
+      "adoption": 0.472,
+      "afford": 0.985,
+      "recommend": 0.451,
+      "ci": [
+       0.2815,
+       0.6744
+      ],
+      "diff": 0.1907,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC13",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Minería",
+      "en": "Mining",
+      "n": 15,
+      "small": true,
+      "adoption": 0.125,
+      "afford": 0.636,
+      "recommend": 0.341,
+      "ci": [
+       0.0092,
+       0.2754
+      ],
+      "diff": -0.1574,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "SEC07",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Corporativos",
+      "en": "Corporate offices",
+      "n": 4,
+      "small": true,
+      "adoption": 0.581,
+      "afford": 1,
+      "recommend": 0.426,
+      "ci": [
+       0.0043,
+       0.9521
+      ],
+      "diff": 0.2996,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     }
+    ]
+   },
+   {
+    "dim": "division",
+    "label": "Occupation division",
+    "official": "SINCO 2019",
+    "rows": [
+     {
+      "id": "DIV01",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "(sin oficio)",
+      "en": "No occupation",
+      "n": 3567,
+      "small": false,
+      "adoption": 0.277,
+      "afford": 0.682,
+      "recommend": 0.395,
+      "ci": [
+       0.2622,
+       0.291
+      ],
+      "diff": -0.0068,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "DIV09",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades elementales y de apoyo",
+      "en": "Elementary and support workers",
+      "n": 1577,
+      "small": false,
+      "adoption": 0.235,
+      "afford": 0.641,
+      "recommend": 0.384,
+      "ci": [
+       0.2163,
+       0.253
+      ],
+      "diff": -0.0571,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "DIV05",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Profesionistas y técnicos",
+      "en": "Professionals and technicians",
+      "n": 1074,
+      "small": false,
+      "adoption": 0.348,
+      "afford": 0.929,
+      "recommend": 0.397,
+      "ci": [
+       0.3237,
+       0.3702
+      ],
+      "diff": 0.0748,
+      "noise": true,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "DIV02",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Comerciantes, empleados en ventas y agentes de ventas",
+      "en": "Traders, sales staff and sales agents",
+      "n": 790,
+      "small": false,
+      "adoption": 0.302,
+      "afford": 0.759,
+      "recommend": 0.389,
+      "ci": [
+       0.2741,
+       0.3282
+      ],
+      "diff": 0.0219,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "DIV04",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+      "en": "Machine operators, assemblers and drivers",
+      "n": 759,
+      "small": false,
+      "adoption": 0.305,
+      "afford": 0.797,
+      "recommend": 0.381,
+      "ci": [
+       0.2766,
+       0.3337
+      ],
+      "diff": 0.0253,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "DIV06",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores artesanales, en la construcción y otros oficios",
+      "en": "Craft, construction and trade workers",
+      "n": 680,
+      "small": false,
+      "adoption": 0.249,
+      "afford": 0.694,
+      "recommend": 0.378,
+      "ci": [
+       0.2198,
+       0.2763
+      ],
+      "diff": -0.0349,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "DIV10",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en servicios personales y de vigilancia",
+      "en": "Personal service and security workers",
+      "n": 547,
+      "small": false,
+      "adoption": 0.281,
+      "afford": 0.75,
+      "recommend": 0.386,
+      "ci": [
+       0.2494,
+       0.3135
+      ],
+      "diff": -0.0011,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "DIV07",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores auxiliares en actividades administrativas",
+      "en": "Clerical support workers",
+      "n": 418,
+      "small": false,
+      "adoption": 0.318,
+      "afford": 0.861,
+      "recommend": 0.386,
+      "ci": [
+       0.2815,
+       0.3551
+      ],
+      "diff": 0.0384,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "DIV08",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+      "en": "Farming, livestock, forestry, hunting and fishing workers",
+      "n": 403,
+      "small": false,
+      "adoption": 0.252,
+      "afford": 0.517,
+      "recommend": 0.41,
+      "ci": [
+       0.2086,
+       0.2932
+      ],
+      "diff": -0.0314,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "DIV03",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Funcionarios, directores y jefes",
+      "en": "Officials, directors and managers",
+      "n": 185,
+      "small": false,
+      "adoption": 0.3,
+      "afford": 0.937,
+      "recommend": 0.353,
+      "ci": [
+       0.2429,
+       0.3562
+      ],
+      "diff": 0.0192,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     }
+    ]
+   },
+   {
+    "dim": "position",
+    "label": "Work position",
+    "official": "ENOE",
+    "rows": [
+     {
+      "id": "POS01",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "asalariado",
+      "en": "Employee",
+      "n": 4761,
+      "small": false,
+      "adoption": 0.291,
+      "afford": 0.778,
+      "recommend": 0.386,
+      "ci": [
+       0.2803,
+       0.301
+      ],
+      "diff": 0.0205,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "POS04",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "no trabaja por pago",
+      "en": "Not in paid work",
+      "n": 3385,
+      "small": false,
+      "adoption": 0.273,
+      "afford": 0.686,
+      "recommend": 0.395,
+      "ci": [
+       0.2581,
+       0.2872
+      ],
+      "diff": -0.0124,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "POS05",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "por su cuenta",
+      "en": "Self-employed",
+      "n": 935,
+      "small": false,
+      "adoption": 0.236,
+      "afford": 0.634,
+      "recommend": 0.389,
+      "ci": [
+       0.2105,
+       0.2585
+      ],
+      "diff": -0.0505,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "POS03",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "empleador (dueño)",
+      "en": "Employer (owner)",
+      "n": 578,
+      "small": false,
+      "adoption": 0.271,
+      "afford": 0.706,
+      "recommend": 0.381,
+      "ci": [
+       0.2409,
+       0.3029
+      ],
+      "diff": -0.0115,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "POS02",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "desocupado",
+      "en": "Unemployed",
+      "n": 182,
+      "small": false,
+      "adoption": 0.331,
+      "afford": 0.627,
+      "recommend": 0.399,
+      "ci": [
+       0.2692,
+       0.395
+      ],
+      "diff": 0.0507,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "POS06",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "sin pago",
+      "en": "Unpaid",
+      "n": 159,
+      "small": false,
+      "adoption": 0.334,
+      "afford": 0.697,
+      "recommend": 0.427,
+      "ci": [
+       0.271,
+       0.3973
+      ],
+      "diff": 0.0531,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     }
+    ]
+   },
+   {
+    "dim": "income_quintile",
+    "label": "Income quintile",
+    "official": null,
+    "rows": [
+     {
+      "id": "INC02",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q2",
+      "en": "Second fifth",
+      "n": 2464,
+      "small": false,
+      "adoption": 0.267,
+      "afford": 0.659,
+      "recommend": 0.392,
+      "ci": [
+       0.2506,
+       0.2832
+      ],
+      "diff": -0.0198,
+      "noise": false,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "INC01",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q1",
+      "en": "Lowest fifth",
+      "n": 2001,
+      "small": false,
+      "adoption": 0.204,
+      "afford": 0.481,
+      "recommend": 0.387,
+      "ci": [
+       0.1881,
+       0.2211
+      ],
+      "diff": -0.0972,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "INC05",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q5",
+      "en": "Highest fifth",
+      "n": 1999,
+      "small": false,
+      "adoption": 0.346,
+      "afford": 0.967,
+      "recommend": 0.39,
+      "ci": [
+       0.3292,
+       0.3643
+      ],
+      "diff": 0.0806,
+      "noise": true,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "INC04",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q4",
+      "en": "Fourth fifth",
+      "n": 1928,
+      "small": false,
+      "adoption": 0.327,
+      "afford": 0.855,
+      "recommend": 0.393,
+      "ci": [
+       0.3099,
+       0.3457
+      ],
+      "diff": 0.0562,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "INC03",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q3",
+      "en": "Middle fifth",
+      "n": 1608,
+      "small": false,
+      "adoption": 0.271,
+      "afford": 0.727,
+      "recommend": 0.383,
+      "ci": [
+       0.252,
+       0.2898
+      ],
+      "diff": -0.0129,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     }
+    ]
+   },
+   {
+    "dim": "place",
+    "label": "Type of place",
+    "official": null,
+    "rows": [
+     {
+      "id": "PLC03",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_grande",
+      "en": "Large city",
+      "n": 4217,
+      "small": false,
+      "adoption": 0.3,
+      "afford": 0.786,
+      "recommend": 0.386,
+      "ci": [
+       0.2886,
+       0.3118
+      ],
+      "diff": 0.0324,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "PLC02",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_chica",
+      "en": "Small city",
+      "n": 2995,
+      "small": false,
+      "adoption": 0.276,
+      "afford": 0.729,
+      "recommend": 0.389,
+      "ci": [
+       0.2614,
+       0.2894
+      ],
+      "diff": -0.0085,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "PLC04",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "rural",
+      "en": "Rural",
+      "n": 1960,
+      "small": false,
+      "adoption": 0.251,
+      "afford": 0.606,
+      "recommend": 0.396,
+      "ci": [
+       0.234,
+       0.2687
+      ],
+      "diff": -0.0379,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "PLC01",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "cdmx",
+      "en": "Mexico City",
+      "n": 828,
+      "small": false,
+      "adoption": 0.279,
+      "afford": 0.748,
+      "recommend": 0.392,
+      "ci": [
+       0.2518,
+       0.3054
+      ],
+      "diff": -0.0027,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     }
+    ]
+   },
+   {
+    "dim": "household",
+    "label": "Household",
+    "official": null,
+    "rows": [
+     {
+      "id": "HHD07",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear con menores",
+      "en": "Couple with children",
+      "n": 4804,
+      "small": false,
+      "adoption": 0.276,
+      "afford": 0.719,
+      "recommend": 0.403,
+      "ci": [
+       0.2638,
+       0.2866
+      ],
+      "diff": -0.0126,
+      "noise": false,
+      "main_gap": "No time to log expenses",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "HHD08",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "pareja",
+      "en": "Couple",
+      "n": 1284,
+      "small": false,
+      "adoption": 0.275,
+      "afford": 0.734,
+      "recommend": 0.349,
+      "ci": [
+       0.2509,
+       0.2985
+      ],
+      "diff": -0.0068,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "HHD03",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido con menores",
+      "en": "Extended, with children",
+      "n": 1250,
+      "small": false,
+      "adoption": 0.329,
+      "afford": 0.872,
+      "recommend": 0.413,
+      "ci": [
+       0.3065,
+       0.3511
+      ],
+      "diff": 0.0539,
+      "noise": true,
+      "main_gap": "No time to log expenses",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "HHD05",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental con menores",
+      "en": "Single parent with children",
+      "n": 911,
+      "small": false,
+      "adoption": 0.201,
+      "afford": 0.576,
+      "recommend": 0.388,
+      "ci": [
+       0.1796,
+       0.2255
+      ],
+      "diff": -0.089,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "HHD09",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "unipersonal",
+      "en": "Lives alone",
+      "n": 708,
+      "small": false,
+      "adoption": 0.217,
+      "afford": 0.571,
+      "recommend": 0.337,
+      "ci": [
+       0.1907,
+       0.2464
+      ],
+      "diff": -0.0686,
+      "noise": true,
+      "main_gap": "Price",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "HHD02",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido",
+      "en": "Extended",
+      "n": 328,
+      "small": false,
+      "adoption": 0.371,
+      "afford": 0.877,
+      "recommend": 0.362,
+      "ci": [
+       0.3253,
+       0.4188
+      ],
+      "diff": 0.0926,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "HHD06",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear",
+      "en": "Couple with adult children",
+      "n": 292,
+      "small": false,
+      "adoption": 0.382,
+      "afford": 0.863,
+      "recommend": 0.369,
+      "ci": [
+       0.3373,
+       0.4308
+      ],
+      "diff": 0.1036,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "HHD01",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "companeros",
+      "en": "Housemates",
+      "n": 235,
+      "small": false,
+      "adoption": 0.379,
+      "afford": 0.838,
+      "recommend": 0.349,
+      "ci": [
+       0.3324,
+       0.4288
+      ],
+      "diff": 0.1006,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "Free trial without card or data"
+     },
+     {
+      "id": "HHD04",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental",
+      "en": "Single parent, adult children",
+      "n": 188,
+      "small": false,
+      "adoption": 0.309,
+      "afford": 0.772,
+      "recommend": 0.359,
+      "ci": [
+       0.2515,
+       0.3681
+      ],
+      "diff": 0.0284,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     }
+    ]
+   },
+   {
+    "dim": "colony",
+    "label": "Neighbourhood safety",
+    "official": null,
+    "rows": [
+     {
+      "id": "COL02",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "segura",
+      "en": "Feels safe",
+      "n": 6372,
+      "small": false,
+      "adoption": 0.288,
+      "afford": 0.728,
+      "recommend": 0.395,
+      "ci": [
+       0.2782,
+       0.2979
+      ],
+      "diff": 0.0179,
+      "noise": false,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "COL01",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "insegura",
+      "en": "Feels unsafe",
+      "n": 3628,
+      "small": false,
+      "adoption": 0.27,
+      "afford": 0.736,
+      "recommend": 0.38,
+      "ci": [
+       0.2578,
+       0.2825
+      ],
+      "diff": -0.0179,
+      "noise": false,
+      "main_gap": "Fear of fraud or of giving data",
+      "main_change": "Free trial without card or data"
+     }
+    ]
+   },
+   {
+    "dim": "online",
+    "label": "Buying online",
+    "official": null,
+    "rows": [
+     {
+      "id": "ONL01",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "compra en línea sin miedo",
+      "en": "Buys online without fear",
+      "n": 7446,
+      "small": false,
+      "adoption": 0.289,
+      "afford": 0.726,
+      "recommend": 0.398,
+      "ci": [
+       0.2795,
+       0.2981
+      ],
+      "diff": 0.0297,
+      "noise": true,
+      "main_gap": "Exaggerated promise",
+      "main_change": "A more honest, concrete promise"
+     },
+     {
+      "id": "ONL02",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "dejó de comprar en línea",
+      "en": "Stopped buying online out of fear",
+      "n": 2554,
+      "small": false,
+      "adoption": 0.26,
+      "afford": 0.744,
+      "recommend": 0.365,
+      "ci": [
+       0.2443,
+       0.2736
+      ],
+      "diff": -0.0297,
+      "noise": false,
+      "main_gap": "Fear of fraud or of giving data",
+      "main_change": "Free trial without card or data"
+     }
+    ]
+   }
+  ],
+  "first": [
+   {
+    "id": "HHD06",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "nuclear",
+    "en": "Couple with adult children",
+    "n": 292,
+    "small": false,
+    "adoption": 0.382,
+    "afford": 0.863,
+    "recommend": 0.369,
+    "ci": [
+     0.3373,
+     0.4308
+    ],
+    "diff": 0.1036,
+    "noise": true,
+    "main_gap": "Exaggerated promise",
+    "main_change": "A more honest, concrete promise"
+   },
+   {
+    "id": "SEC20",
+    "dim": "sector",
+    "dimLabel": "Economic sector",
+    "value": "Servicios profesionales, científicos y técnicos",
+    "en": "Professional, scientific and technical services",
+    "n": 209,
+    "small": false,
+    "adoption": 0.38,
+    "afford": 0.928,
+    "recommend": 0.403,
+    "ci": [
+     0.3208,
+     0.4363
+    ],
+    "diff": 0.1007,
+    "noise": true,
+    "main_gap": "No time to log expenses",
+    "main_change": "A more honest, concrete promise"
+   },
+   {
+    "id": "HHD01",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "companeros",
+    "en": "Housemates",
+    "n": 235,
+    "small": false,
+    "adoption": 0.379,
+    "afford": 0.838,
+    "recommend": 0.349,
+    "ci": [
+     0.3324,
+     0.4288
+    ],
+    "diff": 0.1006,
+    "noise": true,
+    "main_gap": "Exaggerated promise",
+    "main_change": "Free trial without card or data"
+   },
+   {
+    "id": "SEC12",
+    "dim": "sector",
+    "dimLabel": "Economic sector",
+    "value": "Información en medios masivos",
+    "en": "Media and information",
+    "n": 35,
+    "small": false,
+    "adoption": 0.373,
+    "afford": 0.906,
+    "recommend": 0.419,
+    "ci": [
+     0.2494,
+     0.5067
+    ],
+    "diff": 0.0914,
+    "noise": false,
+    "main_gap": "No time to log expenses",
+    "main_change": "Free trial without card or data"
+   },
+   {
+    "id": "SEC09",
+    "dim": "sector",
+    "dimLabel": "Economic sector",
+    "value": "Esparcimiento, cultura y deporte",
+    "en": "Leisure, culture and sport",
+    "n": 58,
+    "small": false,
+    "adoption": 0.372,
+    "afford": 0.831,
+    "recommend": 0.398,
+    "ci": [
+     0.263,
+     0.4802
+    ],
+    "diff": 0.091,
+    "noise": false,
+    "main_gap": "Fear of fraud or of giving data",
+    "main_change": "Free trial without card or data"
+   },
+   {
+    "id": "HHD02",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "extendido",
+    "en": "Extended",
+    "n": 328,
+    "small": false,
+    "adoption": 0.371,
+    "afford": 0.877,
+    "recommend": 0.362,
+    "ci": [
+     0.3253,
+     0.4188
+    ],
+    "diff": 0.0926,
+    "noise": true,
+    "main_gap": "Exaggerated promise",
+    "main_change": "A more honest, concrete promise"
+   },
+   {
+    "id": "DIV05",
+    "dim": "division",
+    "dimLabel": "Occupation division",
+    "value": "Profesionistas y técnicos",
+    "en": "Professionals and technicians",
+    "n": 1074,
+    "small": false,
+    "adoption": 0.348,
+    "afford": 0.929,
+    "recommend": 0.397,
+    "ci": [
+     0.3237,
+     0.3702
+    ],
+    "diff": 0.0748,
+    "noise": true,
+    "main_gap": "No time to log expenses",
+    "main_change": "A more honest, concrete promise"
+   },
+   {
+    "id": "INC05",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q5",
+    "en": "Highest fifth",
+    "n": 1999,
+    "small": false,
+    "adoption": 0.346,
+    "afford": 0.967,
+    "recommend": 0.39,
+    "ci": [
+     0.3292,
+     0.3643
+    ],
+    "diff": 0.0806,
+    "noise": true,
+    "main_gap": "No time to log expenses",
+    "main_change": "A more honest, concrete promise"
+   }
+  ]
+ },
+ "triggers": {
+  "levers": [
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Free trial without card or data",
+    "share": 0.289,
+    "top": []
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "A more honest, concrete promise",
+    "share": 0.277,
+    "top": []
+   },
+   {
+    "id": "mas_barato",
+    "label": "Cheaper or free",
+    "share": 0.134,
+    "top": []
+   },
+   {
+    "id": "recomendacion",
+    "label": "Recommended by someone they trust",
+    "share": 0.112,
+    "top": []
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler and faster",
+    "share": 0.099,
+    "top": []
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Pay in cash",
+    "share": 0.001,
+    "top": []
+   },
+   {
+    "id": "version_negocio",
+    "label": "A version for a small business",
+    "share": 0,
+    "top": []
+   }
+  ],
+  "objections": [
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 10000,
+    "share": 0.267
+   },
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 10000,
+    "share": 0.244
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time to log expenses",
+    "n": 10000,
+    "share": 0.21
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Fear of fraud or of giving data",
+    "n": 10000,
+    "share": 0.19
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "Lives on cash, no card or bank",
+    "n": 10000,
+    "share": 0.024
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income, nothing left to save",
+    "n": 10000,
+    "share": 0.019
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 10000,
+    "share": 0.002
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 10000,
+    "share": 0
+   }
+  ],
+  "segments_for": {
+   "mas_barato": [],
+   "prueba_sin_tarjeta": [],
+   "pago_efectivo": [],
+   "recomendacion": [],
+   "promesa_honesta": [],
+   "version_negocio": [],
+   "mas_simple": []
+  }
+ },
+ "reach": {
+  "seeds": 3854,
+  "events": 5026,
+  "rounds": [
+   {
+    "id": "0",
+    "label": "Round 0 (saw the ad)",
+    "n": 3854,
+    "share": 0.7668
+   },
+   {
+    "id": "1",
+    "label": "Round 1",
+    "n": 913,
+    "share": 0.1817
+   },
+   {
+    "id": "2",
+    "label": "Round 2",
+    "n": 180,
+    "share": 0.0358
+   },
+   {
+    "id": "3",
+    "label": "Round 3",
+    "n": 53,
+    "share": 0.0105
+   },
+   {
+    "id": "4",
+    "label": "Round 4",
+    "n": 25,
+    "share": 0.005
+   },
+   {
+    "id": "5",
+    "label": "Round 5",
+    "n": 1,
+    "share": 0.0002
+   }
+  ],
+  "layers": [
+   {
+    "id": "grupo",
+    "label": "Social group",
+    "n": 351,
+    "share": 0.2995
+   },
+   {
+    "id": "trabajo",
+    "label": "Work",
+    "n": 185,
+    "share": 0.1578
+   },
+   {
+    "id": "escuela",
+    "label": "School",
+    "n": 177,
+    "share": 0.151
+   },
+   {
+    "id": "hogar",
+    "label": "Household",
+    "n": 170,
+    "share": 0.1451
+   },
+   {
+    "id": "salud",
+    "label": "Health",
+    "n": 139,
+    "share": 0.1186
+   },
+   {
+    "id": "comercio",
+    "label": "Shops",
+    "n": 119,
+    "share": 0.1015
+   },
+   {
+    "id": "jefe",
+    "label": "Boss",
+    "n": 31,
+    "share": 0.0265
+   }
+  ],
+  "adopters": 2552,
+  "adopters_network": 266,
+  "adopters_direct": 2286,
+  "chain_min": 0,
+  "chain_median": 0,
+  "chain_max": 5,
+  "top_cascades": [
+   {
+    "min": "MIN-0419-06837",
+    "steps": 5,
+    "end_intent": 0.9229365321873622
+   },
+   {
+    "min": "MIN-0419-00749",
+    "steps": 4,
+    "end_intent": 0.8585162221886417
+   },
+   {
+    "min": "MIN-0419-06660",
+    "steps": 4,
+    "end_intent": 0.6456086065017113
+   },
+   {
+    "min": "MIN-0419-07423",
+    "steps": 4,
+    "end_intent": 0.8607039591962206
+   },
+   {
+    "min": "MIN-0419-01006",
+    "steps": 3,
+    "end_intent": 0.9578384329851789
+   }
+  ],
+  "recommend_share": 0.389,
+  "share_share": 0.091
+ },
+ "opportunities": {
+  "advice": [],
+  "changes": [
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Free trial without card or data",
+    "n": 10000,
+    "share": 0.289
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "A more honest, concrete promise",
+    "n": 10000,
+    "share": 0.277
+   },
+   {
+    "id": "mas_barato",
+    "label": "Cheaper or free",
+    "n": 10000,
+    "share": 0.134
+   },
+   {
+    "id": "recomendacion",
+    "label": "Recommended by someone they trust",
+    "n": 10000,
+    "share": 0.112
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler and faster",
+    "n": 10000,
+    "share": 0.099
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Pay in cash",
+    "n": 10000,
+    "share": 0.001
+   },
+   {
+    "id": "version_negocio",
+    "label": "A version for a small business",
+    "n": 10000,
+    "share": 0
+   }
+  ],
+  "gaps": [
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 10000,
+    "share": 0.267
+   },
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 10000,
+    "share": 0.244
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time to log expenses",
+    "n": 10000,
+    "share": 0.21
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Fear of fraud or of giving data",
+    "n": 10000,
+    "share": 0.19
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "Lives on cash, no card or bank",
+    "n": 10000,
+    "share": 0.024
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income, nothing left to save",
+    "n": 10000,
+    "share": 0.019
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 10000,
+    "share": 0.002
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 10000,
+    "share": 0
+   }
+  ]
+ },
+ "claims": [],
+ "withheld": [],
+ "missing": [
+  "No Savant reading for this run: the analysis paragraphs say so and only the exact tables are shown.",
+  "No Savant receipt for this run: the token count of the one request is not available (no estimate is written).",
+  "Real-world network data: the simulation records who told whom, but there is no real social graph to compare it with, so group names or accounts are never invented here.",
+  "One world seed only: a second seed has not been run for the contest bundles.",
+  "Price response: the price is fixed per proposal; the report shows who cannot afford it, not what would happen at another price.",
+  "Spending and reach on real channels (ads, media, budgets) are not measured by the simulation."
+ ],
+ "not_proven": [
+  "The Mins are synthetic people. Nothing here is validated against real people.",
+  "Agreement is measured against another model, not against what people did.",
+  "Network closeness and who sees the ad are assumptions of the simulation.",
+  "The gate that admits the rules was measured on Bolsillo only.",
+  "One seed: a second world with another seed has not been compared yet.",
+  "The reading is a model's interpretation. Only claims that pass the script are shown, and the numbers next to them come from the exact tables."
+ ]
+}

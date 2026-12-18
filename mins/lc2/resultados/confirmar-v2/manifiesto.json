@@ -1,0 +1,67 @@
+{
+ "id": "confirmar-v2",
+ "protocolo": "lc2-v2",
+ "congelado": {
+  "commit": "aea8c9e75b439a4a57d268609aa854e4776b26c3",
+  "protocolo": "lc2-v2",
+  "sha256_protocolo": "5f86987ee4dcbd60ae1e58fd9d7cd9be7f828cd8908c523b0422e2fa7a073bf8",
+  "archivos": {
+   "mins/lc2/protocolo-lc2.json": "44f7a62468d47493a243c52b899b39cd772b36fe4fc8fb3f0a584065449c0beb",
+   "mins/lc2/protocolo-lc2-v2.json": "5f86987ee4dcbd60ae1e58fd9d7cd9be7f828cd8908c523b0422e2fa7a073bf8",
+   "mins/lc2/comun-lc2.mjs": "f6ed065547b8d1c0794a4ef45a9626a0a9eedfad2436b17b15d76b4d5de7a4ba",
+   "mins/lc2/ledger.mjs": "fa8f8a2cb77dabfda61f31fcba7b585ae4fb4c7901bfaf539bc8c97d2792cd3c",
+   "mins/lc2/keys.mjs": "7639475826e97d45bc2341a0143c7a39856dd706613aab6256255ffdcb9e9d5d",
+   "mins/lc2/tareas.mjs": "1062902fb3bd2d9ceac6f083094bdfbf4931c02b9b3e62cba7e774864598f671",
+   "mins/lc2/correr.mjs": "d4ec7ba406a7ce37fccbc459162de4cba3c0d3cba69e72a1c865616190c4d563",
+   "mins/lc2/calificar.mjs": "f3dab2df1d1abe7ae439395d53f8627c874f0807700c4c821618d1d1c59667c1",
+   "mins/lc2/pack/generar.mjs": "229d24e3478a1ee7a3ba47435594212d0f60b9d728eb375de67707bd90c11916",
+   "mins/lc2/pack/confirmar/seams.json": "740547ec1cd368e14297987c342976ed541417e076c676f572e40e386f33832f",
+   "mins/lc2/pack/confirmar/prd.md": "3b98f359be521e7610ae9d570c3571f79c21f38a742060c514599ffead6538bf",
+   "mins/lc2/pack/confirmar/landing.md": "2cf3acf427cf980f0cabe09fe763b6650c743778ccfdbca0c260cd21d320f8b4",
+   "mins/lc2/pack/confirmar/pricing.md": "aa94567ff50530a22d9f35e0b726ce01ba73a6ecaf2a16f86bc15dddcb540de1",
+   "mins/lc2/pack/confirmar/faq.md": "f9ebc62cd588574651e2414c3597da2afd05318bccdbf0ed9245ea50ad08ea24",
+   "mins/lc2/pack/confirmar/terms.md": "4a1dea0f1109ddd06aa49ce2a968dd2b1aedae0da32e58521f6a50495cbe56a6",
+   "mins/lc2/pack/confirmar/onboarding.md": "c88495dee52f08c64598ac05919f3577740f793bc578dde734ea86b20bfbcd96",
+   "mins/lc2/pack/confirmar/support-macros.md": "cd66dbf4742962fe42e1ee1259c83de0eab77ee6be6d366c825fa314fa6c1faf",
+   "mins/lc2/pack/confirmar/changelog.md": "4a7551a5af489e0c688877cc0b9e1b8d55f7867103f9d2de296ee1c34db81e4c",
+   "mins/lc2/pack/confirmar-v2/seams.json": "1e67b605ecc0dad754f7d9df108dede714dd5072f99b7b0037406e4cc3a3b8d3",
+   "mins/lc2/pack/confirmar-v2/prd.md": "b4909e486976be8752abdb029e078bc4199ff4b373539bd98f9e3f1bd313c704",
+   "mins/lc2/pack/confirmar-v2/landing.md": "f003128e03631bec30cab480ede11f8a0485076815cf0e119aae7cd811e277eb",
+   "mins/lc2/pack/confirmar-v2/pricing.md": "2241f377e72af301cef89b3ca952dc898369c154f9a82f4a047c854506eb18d4",
+   "mins/lc2/pack/confirmar-v2/faq.md": "79654401cc846a153c42a5cb6b97d63a4cdda225478b189b4db67ccd6e907384",
+   "mins/lc2/pack/confirmar-v2/terms.md": "b5aba09009690cd46a73326d706564e73ce9eae5a762a24f1b79361b1b1ae987",
+   "mins/lc2/pack/confirmar-v2/onboarding.md": "4660748ba9c8386dfc11b3e38d0f292dd644932a782267072c9ddddfb340ab7d",
+   "mins/lc2/pack/confirmar-v2/support-macros.md": "528d0c4f35099bfd212125abdb51787f785a88a4e8c352a5ff77dc6b49112a9d",
+   "mins/lc2/pack/confirmar-v2/changelog.md": "c3531e78e79af9aca58b7a9d129e995504c8d6371dec512e0fca95ff3dc79d65",
+   "mins/scripts/red.mjs": "c96c8559908b70d378abccbafae954827ddc7a474dcc5a653691cfae58098709",
+   "mins/scripts/comun.mjs": "c9b1f49d2bbfff791d2797f59a6a4288d6e93897fafa9d950666962f00f59a4e",
+   "experimento/scripts/api.mjs": "bdffed6e58ab4afbd5a75ec51f7ab28f539646c23bc5af2ccbb684d0459616d8",
+   "experimento/scripts/protocolo.mjs": "40849b54d09f25fb354810cf07990ea40787ea5f44209548dd60e46aae1f87a3"
+  }
+ },
+ "datos": {
+  "corrida": "mins/corridas-contest/bolsillo-placebo",
+  "mundo": "mins/corridas-1.1/bolsillo-10000",
+  "pack": "mins/lc2/pack/confirmar-v2",
+  "sha256": {
+   "decisiones": "25230dcb2bdb02234da4d58837202ab063ca75f658a61a1fb5d316e8d2ea3a2a",
+   "difusion": "0e56a63f40c2d3864b3bc0cfd7403bf9abda50d4f1db17a5570f36e144a8e7e0",
+   "trabajo": "18bb76d69bf92efc0a9e303a6c09777cfe6e6a36b4d3e4be89409d47cf6d9ffc"
+  },
+  "filas": 10000,
+  "sha256_pack": "a2d575315080c1babfda6ff64c6ea394d1548bd2988a2ba2f9c7bcf919417c9e"
+ },
+ "primera_llamada": "2026-12-14T00:15:52.560Z",
+ "ultima_corrida": "2026-12-14T03:20:06.798Z",
+ "llamadas_nuevas": {
+  "largas": 25,
+  "cortas": 343,
+  "intentos_429": 563,
+  "nota": "lc2-v2 only (counted from mins/raw files written after 18:14 CST)"
+ },
+ "plan": {
+  "trabajos": 405,
+  "hechos": 284,
+  "largas_estimadas": 25
+ }
+}

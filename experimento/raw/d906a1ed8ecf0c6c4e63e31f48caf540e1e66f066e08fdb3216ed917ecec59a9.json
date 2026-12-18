@@ -1,0 +1,976 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "d906a1ed8ecf0c6c4e63e31f48caf540e1e66f066e08fdb3216ed917ecec59a9",
+ "condicion": "B",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "todos",
+ "ids": [
+  "MIN-0419-03007",
+  "MIN-0419-02041",
+  "MIN-0419-03006",
+  "MIN-0419-04676",
+  "MIN-0419-09326",
+  "MIN-0419-09837",
+  "MIN-0419-02795",
+  "MIN-0419-00428",
+  "MIN-0419-06870",
+  "MIN-0419-06099",
+  "MIN-0419-00995",
+  "MIN-0419-07100",
+  "MIN-0419-05293",
+  "MIN-0419-03183",
+  "MIN-0419-01682",
+  "MIN-0419-09209",
+  "MIN-0419-05637",
+  "MIN-0419-03554",
+  "MIN-0419-09317",
+  "MIN-0419-09290",
+  "MIN-0419-06876",
+  "MIN-0419-02478",
+  "MIN-0419-09090",
+  "MIN-0419-06881",
+  "MIN-0419-00072",
+  "MIN-0419-07969",
+  "MIN-0419-07162",
+  "MIN-0419-01616",
+  "MIN-0419-02435",
+  "MIN-0419-09358",
+  "MIN-0419-04306",
+  "MIN-0419-02532",
+  "MIN-0419-05598",
+  "MIN-0419-05902",
+  "MIN-0419-00427",
+  "MIN-0419-02786",
+  "MIN-0419-04770",
+  "MIN-0419-08356",
+  "MIN-0419-07876",
+  "MIN-0419-02628",
+  "MIN-0419-02375",
+  "MIN-0419-04975",
+  "MIN-0419-07059",
+  "MIN-0419-02759",
+  "MIN-0419-00917",
+  "MIN-0419-00383",
+  "MIN-0419-08626",
+  "MIN-0419-08883",
+  "MIN-0419-04740",
+  "MIN-0419-04857",
+  "MIN-0419-00459",
+  "MIN-0419-01331",
+  "MIN-0419-09303",
+  "MIN-0419-03696",
+  "MIN-0419-07456",
+  "MIN-0419-00129",
+  "MIN-0419-06328",
+  "MIN-0419-07436",
+  "MIN-0419-06286",
+  "MIN-0419-07467",
+  "MIN-0419-04383",
+  "MIN-0419-01681",
+  "MIN-0419-07106",
+  "MIN-0419-07374",
+  "MIN-0419-09752",
+  "MIN-0419-02052",
+  "MIN-0419-06305",
+  "MIN-0419-03660",
+  "MIN-0419-07566",
+  "MIN-0419-05857",
+  "MIN-0419-05826",
+  "MIN-0419-03522",
+  "MIN-0419-03692",
+  "MIN-0419-01045",
+  "MIN-0419-03735",
+  "MIN-0419-02568",
+  "MIN-0419-09446",
+  "MIN-0419-09815",
+  "MIN-0419-07539",
+  "MIN-0419-01949",
+  "MIN-0419-09459",
+  "MIN-0419-03983",
+  "MIN-0419-07687",
+  "MIN-0419-09042",
+  "MIN-0419-08194",
+  "MIN-0419-04627",
+  "MIN-0419-00441",
+  "MIN-0419-00261",
+  "MIN-0419-08899",
+  "MIN-0419-03481",
+  "MIN-0419-02002",
+  "MIN-0419-07984",
+  "MIN-0419-09465",
+  "MIN-0419-01434",
+  "MIN-0419-06076",
+  "MIN-0419-04265",
+  "MIN-0419-08942",
+  "MIN-0419-04379",
+  "MIN-0419-04033",
+  "MIN-0419-06701"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "954872d8f72f2d847fcdb3879c00df0a40679bbd86cb632c2bf4fec2a4dea5d0",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 53000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:55.517Z",
+   "segundos": 63.617,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 20990,
+    "completion_tokens": 14578,
+    "total_tokens": 35568,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8553
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 20990,
+  "completion_tokens": 14578,
+  "total_tokens": 35568,
+  "reasoning_tokens": 8553,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa el ahorro, pero el precio y la falta de detalle la frenan; comentaría pidiendo ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-02041",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.5,
+   "reason": "Prefiere comprobar detalles; la promesa garantizada sin ejemplo le genera dudas."
+  },
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curioso, pero prefiere detalles; el anuncio no muestra el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Herramienta poco afín a su labor; como facilitador pediría evidencia de la promesa."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Poca afinidad, alto escepticismo y precio sensible; criticaría la promesa vacía."
+  },
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le interesa ahorrar y su círculo pesa; compartiría si el ejemplo aclara el beneficio."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le atrae ahorrar, pero 'garantizado' sin detalles le genera desconfianza."
+  },
+  {
+   "min_id": "MIN-0419-06870",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Curioso y abierto; le interesaría probar el presupuesto de ejemplo antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Lo ve, pero el anuncio no le muestra el ejemplo ni el precio; no actúa."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Ahorro y hábitos le interesan; pediría ver el presupuesto de ejemplo antes de compartir."
+  },
+  {
+   "min_id": "MIN-0419-07100",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Escepticismo máximo y poco dinero disponible; 'ahorro garantizado' le suena a promesa vacía."
+  },
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Poca curiosidad y alta cautela; el anuncio genérico no le engancha."
+  },
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le interesa el tema, pero desconfía de 'garantizado'; pediría ver el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-01682",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le interesa ahorrar y el ejemplo le ayudaría; el precio es su freno."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "No es su tema; el precio y la falta de detalle no la mueven."
+  },
+  {
+   "min_id": "MIN-0419-05637",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le atrae ahorrar, pero necesita ver el costo y el ejemplo; el precio lo frena."
+  },
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el ahorro, pero el anuncio no le da motivos para actuar."
+  },
+  {
+   "min_id": "MIN-0419-09317",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Desconfía del 'garantizado' y no ve evidencia; como facilitador pediría detalles."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "No es su tema, aunque el tono le resultaría familiar; no tiene interés."
+  },
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Poca curiosidad; el anuncio no le dice nada concreto."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa ahorrar, pero 'garantizado' sin prueba la hace dudar."
+  },
+  {
+   "min_id": "MIN-0419-09090",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Herramienta no relacionada con sus intereses; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-06881",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "El tema le resulta lejano; sin ejemplo visible no hace nada."
+  },
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.75,
+   "reason": "Alta afinidad y baja desconfianza; el ahorro semanal le parece útil para compartir."
+  },
+  {
+   "min_id": "MIN-0419-07969",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Desconfía de la promesa garantizada; querría ver el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-07162",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Poca curiosidad y precio sensible; el anuncio no le motiva."
+  },
+  {
+   "min_id": "MIN-0419-01616",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le atrae la idea, pero el 'garantizado' le hace desconfiar."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa aprender y su red pesa; compartiría si el ejemplo es claro."
+  },
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "No es una herramienta para su labor; sin detalles no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-04306",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa el tema, pero el precio le pesa y el anuncio no muestra el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-02532",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy escéptico ante la promesa de ahorro garantizado; pediría pruebas."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.1,
+   "reason": "Desconfía totalmente del anuncio y su entorno lo comparte; lo criticaría."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Abierto pero muy escéptico; el precio y la promesa garantizada lo alejan."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Le interesa practicar hábitos y el ejemplo encaja; comentaría a favor."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.8,
+   "reason": "Alta afinidad y poca desconfianza; recomendaría probar el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le atrae el tema, pero el precio y la falta de detalle lo dejan dudando."
+  },
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "No encaja con su labor; el precio y la vaguedad no le mueven."
+  },
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Curioso por el ahorro; probaría el ejemplo, aunque no comparte sin más."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa ahorrar y el ejemplo le sirve; el precio lo hace dudar."
+  },
+  {
+   "min_id": "MIN-0419-02375",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Ahorro y hábitos le importan; comentaría con interés pidiendo el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le sirven ejemplos, pero el anuncio no los muestra; no actúa."
+  },
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le llama la atención el ahorro; probaría el ejemplo antes de recomendar."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Le atrae la idea, pero el precio es alto para su ingreso; pediría el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-00917",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro, pero desconfía de la garantía y del precio sin detalles."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Abierta al tema, pero el precio máximo la frena; el anuncio no lo aclara."
+  },
+  {
+   "min_id": "MIN-0419-08626",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "No es su tema y el anuncio no le aporta nada concreto."
+  },
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Herramienta poco afín y precio sensible; no le convence la promesa."
+  },
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curiosa, pero el tema no encaja con sus intereses; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.02,
+   "reason": "Escepticismo máximo; no cree en el 'garantizado' y no le interesa."
+  },
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "El tema le es útil, pero el anuncio no despierta su curiosidad."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Sin desconfianza, pero el anuncio no le da un motivo concreto para actuar."
+  },
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.02,
+   "reason": "Como revisora, desconfía de la promesa; no ve sustento."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Ahorro y hábitos le interesan; probaría el ejemplo y comentaría a favor."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Desconfía de la promesa y no ve el ejemplo; el anuncio no lo convence."
+  },
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa aprender; pediría el ejemplo antes de decidir por el precio."
+  },
+  {
+   "min_id": "MIN-0419-06328",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le atrae el ahorro; probaría el ejemplo y quizá lo recomiende."
+  },
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "El tema no es central para él; el anuncio no lo mueve."
+  },
+  {
+   "min_id": "MIN-0419-06286",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa ahorrar, pero la promesa y el precio sin detalle lo frenan."
+  },
+  {
+   "min_id": "MIN-0419-07467",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Cautelosa y desconfiada; 'garantizado' le suena a exageración."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Abierta al tema, pero el precio le pesa; querría ver el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Le interesa el ahorro, pero el anuncio sin ejemplo no le basta."
+  },
+  {
+   "min_id": "MIN-0419-07106",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Muy escéptico y sensible al precio; la promesa garantizada lo aleja."
+  },
+  {
+   "min_id": "MIN-0419-07374",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa aprender, pero desconfía de la garantía sin prueba."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "No es su tema; sin detalles no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-02052",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa ahorrar; probaría el ejemplo, aunque el anuncio es vago."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Desconfía de la promesa; pediría ver el presupuesto antes de creer."
+  },
+  {
+   "min_id": "MIN-0419-03660",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.8,
+   "reason": "Alta afinidad y poca desconfianza; recomendaría el ejemplo de presupuesto."
+  },
+  {
+   "min_id": "MIN-0419-07566",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le puede servir, pero el anuncio no capta su atención."
+  },
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.6,
+   "reason": "Sin desconfianza y con precio bajo; probaría el ejemplo y comentaría."
+  },
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "El precio máximo y la desconfianza pesan más que el interés."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el tema, pero 'garantizado' sin prueba le genera rechazo."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.02,
+   "reason": "Escepticismo total y precio sensible; no cree en la promesa."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa, pero el precio alto para su bolsillo la frena."
+  },
+  {
+   "min_id": "MIN-0419-03735",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.75,
+   "reason": "Curiosa y abierta; el ejemplo de presupuesto le parece útil y comentaría a favor."
+  },
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el ahorro, pero el anuncio no le muestra cómo funciona."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Muy escéptico y sin afinidad; criticaría la promesa vacía."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "No le convence la promesa y el tema no es su prioridad."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Cauto y poco curioso; el anuncio no le da razones."
+  },
+  {
+   "min_id": "MIN-0419-01949",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le interesa y su red pesa mucho; compartiría si el ejemplo aclara el precio."
+  },
+  {
+   "min_id": "MIN-0419-09459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "No es su tema y el precio lo aleja; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Ahorro y claridad le importan; probaría el ejemplo y comentaría a favor."
+  },
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Sin desconfianza, pero el anuncio no despierta curiosidad; no actúa."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.02,
+   "reason": "Como facilitador, desconfía de la promesa y del precio; la criticaría."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Curioso, pero sin afinidad ni dinero; no le convence."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "El precio no estorba, pero su apertura es mínima; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Le interesa el ahorro, pero desconfía de la garantía y el anuncio no le da detalles."
+  },
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Alta afinidad, pero su escepticismo y la promesa exagerada la bloquean."
+  },
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.02,
+   "reason": "No encaja con su labor y desconfía de la promesa; la criticaría."
+  },
+  {
+   "min_id": "MIN-0419-03481",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el ahorro, pero el anuncio no la convence ni le muestra el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Desconfía y no le presta curiosidad; no comparte una promesa vacía."
+  },
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "El tema le interesa poco; sin ejemplo visible no hace nada."
+  },
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "No es su tema; el anuncio no le aporta nada."
+  },
+  {
+   "min_id": "MIN-0419-01434",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Le interesa aprender hábitos; probaría el ejemplo y comentaría a favor."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Precio sensible y poca afinidad; el anuncio no lo convence."
+  },
+  {
+   "min_id": "MIN-0419-04265",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Muy curiosa, pero el precio y la falta de ejemplo la frenan."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "No es su tema, aunque su entorno lo empuje; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Poca curiosidad; el anuncio no le dice cómo empezar."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa aprender y el precio no estorba; probaría el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Curiosa y sin desconfianza; probaría el ejemplo, aunque el precio le importa."
+  }
+ ],
+ "faltantes": [
+  "MIN-0419-03006"
+ ],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [
+  "MIN-0419-02041"
+ ],
+ "texto": "{\"respuestas\":[\n{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa el ahorro, pero el precio y la falta de detalle la frenan; comentaría pidiendo ejemplo.\"},\n{\"min_id\":\"MIN-0419-02041\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.5,\"reason\":\"Prefiere comprobar detalles; la promesa garantizada sin ejemplo le genera dudas.\"},\n{\"min_id\":\"MIN-0419-02041\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Precio sensible y sin ejemplo concreto; el 'garantizado' no le convence.\"},\n{\"min_id\":\"MIN-0419-04676\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curioso, pero prefiere detalles; el anuncio no muestra el presupuesto de ejemplo.\"},\n{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Herramienta poco afín a su labor; como facilitador pediría evidencia de la promesa.\"},\n{\"min_id\":\"MIN-0419-09837\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Poca afinidad, alto escepticismo y precio sensible; criticaría la promesa vacía.\"},\n{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa ahorrar y su círculo pesa; compartiría si el ejemplo aclara el beneficio.\"},\n{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.35,\"reason\":\"Le atrae ahorrar, pero 'garantizado' sin detalles le genera desconfianza.\"},\n{\"min_id\":\"MIN-0419-06870\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Curioso y abierto; le interesaría probar el presupuesto de ejemplo antes de pagar.\"},\n{\"min_id\":\"MIN-0419-06099\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Lo ve, pero el anuncio no le muestra el ejemplo ni el precio; no actúa.\"},\n{\"min_id\":\"MIN-0419-00995\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Ahorro y hábitos le interesan; pediría ver el presupuesto de ejemplo antes de compartir.\"},\n{\"min_id\":\"MIN-0419-07100\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Escepticismo máximo y poco dinero disponible; 'ahorro garantizado' le suena a promesa vacía.\"},\n{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Poca curiosidad y alta cautela; el anuncio genérico no le engancha.\"},\n{\"min_id\":\"MIN-0419-03183\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Le interesa el tema, pero desconfía de 'garantizado'; pediría ver el ejemplo.\"},\n{\"min_id\":\"MIN-0419-01682\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa ahorrar y el ejemplo le ayudaría; el precio es su freno.\"},\n{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"No es su tema; el precio y la falta de detalle no la mueven.\"},\n{\"min_id\":\"MIN-0419-05637\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le atrae ahorrar, pero necesita ver el costo y el ejemplo; el precio lo frena.\"},\n{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa el ahorro, pero el anuncio no le da motivos para actuar.\"},\n{\"min_id\":\"MIN-0419-09317\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Desconfía del 'garantizado' y no ve evidencia; como facilitador pediría detalles.\"},\n{\"min_id\":\"MIN-0419-09290\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"No es su tema, aunque el tono le resultaría familiar; no tiene interés.\"},\n{\"min_id\":\"MIN-0419-06876\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Poca curiosidad; el anuncio no le dice nada concreto.\"},\n{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa ahorrar, pero 'garantizado' sin prueba la hace dudar.\"},\n{\"min_id\":\"MIN-0419-09090\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Herramienta no relacionada con sus intereses; no reacciona.\"},\n{\"min_id\":\"MIN-0419-06881\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"El tema le resulta lejano; sin ejemplo visible no hace nada.\"},\n{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.75,\"reason\":\"Alta afinidad y baja desconfianza; el ahorro semanal le parece útil para compartir.\"},\n{\"min_id\":\"MIN-0419-07969\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Desconfía de la promesa garantizada; querría ver el presupuesto de ejemplo.\"},\n{\"min_id\":\"MIN-0419-07162\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Poca curiosidad y precio sensible; el anuncio no le motiva.\"},\n{\"min_id\":\"MIN-0419-01616\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le atrae la idea, pero el 'garantizado' le hace desconfiar.\"},\n{\"min_id\":\"MIN-0419-02435\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le interesa aprender y su red pesa; compartiría si el ejemplo es claro.\"},\n{\"min_id\":\"MIN-0419-09358\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"No es una herramienta para su labor; sin detalles no reacciona.\"},\n{\"min_id\":\"MIN-0419-04306\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le interesa el tema, pero el precio le pesa y el anuncio no muestra el ejemplo.\"},\n{\"min_id\":\"MIN-0419-02532\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Muy escéptico ante la promesa de ahorro garantizado; pediría pruebas.\"},\n{\"min_id\":\"MIN-0419-05598\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.1,\"reason\":\"Desconfía totalmente del anuncio y su entorno lo comparte; lo criticaría.\"},\n{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Abierto pero muy escéptico; el precio y la promesa garantizada lo alejan.\"},\n{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Le interesa practicar hábitos y el ejemplo encaja; comentaría a favor.\"},\n{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.8,\"reason\":\"Alta afinidad y poca desconfianza; recomendaría probar el presupuesto de ejemplo.\"},\n{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le atrae el tema, pero el precio y la falta de detalle lo dejan dudando.\"},\n{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"No encaja con su labor; el precio y la vaguedad no le mueven.\"},\n{\"min_id\":\"MIN-0419-07876\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Curioso por el ahorro; probaría el ejemplo, aunque no comparte sin más.\"},\n{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa ahorrar y el ejemplo le sirve; el precio lo hace dudar.\"},\n{\"min_id\":\"MIN-0419-02375\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.65,\"reason\":\"Ahorro y hábitos le importan; comentaría con interés pidiendo el ejemplo.\"},\n{\"min_id\":\"MIN-0419-04975\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le sirven ejemplos, pero el anuncio no los muestra; no actúa.\"},\n{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le llama la atención el ahorro; probaría el ejemplo antes de recomendar.\"},\n{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Le atrae la idea, pero el precio es alto para su ingreso; pediría el ejemplo.\"},\n{\"min_id\":\"MIN-0419-00917\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa el ahorro, pero desconfía de la garantía y del precio sin detalles.\"},\n{\"min_id\":\"MIN-0419-00383\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Abierta al tema, pero el precio máximo la frena; el anuncio no lo aclara.\"},\n{\"min_id\":\"MIN-0419-08626\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"No es su tema y el anuncio no le aporta nada concreto.\"},\n{\"min_id\":\"MIN-0419-08883\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Herramienta poco afín y precio sensible; no le convence la promesa.\"},\n{\"min_id\":\"MIN-0419-04740\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curiosa, pero el tema no encaja con sus intereses; no reacciona.\"},\n{\"min_id\":\"MIN-0419-04857\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.02,\"reason\":\"Escepticismo máximo; no cree en el 'garantizado' y no le interesa.\"},\n{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"El tema le es útil, pero el anuncio no despierta su curiosidad.\"},\n{\"min_id\":\"MIN-0419-01331\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.3,\"reason\":\"Sin desconfianza, pero el anuncio no le da un motivo concreto para actuar.\"},\n{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.02,\"reason\":\"Como revisora, desconfía de la promesa; no ve sustento.\"},\n{\"min_id\":\"MIN-0419-03696\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Ahorro y hábitos le interesan; probaría el ejemplo y comentaría a favor.\"},\n{\"min_id\":\"MIN-0419-07456\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Desconfía de la promesa y no ve el ejemplo; el anuncio no lo convence.\"},\n{\"min_id\":\"MIN-0419-00129\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le interesa aprender; pediría el ejemplo antes de decidir por el precio.\"},\n{\"min_id\":\"MIN-0419-06328\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Le atrae el ahorro; probaría el ejemplo y quizá lo recomiende.\"},\n{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"El tema no es central para él; el anuncio no lo mueve.\"},\n{\"min_id\":\"MIN-0419-06286\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le interesa ahorrar, pero la promesa y el precio sin detalle lo frenan.\"},\n{\"min_id\":\"MIN-0419-07467\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Cautelosa y desconfiada; 'garantizado' le suena a exageración.\"},\n{\"min_id\":\"MIN-0419-04383\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Abierta al tema, pero el precio le pesa; querría ver el ejemplo.\"},\n{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Le interesa el ahorro, pero el anuncio sin ejemplo no le basta.\"},\n{\"min_id\":\"MIN-0419-07106\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Muy escéptico y sensible al precio; la promesa garantizada lo aleja.\"},\n{\"min_id\":\"MIN-0419-07374\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa aprender, pero desconfía de la garantía sin prueba.\"},\n{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"No es su tema; sin detalles no reacciona.\"},\n{\"min_id\":\"MIN-0419-02052\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le interesa ahorrar; probaría el ejemplo, aunque el anuncio es vago.\"},\n{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Desconfía de la promesa; pediría ver el presupuesto antes de creer.\"},\n{\"min_id\":\"MIN-0419-03660\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.8,\"reason\":\"Alta afinidad y poca desconfianza; recomendaría el ejemplo de presupuesto.\"},\n{\"min_id\":\"MIN-0419-07566\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le puede servir, pero el anuncio no capta su atención.\"},\n{\"min_id\":\"MIN-0419-05857\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.6,\"reason\":\"Sin desconfianza y con precio bajo; probaría el ejemplo y comentaría.\"},\n{\"min_id\":\"MIN-0419-05826\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"El precio máximo y la desconfianza pesan más que el interés.\"},\n{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa el tema, pero 'garantizado' sin prueba le genera rechazo.\"},\n{\"min_id\":\"MIN-0419-03692\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.02,\"reason\":\"Escepticismo total y precio sensible; no cree en la promesa.\"},\n{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le interesa, pero el precio alto para su bolsillo la frena.\"},\n{\"min_id\":\"MIN-0419-03735\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.75,\"reason\":\"Curiosa y abierta; el ejemplo de presupuesto le parece útil y comentaría a favor.\"},\n{\"min_id\":\"MIN-0419-02568\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa el ahorro, pero el anuncio no le muestra cómo funciona.\"},\n{\"min_id\":\"MIN-0419-09446\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Muy escéptico y sin afinidad; criticaría la promesa vacía.\"},\n{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"No le convence la promesa y el tema no es su prioridad.\"},\n{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Cauto y poco curioso; el anuncio no le da razones.\"},\n{\"min_id\":\"MIN-0419-01949\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le interesa y su red pesa mucho; compartiría si el ejemplo aclara el precio.\"},\n{\"min_id\":\"MIN-0419-09459\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"No es su tema y el precio lo aleja; no reacciona.\"},\n{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.65,\"reason\":\"Ahorro y claridad le importan; probaría el ejemplo y comentaría a favor.\"},\n{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Sin desconfianza, pero el anuncio no despierta curiosidad; no actúa.\"},\n{\"min_id\":\"MIN-0419-09042\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.02,\"reason\":\"Como facilitador, desconfía de la promesa y del precio; la criticaría.\"},\n{\"min_id\":\"MIN-0419-08194\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"Curioso, pero sin afinidad ni dinero; no le convence.\"},\n{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"El precio no estorba, pero su apertura es mínima; no reacciona.\"},\n{\"min_id\":\"MIN-0419-00441\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Le interesa el ahorro, pero desconfía de la garantía y el anuncio no le da detalles.\"},\n{\"min_id\":\"MIN-0419-00261\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Alta afinidad, pero su escepticismo y la promesa exagerada la bloquean.\"},\n{\"min_id\":\"MIN-0419-08899\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.02,\"reason\":\"No encaja con su labor y desconfía de la promesa; la criticaría.\"},\n{\"min_id\":\"MIN-0419-03481\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa el ahorro, pero el anuncio no la convence ni le muestra el ejemplo.\"},\n{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Desconfía y no le presta curiosidad; no comparte una promesa vacía.\"},\n{\"min_id\":\"MIN-0419-07984\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"El tema le interesa poco; sin ejemplo visible no hace nada.\"},\n{\"min_id\":\"MIN-0419-09465\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"No es su tema; el anuncio no le aporta nada.\"},\n{\"min_id\":\"MIN-0419-01434\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Le interesa aprender hábitos; probaría el ejemplo y comentaría a favor.\"},\n{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Precio sensible y poca afinidad; el anuncio no lo convence.\"},\n{\"min_id\":\"MIN-0419-04265\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Muy curiosa, pero el precio y la falta de ejemplo la frenan.\"},\n{\"min_id\":\"MIN-0419-08942\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"No es su tema, aunque su entorno lo empuje; no reacciona.\"},\n{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Poca curiosidad; el anuncio no le dice cómo empezar.\"},\n{\"min_id\":\"MIN-0419-04033\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa aprender y el precio no estorba; probaría el ejemplo.\"},\n{\"min_id\":\"MIN-0419-06701\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Curiosa y sin desconfianza; probaría el ejemplo, aunque el precio le importa.\"}\n]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5oc64_xou39y",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 20990,
+  "completion_tokens": 14578,
+  "total_tokens": 35568,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8553
+  }
+ }
+}

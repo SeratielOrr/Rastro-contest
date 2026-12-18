@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "ed7c0ef8043ea2d86d17e37aa89cb51f4da97b21831d913196a99e454b1bc5de",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-00427",
+ "ids": [
+  "MIN-0419-00427"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "2f6ee5820fcff0ad79150937ee43b02a0f35adc3cbffc55e1f357e326cadc630",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "6c21be370d59d7cf0dd5461c35834d1794442edaec2d14202f94487082e6a25c",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:59.719Z",
+   "segundos": 2.801,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 181,
+    "total_tokens": 751,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 113
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 570,
+  "completion_tokens": 181,
+  "total_tokens": 751,
+  "reasoning_tokens": 113,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa el tema de hábitos financieros, pero el anuncio promete «ahorro garantizado» sin detalles ni presupuesto visible; prefiere comprobar antes de actuar, así que solo lo lee.",
+ "texto": "{\"min_id\": \"MIN-0419-00427\", \"reason\": \"Le interesa el tema de hábitos financieros, pero el anuncio promete «ahorro garantizado» sin detalles ni presupuesto visible; prefiere comprobar antes de actuar, así que solo lo lee.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zzgz_4gswcl",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 570,
+  "completion_tokens": 181,
+  "total_tokens": 751,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 113
+  }
+ }
+}

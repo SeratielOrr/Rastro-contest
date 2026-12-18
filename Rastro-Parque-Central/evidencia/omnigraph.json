@@ -1,0 +1,661 @@
+{
+  "binario": {
+    "version": "0.18.1",
+    "channel": "stable",
+    "commit": "d0d3d7ea56faafbd8ec3edf9993180b1239fc961",
+    "http_contract": "0.14",
+    "protocols": {
+      "studio": 2,
+      "target": 2,
+      "credential": 2,
+      "access": 2
+    },
+    "internal_schema": {
+      "writes": 20,
+      "serves": [
+        14,
+        20
+      ]
+    }
+  },
+  "zip_sha256": "afb9b46df5f809f51967d59caa5d7a345dde11953394a746b8f4fccafa529497",
+  "fuentes": {
+    "rastro.pg": "72b291e5d4fc537498d0bb350d8412fa10fef25c92be9a5ecbd505d403af123b",
+    "consultas.gq": "f85c8cd76b4d8b7b79f735791f05ba0cf8896a09d41227fd34db32b939021f18",
+    "diseno.jsonl": "443ff4fb64e9b427da13f963c0c7ffb0bfb6e0cada66810a34b389d1fc920d2a",
+    "mesa.jsonl": "62856fe2fae98dfb900fa00a43fae1772239039dd996ac1c2c2947888e5941ff"
+  },
+  "lint": {
+    "queries_processed": 17,
+    "errors": 0,
+    "warnings": 0
+  },
+  "diseno": [
+    {
+      "branch": "main",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Component",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Decision",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Deliverable",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Review",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Rule",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Scale",
+          "entities_loaded": 4
+        },
+        {
+          "name": "Task",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Worker",
+          "entities_loaded": 31
+        }
+      ],
+      "edges": [
+        {
+          "name": "AssignedTo",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Covers",
+          "entities_loaded": 25
+        },
+        {
+          "name": "DependsOn",
+          "entities_loaded": 65
+        },
+        {
+          "name": "Enforces",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Governs",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Implements",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Produces",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Refines",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Reviews",
+          "entities_loaded": 33
+        }
+      ],
+      "status": "checked",
+      "commit": null,
+      "rejected_count": 0
+    },
+    {
+      "branch": "main",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Component",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Decision",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Deliverable",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Review",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Rule",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Scale",
+          "entities_loaded": 4
+        },
+        {
+          "name": "Task",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Worker",
+          "entities_loaded": 31
+        }
+      ],
+      "edges": [
+        {
+          "name": "AssignedTo",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Covers",
+          "entities_loaded": 25
+        },
+        {
+          "name": "DependsOn",
+          "entities_loaded": 65
+        },
+        {
+          "name": "Enforces",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Governs",
+          "entities_loaded": 7
+        },
+        {
+          "name": "Implements",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Produces",
+          "entities_loaded": 33
+        },
+        {
+          "name": "Refines",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Reviews",
+          "entities_loaded": 33
+        }
+      ],
+      "status": "published",
+      "commit": {
+        "graph_commit_id": "hb1.01M9P1YBSPH6PC1WJ1YGJ1VYRC.1.01M9P1YBSPH6PC1WJ1YGJ1VYRC",
+        "graph_branch": null,
+        "graph_manifest_version": 2,
+        "parent_commit_id": "01M9P1YAVTQNCBM2GK8A8KAFXE",
+        "merged_parent_commit_id": null,
+        "actor_id": null,
+        "created_at": 1797110312758986,
+        "published": true,
+        "kind": "published",
+        "root_commit_id": null
+      },
+      "rejected_count": 0
+    }
+  ],
+  "mesa": [
+    {
+      "branch": "main",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Community",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Event",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Fact",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Finding",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Person",
+          "entities_loaded": 6
+        },
+        {
+          "name": "Run",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Thread",
+          "entities_loaded": 2
+        },
+        {
+          "name": "World",
+          "entities_loaded": 2
+        }
+      ],
+      "edges": [
+        {
+          "name": "AlsoIn",
+          "entities_loaded": 5
+        },
+        {
+          "name": "BasedOn",
+          "entities_loaded": 3
+        },
+        {
+          "name": "BelongsTo",
+          "entities_loaded": 2
+        },
+        {
+          "name": "ByPerson",
+          "entities_loaded": 40
+        },
+        {
+          "name": "CanReach",
+          "entities_loaded": 9
+        },
+        {
+          "name": "ChecksFact",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Cites",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Counters",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Home",
+          "entities_loaded": 6
+        },
+        {
+          "name": "InThread",
+          "entities_loaded": 14
+        },
+        {
+          "name": "InWorld",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Located",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Parent",
+          "entities_loaded": 32
+        },
+        {
+          "name": "TestsRun",
+          "entities_loaded": 3
+        },
+        {
+          "name": "VariantOf",
+          "entities_loaded": 2
+        }
+      ],
+      "status": "checked",
+      "commit": null,
+      "rejected_count": 0
+    },
+    {
+      "branch": "main",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Community",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Event",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Fact",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Finding",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Person",
+          "entities_loaded": 6
+        },
+        {
+          "name": "Run",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Thread",
+          "entities_loaded": 2
+        },
+        {
+          "name": "World",
+          "entities_loaded": 2
+        }
+      ],
+      "edges": [
+        {
+          "name": "AlsoIn",
+          "entities_loaded": 5
+        },
+        {
+          "name": "BasedOn",
+          "entities_loaded": 3
+        },
+        {
+          "name": "BelongsTo",
+          "entities_loaded": 2
+        },
+        {
+          "name": "ByPerson",
+          "entities_loaded": 40
+        },
+        {
+          "name": "CanReach",
+          "entities_loaded": 9
+        },
+        {
+          "name": "ChecksFact",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Cites",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Counters",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Home",
+          "entities_loaded": 6
+        },
+        {
+          "name": "InThread",
+          "entities_loaded": 14
+        },
+        {
+          "name": "InWorld",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Located",
+          "entities_loaded": 40
+        },
+        {
+          "name": "Parent",
+          "entities_loaded": 32
+        },
+        {
+          "name": "TestsRun",
+          "entities_loaded": 3
+        },
+        {
+          "name": "VariantOf",
+          "entities_loaded": 2
+        }
+      ],
+      "status": "published",
+      "commit": {
+        "graph_commit_id": "hb1.01M9P1YBSPH6PC1WJ1YGJ1VYRC.2.01M9P1YC6FAFJ9BYSYQ660Z2RN",
+        "graph_branch": null,
+        "graph_manifest_version": 3,
+        "parent_commit_id": "hb1.01M9P1YBSPH6PC1WJ1YGJ1VYRC.1.01M9P1YBSPH6PC1WJ1YGJ1VYRC",
+        "merged_parent_commit_id": null,
+        "actor_id": null,
+        "created_at": 1797110313167372,
+        "published": true,
+        "kind": "published",
+        "root_commit_id": null
+      },
+      "rejected_count": 0
+    }
+  ],
+  "main": "hb1.01M9P1YBSPH6PC1WJ1YGJ1VYRC.2.01M9P1YC6FAFJ9BYSYQ660Z2RN",
+  "snapshot_solo_diseno": [
+    {
+      "total": 0
+    }
+  ],
+  "rechazos": {
+    "referencia_inexistente": {
+      "error": "edge type 'DependsOn': __dst 'NO-EXISTE' not found in Task",
+      "code": "bad_request",
+      "disposition": {
+        "effects": "none",
+        "action": "fix"
+      }
+    },
+    "lote_duplicado": {
+      "error": "edge type 'AlsoIn' already has id '[\"p1\",\"foto\"]'",
+      "code": "conflict",
+      "disposition": {
+        "effects": "none",
+        "action": "refresh"
+      }
+    }
+  },
+  "proyeccion": [
+    {
+      "branch": "nimbo419",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Community",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Event",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Fact",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Person",
+          "entities_loaded": 300
+        },
+        {
+          "name": "Run",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Thread",
+          "entities_loaded": 29
+        },
+        {
+          "name": "World",
+          "entities_loaded": 2
+        }
+      ],
+      "edges": [
+        {
+          "name": "AlsoIn",
+          "entities_loaded": 45
+        },
+        {
+          "name": "BasedOn",
+          "entities_loaded": 3
+        },
+        {
+          "name": "BelongsTo",
+          "entities_loaded": 29
+        },
+        {
+          "name": "ByPerson",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "CanReach",
+          "entities_loaded": 1800
+        },
+        {
+          "name": "Home",
+          "entities_loaded": 300
+        },
+        {
+          "name": "InThread",
+          "entities_loaded": 175
+        },
+        {
+          "name": "InWorld",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Located",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Parent",
+          "entities_loaded": 826
+        },
+        {
+          "name": "VariantOf",
+          "entities_loaded": 2
+        }
+      ],
+      "status": "checked",
+      "commit": null,
+      "rejected_count": 0
+    },
+    {
+      "branch": "nimbo419",
+      "mode": "append",
+      "nodes": [
+        {
+          "name": "Community",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Event",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Fact",
+          "entities_loaded": 3
+        },
+        {
+          "name": "Person",
+          "entities_loaded": 300
+        },
+        {
+          "name": "Run",
+          "entities_loaded": 1
+        },
+        {
+          "name": "Thread",
+          "entities_loaded": 29
+        },
+        {
+          "name": "World",
+          "entities_loaded": 2
+        }
+      ],
+      "edges": [
+        {
+          "name": "AlsoIn",
+          "entities_loaded": 45
+        },
+        {
+          "name": "BasedOn",
+          "entities_loaded": 3
+        },
+        {
+          "name": "BelongsTo",
+          "entities_loaded": 29
+        },
+        {
+          "name": "ByPerson",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "CanReach",
+          "entities_loaded": 1800
+        },
+        {
+          "name": "Home",
+          "entities_loaded": 300
+        },
+        {
+          "name": "InThread",
+          "entities_loaded": 175
+        },
+        {
+          "name": "InWorld",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Located",
+          "entities_loaded": 1186
+        },
+        {
+          "name": "Parent",
+          "entities_loaded": 826
+        },
+        {
+          "name": "VariantOf",
+          "entities_loaded": 2
+        }
+      ],
+      "status": "published",
+      "commit": {
+        "graph_commit_id": "hb1.01M9P1YEJPR0G33WRH0KPZPQS9.3.01M9P1YEJPR0G33WRH0KPZPQS9",
+        "graph_branch": "nimbo419",
+        "graph_manifest_version": 4,
+        "parent_commit_id": "hb1.01M9P1YBSPH6PC1WJ1YGJ1VYRC.2.01M9P1YC6FAFJ9BYSYQ660Z2RN",
+        "merged_parent_commit_id": null,
+        "actor_id": null,
+        "created_at": 1797110315606892,
+        "published": true,
+        "kind": "published",
+        "root_commit_id": null
+      },
+      "rejected_count": 0
+    }
+  ],
+  "rama": {
+    "nombre": "nimbo419",
+    "commit": "hb1.01M9P1YEJPR0G33WRH0KPZPQS9.3.01M9P1YEJPR0G33WRH0KPZPQS9",
+    "filas": [
+      {
+        "corrida": "mesa419",
+        "variante": "A",
+        "eventos": 20
+      },
+      {
+        "corrida": "n419-153c10783af8ec55",
+        "variante": "A",
+        "eventos": 587
+      },
+      {
+        "corrida": "mesa419",
+        "variante": "B",
+        "eventos": 20
+      },
+      {
+        "corrida": "n419-153c10783af8ec55",
+        "variante": "B",
+        "eventos": 599
+      }
+    ],
+    "run": "n419-153c10783af8ec55",
+    "sha256": "99a9155b35e3b4ab928f252a80dfc8a989e686661f5aaedb86d71ec4afd694f2"
+  },
+  "pruebas": {
+    "copia_reubicada": true,
+    "rama_aislada": true,
+    "instantanea_anterior": true,
+    "consultas_distintas": 17,
+    "sesiones_de_lectura_main": 20
+  }
+}

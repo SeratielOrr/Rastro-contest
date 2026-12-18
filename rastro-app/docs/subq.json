@@ -1,0 +1,28 @@
+{
+  "ticket": "R02",
+  "fecha": "2026-12-12",
+  "via": "OpenCode 2.5.1",
+  "providerID": "subq",
+  "modelID": "subq-savant-1.4",
+  "comprobacion": "Modelo verificado en los metadatos del mensaje del asistente de OpenCode. Encargo aislado de escritura de código, sin herramientas. No es una corrida del simulador.",
+  "estado": "stop",
+  "solicitud_sha256": "a63d20019365f58b03ad4fb5ed89633ab99221a9ea3532d140a6e36deeed1970",
+  "archivo": "docs/subq-original.txt",
+  "respuesta_sha256": "293c5cccf09752354d49c7d5b5d904cb4bd746f8eda6b49328c8a36dcfbaf439",
+  "medicion_opencode": {
+    "tokens": {
+      "input": 10789,
+      "output": 1039,
+      "reasoning": 16887,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    },
+    "coste_estimado_usd": 0.01004446,
+    "nota": "El coste que informa la herramienta no acredita un cobro del proveedor."
+  },
+  "archivo_integrado": "src/metrics/audience.ts",
+  "integrado_sha256": "30e3585e90b85120c855076ead1502616cb21c2831522b04dfa8da42a6673a6c",
+  "cambio": "Validación de enteros seguros en seq y round. El código original sin cambios se conserva en docs/subq-original.txt."
+}

@@ -1,0 +1,445 @@
+{
+  "format": "claims-ledger-1",
+  "note": "Every number and capability stated in the public contest texts, tied to a file and a command. The checker re-reads each file and compares the value; it fails on any number in the texts that is not inside a claimed pattern, and on the forbidden wording of CRITERIA.md B7.3 outside a negation.",
+  "scan_rules": [
+    "Code blocks, inline code, URLs, HTML comments and leading markdown list markers are not claims.",
+    "Identifiers such as K1 or LC-2 count as numbers: they are claimed as whole identifiers.",
+    "A capability claim has no evidence_path; the checker verifies that its evidence file exists and that its pattern appears in each text listed in where."
+  ],
+  "public_texts": [
+    "docs/contest/README.contest.md",
+    "docs/contest/POST-X.md",
+    "docs/contest/FORM-ANSWERS.md",
+    "docs/contest/NOT-PROVEN.md"
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "The simulated population is 10,000 people.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "10,000"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "evidence_path": "size",
+      "command": "node -e \"console.log(require('./rastro-app/runs/bolsillo-a-1.1c/bundle.json').size)\"",
+      "value": 10000
+    },
+    {
+      "id": "C02",
+      "text": "The sector read carried 862,586 input tokens in one request.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/POST-X.md",
+        "docs/contest/FORM-ANSWERS.md"
+      ],
+      "patterns": [
+        "862,586"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/receipts/sector-read.json",
+      "evidence_path": "usage.prompt_tokens",
+      "command": "node -e \"console.log(require('./rastro-app/runs/bolsillo-a-1.1c/receipts/sector-read.json').usage.prompt_tokens)\"",
+      "value": 862586
+    },
+    {
+      "id": "C03",
+      "text": "The report checker verified all 36 claims of the sector read.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "36 of 36"
+      ],
+      "evidence_file": "mins/corridas-contest/r5/sector-check.json",
+      "evidence_path": "totals.verified",
+      "command": "node -e \"console.log(require('./mins/corridas-contest/r5/sector-check.json').totals.verified)\"",
+      "value": 36
+    },
+    {
+      "id": "C04",
+      "text": "The sector read had 36 claims in total.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "36 of 36"
+      ],
+      "evidence_file": "mins/corridas-contest/r5/sector-check.json",
+      "evidence_path": "totals.claims",
+      "command": "node -e \"console.log(require('./mins/corridas-contest/r5/sector-check.json').totals.claims)\"",
+      "value": 36
+    },
+    {
+      "id": "C05",
+      "text": "Short LC-2 conditions are capped at 32,000 input tokens.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "32,000"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].budget.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].budget.v)\"",
+      "value": 32000
+    },
+    {
+      "id": "C06",
+      "text": "The contest runs use rules 1.1c.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/NOT-PROVEN.md"
+      ],
+      "patterns": [
+        "rules 1.1c"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "evidence_path": "rules.version",
+      "command": "node -e \"console.log(require('./rastro-app/runs/bolsillo-a-1.1c/bundle.json').rules.version)\"",
+      "value": "1.1c"
+    },
+    {
+      "id": "C07",
+      "text": "LC-2 and its tasks K1, K2 and K3 are the registered long-context control.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/NOT-PROVEN.md"
+      ],
+      "patterns": [
+        "LC-2",
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "evidence_file": "mins/lc2/protocolo-lc2-v2.json",
+      "command": "Get-Content mins/lc2/protocolo-lc2-v2.json",
+      "value": "exists"
+    },
+    {
+      "id": "C08",
+      "text": "The second LC-2 run reached Tier A.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Tier A"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].tier.tier.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].tier.tier.v)\"",
+      "value": "A"
+    },
+    {
+      "id": "C09",
+      "text": "The second LC-2 run is valid.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Tier A"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].tier.valid.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].tier.valid.v)\"",
+      "value": true
+    },
+    {
+      "id": "C10",
+      "text": "The first LC-2 run is not valid.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "not valid"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[0].tier.valid.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[0].tier.valid.v)\"",
+      "value": false
+    },
+    {
+      "id": "C11",
+      "text": "K2 (chains) passed in the second LC-2 run.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "K2 (delivery chains)"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].tasks.K2.pass.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].tasks.K2.pass.v)\"",
+      "value": true
+    },
+    {
+      "id": "C12",
+      "text": "K3 (planted contradictions) passed in the second LC-2 run.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "K3 (planted contradictions)"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].tasks.K3.pass.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].tasks.K3.pass.v)\"",
+      "value": true
+    },
+    {
+      "id": "C13",
+      "text": "K1 (rare segments) did not pass in the second LC-2 run.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/NOT-PROVEN.md"
+      ],
+      "patterns": [
+        "K1 (rare segments) did not"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[1].tasks.K1.pass.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[1].tasks.K1.pass.v)\"",
+      "value": false
+    },
+    {
+      "id": "C14",
+      "text": "The receipt's model is Savant.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Savant reads"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/receipts/sector-read.json",
+      "evidence_path": "model",
+      "command": "node -e \"console.log(require('./rastro-app/runs/bolsillo-a-1.1c/receipts/sector-read.json').model)\"",
+      "value": "subq-savant-1.4"
+    },
+    {
+      "id": "C15",
+      "text": "Snap decides each Min together with a formula.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Snap decides each Min together with a formula"
+      ],
+      "evidence_file": "mins/DECISION-forma-oficial.md",
+      "command": "Get-Content mins/DECISION-forma-oficial.md",
+      "value": "exists"
+    },
+    {
+      "id": "C16",
+      "text": "Other coding agents also helped build the software.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Other coding agents also helped build the software"
+      ],
+      "evidence_file": "docs/contest/reports",
+      "command": "Get-ChildItem docs/contest/reports",
+      "value": "exists"
+    },
+    {
+      "id": "C17",
+      "text": "The population is calibrated to Mexico's official statistics.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/POST-X.md"
+      ],
+      "patterns": [
+        "calibrated to Mexico's official statistics"
+      ],
+      "evidence_file": "rastro-app/runs/_country/mx-inegi-2024/1.1/population.json",
+      "command": "Get-Content rastro-app/runs/_country/mx-inegi-2024/1.1/population.json",
+      "value": "exists"
+    },
+    {
+      "id": "C18",
+      "text": "The acceptance gate of the Mins passed in both samples.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "passed in both the original and the replica sample"
+      ],
+      "evidence_file": "docs/contest/reports/T19.md",
+      "command": "Select-String -Path docs/contest/reports/T19.md -Pattern 'original'",
+      "value": "exists"
+    },
+    {
+      "id": "C19",
+      "text": "The simulation is deterministic: a bundle rebuilds to the same content hash.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "deterministic"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "command": "Get-Content rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "value": "exists"
+    },
+    {
+      "id": "C20",
+      "text": "A claims checker verifies this README against the ledger.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "claims-check.mjs"
+      ],
+      "evidence_file": "scripts/contest/claims-check.mjs",
+      "command": "Get-Content scripts/contest/claims-check.mjs",
+      "value": "exists"
+    },
+    {
+      "id": "C21",
+      "text": "All people in the bundled runs are synthetic.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "All people, messages and field notes in the bundled runs are synthetic"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "command": "Get-Content rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "value": "exists"
+    },
+    {
+      "id": "C22",
+      "text": "The interface is English.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "the interface is English"
+      ],
+      "evidence_file": "rastro-app/web/i18n/en.json",
+      "command": "Get-Content rastro-app/web/i18n/en.json",
+      "value": "exists"
+    },
+    {
+      "id": "C23",
+      "text": "The Mins read and answer in Spanish.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "the Mins read and answer in Spanish"
+      ],
+      "evidence_file": "mins/DECISION-forma-oficial.md",
+      "command": "Get-Content mins/DECISION-forma-oficial.md",
+      "value": "exists"
+    },
+    {
+      "id": "C24",
+      "text": "INEGI does not endorse Rastro.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "it does not endorse Rastro"
+      ],
+      "evidence_file": "datos/mexico/fuentes.md",
+      "command": "Get-Content datos/mexico/fuentes.md",
+      "value": "exists"
+    },
+    {
+      "id": "C25",
+      "text": "The data are aggregated public statistics.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "aggregated public statistics"
+      ],
+      "evidence_file": "datos/mexico/fuentes.md",
+      "command": "Get-Content datos/mexico/fuentes.md",
+      "value": "exists"
+    },
+    {
+      "id": "C26",
+      "text": "Three calibration checks are just outside tolerance and are named.",
+      "where": [
+        "docs/contest/README.contest.md",
+        "docs/contest/NOT-PROVEN.md"
+      ],
+      "patterns": [
+        "just outside tolerance"
+      ],
+      "evidence_file": "rastro-app/runs/_country/mx-inegi-2024/1.1/population.json",
+      "command": "Get-Content rastro-app/runs/_country/mx-inegi-2024/1.1/population.json",
+      "value": "exists"
+    },
+    {
+      "id": "C27",
+      "text": "The code and original text are MIT licensed.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "MIT for the code"
+      ],
+      "evidence_file": "rastro-app/docs/CREDITS.md",
+      "command": "Get-Content rastro-app/docs/CREDITS.md",
+      "value": "exists"
+    },
+    {
+      "id": "C28",
+      "text": "The shipped runs use one world seed.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "One world seed"
+      ],
+      "evidence_file": "rastro-app/runs/bolsillo-a-1.1c/bundle.json",
+      "evidence_path": "seed",
+      "command": "node -e \"console.log(require('./rastro-app/runs/bolsillo-a-1.1c/bundle.json').seed)\"",
+      "value": 419
+    },
+    {
+      "id": "C29",
+      "text": "The first LC-2 run reached Tier B.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Tier B"
+      ],
+      "evidence_file": "rastro-app/evidence/lc2/proof.json",
+      "evidence_path": "lc2[0].tier.tier.v",
+      "command": "node -e \"console.log(require('./rastro-app/evidence/lc2/proof.json').lc2[0].tier.tier.v)\"",
+      "value": "B"
+    },
+    {
+      "id": "C31",
+      "text": "A project can be one sentence and a price, or text, files, a folder or a zip.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "A project can be one sentence and a price"
+      ],
+      "evidence_file": "rastro-app/docs/SIMULATE.md",
+      "command": "Select-String -Path rastro-app/docs/SIMULATE.md -Pattern 'project'",
+      "value": "exists"
+    },
+    {
+      "id": "C32",
+      "text": "Replay and Formula need no key; Quick and Full do.",
+      "where": [
+        "docs/contest/README.contest.md"
+      ],
+      "patterns": [
+        "Replay and Formula need no key"
+      ],
+      "evidence_file": "rastro-app/web/views/simulate-panel.js",
+      "command": "Select-String -Path rastro-app/web/views/simulate-panel.js -Pattern 'No model'",
+      "value": "exists"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "caso": "maqueta-a-r2",
+  "origen": "diseño ficticio, independiente de mesa419",
+  "distritos": [
+    {
+      "nombre": "Festivales",
+      "personas": 4000,
+      "hilos": 64
+    },
+    {
+      "nombre": "Fotografía",
+      "personas": 3500,
+      "hilos": 48
+    },
+    {
+      "nombre": "Organización",
+      "personas": 2500,
+      "hilos": 32
+    }
+  ],
+  "parque": {
+    "nombre": "Parque del Álbum",
+    "distrito": "Fotografía",
+    "personas": 240,
+    "corrillos": [
+      24,
+      40,
+      32,
+      12,
+      36,
+      30,
+      38,
+      28
+    ],
+    "burbujas_visibles": [
+      "04",
+      "02",
+      "08"
+    ]
+  },
+  "foco": {
+    "corrillo": "04",
+    "voz": "p3",
+    "alias": "Lía",
+    "oyentes": 8,
+    "pasan": 3,
+    "mensaje": "Sirve para enviar fotos sin red.",
+    "interpretacion": "incorrecta",
+    "hecho": "f2"
+  },
+  "escalas": [
+    [
+      "01-supermacro",
+      "Súper macro",
+      0,
+      "10 000 personas · 144 hilos · 3 distritos",
+      0
+    ],
+    [
+      "02-macro",
+      "Macro",
+      14,
+      "240 presentes · 8 corrillos · 3 voces abiertas",
+      8
+    ],
+    [
+      "03-micro",
+      "Micro",
+      36,
+      "12 en el grupo · 1 voz · 8 oyentes · 3 de paso",
+      12
+    ],
+    [
+      "04-individual",
+      "Individual",
+      72,
+      "Lía y ocho oyentes visibles · 3 fuera de cuadro",
+      9
+    ]
+  ]
+}

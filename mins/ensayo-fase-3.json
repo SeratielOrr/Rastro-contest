@@ -1,0 +1,100 @@
+{
+ "protocolo": "236-F3-v1",
+ "sha256_protocolo_congelado": null,
+ "criterios": {
+  "http_200_y_completas": true,
+  "determinista": true,
+  "iguales_por_min": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "estado_max_caracteres": 1557,
+  "estado_corto": true
+ },
+ "ejemplo": [
+  {
+   "min": "MIN-0419-02795",
+   "intent": 0.02820463478565216,
+   "reaction": {
+    "share": 0.005223764106631279,
+    "comment_support": 0.022932423278689384,
+    "comment_critique": 0.3103061318397522,
+    "ignore": 0.1617412120103836,
+    "read_silent": 0.49979647994041443
+   },
+   "segundos": 1.372,
+   "usage": {
+    "input_tokens": 862,
+    "output_tokens": 0
+   }
+  },
+  {
+   "min": "MIN-0419-02052",
+   "intent": 0.5455966591835022,
+   "reaction": {
+    "share": 0.17991246283054352,
+    "comment_support": 0.202529639005661,
+    "comment_critique": 0.2264610379934311,
+    "ignore": 0.10598089545965195,
+    "read_silent": 0.28511589765548706
+   },
+   "segundos": 1.504,
+   "usage": {
+    "input_tokens": 862,
+    "output_tokens": 0
+   }
+  },
+  {
+   "min": "MIN-0419-01949",
+   "intent": 0.9390764236450195,
+   "reaction": {
+    "share": 0.6227667331695557,
+    "comment_support": 0.18769009411334991,
+    "comment_critique": 0.010994607582688332,
+    "ignore": 0.04102490842342377,
+    "read_silent": 0.13752366602420807
+   },
+   "segundos": 1.749,
+   "usage": {
+    "input_tokens": 866,
+    "output_tokens": 0
+   }
+  },
+  {
+   "min": "MIN-0419-00383",
+   "intent": 0.062420785427093506,
+   "reaction": {
+    "share": 0.04250386729836464,
+    "comment_support": 0.052073076367378235,
+    "comment_critique": 0.4451950788497925,
+    "ignore": 0.10851533710956573,
+    "read_silent": 0.35171273350715637
+   },
+   "segundos": 1.35,
+   "usage": {
+    "input_tokens": 863,
+    "output_tokens": 0
+   }
+  },
+  {
+   "min": "MIN-0419-03183",
+   "intent": 0.5704391002655029,
+   "reaction": {
+    "share": 0.03299481421709061,
+    "comment_support": 0.0738266184926033,
+    "comment_critique": 0.5668880939483643,
+    "ignore": 0.04608813673257828,
+    "read_silent": 0.28020235896110535
+   },
+   "segundos": 1.496,
+   "usage": {
+    "input_tokens": 868,
+    "output_tokens": 0
+   }
+  }
+ ],
+ "pasa": true
+}

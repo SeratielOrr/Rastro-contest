@@ -1,0 +1,1311 @@
+{
+ "corrida": "bolsillo-a-1.1c",
+ "remuestreos": 2000,
+ "semilla": 419,
+ "total": {
+  "n": 10000,
+  "adopcion": 0.291,
+  "ic95": [
+   0.283,
+   0.298
+  ]
+ },
+ "segmentos": [
+  {
+   "seg": "S01",
+   "dim": "sector",
+   "valor": "Industrias manufactureras",
+   "n": 1005,
+   "adopcion": 0.295,
+   "ic95": [
+    0.271,
+    0.319
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S02",
+   "dim": "sector",
+   "valor": "Comercio al por menor",
+   "n": 994,
+   "adopcion": 0.311,
+   "ic95": [
+    0.287,
+    0.336
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S03",
+   "dim": "sector",
+   "valor": "Agricultura, ganadería, forestal, pesca y caza",
+   "n": 755,
+   "adopcion": 0.242,
+   "ic95": [
+    0.215,
+    0.27
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S04",
+   "dim": "sector",
+   "valor": "Otros servicios (excepto gobierno)",
+   "n": 722,
+   "adopcion": 0.265,
+   "ic95": [
+    0.239,
+    0.293
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S05",
+   "dim": "sector",
+   "valor": "Construcción",
+   "n": 583,
+   "adopcion": 0.286,
+   "ic95": [
+    0.255,
+    0.318
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S06",
+   "dim": "sector",
+   "valor": "Hospedaje y preparación de alimentos",
+   "n": 489,
+   "adopcion": 0.306,
+   "ic95": [
+    0.271,
+    0.341
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S07",
+   "dim": "sector",
+   "valor": "Transportes, correos y almacenamiento",
+   "n": 326,
+   "adopcion": 0.299,
+   "ic95": [
+    0.258,
+    0.339
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S08",
+   "dim": "sector",
+   "valor": "Servicios educativos",
+   "n": 283,
+   "adopcion": 0.344,
+   "ic95": [
+    0.3,
+    0.387
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S09",
+   "dim": "sector",
+   "valor": "Actividades gubernamentales",
+   "n": 253,
+   "adopcion": 0.375,
+   "ic95": [
+    0.328,
+    0.425
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S10",
+   "dim": "sector",
+   "valor": "Servicios de apoyo a los negocios y desechos",
+   "n": 207,
+   "adopcion": 0.277,
+   "ic95": [
+    0.228,
+    0.326
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S11",
+   "dim": "division",
+   "valor": "Comerciantes, empleados en ventas y agentes de ventas",
+   "n": 832,
+   "adopcion": 0.313,
+   "ic95": [
+    0.287,
+    0.34
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S12",
+   "dim": "division",
+   "valor": "Funcionarios, directores y jefes",
+   "n": 187,
+   "adopcion": 0.303,
+   "ic95": [
+    0.25,
+    0.356
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S13",
+   "dim": "division",
+   "valor": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+   "n": 713,
+   "adopcion": 0.323,
+   "ic95": [
+    0.294,
+    0.351
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S14",
+   "dim": "division",
+   "valor": "Profesionistas y técnicos",
+   "n": 1071,
+   "adopcion": 0.36,
+   "ic95": [
+    0.336,
+    0.382
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S15",
+   "dim": "division",
+   "valor": "Trabajadores artesanales, en la construcción y otros oficios",
+   "n": 681,
+   "adopcion": 0.26,
+   "ic95": [
+    0.233,
+    0.29
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S16",
+   "dim": "division",
+   "valor": "Trabajadores auxiliares en actividades administrativas",
+   "n": 422,
+   "adopcion": 0.33,
+   "ic95": [
+    0.295,
+    0.367
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S17",
+   "dim": "division",
+   "valor": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+   "n": 386,
+   "adopcion": 0.233,
+   "ic95": [
+    0.194,
+    0.271
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S18",
+   "dim": "division",
+   "valor": "Trabajadores en actividades elementales y de apoyo",
+   "n": 1578,
+   "adopcion": 0.248,
+   "ic95": [
+    0.231,
+    0.267
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S19",
+   "dim": "division",
+   "valor": "Trabajadores en servicios personales y de vigilancia",
+   "n": 563,
+   "adopcion": 0.307,
+   "ic95": [
+    0.277,
+    0.338
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S20",
+   "dim": "posicion",
+   "valor": "asalariado",
+   "n": 4761,
+   "adopcion": 0.307,
+   "ic95": [
+    0.295,
+    0.318
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S21",
+   "dim": "posicion",
+   "valor": "desocupado",
+   "n": 182,
+   "adopcion": 0.341,
+   "ic95": [
+    0.279,
+    0.401
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S22",
+   "dim": "posicion",
+   "valor": "empleador (dueño)",
+   "n": 578,
+   "adopcion": 0.285,
+   "ic95": [
+    0.252,
+    0.321
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S23",
+   "dim": "posicion",
+   "valor": "no trabaja por pago",
+   "n": 3385,
+   "adopcion": 0.269,
+   "ic95": [
+    0.254,
+    0.282
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S24",
+   "dim": "posicion",
+   "valor": "por su cuenta",
+   "n": 935,
+   "adopcion": 0.241,
+   "ic95": [
+    0.216,
+    0.264
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S25",
+   "dim": "posicion",
+   "valor": "sin pago",
+   "n": 159,
+   "adopcion": 0.339,
+   "ic95": [
+    0.275,
+    0.406
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S26",
+   "dim": "quintil",
+   "valor": "Q1",
+   "n": 2001,
+   "adopcion": 0.214,
+   "ic95": [
+    0.197,
+    0.231
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S27",
+   "dim": "quintil",
+   "valor": "Q2",
+   "n": 2485,
+   "adopcion": 0.268,
+   "ic95": [
+    0.252,
+    0.283
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S28",
+   "dim": "quintil",
+   "valor": "Q3",
+   "n": 1515,
+   "adopcion": 0.297,
+   "ic95": [
+    0.277,
+    0.317
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S29",
+   "dim": "quintil",
+   "valor": "Q4",
+   "n": 2000,
+   "adopcion": 0.314,
+   "ic95": [
+    0.297,
+    0.332
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S30",
+   "dim": "quintil",
+   "valor": "Q5",
+   "n": 1999,
+   "adopcion": 0.361,
+   "ic95": [
+    0.343,
+    0.379
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S31",
+   "dim": "lugar",
+   "valor": "cdmx",
+   "n": 828,
+   "adopcion": 0.292,
+   "ic95": [
+    0.265,
+    0.319
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S32",
+   "dim": "lugar",
+   "valor": "ciudad_grande",
+   "n": 4217,
+   "adopcion": 0.311,
+   "ic95": [
+    0.299,
+    0.322
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S33",
+   "dim": "lugar",
+   "valor": "ciudad_chica",
+   "n": 2995,
+   "adopcion": 0.282,
+   "ic95": [
+    0.269,
+    0.296
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S34",
+   "dim": "lugar",
+   "valor": "rural",
+   "n": 1960,
+   "adopcion": 0.258,
+   "ic95": [
+    0.242,
+    0.276
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S35",
+   "dim": "colonia",
+   "valor": "segura",
+   "n": 6450,
+   "adopcion": 0.3,
+   "ic95": [
+    0.291,
+    0.31
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S36",
+   "dim": "colonia",
+   "valor": "insegura",
+   "n": 3550,
+   "adopcion": 0.273,
+   "ic95": [
+    0.26,
+    0.286
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S37",
+   "dim": "compra_linea",
+   "valor": "dejó de comprar en línea",
+   "n": 2451,
+   "adopcion": 0.272,
+   "ic95": [
+    0.257,
+    0.288
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S38",
+   "dim": "compra_linea",
+   "valor": "compra en línea sin miedo",
+   "n": 7549,
+   "adopcion": 0.297,
+   "ic95": [
+    0.287,
+    0.305
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S39",
+   "dim": "hogar",
+   "valor": "unipersonal",
+   "n": 708,
+   "adopcion": 0.217,
+   "ic95": [
+    0.187,
+    0.247
+   ],
+   "pocos": false
+  },
+  {
+   "seg": "S40",
+   "dim": "hogar",
+   "valor": "nuclear con menores",
+   "n": 4804,
+   "adopcion": 0.289,
+   "ic95": [
+    0.278,
+    0.3
+   ],
+   "pocos": false
+  }
+ ],
+ "por": [
+  {
+   "dim": "sector",
+   "valor": "(no trabaja por pago)",
+   "n": 3567,
+   "adopcion": 0.274,
+   "ic95": [
+    0.261,
+    0.287
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Actividades gubernamentales",
+   "n": 253,
+   "adopcion": 0.375,
+   "ic95": [
+    0.327,
+    0.424
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Agricultura, ganadería, forestal, pesca y caza",
+   "n": 755,
+   "adopcion": 0.242,
+   "ic95": [
+    0.214,
+    0.27
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Comercio al por mayor",
+   "n": 175,
+   "adopcion": 0.259,
+   "ic95": [
+    0.205,
+    0.314
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Comercio al por menor",
+   "n": 994,
+   "adopcion": 0.311,
+   "ic95": [
+    0.287,
+    0.335
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Construcción",
+   "n": 583,
+   "adopcion": 0.286,
+   "ic95": [
+    0.254,
+    0.316
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Corporativos",
+   "n": 5,
+   "adopcion": 0.882,
+   "ic95": [
+    0.565,
+    0.997
+   ],
+   "pocos": true
+  },
+  {
+   "dim": "sector",
+   "valor": "Electricidad, agua y gas",
+   "n": 18,
+   "adopcion": 0.38,
+   "ic95": [
+    0.2,
+    0.588
+   ],
+   "pocos": true
+  },
+  {
+   "dim": "sector",
+   "valor": "Esparcimiento, cultura y deporte",
+   "n": 61,
+   "adopcion": 0.394,
+   "ic95": [
+    0.285,
+    0.507
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Hospedaje y preparación de alimentos",
+   "n": 489,
+   "adopcion": 0.306,
+   "ic95": [
+    0.273,
+    0.339
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Industrias manufactureras",
+   "n": 1005,
+   "adopcion": 0.295,
+   "ic95": [
+    0.271,
+    0.318
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Información en medios masivos",
+   "n": 40,
+   "adopcion": 0.271,
+   "ic95": [
+    0.169,
+    0.381
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Minería",
+   "n": 15,
+   "adopcion": 0.16,
+   "ic95": [
+    0.067,
+    0.274
+   ],
+   "pocos": true
+  },
+  {
+   "dim": "sector",
+   "valor": "Otros servicios (excepto gobierno)",
+   "n": 722,
+   "adopcion": 0.265,
+   "ic95": [
+    0.239,
+    0.294
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios de apoyo a los negocios y desechos",
+   "n": 207,
+   "adopcion": 0.277,
+   "ic95": [
+    0.229,
+    0.327
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios de salud y asistencia social",
+   "n": 186,
+   "adopcion": 0.363,
+   "ic95": [
+    0.306,
+    0.417
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios educativos",
+   "n": 283,
+   "adopcion": 0.344,
+   "ic95": [
+    0.302,
+    0.386
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios financieros y de seguros",
+   "n": 68,
+   "adopcion": 0.265,
+   "ic95": [
+    0.179,
+    0.353
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios inmobiliarios y de alquiler",
+   "n": 53,
+   "adopcion": 0.259,
+   "ic95": [
+    0.178,
+    0.346
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Servicios profesionales, científicos y técnicos",
+   "n": 195,
+   "adopcion": 0.384,
+   "ic95": [
+    0.331,
+    0.44
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "sector",
+   "valor": "Transportes, correos y almacenamiento",
+   "n": 326,
+   "adopcion": 0.299,
+   "ic95": [
+    0.256,
+    0.341
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "(sin oficio)",
+   "n": 3567,
+   "adopcion": 0.274,
+   "ic95": [
+    0.26,
+    0.288
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Comerciantes, empleados en ventas y agentes de ventas",
+   "n": 832,
+   "adopcion": 0.313,
+   "ic95": [
+    0.287,
+    0.34
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Funcionarios, directores y jefes",
+   "n": 187,
+   "adopcion": 0.303,
+   "ic95": [
+    0.25,
+    0.361
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+   "n": 713,
+   "adopcion": 0.323,
+   "ic95": [
+    0.292,
+    0.351
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Profesionistas y técnicos",
+   "n": 1071,
+   "adopcion": 0.36,
+   "ic95": [
+    0.335,
+    0.383
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Trabajadores artesanales, en la construcción y otros oficios",
+   "n": 681,
+   "adopcion": 0.26,
+   "ic95": [
+    0.232,
+    0.288
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Trabajadores auxiliares en actividades administrativas",
+   "n": 422,
+   "adopcion": 0.33,
+   "ic95": [
+    0.295,
+    0.366
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+   "n": 386,
+   "adopcion": 0.233,
+   "ic95": [
+    0.192,
+    0.273
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Trabajadores en actividades elementales y de apoyo",
+   "n": 1578,
+   "adopcion": 0.248,
+   "ic95": [
+    0.231,
+    0.267
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "division",
+   "valor": "Trabajadores en servicios personales y de vigilancia",
+   "n": 563,
+   "adopcion": 0.307,
+   "ic95": [
+    0.276,
+    0.338
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "asalariado",
+   "n": 4761,
+   "adopcion": 0.307,
+   "ic95": [
+    0.296,
+    0.318
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "desocupado",
+   "n": 182,
+   "adopcion": 0.341,
+   "ic95": [
+    0.28,
+    0.402
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "empleador (dueño)",
+   "n": 578,
+   "adopcion": 0.285,
+   "ic95": [
+    0.253,
+    0.32
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "no trabaja por pago",
+   "n": 3385,
+   "adopcion": 0.269,
+   "ic95": [
+    0.256,
+    0.283
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "por su cuenta",
+   "n": 935,
+   "adopcion": 0.241,
+   "ic95": [
+    0.215,
+    0.266
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "posicion",
+   "valor": "sin pago",
+   "n": 159,
+   "adopcion": 0.339,
+   "ic95": [
+    0.275,
+    0.403
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "quintil",
+   "valor": "Q1",
+   "n": 2001,
+   "adopcion": 0.214,
+   "ic95": [
+    0.196,
+    0.231
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "quintil",
+   "valor": "Q2",
+   "n": 2485,
+   "adopcion": 0.268,
+   "ic95": [
+    0.253,
+    0.283
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "quintil",
+   "valor": "Q3",
+   "n": 1515,
+   "adopcion": 0.297,
+   "ic95": [
+    0.277,
+    0.317
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "quintil",
+   "valor": "Q4",
+   "n": 2000,
+   "adopcion": 0.314,
+   "ic95": [
+    0.296,
+    0.331
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "quintil",
+   "valor": "Q5",
+   "n": 1999,
+   "adopcion": 0.361,
+   "ic95": [
+    0.343,
+    0.379
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "lugar",
+   "valor": "cdmx",
+   "n": 828,
+   "adopcion": 0.292,
+   "ic95": [
+    0.263,
+    0.321
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "lugar",
+   "valor": "ciudad_chica",
+   "n": 2995,
+   "adopcion": 0.282,
+   "ic95": [
+    0.267,
+    0.297
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "lugar",
+   "valor": "ciudad_grande",
+   "n": 4217,
+   "adopcion": 0.311,
+   "ic95": [
+    0.299,
+    0.323
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "lugar",
+   "valor": "rural",
+   "n": 1960,
+   "adopcion": 0.258,
+   "ic95": [
+    0.24,
+    0.276
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "companeros",
+   "n": 235,
+   "adopcion": 0.421,
+   "ic95": [
+    0.371,
+    0.47
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "extendido con menores",
+   "n": 1250,
+   "adopcion": 0.328,
+   "ic95": [
+    0.305,
+    0.35
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "extendido",
+   "n": 328,
+   "adopcion": 0.372,
+   "ic95": [
+    0.326,
+    0.417
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "monoparental con menores",
+   "n": 911,
+   "adopcion": 0.209,
+   "ic95": [
+    0.185,
+    0.231
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "monoparental",
+   "n": 188,
+   "adopcion": 0.315,
+   "ic95": [
+    0.259,
+    0.372
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "nuclear con menores",
+   "n": 4804,
+   "adopcion": 0.289,
+   "ic95": [
+    0.278,
+    0.3
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "nuclear",
+   "n": 292,
+   "adopcion": 0.382,
+   "ic95": [
+    0.336,
+    0.431
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "pareja",
+   "n": 1284,
+   "adopcion": 0.272,
+   "ic95": [
+    0.248,
+    0.295
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "hogar",
+   "valor": "unipersonal",
+   "n": 708,
+   "adopcion": 0.217,
+   "ic95": [
+    0.189,
+    0.248
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "colonia",
+   "valor": "insegura",
+   "n": 3550,
+   "adopcion": 0.273,
+   "ic95": [
+    0.26,
+    0.285
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "colonia",
+   "valor": "segura",
+   "n": 6450,
+   "adopcion": 0.3,
+   "ic95": [
+    0.291,
+    0.31
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "compra_linea",
+   "valor": "compra en línea sin miedo",
+   "n": 7549,
+   "adopcion": 0.297,
+   "ic95": [
+    0.288,
+    0.305
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "compra_linea",
+   "valor": "dejó de comprar en línea",
+   "n": 2451,
+   "adopcion": 0.272,
+   "ic95": [
+    0.257,
+    0.288
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "zona",
+   "valor": "1 baja (marginada)",
+   "n": 1429,
+   "adopcion": 0.228,
+   "ic95": [
+    0.209,
+    0.248
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "zona",
+   "valor": "2 media baja",
+   "n": 4497,
+   "adopcion": 0.277,
+   "ic95": [
+    0.266,
+    0.289
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "zona",
+   "valor": "3 media alta",
+   "n": 2467,
+   "adopcion": 0.301,
+   "ic95": [
+    0.285,
+    0.316
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "zona",
+   "valor": "4 alta",
+   "n": 1607,
+   "adopcion": 0.365,
+   "ic95": [
+    0.345,
+    0.386
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "internet sin esas redes",
+   "n": 1096,
+   "adopcion": 0.263,
+   "ic95": [
+    0.24,
+    0.288
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "sin internet ni TV",
+   "n": 274,
+   "adopcion": 0.221,
+   "ic95": [
+    0.176,
+    0.267
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "sin internet, ve TV",
+   "n": 1891,
+   "adopcion": 0.217,
+   "ic95": [
+    0.201,
+    0.236
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "usa Facebook (sin TikTok ni Instagram)",
+   "n": 3137,
+   "adopcion": 0.28,
+   "ic95": [
+    0.267,
+    0.294
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "usa Instagram (sin TikTok)",
+   "n": 1768,
+   "adopcion": 0.318,
+   "ic95": [
+    0.301,
+    0.336
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "medio",
+   "valor": "usa TikTok",
+   "n": 1834,
+   "adopcion": 0.337,
+   "ic95": [
+    0.319,
+    0.354
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "caso_raro",
+   "valor": "ninguno",
+   "n": 9945,
+   "adopcion": 0.29,
+   "ic95": [
+    0.282,
+    0.298
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "caso_raro",
+   "valor": "pobre_en_zona_alta",
+   "n": 8,
+   "adopcion": 0,
+   "ic95": [
+    0,
+    0
+   ],
+   "pocos": true
+  },
+  {
+   "dim": "caso_raro",
+   "valor": "rico_en_zona_baja",
+   "n": 47,
+   "adopcion": 0.435,
+   "ic95": [
+    0.309,
+    0.553
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "confia_mp",
+   "valor": "confía en el MP",
+   "n": 6080,
+   "adopcion": 0.289,
+   "ic95": [
+    0.278,
+    0.299
+   ],
+   "pocos": false
+  },
+  {
+   "dim": "confia_mp",
+   "valor": "no confía en el MP",
+   "n": 3920,
+   "adopcion": 0.293,
+   "ic95": [
+    0.28,
+    0.305
+   ],
+   "pocos": false
+  }
+ ]
+}

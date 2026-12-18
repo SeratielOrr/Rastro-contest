@@ -1,0 +1,392 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/persona.schema.json",
+  "title": "Rastro v1 / persona",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "home": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "also": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+      },
+      "minItems": 0,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "sampling": {
+      "type": "string",
+      "enum": [
+        "budget",
+        "independent",
+        "correlated"
+      ]
+    },
+    "budget": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 140,
+          "maximum": 1400
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "traits": {
+      "type": "object",
+      "properties": {
+        "soberbia": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "avaricia": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "lujuria": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "ira": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "gula": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "envidia": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "pereza": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "humildad": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "generosidad": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "castidad": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "paciencia": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "templanza": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "caridad": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        },
+        "diligencia": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "soberbia",
+        "avaricia",
+        "lujuria",
+        "ira",
+        "gula",
+        "envidia",
+        "pereza",
+        "humildad",
+        "generosidad",
+        "castidad",
+        "paciencia",
+        "templanza",
+        "caridad",
+        "diligencia"
+      ],
+      "additionalProperties": false
+    },
+    "modifiers": {
+      "type": "object",
+      "properties": {
+        "curiosidad": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "apertura": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "escepticismo": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "presion_social": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "curiosidad",
+        "apertura",
+        "escepticismo",
+        "presion_social"
+      ],
+      "additionalProperties": false
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "interests": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "need": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "expertise": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "price_sensitivity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "activity": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "aesthetic": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+        },
+        "belief": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "experience": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "generation": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "interests",
+        "values",
+        "need",
+        "expertise",
+        "price_sensitivity",
+        "activity",
+        "aesthetic",
+        "belief",
+        "experience",
+        "generation"
+      ],
+      "additionalProperties": false
+    },
+    "state": {
+      "type": "object",
+      "properties": {
+        "animo": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "energia": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "tiempo": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "estres": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "receptividad": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "paciencia_actual": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "recent": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120
+        }
+      },
+      "required": [
+        "animo",
+        "energia",
+        "tiempo",
+        "estres",
+        "receptividad",
+        "paciencia_actual",
+        "recent"
+      ],
+      "additionalProperties": false
+    },
+    "memory": {
+      "type": "object",
+      "properties": {
+        "seen": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "minItems": 0,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "own": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "contacts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "minItems": 0,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "stance": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 240
+        }
+      },
+      "required": [
+        "seen",
+        "own",
+        "contacts",
+        "stance",
+        "summary"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "home",
+    "also",
+    "sampling",
+    "budget",
+    "traits",
+    "modifiers",
+    "context",
+    "state",
+    "memory"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "sampling": {
+        "const": "budget"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "budget": {
+        "type": "integer",
+        "minimum": 140,
+        "maximum": 1400
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "budget": {
+        "type": "null"
+      }
+    }
+  }
+}

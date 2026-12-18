@@ -1,0 +1,1652 @@
+{
+ "formato": "calibracion-1",
+ "id": "mx-inegi-2024",
+ "pais": "México",
+ "es_ejemplo": true,
+ "nota": "Ejemplo que da Rastro: México con datos públicos de INEGI (Censo 2020, ENIGH 2024, ENDUTIH 2024), INE (PREP 2024) y WID 2026. El usuario puede usar otro país u otra fuente con el mismo formato (mins/GUIA-calibracion.md).",
+ "lugares": [
+  "cdmx",
+  "ciudad_grande",
+  "ciudad_chica",
+  "rural"
+ ],
+ "lugar_por_edad": [
+  {
+   "hasta": 29,
+   "p": {
+    "cdmx": 0.07,
+    "ciudad_grande": 0.4276,
+    "ciudad_chica": 0.3012,
+    "rural": 0.2012
+   }
+  },
+  {
+   "hasta": 59,
+   "p": {
+    "cdmx": 0.083,
+    "ciudad_grande": 0.4349,
+    "ciudad_chica": 0.2947,
+    "rural": 0.1874
+   }
+  },
+  {
+   "hasta": 999,
+   "p": {
+    "cdmx": 0.0985,
+    "ciudad_grande": 0.4215,
+    "ciudad_chica": 0.2709,
+    "rural": 0.209
+   }
+  }
+ ],
+ "p_mujer": {
+  "cdmx": [
+   {
+    "desde": 18,
+    "p": 0.4909
+   },
+   {
+    "desde": 20,
+    "p": 0.4976
+   },
+   {
+    "desde": 25,
+    "p": 0.5054
+   },
+   {
+    "desde": 30,
+    "p": 0.5112
+   },
+   {
+    "desde": 35,
+    "p": 0.5175
+   },
+   {
+    "desde": 40,
+    "p": 0.5266
+   },
+   {
+    "desde": 45,
+    "p": 0.5308
+   },
+   {
+    "desde": 50,
+    "p": 0.5407
+   },
+   {
+    "desde": 55,
+    "p": 0.5448
+   },
+   {
+    "desde": 60,
+    "p": 0.5547
+   },
+   {
+    "desde": 65,
+    "p": 0.5586
+   },
+   {
+    "desde": 70,
+    "p": 0.57
+   },
+   {
+    "desde": 75,
+    "p": 0.5765
+   }
+  ],
+  "ciudad_grande": [
+   {
+    "desde": 18,
+    "p": 0.4934
+   },
+   {
+    "desde": 20,
+    "p": 0.4993
+   },
+   {
+    "desde": 25,
+    "p": 0.5055
+   },
+   {
+    "desde": 30,
+    "p": 0.5121
+   },
+   {
+    "desde": 35,
+    "p": 0.5151
+   },
+   {
+    "desde": 40,
+    "p": 0.5223
+   },
+   {
+    "desde": 45,
+    "p": 0.5219
+   },
+   {
+    "desde": 50,
+    "p": 0.5296
+   },
+   {
+    "desde": 55,
+    "p": 0.5317
+   },
+   {
+    "desde": 60,
+    "p": 0.5403
+   },
+   {
+    "desde": 65,
+    "p": 0.5429
+   },
+   {
+    "desde": 70,
+    "p": 0.5498
+   },
+   {
+    "desde": 75,
+    "p": 0.5531
+   }
+  ],
+  "ciudad_chica": [
+   {
+    "desde": 18,
+    "p": 0.496
+   },
+   {
+    "desde": 20,
+    "p": 0.508
+   },
+   {
+    "desde": 25,
+    "p": 0.5195
+   },
+   {
+    "desde": 30,
+    "p": 0.5276
+   },
+   {
+    "desde": 35,
+    "p": 0.527
+   },
+   {
+    "desde": 40,
+    "p": 0.5274
+   },
+   {
+    "desde": 45,
+    "p": 0.5237
+   },
+   {
+    "desde": 50,
+    "p": 0.5294
+   },
+   {
+    "desde": 55,
+    "p": 0.5275
+   },
+   {
+    "desde": 60,
+    "p": 0.5283
+   },
+   {
+    "desde": 65,
+    "p": 0.528
+   },
+   {
+    "desde": 70,
+    "p": 0.5294
+   },
+   {
+    "desde": 75,
+    "p": 0.5291
+   }
+  ],
+  "rural": [
+   {
+    "desde": 18,
+    "p": 0.4962
+   },
+   {
+    "desde": 20,
+    "p": 0.5137
+   },
+   {
+    "desde": 25,
+    "p": 0.5282
+   },
+   {
+    "desde": 30,
+    "p": 0.5293
+   },
+   {
+    "desde": 35,
+    "p": 0.5229
+   },
+   {
+    "desde": 40,
+    "p": 0.5152
+   },
+   {
+    "desde": 45,
+    "p": 0.5075
+   },
+   {
+    "desde": 50,
+    "p": 0.5103
+   },
+   {
+    "desde": 55,
+    "p": 0.5104
+   },
+   {
+    "desde": 60,
+    "p": 0.5075
+   },
+   {
+    "desde": 65,
+    "p": 0.5044
+   },
+   {
+    "desde": 70,
+    "p": 0.4962
+   },
+   {
+    "desde": 75,
+    "p": 0.4906
+   }
+  ]
+ },
+ "piramide": [
+  {
+   "desde": 18,
+   "hasta": 19,
+   "adultos": 4310760
+  },
+  {
+   "desde": 20,
+   "hasta": 24,
+   "adultos": 10390332
+  },
+  {
+   "desde": 25,
+   "hasta": 29,
+   "adultos": 9960168
+  },
+  {
+   "desde": 30,
+   "hasta": 34,
+   "adultos": 9389900
+  },
+  {
+   "desde": 35,
+   "hasta": 39,
+   "adultos": 8991272
+  },
+  {
+   "desde": 40,
+   "hasta": 44,
+   "adultos": 8475942
+  },
+  {
+   "desde": 45,
+   "hasta": 49,
+   "adultos": 7916905
+  },
+  {
+   "desde": 50,
+   "hasta": 54,
+   "adultos": 7014584
+  },
+  {
+   "desde": 55,
+   "hasta": 59,
+   "adultos": 5676048
+  },
+  {
+   "desde": 60,
+   "hasta": 64,
+   "adultos": 4803884
+  },
+  {
+   "desde": 65,
+   "hasta": 69,
+   "adultos": 3630865
+  },
+  {
+   "desde": 70,
+   "hasta": 75,
+   "adultos": 2636585
+  }
+ ],
+ "ocupacion": {
+  "cdmx": [
+   {
+    "hasta": 24,
+    "p": {
+     "empleo": 0.372,
+     "estudia": 0.44,
+     "hogar": 0.08,
+     "independiente": 0.016,
+     "limitacion": 0.031,
+     "patron": 0.002,
+     "sin_empleo": 0.058
+    }
+   },
+   {
+    "hasta": 59,
+    "p": {
+     "empleo": 0.664,
+     "estudia": 0.024,
+     "hogar": 0.125,
+     "independiente": 0.082,
+     "limitacion": 0.026,
+     "patron": 0.044,
+     "retiro": 0.012,
+     "sin_empleo": 0.022
+    }
+   },
+   {
+    "hasta": 66,
+    "p": {
+     "empleo": 0.363,
+     "estudia": 0.002,
+     "hogar": 0.234,
+     "independiente": 0.106,
+     "limitacion": 0.052,
+     "patron": 0.044,
+     "retiro": 0.201,
+     "sin_empleo": 0
+    }
+   },
+   {
+    "hasta": 999,
+    "p": {
+     "empleo": 0.113,
+     "estudia": 0,
+     "hogar": 0.26,
+     "independiente": 0.057,
+     "limitacion": 0.107,
+     "patron": 0.012,
+     "retiro": 0.447,
+     "sin_empleo": 0.004
+    }
+   }
+  ],
+  "ciudad_grande": [
+   {
+    "hasta": 24,
+    "p": {
+     "empleo": 0.523,
+     "estudia": 0.267,
+     "hogar": 0.108,
+     "independiente": 0.022,
+     "limitacion": 0.024,
+     "patron": 0.007,
+     "sin_empleo": 0.05
+    }
+   },
+   {
+    "hasta": 59,
+    "p": {
+     "empleo": 0.659,
+     "estudia": 0.007,
+     "hogar": 0.157,
+     "independiente": 0.075,
+     "limitacion": 0.023,
+     "patron": 0.043,
+     "retiro": 0.013,
+     "sin_empleo": 0.023
+    }
+   },
+   {
+    "hasta": 66,
+    "p": {
+     "empleo": 0.286,
+     "estudia": 0.003,
+     "hogar": 0.26,
+     "independiente": 0.103,
+     "limitacion": 0.05,
+     "patron": 0.044,
+     "retiro": 0.244,
+     "sin_empleo": 0.01
+    }
+   },
+   {
+    "hasta": 999,
+    "p": {
+     "empleo": 0.098,
+     "estudia": 0.004,
+     "hogar": 0.321,
+     "independiente": 0.06,
+     "limitacion": 0.115,
+     "patron": 0.026,
+     "retiro": 0.37,
+     "sin_empleo": 0.007
+    }
+   }
+  ],
+  "ciudad_chica": [
+   {
+    "hasta": 24,
+    "p": {
+     "empleo": 0.539,
+     "estudia": 0.21,
+     "hogar": 0.135,
+     "independiente": 0.026,
+     "limitacion": 0.031,
+     "patron": 0.01,
+     "sin_empleo": 0.049
+    }
+   },
+   {
+    "hasta": 59,
+    "p": {
+     "empleo": 0.597,
+     "estudia": 0.005,
+     "hogar": 0.182,
+     "independiente": 0.096,
+     "limitacion": 0.026,
+     "patron": 0.072,
+     "retiro": 0.006,
+     "sin_empleo": 0.016
+    }
+   },
+   {
+    "hasta": 66,
+    "p": {
+     "empleo": 0.289,
+     "estudia": 0.003,
+     "hogar": 0.27,
+     "independiente": 0.15,
+     "limitacion": 0.052,
+     "patron": 0.086,
+     "retiro": 0.143,
+     "sin_empleo": 0.008
+    }
+   },
+   {
+    "hasta": 999,
+    "p": {
+     "empleo": 0.106,
+     "estudia": 0.003,
+     "hogar": 0.319,
+     "independiente": 0.091,
+     "limitacion": 0.181,
+     "patron": 0.065,
+     "retiro": 0.23,
+     "sin_empleo": 0.006
+    }
+   }
+  ],
+  "rural": [
+   {
+    "hasta": 24,
+    "p": {
+     "empleo": 0.56,
+     "estudia": 0.104,
+     "hogar": 0.218,
+     "independiente": 0.043,
+     "limitacion": 0.023,
+     "patron": 0.018,
+     "sin_empleo": 0.034
+    }
+   },
+   {
+    "hasta": 59,
+    "p": {
+     "empleo": 0.479,
+     "estudia": 0.003,
+     "hogar": 0.219,
+     "independiente": 0.148,
+     "limitacion": 0.03,
+     "patron": 0.11,
+     "retiro": 0.003,
+     "sin_empleo": 0.009
+    }
+   },
+   {
+    "hasta": 66,
+    "p": {
+     "empleo": 0.24,
+     "estudia": 0.001,
+     "hogar": 0.278,
+     "independiente": 0.216,
+     "limitacion": 0.064,
+     "patron": 0.146,
+     "retiro": 0.048,
+     "sin_empleo": 0.007
+    }
+   },
+   {
+    "hasta": 999,
+    "p": {
+     "empleo": 0.091,
+     "estudia": 0.002,
+     "hogar": 0.323,
+     "independiente": 0.167,
+     "limitacion": 0.209,
+     "patron": 0.136,
+     "retiro": 0.069,
+     "sin_empleo": 0.005
+    }
+   }
+  ]
+ },
+ "deciles": {
+  "cdmx": [
+   {
+    "decil": 1,
+    "ingreso_corriente": 8270,
+    "ingreso_monetario": 5795,
+    "gasto_monetario": 7574,
+    "n_muestra": 300
+   },
+   {
+    "decil": 2,
+    "ingreso_corriente": 13435,
+    "ingreso_monetario": 10148,
+    "gasto_monetario": 10188,
+    "n_muestra": 307
+   },
+   {
+    "decil": 3,
+    "ingreso_corriente": 17153,
+    "ingreso_monetario": 13038,
+    "gasto_monetario": 11866,
+    "n_muestra": 287
+   },
+   {
+    "decil": 4,
+    "ingreso_corriente": 20818,
+    "ingreso_monetario": 15774,
+    "gasto_monetario": 14693,
+    "n_muestra": 279
+   },
+   {
+    "decil": 5,
+    "ingreso_corriente": 25211,
+    "ingreso_monetario": 19380,
+    "gasto_monetario": 15727,
+    "n_muestra": 270
+   },
+   {
+    "decil": 6,
+    "ingreso_corriente": 29903,
+    "ingreso_monetario": 23974,
+    "gasto_monetario": 19092,
+    "n_muestra": 246
+   },
+   {
+    "decil": 7,
+    "ingreso_corriente": 36516,
+    "ingreso_monetario": 29852,
+    "gasto_monetario": 23274,
+    "n_muestra": 235
+   },
+   {
+    "decil": 8,
+    "ingreso_corriente": 45271,
+    "ingreso_monetario": 37222,
+    "gasto_monetario": 28233,
+    "n_muestra": 223
+   },
+   {
+    "decil": 9,
+    "ingreso_corriente": 59188,
+    "ingreso_monetario": 48508,
+    "gasto_monetario": 32581,
+    "n_muestra": 219
+   },
+   {
+    "decil": 10,
+    "ingreso_corriente": 112962,
+    "ingreso_monetario": 90798,
+    "gasto_monetario": 57945,
+    "n_muestra": 210
+   }
+  ],
+  "ciudad_grande": [
+   {
+    "decil": 1,
+    "ingreso_corriente": 8028,
+    "ingreso_monetario": 5982,
+    "gasto_monetario": 7490,
+    "n_muestra": 3121
+   },
+   {
+    "decil": 2,
+    "ingreso_corriente": 12623,
+    "ingreso_monetario": 9976,
+    "gasto_monetario": 9899,
+    "n_muestra": 3135
+   },
+   {
+    "decil": 3,
+    "ingreso_corriente": 15885,
+    "ingreso_monetario": 12706,
+    "gasto_monetario": 11533,
+    "n_muestra": 3086
+   },
+   {
+    "decil": 4,
+    "ingreso_corriente": 19016,
+    "ingreso_monetario": 15359,
+    "gasto_monetario": 13287,
+    "n_muestra": 3150
+   },
+   {
+    "decil": 5,
+    "ingreso_corriente": 22289,
+    "ingreso_monetario": 18240,
+    "gasto_monetario": 14854,
+    "n_muestra": 3216
+   },
+   {
+    "decil": 6,
+    "ingreso_corriente": 26206,
+    "ingreso_monetario": 21730,
+    "gasto_monetario": 16647,
+    "n_muestra": 3352
+   },
+   {
+    "decil": 7,
+    "ingreso_corriente": 30994,
+    "ingreso_monetario": 25949,
+    "gasto_monetario": 18924,
+    "n_muestra": 3303
+   },
+   {
+    "decil": 8,
+    "ingreso_corriente": 37370,
+    "ingreso_monetario": 31534,
+    "gasto_monetario": 21731,
+    "n_muestra": 3416
+   },
+   {
+    "decil": 9,
+    "ingreso_corriente": 47517,
+    "ingreso_monetario": 40203,
+    "gasto_monetario": 26922,
+    "n_muestra": 3291
+   },
+   {
+    "decil": 10,
+    "ingreso_corriente": 88895,
+    "ingreso_monetario": 74893,
+    "gasto_monetario": 43324,
+    "n_muestra": 3265
+   }
+  ],
+  "ciudad_chica": [
+   {
+    "decil": 1,
+    "ingreso_corriente": 5852,
+    "ingreso_monetario": 4165,
+    "gasto_monetario": 5933,
+    "n_muestra": 2240
+   },
+   {
+    "decil": 2,
+    "ingreso_corriente": 9320,
+    "ingreso_monetario": 7273,
+    "gasto_monetario": 7929,
+    "n_muestra": 2082
+   },
+   {
+    "decil": 3,
+    "ingreso_corriente": 11776,
+    "ingreso_monetario": 9353,
+    "gasto_monetario": 9192,
+    "n_muestra": 2092
+   },
+   {
+    "decil": 4,
+    "ingreso_corriente": 14187,
+    "ingreso_monetario": 11550,
+    "gasto_monetario": 10468,
+    "n_muestra": 2106
+   },
+   {
+    "decil": 5,
+    "ingreso_corriente": 16772,
+    "ingreso_monetario": 13844,
+    "gasto_monetario": 12007,
+    "n_muestra": 2114
+   },
+   {
+    "decil": 6,
+    "ingreso_corriente": 19706,
+    "ingreso_monetario": 16420,
+    "gasto_monetario": 13405,
+    "n_muestra": 2066
+   },
+   {
+    "decil": 7,
+    "ingreso_corriente": 23204,
+    "ingreso_monetario": 19624,
+    "gasto_monetario": 15512,
+    "n_muestra": 2054
+   },
+   {
+    "decil": 8,
+    "ingreso_corriente": 27983,
+    "ingreso_monetario": 23962,
+    "gasto_monetario": 17220,
+    "n_muestra": 2221
+   },
+   {
+    "decil": 9,
+    "ingreso_corriente": 35622,
+    "ingreso_monetario": 30684,
+    "gasto_monetario": 20926,
+    "n_muestra": 2105
+   },
+   {
+    "decil": 10,
+    "ingreso_corriente": 64649,
+    "ingreso_monetario": 56228,
+    "gasto_monetario": 31903,
+    "n_muestra": 2156
+   }
+  ],
+  "rural": [
+   {
+    "decil": 1,
+    "ingreso_corriente": 3661,
+    "ingreso_monetario": 2500,
+    "gasto_monetario": 4482,
+    "n_muestra": 2847
+   },
+   {
+    "decil": 2,
+    "ingreso_corriente": 6056,
+    "ingreso_monetario": 4437,
+    "gasto_monetario": 5432,
+    "n_muestra": 2838
+   },
+   {
+    "decil": 3,
+    "ingreso_corriente": 7862,
+    "ingreso_monetario": 6017,
+    "gasto_monetario": 6430,
+    "n_muestra": 3025
+   },
+   {
+    "decil": 4,
+    "ingreso_corriente": 9534,
+    "ingreso_monetario": 7514,
+    "gasto_monetario": 7272,
+    "n_muestra": 3117
+   },
+   {
+    "decil": 5,
+    "ingreso_corriente": 11352,
+    "ingreso_monetario": 9084,
+    "gasto_monetario": 8605,
+    "n_muestra": 3339
+   },
+   {
+    "decil": 6,
+    "ingreso_corriente": 13424,
+    "ingreso_monetario": 10897,
+    "gasto_monetario": 9533,
+    "n_muestra": 3460
+   },
+   {
+    "decil": 7,
+    "ingreso_corriente": 15984,
+    "ingreso_monetario": 13168,
+    "gasto_monetario": 10792,
+    "n_muestra": 3767
+   },
+   {
+    "decil": 8,
+    "ingreso_corriente": 19549,
+    "ingreso_monetario": 16489,
+    "gasto_monetario": 12289,
+    "n_muestra": 4013
+   },
+   {
+    "decil": 9,
+    "ingreso_corriente": 25229,
+    "ingreso_monetario": 21574,
+    "gasto_monetario": 14939,
+    "n_muestra": 4382
+   },
+   {
+    "decil": 10,
+    "ingreso_corriente": 47243,
+    "ingreso_monetario": 41373,
+    "gasto_monetario": 22979,
+    "n_muestra": 4479
+   }
+  ],
+  "nacional": [
+   {
+    "decil": 1,
+    "ingreso_corriente": 5598,
+    "ingreso_monetario": 3988,
+    "gasto_monetario": 5652,
+    "n_muestra": 10774
+   },
+   {
+    "decil": 2,
+    "ingreso_corriente": 9432,
+    "ingreso_monetario": 7339,
+    "gasto_monetario": 7778,
+    "n_muestra": 9938
+   },
+   {
+    "decil": 3,
+    "ingreso_corriente": 12281,
+    "ingreso_monetario": 9741,
+    "gasto_monetario": 9443,
+    "n_muestra": 9726
+   },
+   {
+    "decil": 4,
+    "ingreso_corriente": 15081,
+    "ingreso_monetario": 12192,
+    "gasto_monetario": 10939,
+    "n_muestra": 9331
+   },
+   {
+    "decil": 5,
+    "ingreso_corriente": 18102,
+    "ingreso_monetario": 14749,
+    "gasto_monetario": 12489,
+    "n_muestra": 9166
+   },
+   {
+    "decil": 6,
+    "ingreso_corriente": 21533,
+    "ingreso_monetario": 17752,
+    "gasto_monetario": 14343,
+    "n_muestra": 8903
+   },
+   {
+    "decil": 7,
+    "ingreso_corriente": 25816,
+    "ingreso_monetario": 21541,
+    "gasto_monetario": 16280,
+    "n_muestra": 9020
+   },
+   {
+    "decil": 8,
+    "ingreso_corriente": 31763,
+    "ingreso_monetario": 26847,
+    "gasto_monetario": 19164,
+    "n_muestra": 8659
+   },
+   {
+    "decil": 9,
+    "ingreso_corriente": 41237,
+    "ingreso_monetario": 34914,
+    "gasto_monetario": 23497,
+    "n_muestra": 8329
+   },
+   {
+    "decil": 10,
+    "ingreso_corriente": 78697,
+    "ingreso_monetario": 66497,
+    "gasto_monetario": 39329,
+    "n_muestra": 7568
+   }
+  ]
+ },
+ "parte_hogares": {
+  "cdmx": 0.0794,
+  "ciudad_grande": 0.4198,
+  "ciudad_chica": 0.2965,
+  "rural": 0.2043
+ },
+ "precios": {
+  "indice": "INPC, base 2ª quincena de julio de 2018 = 100",
+  "datos": {
+   "mes": "2024-08",
+   "valor": 136.013,
+   "fuente": "DOF 23-sep-2024 (primaria), según REPORTE-238 §8"
+  },
+  "destino": {
+   "mes": "2026-11",
+   "valor": 148.176,
+   "fuente": "INEGI, boletín 788/26"
+  },
+  "factor": 1.0894,
+  "meses_por_periodo": 1,
+  "unidad": "pesos por hogar al mes"
+ },
+ "tamano_hogar": {
+  "cdmx": {
+   "1": 0.2002,
+   "2": 0.2416,
+   "3": 0.2045,
+   "4": 0.1807,
+   "5": 0.0987,
+   "6": 0.0391,
+   "7+": 0.0351
+  },
+  "ciudad_grande": {
+   "1": 0.1463,
+   "2": 0.2288,
+   "3": 0.2174,
+   "4": 0.2105,
+   "5": 0.118,
+   "6": 0.0434,
+   "7+": 0.0357
+  },
+  "ciudad_chica": {
+   "1": 0.1246,
+   "2": 0.2048,
+   "3": 0.2088,
+   "4": 0.2194,
+   "5": 0.132,
+   "6": 0.0595,
+   "7+": 0.051
+  },
+  "rural": {
+   "1": 0.1119,
+   "2": 0.2021,
+   "3": 0.2061,
+   "4": 0.2089,
+   "5": 0.1391,
+   "6": 0.0686,
+   "7+": 0.0632
+  },
+  "nacional": {
+   "1": 0.1371,
+   "2": 0.2173,
+   "3": 0.2115,
+   "4": 0.2104,
+   "5": 0.1249,
+   "6": 0.053,
+   "7+": 0.0458
+  }
+ },
+ "escolaridad": {
+  "cdmx": {
+   "sin_escolaridad": 0.0139,
+   "primaria_incompleta": 0.0311,
+   "primaria": 0.0793,
+   "secundaria": 0.2381,
+   "media_superior": 0.2641,
+   "superior": 0.3236,
+   "posgrado": 0.0499
+  },
+  "ciudad_grande": {
+   "sin_escolaridad": 0.0239,
+   "primaria_incompleta": 0.0509,
+   "primaria": 0.0986,
+   "secundaria": 0.2694,
+   "media_superior": 0.2506,
+   "superior": 0.2766,
+   "posgrado": 0.0301
+  },
+  "ciudad_chica": {
+   "sin_escolaridad": 0.0446,
+   "primaria_incompleta": 0.0869,
+   "primaria": 0.1335,
+   "secundaria": 0.2905,
+   "media_superior": 0.2465,
+   "superior": 0.1836,
+   "posgrado": 0.0144
+  },
+  "rural": {
+   "sin_escolaridad": 0.0949,
+   "primaria_incompleta": 0.173,
+   "primaria": 0.1842,
+   "secundaria": 0.2989,
+   "media_superior": 0.1708,
+   "superior": 0.0735,
+   "posgrado": 0.0046
+  }
+ },
+ "patrimonio": {
+  "vivienda_propia_por_lugar": {
+   "cdmx": 0.589,
+   "ciudad_grande": 0.6509,
+   "ciudad_chica": 0.7066,
+   "rural": 0.8272,
+   "nacional": 0.6985
+  },
+  "vivienda_propia_por_decil": [
+   0.696,
+   0.65,
+   0.643,
+   0.64,
+   0.661,
+   0.69,
+   0.704,
+   0.735,
+   0.763,
+   0.803
+  ],
+  "auto_por_decil": [
+   0.156,
+   0.221,
+   0.312,
+   0.368,
+   0.433,
+   0.498,
+   0.567,
+   0.661,
+   0.741,
+   0.876
+  ],
+  "tarjeta_por_decil": [
+   0.079,
+   0.137,
+   0.171,
+   0.21,
+   0.272,
+   0.331,
+   0.414,
+   0.462,
+   0.573,
+   0.739
+  ],
+  "pareto_alfa_riqueza": 1.368,
+  "pareto_nota": "α de la cola de riqueza con top 10 % = 0.706 y top 1 % = 0.38 (WID 2026, modelo): α = 1 / (1 − log10(top10 / top1))."
+ },
+ "exposicion": {
+  "horas_dia_por_persona": {
+   "cdmx": {
+    "1_bajo": [
+     {
+      "hasta": 29,
+      "horas": 3.32,
+      "n_muestra": 4,
+      "de_nacional": true
+     },
+     {
+      "hasta": 59,
+      "horas": 1.97,
+      "n_muestra": 17,
+      "de_nacional": true
+     },
+     {
+      "hasta": 999,
+      "horas": 0.45,
+      "n_muestra": 2,
+      "de_nacional": true
+     }
+    ],
+    "2_medio_bajo": [
+     {
+      "hasta": 29,
+      "horas": 6.75,
+      "n_muestra": 75,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 4.67,
+      "n_muestra": 177,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.03,
+      "n_muestra": 97,
+      "de_nacional": false
+     }
+    ],
+    "3_medio_alto": [
+     {
+      "hasta": 29,
+      "horas": 7.2,
+      "n_muestra": 115,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 5.03,
+      "n_muestra": 337,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.77,
+      "n_muestra": 209,
+      "de_nacional": false
+     }
+    ],
+    "4_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.71,
+      "n_muestra": 79,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 6.35,
+      "n_muestra": 342,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 3.14,
+      "n_muestra": 195,
+      "de_nacional": false
+     }
+    ]
+   },
+   "ciudad_grande": {
+    "1_bajo": [
+     {
+      "hasta": 29,
+      "horas": 5.09,
+      "n_muestra": 298,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 3.97,
+      "n_muestra": 512,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.83,
+      "n_muestra": 153,
+      "de_nacional": false
+     }
+    ],
+    "2_medio_bajo": [
+     {
+      "hasta": 29,
+      "horas": 6.14,
+      "n_muestra": 2031,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 3.9,
+      "n_muestra": 4367,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.23,
+      "n_muestra": 1731,
+      "de_nacional": false
+     }
+    ],
+    "3_medio_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.95,
+      "n_muestra": 1775,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 5.18,
+      "n_muestra": 4204,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.95,
+      "n_muestra": 2074,
+      "de_nacional": false
+     }
+    ],
+    "4_alto": [
+     {
+      "hasta": 29,
+      "horas": 7.47,
+      "n_muestra": 936,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 6.33,
+      "n_muestra": 2646,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 2.93,
+      "n_muestra": 1391,
+      "de_nacional": false
+     }
+    ]
+   },
+   "ciudad_chica": {
+    "1_bajo": [
+     {
+      "hasta": 29,
+      "horas": 3.84,
+      "n_muestra": 544,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 2.22,
+      "n_muestra": 1129,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.41,
+      "n_muestra": 472,
+      "de_nacional": false
+     }
+    ],
+    "2_medio_bajo": [
+     {
+      "hasta": 29,
+      "horas": 4.86,
+      "n_muestra": 1943,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 3.29,
+      "n_muestra": 4479,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.92,
+      "n_muestra": 2165,
+      "de_nacional": false
+     }
+    ],
+    "3_medio_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.09,
+      "n_muestra": 621,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 4.33,
+      "n_muestra": 1649,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.58,
+      "n_muestra": 823,
+      "de_nacional": false
+     }
+    ],
+    "4_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.66,
+      "n_muestra": 114,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 6.58,
+      "n_muestra": 317,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 2.94,
+      "n_muestra": 90,
+      "de_nacional": false
+     }
+    ]
+   },
+   "rural": {
+    "1_bajo": [
+     {
+      "hasta": 29,
+      "horas": 2.75,
+      "n_muestra": 1012,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 1.51,
+      "n_muestra": 2261,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.31,
+      "n_muestra": 1112,
+      "de_nacional": false
+     }
+    ],
+    "2_medio_bajo": [
+     {
+      "hasta": 29,
+      "horas": 4.23,
+      "n_muestra": 1127,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 2.48,
+      "n_muestra": 2813,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.58,
+      "n_muestra": 1678,
+      "de_nacional": false
+     }
+    ],
+    "3_medio_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.75,
+      "n_muestra": 26,
+      "de_nacional": true
+     },
+     {
+      "hasta": 59,
+      "horas": 4.27,
+      "n_muestra": 95,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.09,
+      "n_muestra": 44,
+      "de_nacional": false
+     }
+    ],
+    "4_alto": [
+     {
+      "hasta": 29,
+      "horas": 7.27,
+      "n_muestra": 15,
+      "de_nacional": true
+     },
+     {
+      "hasta": 59,
+      "horas": 5.25,
+      "n_muestra": 47,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 2.98,
+      "n_muestra": 15,
+      "de_nacional": true
+     }
+    ]
+   },
+   "nacional": {
+    "1_bajo": [
+     {
+      "hasta": 29,
+      "horas": 3.32,
+      "n_muestra": 1858,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 1.97,
+      "n_muestra": 3919,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.45,
+      "n_muestra": 1739,
+      "de_nacional": false
+     }
+    ],
+    "2_medio_bajo": [
+     {
+      "hasta": 29,
+      "horas": 5.27,
+      "n_muestra": 5176,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 3.38,
+      "n_muestra": 11836,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 0.93,
+      "n_muestra": 5671,
+      "de_nacional": false
+     }
+    ],
+    "3_medio_alto": [
+     {
+      "hasta": 29,
+      "horas": 6.75,
+      "n_muestra": 2537,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 4.92,
+      "n_muestra": 6285,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 1.83,
+      "n_muestra": 3150,
+      "de_nacional": false
+     }
+    ],
+    "4_alto": [
+     {
+      "hasta": 29,
+      "horas": 7.27,
+      "n_muestra": 1144,
+      "de_nacional": false
+     },
+     {
+      "hasta": 59,
+      "horas": 6.32,
+      "n_muestra": 3352,
+      "de_nacional": false
+     },
+     {
+      "hasta": 999,
+      "horas": 2.98,
+      "n_muestra": 1691,
+      "de_nacional": false
+     }
+    ]
+   }
+  },
+  "horas_ref": 3.41,
+  "estratos": [
+   "1_bajo",
+   "2_medio_bajo",
+   "3_medio_alto",
+   "4_alto"
+  ],
+  "estrato_por_decil_nacional": [
+   "1_bajo",
+   "1_bajo",
+   "2_medio_bajo",
+   "2_medio_bajo",
+   "2_medio_bajo",
+   "2_medio_bajo",
+   "3_medio_alto",
+   "3_medio_alto",
+   "3_medio_alto",
+   "4_alto"
+  ],
+  "estrato_nota": "Supuesto de mapeo: los estratos de la vivienda de la ENDUTIH no son deciles; deciles I-II → bajo, III-VI → medio bajo, VII-IX → medio alto, X → alto (proporciones cercanas a las de la muestra de la ENDUTIH)."
+ },
+ "formalidad": {
+  "cdmx": 0.5166,
+  "ciudad_grande": 0.5363,
+  "ciudad_chica": 0.3559,
+  "rural": 0.1588
+ },
+ "uso_tiempo": {
+  "no_pagado_mujer_empleo": 21,
+  "no_pagado_hombre_empleo": 7.4,
+  "no_pagado_mujer_hogar": 39.5,
+  "nota": "horas por semana (ENIGH 2024, módulo de uso del tiempo)"
+ },
+ "politica": {
+  "por_lugar": {
+   "cdmx": {
+    "media": 0.539,
+    "desv": 0.156,
+    "p10": 0.311,
+    "p90": 0.712
+   },
+   "ciudad_grande": {
+    "media": 0.582,
+    "desv": 0.161,
+    "p10": 0.363,
+    "p90": 0.776
+   },
+   "ciudad_chica": {
+    "media": 0.582,
+    "desv": 0.161,
+    "p10": 0.363,
+    "p90": 0.776
+   },
+   "rural": {
+    "media": 0.645,
+    "desv": 0.166,
+    "p10": 0.422,
+    "p90": 0.848
+   }
+  },
+  "nota": "Voto de casillas por sección, no de personas: se asigna por sección (barrio), nunca por ingreso. ciudad grande y chica usan las secciones urbanas fuera de la CDMX; rural, las no urbanas."
+ },
+ "salario_minimo": {
+  "diario": {
+   "general": 315.04,
+   "frontera": 440.87
+  },
+  "dias_mes": 30.4,
+  "vigente_desde": "2026-01-01",
+  "fuente": "DOF 9-dic-2025, Resolución del H. Consejo de Representantes de la CONASAMI (mins/datos-pais/mx-inegi-2024/originales/dof-salarios-minimos-2026.html)",
+  "parte_frontera": {
+   "cdmx": 0,
+   "ciudad_grande": 0.1333,
+   "ciudad_chica": 0.0261,
+   "rural": 0.0151
+  },
+  "frontera_nota": "Zona Libre de la Frontera Norte: 45 municipios del DOF (44 en el Censo 2020; San Felipe estaba en Ensenada).",
+  "piso_para": [
+   "empleo"
+  ],
+  "piso_nota": "El piso aplica a quien tiene empleo formal (la formalidad del lugar). Los informales y los que trabajan por su cuenta pueden ganar menos (ENOE).",
+  "ocupados_enoe": {
+   "hasta_1": 0.452,
+   "de_1_a_2": 0.325,
+   "sin_ingreso": 0.046,
+   "no_especificado": 0.09,
+   "fuente": "INEGI, ENOE 3T-2026, boletín 703/26 (salarios mínimos equivalentes, base enero de 2026; originales/inegi-enoe-3t2026-boletin.pdf)"
+  },
+  "ocupados_enigh_2024": {
+   "cdmx": {
+    "hasta_1": 0.235,
+    "de_1_a_2": 0.336,
+    "sin_ingreso": 0.149,
+    "formal_hasta_1": 0.118
+   },
+   "ciudad_grande": {
+    "hasta_1": 0.25,
+    "de_1_a_2": 0.387,
+    "sin_ingreso": 0.147,
+    "formal_hasta_1": 0.16
+   },
+   "ciudad_chica": {
+    "hasta_1": 0.321,
+    "de_1_a_2": 0.315,
+    "sin_ingreso": 0.236,
+    "formal_hasta_1": 0.173
+   },
+   "rural": {
+    "hasta_1": 0.374,
+    "de_1_a_2": 0.193,
+    "sin_ingreso": 0.385,
+    "formal_hasta_1": 0.233
+   },
+   "nacional": {
+    "hasta_1": 0.296,
+    "de_1_a_2": 0.321,
+    "sin_ingreso": 0.223,
+    "formal_hasta_1": 0.165
+   }
+  }
+ },
+ "cola_alta": {
+  "alfa_ingreso": 1.5707,
+  "parte": 0.01,
+  "objetivo_top1": 0.256,
+  "top1_wid": 0.256,
+  "top1_enigh_hogares": 0.073,
+  "factor_cuentas_nacionales": 2.86,
+  "nota": "Ingreso de las personas del 1 % de arriba = percentil 99 × U^(−1/α). α = 1 / (1 − log10(top10 / top1)) con WID 2026 (ingreso antes de impuestos, ajustado a cuentas nacionales). Es un modelo: la ENIGH no capta a los ricos (factor 2.86 frente a cuentas nacionales, CEPAL)."
+ },
+ "efectos": {
+  "mediana_ingreso_ocupacion": {
+   "empleo": 9672,
+   "independiente": 4656,
+   "patron": 7775,
+   "estudia": 1957,
+   "hogar": 2935,
+   "sin_empleo": 3049,
+   "retiro": 9836,
+   "limitacion": 1978
+  },
+  "mediana_ingreso_escolaridad": {
+   "sin_escolaridad": 2951,
+   "primaria_incompleta": 4076,
+   "primaria": 5870,
+   "secundaria": 7754,
+   "media_superior": 8525,
+   "superior": 12652,
+   "posgrado": 22255
+  },
+  "horas_total_semana": {
+   "empleo": 56.2,
+   "independiente": 54.4,
+   "patron": 56.2,
+   "estudia": 11.1,
+   "hogar": 39.3,
+   "sin_empleo": 23,
+   "retiro": 18.1,
+   "limitacion": 6.2,
+   "mujer_empleo": 59.6
+  },
+  "hogares_gasto_mayor_monetario": {
+   "cdmx": 0.2928,
+   "ciudad_grande": 0.2559,
+   "ciudad_chica": 0.2978,
+   "rural": 0.3508,
+   "nacional": 0.2906
+  },
+  "fuente": "ENIGH 2024 (microdatos), datos/mexico/scripts/salario_cola.py y enigh2024.py"
+ },
+ "fuentes_sha256": {
+  "censo2020_edad_sexo_por_lugar.csv": "33a4a30a63fd0dc41c31dbcbe7cc2be7dbb4a1bc749d7f7b8bde680eb1475cf8",
+  "enigh2024_ocupacion_por_tramo_mins.csv": "4a26f85c0db5dd9d930cbae5439b90565d3674466c56a6ba0960697ec173659a",
+  "enigh2024_deciles_dentro_de_lugar.csv": "dd79483f483f02f372a1243c55622708200e38d9e647c92c34ed51951fcd7acf",
+  "enigh2024_ingreso_hogar_por_lugar.csv": "686ad3ffd8b4dd881fbdc9949cf4f0744cabcc87583ba9dc02a7fe5b15ec2800",
+  "enigh2024_tamano_hogar_por_lugar.csv": "216e9857f77131ea7a96c2d9f039a93847547b435f14ad72dff8d437336fc7a4",
+  "enigh2024_adultos_escolaridad_por_lugar.csv": "f7e93caf604a38d0b4039cd3ba926d299f88d2f3fe67ae6f2175dca27b91c581",
+  "enigh2024_bienes_por_decil_nacional.csv": "db8349606018458c4b7cbc49bb4a1959be47077e7d319d121327475e82cdec3b",
+  "enigh2024_vivienda_bienes_por_lugar.csv": "626018e33aac34d7a88edb52a65ac4c1f3161e37a3de04245a3473f8ab068c99",
+  "riqueza_publicada.csv": "95a5526969ecada3ae1230b4eaf71ead7cf7fb189748d267ef66dd1aed1f02a4",
+  "endutih2024_internet_por_estrato.csv": "ae1406e4835187c6fab5c9a9bfa0db6447722644429bd0011218625ff08b56ed",
+  "enigh2024_adultos_resumen_por_lugar.csv": "1907922da0f15d95ce7628f1bc91e9a7217724fc7a8045f5b52d8732c54cd27e",
+  "enigh2024_uso_tiempo_adultos.csv": "4475f8e7ec2abab5dca91c8b73d5a0c15945ecdb4775d51a10c9b1caaab69530",
+  "prep2024_dispersion_seccion_sheinbaum.csv": "fe48f2919e99c65faa94842a84836b43354ed69178fd35411f351207d3ca4d29",
+  "zlfn_poblacion_por_lugar.csv": "ac9f0743acb1ff6d5ae7b9dc44d14cb8b2680397af25ee777ba6a08d8d3ffbda",
+  "enigh2024_efectos_mins.csv": "ba1b0f12d194ef02b355e8c654dea1ec155d284d7d55bf9ef237f4fafc822d62"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "2a883da6af2382f13f09c2a0dd3d4027490cc9cd4bc5944456d555092dc45731",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 3,
+ "llamada": "g01",
+ "ids": [
+  "MIN-0419-09326",
+  "MIN-0419-03983",
+  "MIN-0419-02795",
+  "MIN-0419-05293",
+  "MIN-0419-09815",
+  "MIN-0419-04306",
+  "MIN-0419-04770",
+  "MIN-0419-06076",
+  "MIN-0419-04033",
+  "MIN-0419-08356"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "bc454a29ae0cd1745b1ee6fc955b5b9cb03e51e598109b988954beb2c9efc71c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:20:08.259Z",
+   "segundos": 28.617,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2501,
+    "completion_tokens": 2839,
+    "total_tokens": 5340,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2163
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2501,
+  "completion_tokens": 2839,
+  "total_tokens": 5340,
+  "reasoning_tokens": 2163,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Le intriga el gancho, pero su baja afinidad y escepticismo lo llevan a pedir más claridad antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.72,
+   "reason": "Ve útil practicar un presupuesto y, con buena afinidad, lo comparte con su red para aprender en compañía."
+  },
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa practicar con un ejemplo gratuito, aunque su presupuesto ajustado la hace prudente antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Poca curiosidad y alta desconfianza; el mensaje vago no le da detalles suficientes para interesarse."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Es muy escéptica y el mensaje no explica qué aporta; pediría detalles antes de recomendar o probar."
+  },
+  {
+   "min_id": "MIN-0419-04306",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le interesa el ahorro, pero su curiosidad casi nula y la sensibilidad al precio lo dejan en pausa."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Le despierta curiosidad el ejemplo, aunque su bajo ingreso y sensibilidad al precio lo frenan de probar."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "El gancho le parece vago y, con alta sensibilidad al precio, pediría una explicación clara antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesa el ejemplo y el precio no la frena, aunque prefiere comprobar detalles antes de compartir."
+  },
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Le llama la atención, pero su baja afinidad y alta sensibilidad al precio lo llevan a pedir más claridad."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Le intriga el gancho, pero su baja afinidad y escepticismo lo llevan a pedir más claridad antes de probar.\"},{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.72,\"reason\":\"Ve útil practicar un presupuesto y, con buena afinidad, lo comparte con su red para aprender en compañía.\"},{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa practicar con un ejemplo gratuito, aunque su presupuesto ajustado la hace prudente antes de pagar.\"},{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Poca curiosidad y alta desconfianza; el mensaje vago no le da detalles suficientes para interesarse.\"},{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Es muy escéptica y el mensaje no explica qué aporta; pediría detalles antes de recomendar o probar.\"},{\"min_id\":\"MIN-0419-04306\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le interesa el ahorro, pero su curiosidad casi nula y la sensibilidad al precio lo dejan en pausa.\"},{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Le despierta curiosidad el ejemplo, aunque su bajo ingreso y sensibilidad al precio lo frenan de probar.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"El gancho le parece vago y, con alta sensibilidad al precio, pediría una explicación clara antes de probar.\"},{\"min_id\":\"MIN-0419-04033\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Le interesa el ejemplo y el precio no la frena, aunque prefiere comprobar detalles antes de compartir.\"},{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Le llama la atención, pero su baja afinidad y alta sensibilidad al precio lo llevan a pedir más claridad.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5qfll_2nuwjk",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2501,
+  "completion_tokens": 2839,
+  "total_tokens": 5340,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2163
+  }
+ }
+}

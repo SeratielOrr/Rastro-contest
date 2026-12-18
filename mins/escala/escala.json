@@ -1,0 +1,1242 @@
+{
+ "tarea": "T03 · R2 scale probe",
+ "generado_por": "node mins/escala/resumen.mjs",
+ "etiquetas": {
+  "F": "medido",
+  "I": "inferido",
+  "A": "supuesto",
+  "P": "propuesto"
+ },
+ "maquina": {
+  "cpu_logicos": 24,
+  "ram_GB": 32,
+  "node": "v24.12.0",
+  "nota": "Windows; memoria pico = process.resourceUsage().maxRSS (PeakWorkingSetSize)"
+ },
+ "construccion_F": {
+  "n10000_a": {
+   "archivo": "mins/escala/medidas/n10000-a.json",
+   "comando": "node mins/escala/probe.mjs --n 10000 --etiqueta a",
+   "n": 10000,
+   "prototipo_sin_tope": false,
+   "construccion_completa": true,
+   "fallo": null,
+   "segundos_construccion": 17,
+   "memoria_pico_MB": 277,
+   "bytes_jsonl": 56529389,
+   "etapas": {
+    "mundo": {
+     "segundos": 2.6,
+     "memoria_pico_MB": 183,
+     "salida": 0
+    },
+    "genotipo": {
+     "segundos": 3.2,
+     "memoria_pico_MB": 205,
+     "salida": 0
+    },
+    "hogares": {
+     "segundos": 5.7,
+     "memoria_pico_MB": 134,
+     "salida": 0
+    },
+    "fenotipo": {
+     "segundos": 1.2,
+     "memoria_pico_MB": 195,
+     "salida": 0
+    },
+    "grupos": {
+     "segundos": 1.1,
+     "memoria_pico_MB": 188,
+     "salida": 0
+    },
+    "zona": {
+     "segundos": 0.7,
+     "memoria_pico_MB": 143,
+     "salida": 0
+    },
+    "trabajo": {
+     "segundos": 2.5,
+     "memoria_pico_MB": 277,
+     "salida": 0
+    },
+    "medir-07": {
+     "segundos": 16.4,
+     "memoria_pico_MB": 347,
+     "salida": 0
+    },
+    "medir-10": {
+     "segundos": 5.1,
+     "memoria_pico_MB": 352,
+     "salida": 0
+    },
+    "medir-11": {
+     "segundos": 1.6,
+     "memoria_pico_MB": 306,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {
+    "medir-07": {
+     "pasan": 22,
+     "total": 22,
+     "no_pasan": []
+    },
+    "medir-10": {
+     "pasan": 13,
+     "total": 13,
+     "no_pasan": []
+    },
+    "medir-11": {
+     "pasan": 7,
+     "total": 10,
+     "no_pasan": [
+      "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+      "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+      "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)"
+     ]
+    }
+   },
+   "celdas_raras": {
+    "mins": 10000,
+    "maestros": 169,
+    "medicos": 58,
+    "en_farmacia": 26,
+    "mins_rico_en_zona_baja": 56,
+    "mins_pobre_en_zona_alta": 10,
+    "celdas": {
+     "oficio": {
+      "celdas": 137,
+      "con_n_30": 49,
+      "con_n_100": 18
+     },
+     "oficio_lugar": {
+      "celdas": 418,
+      "con_n_30": 51,
+      "con_n_100": 8
+     },
+     "oficio_lugar_zona": {
+      "celdas": 1009,
+      "con_n_30": 37,
+      "con_n_100": 3
+     },
+     "estado": {
+      "celdas": 32,
+      "con_n_30": 32,
+      "con_n_100": 28
+     },
+     "estado_lugar": {
+      "celdas": 93,
+      "con_n_30": 70,
+      "con_n_100": 31
+     },
+     "sector_lugar": {
+      "celdas": 77,
+      "con_n_30": 42,
+      "con_n_100": 22
+     }
+    }
+   },
+   "igual_al_repo": "12 de 12"
+  },
+  "n10000_b": {
+   "archivo": "mins/escala/medidas/n10000-b.json",
+   "comando": "node mins/escala/probe.mjs --n 10000 --etiqueta b",
+   "n": 10000,
+   "prototipo_sin_tope": false,
+   "construccion_completa": true,
+   "fallo": null,
+   "segundos_construccion": 18.7,
+   "memoria_pico_MB": 276,
+   "bytes_jsonl": 56529389,
+   "etapas": {
+    "mundo": {
+     "segundos": 3.2,
+     "memoria_pico_MB": 188,
+     "salida": 0
+    },
+    "genotipo": {
+     "segundos": 3.5,
+     "memoria_pico_MB": 206,
+     "salida": 0
+    },
+    "hogares": {
+     "segundos": 6.6,
+     "memoria_pico_MB": 134,
+     "salida": 0
+    },
+    "fenotipo": {
+     "segundos": 0.9,
+     "memoria_pico_MB": 196,
+     "salida": 0
+    },
+    "grupos": {
+     "segundos": 1.2,
+     "memoria_pico_MB": 189,
+     "salida": 0
+    },
+    "zona": {
+     "segundos": 0.7,
+     "memoria_pico_MB": 143,
+     "salida": 0
+    },
+    "trabajo": {
+     "segundos": 2.6,
+     "memoria_pico_MB": 276,
+     "salida": 0
+    },
+    "medir-07": {
+     "segundos": 18.1,
+     "memoria_pico_MB": 393,
+     "salida": 0
+    },
+    "medir-10": {
+     "segundos": 5.9,
+     "memoria_pico_MB": 357,
+     "salida": 0
+    },
+    "medir-11": {
+     "segundos": 2.2,
+     "memoria_pico_MB": 306,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {
+    "medir-07": {
+     "pasan": 22,
+     "total": 22,
+     "no_pasan": []
+    },
+    "medir-10": {
+     "pasan": 13,
+     "total": 13,
+     "no_pasan": []
+    },
+    "medir-11": {
+     "pasan": 7,
+     "total": 10,
+     "no_pasan": [
+      "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+      "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+      "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)"
+     ]
+    }
+   },
+   "celdas_raras": {
+    "mins": 10000,
+    "maestros": 169,
+    "medicos": 58,
+    "en_farmacia": 26,
+    "mins_rico_en_zona_baja": 56,
+    "mins_pobre_en_zona_alta": 10,
+    "celdas": {
+     "oficio": {
+      "celdas": 137,
+      "con_n_30": 49,
+      "con_n_100": 18
+     },
+     "oficio_lugar": {
+      "celdas": 418,
+      "con_n_30": 51,
+      "con_n_100": 8
+     },
+     "oficio_lugar_zona": {
+      "celdas": 1009,
+      "con_n_30": 37,
+      "con_n_100": 3
+     },
+     "estado": {
+      "celdas": 32,
+      "con_n_30": 32,
+      "con_n_100": 28
+     },
+     "estado_lugar": {
+      "celdas": 93,
+      "con_n_30": 70,
+      "con_n_100": 31
+     },
+     "sector_lugar": {
+      "celdas": 77,
+      "con_n_30": 42,
+      "con_n_100": 22
+     }
+    }
+   },
+   "igual_al_repo": "12 de 12"
+  },
+  "n30000": {
+   "archivo": "mins/escala/medidas/n30000.json",
+   "comando": "node mins/escala/probe.mjs --n 30000",
+   "n": 30000,
+   "prototipo_sin_tope": false,
+   "construccion_completa": true,
+   "fallo": null,
+   "segundos_construccion": 75.4,
+   "memoria_pico_MB": 489,
+   "bytes_jsonl": 164204720,
+   "etapas": {
+    "mundo": {
+     "segundos": 8.2,
+     "memoria_pico_MB": 351,
+     "salida": 0
+    },
+    "genotipo": {
+     "segundos": 9.7,
+     "memoria_pico_MB": 469,
+     "salida": 0
+    },
+    "hogares": {
+     "segundos": 41.5,
+     "memoria_pico_MB": 336,
+     "salida": 0
+    },
+    "fenotipo": {
+     "segundos": 2.2,
+     "memoria_pico_MB": 479,
+     "salida": 0
+    },
+    "grupos": {
+     "segundos": 2.8,
+     "memoria_pico_MB": 423,
+     "salida": 0
+    },
+    "zona": {
+     "segundos": 1.7,
+     "memoria_pico_MB": 332,
+     "salida": 0
+    },
+    "trabajo": {
+     "segundos": 9.3,
+     "memoria_pico_MB": 489,
+     "salida": 0
+    },
+    "medir-07": {
+     "segundos": 165.7,
+     "memoria_pico_MB": 627,
+     "salida": 0
+    },
+    "medir-10": {
+     "segundos": 23.2,
+     "memoria_pico_MB": 743,
+     "salida": 1
+    },
+    "medir-11": {
+     "segundos": 4.5,
+     "memoria_pico_MB": 441,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {
+    "medir-07": {
+     "pasan": 22,
+     "total": 22,
+     "no_pasan": []
+    },
+    "medir-10": {
+     "pasan": 12,
+     "total": 13,
+     "no_pasan": [
+      "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)"
+     ]
+    },
+    "medir-11": {
+     "pasan": 8,
+     "total": 10,
+     "no_pasan": [
+      "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+      "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)"
+     ]
+    }
+   },
+   "celdas_raras": {
+    "mins": 30000,
+    "maestros": 532,
+    "medicos": 211,
+    "en_farmacia": 92,
+    "mins_rico_en_zona_baja": 142,
+    "mins_pobre_en_zona_alta": 41,
+    "celdas": {
+     "oficio": {
+      "celdas": 143,
+      "con_n_30": 84,
+      "con_n_100": 44
+     },
+     "oficio_lugar": {
+      "celdas": 489,
+      "con_n_30": 132,
+      "con_n_100": 50
+     },
+     "oficio_lugar_zona": {
+      "celdas": 1363,
+      "con_n_30": 156,
+      "con_n_100": 34
+     },
+     "estado": {
+      "celdas": 32,
+      "con_n_30": 32,
+      "con_n_100": 32
+     },
+     "estado_lugar": {
+      "celdas": 93,
+      "con_n_30": 91,
+      "con_n_100": 67
+     },
+     "sector_lugar": {
+      "celdas": 80,
+      "con_n_30": 59,
+      "con_n_100": 40
+     }
+    }
+   },
+   "igual_al_repo": null
+  },
+  "n100000": {
+   "archivo": "mins/escala/medidas/n100000.json",
+   "comando": "node mins/escala/probe.mjs --n 100000",
+   "n": 100000,
+   "prototipo_sin_tope": false,
+   "construccion_completa": true,
+   "fallo": null,
+   "segundos_construccion": 579.9,
+   "memoria_pico_MB": 1180,
+   "bytes_jsonl": 551766866,
+   "etapas": {
+    "mundo": {
+     "segundos": 27,
+     "memoria_pico_MB": 820,
+     "salida": 0
+    },
+    "genotipo": {
+     "segundos": 31.3,
+     "memoria_pico_MB": 929,
+     "salida": 0
+    },
+    "hogares": {
+     "segundos": 431,
+     "memoria_pico_MB": 780,
+     "salida": 0
+    },
+    "fenotipo": {
+     "segundos": 7,
+     "memoria_pico_MB": 934,
+     "salida": 0
+    },
+    "grupos": {
+     "segundos": 9.2,
+     "memoria_pico_MB": 726,
+     "salida": 0
+    },
+    "zona": {
+     "segundos": 5.4,
+     "memoria_pico_MB": 695,
+     "salida": 0
+    },
+    "trabajo": {
+     "segundos": 69,
+     "memoria_pico_MB": 1180,
+     "salida": 0
+    },
+    "medir-07": {
+     "segundos": 1999.7,
+     "memoria_pico_MB": 2337,
+     "salida": 0
+    },
+    "medir-10": {
+     "segundos": 192.3,
+     "memoria_pico_MB": 1920,
+     "salida": 1
+    },
+    "medir-11": {
+     "segundos": 13.5,
+     "memoria_pico_MB": 1233,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {
+    "medir-07": {
+     "pasan": 22,
+     "total": 22,
+     "no_pasan": []
+    },
+    "medir-10": {
+     "pasan": 12,
+     "total": 13,
+     "no_pasan": [
+      "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)"
+     ]
+    },
+    "medir-11": {
+     "pasan": 8,
+     "total": 10,
+     "no_pasan": [
+      "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+      "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)"
+     ]
+    }
+   },
+   "celdas_raras": {
+    "mins": 100000,
+    "maestros": 1707,
+    "medicos": 797,
+    "en_farmacia": 264,
+    "mins_rico_en_zona_baja": 464,
+    "mins_pobre_en_zona_alta": 158,
+    "celdas": {
+     "oficio": {
+      "celdas": 147,
+      "con_n_30": 120,
+      "con_n_100": 85
+     },
+     "oficio_lugar": {
+      "celdas": 539,
+      "con_n_30": 267,
+      "con_n_100": 138
+     },
+     "oficio_lugar_zona": {
+      "celdas": 1732,
+      "con_n_30": 432,
+      "con_n_100": 153
+     },
+     "estado": {
+      "celdas": 32,
+      "con_n_30": 32,
+      "con_n_100": 32
+     },
+     "estado_lugar": {
+      "celdas": 93,
+      "con_n_30": 93,
+      "con_n_100": 89
+     },
+     "sector_lugar": {
+      "celdas": 80,
+      "con_n_30": 74,
+      "con_n_100": 59
+     }
+    }
+   },
+   "igual_al_repo": null
+  },
+  "n300000_con_tope": {
+   "archivo": "mins/escala/medidas/n300000-con-tope.json",
+   "comando": "node mins/escala/probe.mjs --n 300000 --etiqueta con-tope --sin-medir",
+   "n": 300000,
+   "prototipo_sin_tope": false,
+   "construccion_completa": false,
+   "fallo": {
+    "etapa": "mundo",
+    "error": "at validate (mins/escala/salidas/n300000-con-tope/raiz/rastro-app/src/world/generator.ts:36:9)"
+   },
+   "segundos_construccion": 0.4,
+   "memoria_pico_MB": 69,
+   "bytes_jsonl": 0,
+   "etapas": {
+    "mundo": {
+     "segundos": 0.4,
+     "memoria_pico_MB": 69,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {},
+   "celdas_raras": null,
+   "igual_al_repo": null
+  },
+  "n300000_prototipo": {
+   "archivo": "mins/escala/medidas/n300000-sin-tope.json",
+   "comando": "node mins/escala/probe.mjs --n 300000 --sin-tope",
+   "n": 300000,
+   "prototipo_sin_tope": true,
+   "construccion_completa": true,
+   "fallo": null,
+   "segundos_construccion": 5090.8,
+   "memoria_pico_MB": 3190,
+   "bytes_jsonl": 1656814004,
+   "etapas": {
+    "mundo": {
+     "segundos": 82.4,
+     "memoria_pico_MB": 2089,
+     "salida": 0
+    },
+    "genotipo": {
+     "segundos": 91.8,
+     "memoria_pico_MB": 2725,
+     "salida": 0
+    },
+    "hogares": {
+     "segundos": 4027.1,
+     "memoria_pico_MB": 1507,
+     "salida": 0
+    },
+    "fenotipo": {
+     "segundos": 20.9,
+     "memoria_pico_MB": 2417,
+     "salida": 0
+    },
+    "grupos": {
+     "segundos": 26.4,
+     "memoria_pico_MB": 2118,
+     "salida": 0
+    },
+    "zona": {
+     "segundos": 16.6,
+     "memoria_pico_MB": 1736,
+     "salida": 0
+    },
+    "trabajo": {
+     "segundos": 825.6,
+     "memoria_pico_MB": 3190,
+     "salida": 0
+    },
+    "medir-07": {
+     "segundos": 13.4,
+     "memoria_pico_MB": null,
+     "salida": 4294967295
+    },
+    "medir-10": {
+     "segundos": 2224.1,
+     "memoria_pico_MB": 4241,
+     "salida": 1
+    },
+    "medir-11": {
+     "segundos": 42,
+     "memoria_pico_MB": 2594,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {
+    "medir-10": {
+     "pasan": 12,
+     "total": 13,
+     "no_pasan": [
+      "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)"
+     ]
+    },
+    "medir-11": {
+     "pasan": 8,
+     "total": 10,
+     "no_pasan": [
+      "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+      "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)"
+     ]
+    }
+   },
+   "celdas_raras": {
+    "mins": 300000,
+    "maestros": 5209,
+    "medicos": 2286,
+    "en_farmacia": 805,
+    "mins_rico_en_zona_baja": 1445,
+    "mins_pobre_en_zona_alta": 457,
+    "celdas": {
+     "oficio": {
+      "celdas": 147,
+      "con_n_30": 134,
+      "con_n_100": 117
+     },
+     "oficio_lugar": {
+      "celdas": 553,
+      "con_n_30": 400,
+      "con_n_100": 256
+     },
+     "oficio_lugar_zona": {
+      "celdas": 1939,
+      "con_n_30": 817,
+      "con_n_100": 402
+     },
+     "estado": {
+      "celdas": 32,
+      "con_n_30": 32,
+      "con_n_100": 32
+     },
+     "estado_lugar": {
+      "celdas": 93,
+      "con_n_30": 93,
+      "con_n_100": 93
+     },
+     "sector_lugar": {
+      "celdas": 80,
+      "con_n_30": 79,
+      "con_n_100": 72
+     }
+    }
+   },
+   "igual_al_repo": null
+  },
+  "n1000000_solo_sin_tope_validate": {
+   "archivo": "mins/escala/medidas/n1000000-solo-tope.json",
+   "comando": "node mins/escala/probe.mjs --n 1000000 --sin-tope --max-old 20000",
+   "n": 1000000,
+   "prototipo_sin_tope": true,
+   "construccion_completa": false,
+   "fallo": {
+    "etapa": "mundo",
+    "error": "RangeError: Maximum call stack size exceeded"
+   },
+   "segundos_construccion": 5.9,
+   "memoria_pico_MB": 328,
+   "bytes_jsonl": 0,
+   "etapas": {
+    "mundo": {
+     "segundos": 5.9,
+     "memoria_pico_MB": 328,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {},
+   "celdas_raras": null,
+   "igual_al_repo": null
+  },
+  "n1000000_sin_pila": {
+   "archivo": "mins/escala/medidas/n1000000-sin-tope-y-pila.json",
+   "comando": "node mins/escala/probe.mjs --n 1000000 --sin-tope --max-old 20000",
+   "n": 1000000,
+   "prototipo_sin_tope": true,
+   "construccion_completa": false,
+   "fallo": {
+    "etapa": "mundo",
+    "error": "at seal (mins/escala/salidas/n1000000-sin-tope/raiz/rastro-app/src/world/snapshot.ts:74:33)"
+   },
+   "segundos_construccion": 224.2,
+   "memoria_pico_MB": 2935,
+   "bytes_jsonl": 0,
+   "etapas": {
+    "mundo": {
+     "segundos": 224.2,
+     "memoria_pico_MB": 2935,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {},
+   "celdas_raras": null,
+   "igual_al_repo": null
+  },
+  "n1000000_sin_hash": {
+   "archivo": "mins/escala/medidas/n1000000-sin-tope-y-hash.json",
+   "comando": "node mins/escala/probe.mjs --n 1000000 --sin-tope --max-old 20000",
+   "n": 1000000,
+   "prototipo_sin_tope": true,
+   "construccion_completa": false,
+   "fallo": {
+    "etapa": "mundo",
+    "error": "RangeError: Invalid string length"
+   },
+   "segundos_construccion": 289.6,
+   "memoria_pico_MB": 3452,
+   "bytes_jsonl": 0,
+   "etapas": {
+    "mundo": {
+     "segundos": 289.6,
+     "memoria_pico_MB": 3452,
+     "salida": 1
+    }
+   },
+   "pruebas_pais": {},
+   "celdas_raras": null,
+   "igual_al_repo": null
+  },
+  "n1000000_prototipo_flujo": null,
+  "despues_de_T03_1": {
+   "n10000": {
+    "archivo": "mins/escala/medidas/n10000-fix2.json",
+    "comando": "node mins/escala/probe.mjs --n 10000 --etiqueta fix2",
+    "n": 10000,
+    "prototipo_sin_tope": false,
+    "construccion_completa": true,
+    "fallo": null,
+    "segundos_construccion": 11.7,
+    "memoria_pico_MB": 280,
+    "bytes_jsonl": 56529389,
+    "etapas": {
+     "mundo": {
+      "segundos": 2.2,
+      "memoria_pico_MB": 188,
+      "salida": 0
+     },
+     "genotipo": {
+      "segundos": 3,
+      "memoria_pico_MB": 212,
+      "salida": 0
+     },
+     "hogares": {
+      "segundos": 3.1,
+      "memoria_pico_MB": 140,
+      "salida": 0
+     },
+     "fenotipo": {
+      "segundos": 0.6,
+      "memoria_pico_MB": 200,
+      "salida": 0
+     },
+     "grupos": {
+      "segundos": 0.8,
+      "memoria_pico_MB": 193,
+      "salida": 0
+     },
+     "zona": {
+      "segundos": 0.5,
+      "memoria_pico_MB": 148,
+      "salida": 0
+     },
+     "trabajo": {
+      "segundos": 1.5,
+      "memoria_pico_MB": 280,
+      "salida": 0
+     },
+     "medir-07": {
+      "segundos": 2.4,
+      "memoria_pico_MB": 318,
+      "salida": 0
+     },
+     "medir-10": {
+      "segundos": 4.4,
+      "memoria_pico_MB": 356,
+      "salida": 0
+     },
+     "medir-11": {
+      "segundos": 1.8,
+      "memoria_pico_MB": 290,
+      "salida": 1
+     }
+    },
+    "pruebas_pais": {
+     "medir-07": {
+      "pasan": 22,
+      "total": 22,
+      "no_pasan": []
+     },
+     "medir-10": {
+      "pasan": 13,
+      "total": 13,
+      "no_pasan": []
+     },
+     "medir-11": {
+      "pasan": 7,
+      "total": 10,
+      "no_pasan": [
+       "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+       "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+       "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)"
+      ]
+     }
+    },
+    "celdas_raras": {
+     "mins": 10000,
+     "maestros": 169,
+     "medicos": 58,
+     "en_farmacia": 26,
+     "mins_rico_en_zona_baja": 56,
+     "mins_pobre_en_zona_alta": 10,
+     "celdas": {
+      "oficio": {
+       "celdas": 137,
+       "con_n_30": 49,
+       "con_n_100": 18
+      },
+      "oficio_lugar": {
+       "celdas": 418,
+       "con_n_30": 51,
+       "con_n_100": 8
+      },
+      "oficio_lugar_zona": {
+       "celdas": 1009,
+       "con_n_30": 37,
+       "con_n_100": 3
+      },
+      "estado": {
+       "celdas": 32,
+       "con_n_30": 32,
+       "con_n_100": 28
+      },
+      "estado_lugar": {
+       "celdas": 93,
+       "con_n_30": 70,
+       "con_n_100": 31
+      },
+      "sector_lugar": {
+       "celdas": 77,
+       "con_n_30": 42,
+       "con_n_100": 22
+      }
+     }
+    },
+    "igual_al_repo": "12 de 12"
+   },
+   "n100000": {
+    "archivo": "mins/escala/medidas/n100000-fix2.json",
+    "comando": "node mins/escala/probe.mjs --n 100000 --etiqueta fix2",
+    "n": 100000,
+    "prototipo_sin_tope": false,
+    "construccion_completa": true,
+    "fallo": null,
+    "segundos_construccion": 246,
+    "memoria_pico_MB": 1167,
+    "bytes_jsonl": 551766866,
+    "etapas": {
+     "mundo": {
+      "segundos": 21.2,
+      "memoria_pico_MB": 814,
+      "salida": 0
+     },
+     "genotipo": {
+      "segundos": 22.5,
+      "memoria_pico_MB": 921,
+      "salida": 0
+     },
+     "hogares": {
+      "segundos": 169.5,
+      "memoria_pico_MB": 730,
+      "salida": 0
+     },
+     "fenotipo": {
+      "segundos": 5.1,
+      "memoria_pico_MB": 936,
+      "salida": 0
+     },
+     "grupos": {
+      "segundos": 6.7,
+      "memoria_pico_MB": 731,
+      "salida": 0
+     },
+     "zona": {
+      "segundos": 4.2,
+      "memoria_pico_MB": 691,
+      "salida": 0
+     },
+     "trabajo": {
+      "segundos": 16.8,
+      "memoria_pico_MB": 1167,
+      "salida": 0
+     },
+     "medir-07": {
+      "segundos": 17.3,
+      "memoria_pico_MB": 1468,
+      "salida": 0
+     },
+     "medir-10": {
+      "segundos": 56.1,
+      "memoria_pico_MB": 2047,
+      "salida": 1
+     },
+     "medir-11": {
+      "segundos": 10.6,
+      "memoria_pico_MB": 1235,
+      "salida": 1
+     }
+    },
+    "pruebas_pais": {
+     "medir-07": {
+      "pasan": 22,
+      "total": 22,
+      "no_pasan": []
+     },
+     "medir-10": {
+      "pasan": 12,
+      "total": 13,
+      "no_pasan": [
+       "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)"
+      ]
+     },
+     "medir-11": {
+      "pasan": 8,
+      "total": 10,
+      "no_pasan": [
+       "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+       "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)"
+      ]
+     }
+    },
+    "celdas_raras": {
+     "mins": 100000,
+     "maestros": 1707,
+     "medicos": 797,
+     "en_farmacia": 264,
+     "mins_rico_en_zona_baja": 464,
+     "mins_pobre_en_zona_alta": 158,
+     "celdas": {
+      "oficio": {
+       "celdas": 147,
+       "con_n_30": 120,
+       "con_n_100": 85
+      },
+      "oficio_lugar": {
+       "celdas": 539,
+       "con_n_30": 267,
+       "con_n_100": 138
+      },
+      "oficio_lugar_zona": {
+       "celdas": 1732,
+       "con_n_30": 432,
+       "con_n_100": 153
+      },
+      "estado": {
+       "celdas": 32,
+       "con_n_30": 32,
+       "con_n_100": 32
+      },
+      "estado_lugar": {
+       "celdas": 93,
+       "con_n_30": 93,
+       "con_n_100": 89
+      },
+      "sector_lugar": {
+       "celdas": 80,
+       "con_n_30": 74,
+       "con_n_100": 59
+      }
+     }
+    },
+    "igual_al_repo": null
+   },
+   "n300000_prototipo": {
+    "archivo": "mins/escala/medidas/n300000-sin-tope-fix2.json",
+    "comando": "node mins/escala/probe.mjs --n 300000 --sin-tope --etiqueta sin-tope-fix2",
+    "n": 300000,
+    "prototipo_sin_tope": true,
+    "construccion_completa": true,
+    "fallo": null,
+    "segundos_construccion": 1999.9,
+    "memoria_pico_MB": 3165,
+    "bytes_jsonl": 1656814004,
+    "etapas": {
+     "mundo": {
+      "segundos": 60,
+      "memoria_pico_MB": 1939,
+      "salida": 0
+     },
+     "genotipo": {
+      "segundos": 70.1,
+      "memoria_pico_MB": 2553,
+      "salida": 0
+     },
+     "hogares": {
+      "segundos": 1742,
+      "memoria_pico_MB": 1517,
+      "salida": 0
+     },
+     "fenotipo": {
+      "segundos": 22.3,
+      "memoria_pico_MB": 2409,
+      "salida": 0
+     },
+     "grupos": {
+      "segundos": 29,
+      "memoria_pico_MB": 2106,
+      "salida": 0
+     },
+     "zona": {
+      "segundos": 17.2,
+      "memoria_pico_MB": 1740,
+      "salida": 0
+     },
+     "trabajo": {
+      "segundos": 59.3,
+      "memoria_pico_MB": 3165,
+      "salida": 0
+     },
+     "medir-07": {
+      "segundos": 61.7,
+      "memoria_pico_MB": 2704,
+      "salida": 0
+     },
+     "medir-10": {
+      "segundos": 544.5,
+      "memoria_pico_MB": 4638,
+      "salida": 1
+     },
+     "medir-11": {
+      "segundos": 42.4,
+      "memoria_pico_MB": 2605,
+      "salida": 1
+     }
+    },
+    "pruebas_pais": {
+     "medir-07": {
+      "pasan": 22,
+      "total": 22,
+      "no_pasan": []
+     },
+     "medir-10": {
+      "pasan": 12,
+      "total": 13,
+      "no_pasan": [
+       "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)"
+      ]
+     },
+     "medir-11": {
+      "pasan": 8,
+      "total": 10,
+      "no_pasan": [
+       "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+       "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)"
+      ]
+     }
+    },
+    "celdas_raras": {
+     "mins": 300000,
+     "maestros": 5209,
+     "medicos": 2286,
+     "en_farmacia": 805,
+     "mins_rico_en_zona_baja": 1445,
+     "mins_pobre_en_zona_alta": 457,
+     "celdas": {
+      "oficio": {
+       "celdas": 147,
+       "con_n_30": 134,
+       "con_n_100": 117
+      },
+      "oficio_lugar": {
+       "celdas": 553,
+       "con_n_30": 400,
+       "con_n_100": 256
+      },
+      "oficio_lugar_zona": {
+       "celdas": 1939,
+       "con_n_30": 817,
+       "con_n_100": 402
+      },
+      "estado": {
+       "celdas": 32,
+       "con_n_30": 32,
+       "con_n_100": 32
+      },
+      "estado_lugar": {
+       "celdas": 93,
+       "con_n_30": 93,
+       "con_n_100": 93
+      },
+      "sector_lugar": {
+       "celdas": 80,
+       "con_n_30": 79,
+       "con_n_100": 72
+      }
+     }
+    },
+    "igual_al_repo": null
+   },
+   "n1000000_prototipo_flujo": null
+  }
+ },
+ "determinismo_F": {
+  "archivos": 23,
+  "iguales_entre_dos_corridas": true,
+  "iguales_al_repo": "12 de 12",
+  "sha256_mundo": "654fc584c49e23097340e1ed3b88e2a54cc36cf44cf7cd431216d5d3440efbfe"
+ },
+ "ledger": {
+  "filas": 10000,
+  "tokenizador_local": "tiktoken o200k_base",
+  "tokens_locales": {
+   "fijo-L.txt": 606,
+   "fijo-compacto.txt": 3678,
+   "filas-L.txt": 907513,
+   "filas-compacto.txt": 395831,
+   "usuario-L.txt": 908119,
+   "usuario-compacto.txt": 399509
+  },
+  "tokens_locales_cl100k": {
+   "fijo-L.txt": 673,
+   "fijo-compacto.txt": 4226,
+   "filas-L.txt": 995449,
+   "filas-compacto.txt": 398226,
+   "usuario-L.txt": 996122,
+   "usuario-compacto.txt": 402452
+  },
+  "caracteres_por_fila": {
+   "actual": 269.5,
+   "compacto": 49.8
+  },
+  "tokens_por_fila": {
+   "actual_local_F": 90.8,
+   "compacto_local_F": 39.6,
+   "actual_savant_F": 103.1,
+   "compacto_savant_A": 45
+  },
+  "factor_savant_sobre_o200k_F": 1.136,
+  "nota_factor": "1,031,333 tokens reales de la petición L / tokens o200k del mismo texto de usuario; el sistema y el esquema no se cuentan localmente, así que el factor los absorbe. El compacto queda [A] hasta que T02 mande una petición real.",
+  "mins_por_peticion_4M_con_10pct": {
+   "actual": 34922,
+   "compacto_A": 79989
+  },
+  "ejemplo": {
+   "actual": "MIN-0419-03123|20|ciudad grande|México|nuclear con menores|Q2|5514|no trabaja por pago|(sin oficio)|(no trabaja por pago)|colonia segura|compra en línea sin miedo|comment_support|1.00|ninguno|ya_probaria|escuela|0.72|vio el anuncio|2",
+   "compacto": "03123|20|2|15|6|2|55|3|||0|0|1|100|3|7|1|72|v|2"
+  }
+ },
+ "por_tamano_I": [
+  {
+   "n": 10000,
+   "snap_llamadas": 30000,
+   "horas_a_580_por_min_I": 0.9,
+   "horas_a_1200_por_min_I": 0.4,
+   "snap_usd_A": 1.2,
+   "tokens_ledger_actual": 1030645,
+   "tokens_ledger_compacto_A": 449538,
+   "cabe_actual": true,
+   "cabe_compacto_A": true
+  },
+  {
+   "n": 30000,
+   "snap_llamadas": 90000,
+   "horas_a_580_por_min_I": 2.6,
+   "horas_a_1200_por_min_I": 1.3,
+   "snap_usd_A": 3.61,
+   "tokens_ledger_actual": 3091934,
+   "tokens_ledger_compacto_A": 1348613,
+   "cabe_actual": true,
+   "cabe_compacto_A": true
+  },
+  {
+   "n": 100000,
+   "snap_llamadas": 300000,
+   "horas_a_580_por_min_I": 8.6,
+   "horas_a_1200_por_min_I": 4.2,
+   "snap_usd_A": 12.02,
+   "tokens_ledger_actual": 10306448,
+   "tokens_ledger_compacto_A": 4495375,
+   "cabe_actual": false,
+   "cabe_compacto_A": false
+  },
+  {
+   "n": 300000,
+   "snap_llamadas": 900000,
+   "horas_a_580_por_min_I": 25.9,
+   "horas_a_1200_por_min_I": 12.5,
+   "snap_usd_A": 36.07,
+   "tokens_ledger_actual": 30919343,
+   "tokens_ledger_compacto_A": 13486126,
+   "cabe_actual": false,
+   "cabe_compacto_A": false
+  },
+  {
+   "n": 1000000,
+   "snap_llamadas": 3000000,
+   "horas_a_580_por_min_I": 86.2,
+   "horas_a_1200_por_min_I": 41.7,
+   "snap_usd_A": 120.24,
+   "tokens_ledger_actual": 103064478,
+   "tokens_ledger_compacto_A": 44953753,
+   "cabe_actual": false,
+   "cabe_compacto_A": false
+  }
+ ],
+ "nota_snap": "Llamadas = 3 por Min [F]. Horas: extrapolación al ritmo de la bitácora (~580/min, tanda 7) y al límite de la organización (1,200/min, ESCALA.md de mins-1-0). Costo [A]: 3,006 tokens por Min × USD 0.04 por M (precio de Snap 1.3 citado en ESCALA.md de mins-1-0; no confirmado en la consola por D5).",
+ "sustituto_A": {
+  "advertencia": "Estimación, nunca resultado. Mide cuánto de la respuesta de Snap reproduce una tabla por campos del perfil, en 2,000 Mins apartados.",
+  "apartados": 1968,
+  "acierto": {
+   "reaction": 0.395,
+   "hueco": 0.546,
+   "cambio": 0.354
+  },
+  "linea_base": {
+   "reaction": 0.399,
+   "hueco": 0.271,
+   "cambio": 0.289
+  },
+  "MAE_intencion": 0.25,
+  "MAE_linea_base": 0.308,
+  "adopcion_total": {
+   "real": 0.268,
+   "sustituto": 0.275
+  }
+ }
+}

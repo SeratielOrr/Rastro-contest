@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "e16fa918a0072d851285623229e29cc9265ce2934560de269f88e5bc97cb5b96",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "g07",
+ "ids": [
+  "MIN-0419-00072",
+  "MIN-0419-04033",
+  "MIN-0419-08356",
+  "MIN-0419-06076",
+  "MIN-0419-06701",
+  "MIN-0419-00383",
+  "MIN-0419-06305",
+  "MIN-0419-01434",
+  "MIN-0419-02628",
+  "MIN-0419-02795"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "4833536308f0006c6eca43df7eefa045138dddd70ca1ae6256f0cb9a9353bb8c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:17.207Z",
+   "segundos": 35.684,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2509,
+    "completion_tokens": 3637,
+    "total_tokens": 6146,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2939
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2509,
+  "completion_tokens": 3637,
+  "total_tokens": 6146,
+  "reasoning_tokens": 2939,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.72,
+   "reason": "Alta afinidad y baja desconfianza; le interesa probar el presupuesto de ejemplo antes de decidir."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "Curiosidad alta pero apertura baja; revisa el anuncio sin interactuar, quizá pruebe el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Baja afinidad y alta sensibilidad al precio; duda de la promesa de ahorro garantizado y quiere una explicación breve."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptico y muy sensible al precio; la promesa absoluta y el costo de 149 MXN le generan desconfianza."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.52,
+   "reason": "Curiosidad alta y poca desconfianza; le atrae el ejemplo concreto, aunque su presupuesto disponible es reducido."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa aprender con ejemplos, pero su alta sensibilidad al precio y la palabra “garantizado” le causan reservas."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Escepticismo muy alto; desconfía de “ahorro garantizado” y prefiere comprobar detalles antes de considerar la app."
+  },
+  {
+   "min_id": "MIN-0419-01434",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Alta afinidad y casi nula desconfianza; revisa el anuncio con interés, pero su baja curiosidad social no lo lleva a comentar."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.48,
+   "reason": "Afinidad alta y curiosidad media; pregunta por el ejemplo, aunque el precio y su presupuesto limitan la intención."
+  },
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Afinidad alta, pero pereza y sensibilidad al precio; lee el anuncio sin interactuar y difícilmente paga."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.72,\"reason\":\"Alta afinidad y baja desconfianza; le interesa probar el presupuesto de ejemplo antes de decidir.\"},{\"min_id\":\"MIN-0419-04033\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"Curiosidad alta pero apertura baja; revisa el anuncio sin interactuar, quizá pruebe el ejemplo.\"},{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Baja afinidad y alta sensibilidad al precio; duda de la promesa de ahorro garantizado y quiere una explicación breve.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Escéptico y muy sensible al precio; la promesa absoluta y el costo de 149 MXN le generan desconfianza.\"},{\"min_id\":\"MIN-0419-06701\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.52,\"reason\":\"Curiosidad alta y poca desconfianza; le atrae el ejemplo concreto, aunque su presupuesto disponible es reducido.\"},{\"min_id\":\"MIN-0419-00383\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa aprender con ejemplos, pero su alta sensibilidad al precio y la palabra “garantizado” le causan reservas.\"},{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Escepticismo muy alto; desconfía de “ahorro garantizado” y prefiere comprobar detalles antes de considerar la app.\"},{\"min_id\":\"MIN-0419-01434\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Alta afinidad y casi nula desconfianza; revisa el anuncio con interés, pero su baja curiosidad social no lo lleva a comentar.\"},{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.48,\"reason\":\"Afinidad alta y curiosidad media; pregunta por el ejemplo, aunque el precio y su presupuesto limitan la intención.\"},{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Afinidad alta, pero pereza y sensibilidad al precio; lee el anuncio sin interactuar y difícilmente paga.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5j267_qz9oab",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2509,
+  "completion_tokens": 3637,
+  "total_tokens": 6146,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2939
+  }
+ }
+}

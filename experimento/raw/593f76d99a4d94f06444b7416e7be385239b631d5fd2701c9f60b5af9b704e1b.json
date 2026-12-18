@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "593f76d99a4d94f06444b7416e7be385239b631d5fd2701c9f60b5af9b704e1b",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "MIN-0419-07106",
+ "ids": [
+  "MIN-0419-07106"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "9b423d84896205e08f9ccb543b5cd0690d055788f9bf1f487e51c4b5b3286108",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:35.694Z",
+   "segundos": 12.628,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 1095,
+    "total_tokens": 1790,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1014
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 695,
+  "completion_tokens": 1095,
+  "total_tokens": 1790,
+  "reasoning_tokens": 1014,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07106",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro, pero su alto escepticismo y sensibilidad al precio la frenan; el ejemplo gratis apenas reduce el riesgo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-07106\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Le interesa el ahorro, pero su alto escepticismo y sensibilidad al precio la frenan; el ejemplo gratis apenas reduce el riesgo.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hock_jjw03u",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 695,
+  "completion_tokens": 1095,
+  "total_tokens": 1790,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1014
+  }
+ }
+}

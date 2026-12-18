@@ -1,0 +1,68 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-04857",
+ "ids": [
+  "MIN-0419-04857"
+ ],
+ "huella": "ed4af8b06c0ab2e9f4ab148a17f30b9bb3609620c4bb778145d7c1324576ebb4",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "35347600753cc0a5aee92b105131c1331b213f2789520178311ab334672cc2fb",
+ "bytes_prompt": 2122,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 11.816,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 761,
+    "output": 87,
+    "reasoning": 258,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000255,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-04857\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.08, \"reason\": \"Muy escéptico y poco curioso: duda del anuncio sin detalles, le pesa el precio y prefiere verificar antes de probar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 18.136,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 759,
+    "output": 76,
+    "reasoning": 944,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005922999999999999,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-04857\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Le llama poco la atención: baja curiosidad y apertura, y su fuerte escepticismo lo frenan; prefiere no interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Le llama poco la atención: baja curiosidad y apertura, y su fuerte escepticismo lo frenan; prefiere no interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

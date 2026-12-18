@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "79cd38b54c5c758f5f0441f4040864d6e1f4a2ceebcee4831a4d65433801f54c",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 3,
+ "llamada": "g02",
+ "ids": [
+  "MIN-0419-04676",
+  "MIN-0419-06305",
+  "MIN-0419-06876",
+  "MIN-0419-09465",
+  "MIN-0419-03696",
+  "MIN-0419-06881",
+  "MIN-0419-09303",
+  "MIN-0419-09358",
+  "MIN-0419-05857",
+  "MIN-0419-00383"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "357b8ed4e578bcc76d43621892e905f064b78ab49f52bcf05c716a9489be65c7",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:35.030Z",
+   "segundos": 15.996,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2532,
+    "completion_tokens": 1574,
+    "total_tokens": 4106,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 836
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2532,
+  "completion_tokens": 1574,
+  "total_tokens": 4106,
+  "reasoning_tokens": 836,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Curioso pero prefiere comprobar detalles y el precio le pesa; duda de que valga 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Muy escéptica: quiere ver resultados concretos antes de confiar en una app de ahorro."
+  },
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curiosidad casi nula; pasa de largo la publicación aunque el tema le sirva."
+  },
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Revisa herramientas con criterio y la afinidad es baja; pide más sustancia antes de recomendarla."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Busca aprender y practicar hábitos de ahorro; la propuesta le encaja aunque explora poco."
+  },
+  {
+   "min_id": "MIN-0419-06881",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Lee con atención y prefiere detalles, pero no comenta ni toma acción todavía."
+  },
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptica y cauta; la afinidad con la oferta es baja y duda de su valor real."
+  },
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Lo ve, pero apenas tiene dinero disponible frente al precio; no reacciona visiblemente."
+  },
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Abierto, poco escéptico y con margen económico; le interesan ejemplos concretos de ahorro."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Abierta a aprender y practicar; apoya la idea aunque el precio le genera reservas."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-04676\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.3, \"reason\": \"Curioso pero prefiere comprobar detalles y el precio le pesa; duda de que valga 149 MXN.\"}, {\"min_id\": \"MIN-0419-06305\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.25, \"reason\": \"Muy escéptica: quiere ver resultados concretos antes de confiar en una app de ahorro.\"}, {\"min_id\": \"MIN-0419-06876\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Curiosidad casi nula; pasa de largo la publicación aunque el tema le sirva.\"}, {\"min_id\": \"MIN-0419-09465\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Revisa herramientas con criterio y la afinidad es baja; pide más sustancia antes de recomendarla.\"}, {\"min_id\": \"MIN-0419-03696\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.6, \"reason\": \"Busca aprender y practicar hábitos de ahorro; la propuesta le encaja aunque explora poco.\"}, {\"min_id\": \"MIN-0419-06881\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Lee con atención y prefiere detalles, pero no comenta ni toma acción todavía.\"}, {\"min_id\": \"MIN-0419-09303\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptica y cauta; la afinidad con la oferta es baja y duda de su valor real.\"}, {\"min_id\": \"MIN-0419-09358\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Lo ve, pero apenas tiene dinero disponible frente al precio; no reacciona visiblemente.\"}, {\"min_id\": \"MIN-0419-05857\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Abierto, poco escéptico y con margen económico; le interesan ejemplos concretos de ahorro.\"}, {\"min_id\": \"MIN-0419-00383\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Abierta a aprender y practicar; apoya la idea aunque el precio le genera reservas.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hqfp_6ovum8",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2532,
+  "completion_tokens": 1574,
+  "total_tokens": 4106,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 836
+  }
+ }
+}

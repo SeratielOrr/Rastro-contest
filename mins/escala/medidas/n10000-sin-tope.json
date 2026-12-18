@@ -1,0 +1,236 @@
+{
+ "n": 10000,
+ "reglas": "1.1",
+ "sin_tope": true,
+ "max_old_space_MB": null,
+ "node": "v24.12.0",
+ "comando": "node mins/escala/probe.mjs --n 10000 --sin-tope --etiqueta sin-tope --sin-medir",
+ "segundos_total": 18.7,
+ "segundos_construccion": 18.5,
+ "memoria_pico_MB": 281,
+ "fallo": null,
+ "etapas": [
+  {
+   "id": "mundo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/mundo.mjs",
+   "segundos": 3.1,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 166,
+   "heap_final_MB": 9,
+   "stderr": "",
+   "stdout": "mundo: 10000 Mins"
+  },
+  {
+   "id": "genotipo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/genotipo.mjs",
+   "segundos": 3.6,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 204,
+   "heap_final_MB": 94,
+   "stderr": "",
+   "stdout": "genotipo muestra-100: 100 · identidad ok\ngenotipo mil-1000: 1000 · identidad ok\ngenotipo bolsillo-10000: 10000 · identidad ok"
+  },
+  {
+   "id": "hogares",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/hogares.mjs",
+   "segundos": 6.4,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 136,
+   "heap_final_MB": 47,
+   "stderr": "",
+   "stdout": "hogares: 5144 hogares, 99 parejas del mismo sexo"
+  },
+  {
+   "id": "fenotipo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/fenotipo-hogar.mjs",
+   "segundos": 0.9,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 212,
+   "heap_final_MB": 9,
+   "stderr": "",
+   "stdout": "fenotipo 0.3 muestra-100: 100\nfenotipo 0.3 mil-1000: 1000\nfenotipo 0.3 bolsillo-10000: 10000"
+  },
+  {
+   "id": "grupos",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/grupos.mjs",
+   "segundos": 1.1,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 192,
+   "heap_final_MB": 81,
+   "stderr": "",
+   "stdout": "grupos: 645 grupos, 39883 aristas de grupo"
+  },
+  {
+   "id": "zona",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/zona.mjs",
+   "segundos": 0.8,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 146,
+   "heap_final_MB": 13,
+   "stderr": "",
+   "stdout": "zona: {\"mins\":10000,\"cuadras\":1951,\"por_zona\":{\"3_medio_alto\":2272,\"4_alto\":1766,\"2_medio_bajo\":4413,\"1_bajo\":1549},\"casos_raros\":{\"ninguno\":9934,\"rico_en_zona_baja\":56,\"pobre_en_zona_alta\":10},\"usa_internet\":7864}"
+  },
+  {
+   "id": "trabajo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/trabajo.mjs",
+   "segundos": 2.6,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 281,
+   "heap_final_MB": 10,
+   "stderr": "",
+   "stdout": "trabajo: 10000 Mins, 1600 centros, 44 escuelas, aristas {\"trabajo\":9833,\"jefe\":1182,\"comercio\":9315,\"salud\":5141,\"escuela\":10832}"
+  }
+ ],
+ "bytes_jsonl": 56529389,
+ "archivos": [
+  {
+   "archivo": "bolsillo-10000/conexiones.jsonl",
+   "bytes": 3689128,
+   "sha256": "797b7916283fbecb8ad0dddd96f7ccda50ce773a9525c9c0e5bb616e7a3c7167"
+  },
+  {
+   "archivo": "bolsillo-10000/fenotipos.jsonl",
+   "bytes": 9661504,
+   "sha256": "a618e33939bf79e52f387a57157f626194f6a6618fcfa0544f275fdf5f2f9ac6"
+  },
+  {
+   "archivo": "bolsillo-10000/genotipos.jsonl",
+   "bytes": 9850384,
+   "sha256": "4d456a4c163a5b577945eb9be2e00cc3f648e91fe8c1747ad4d86eec4953138a"
+  },
+  {
+   "archivo": "bolsillo-10000/grupos.jsonl",
+   "bytes": 4098905,
+   "sha256": "df47f8ca80584055dc102d9d55916d4a023bd7942007083526361e051e02b63d"
+  },
+  {
+   "archivo": "bolsillo-10000/hogares.jsonl",
+   "bytes": 3937627,
+   "sha256": "ad0dc45ea7bbef55197ed527cb656d2b5754a9ba4c6b29e689e34c5af19ea004"
+  },
+  {
+   "archivo": "bolsillo-10000/manifiesto.json",
+   "bytes": 612,
+   "sha256": "c4c3cfbc8f48df5da3d91fa5c4dba1d79f6c358358390ff34b385fa650b43034"
+  },
+  {
+   "archivo": "bolsillo-10000/trabajo-resumen.json",
+   "bytes": 163,
+   "sha256": "cdf3d2c42fcb5f25bc3e219a29201654c3cea64e39cce67ac3c29ff1be6f072f"
+  },
+  {
+   "archivo": "bolsillo-10000/trabajo.jsonl",
+   "bytes": 10820317,
+   "sha256": "18bb76d69bf92efc0a9e303a6c09777cfe6e6a36b4d3e4be89409d47cf6d9ffc"
+  },
+  {
+   "archivo": "bolsillo-10000/zona-resumen.json",
+   "bytes": 257,
+   "sha256": "7d9e5b80278fda686504e953f8990f2a723bd201ed3013ee10ecc25332ace299"
+  },
+  {
+   "archivo": "bolsillo-10000/zona.jsonl",
+   "bytes": 3953996,
+   "sha256": "1c438f69af4e915c6a9528be2255532e29a11a5140400fb97492c9e5e997d0b1"
+  },
+  {
+   "archivo": "identidad.json",
+   "bytes": 747,
+   "sha256": "0d36998f2699b2d2718be5da8cfb1cd24e72c68adfc0b624750bd6183e300020"
+  },
+  {
+   "archivo": "mil-1000/fenotipos.jsonl",
+   "bytes": 966953,
+   "sha256": "29adea68797eb68f07ce0279dbab746d0ec42d8250257f492f5bcee2dc6722a2"
+  },
+  {
+   "archivo": "mil-1000/genotipos.jsonl",
+   "bytes": 984696,
+   "sha256": "e286316ce213960a76e3685ced6f63f3131353ebaacffeee4a51aea0234d0af3"
+  },
+  {
+   "archivo": "mil-1000/manifiesto.json",
+   "bytes": 462,
+   "sha256": "27b78dcc4b3eaca484eb3b5bf521f516a2ec812c4c2e1858e5d2d23709545360"
+  },
+  {
+   "archivo": "muestra-100/fenotipos.jsonl",
+   "bytes": 96367,
+   "sha256": "18684b2eeac089c940e501412b917a9d3b44fa7ea63dd83c5be5955ac7c08913"
+  },
+  {
+   "archivo": "muestra-100/genotipos.jsonl",
+   "bytes": 98418,
+   "sha256": "fc17bd0741fe5fe868efa6c36d0475ff3bb3ad1eb9a808c4eaaef691a2c8a879"
+  },
+  {
+   "archivo": "muestra-100/manifiesto.json",
+   "bytes": 462,
+   "sha256": "22c0664d52c46bf25140bda4e668800a7c13f0a5114fceb61a2708220edc5c08"
+  },
+  {
+   "archivo": "mundo/manifiesto.json",
+   "bytes": 324,
+   "sha256": "115d8a27a2370192e839595593a15d79bf974841060ead541f4ba2af7a902c45"
+  },
+  {
+   "archivo": "mundo/mundo.jsonl",
+   "bytes": 8371094,
+   "sha256": "654fc584c49e23097340e1ed3b88e2a54cc36cf44cf7cd431216d5d3440efbfe"
+  },
+  {
+   "archivo": "peso-edad.json",
+   "bytes": 1226,
+   "sha256": "1aa459f29e4e80e074873326d0d294c791ce95a4a306573e926b9c45ab9b398c"
+  }
+ ],
+ "pruebas": {},
+ "celdas_raras": {
+  "mins": 10000,
+  "maestros": 169,
+  "medicos": 58,
+  "en_farmacia": 26,
+  "mins_rico_en_zona_baja": 56,
+  "mins_pobre_en_zona_alta": 10,
+  "celdas": {
+   "oficio": {
+    "celdas": 137,
+    "con_n_30": 49,
+    "con_n_100": 18
+   },
+   "oficio_lugar": {
+    "celdas": 418,
+    "con_n_30": 51,
+    "con_n_100": 8
+   },
+   "oficio_lugar_zona": {
+    "celdas": 1009,
+    "con_n_30": 37,
+    "con_n_100": 3
+   },
+   "estado": {
+    "celdas": 32,
+    "con_n_30": 32,
+    "con_n_100": 28
+   },
+   "estado_lugar": {
+    "celdas": 93,
+    "con_n_30": 70,
+    "con_n_100": 31
+   },
+   "sector_lugar": {
+    "celdas": 77,
+    "con_n_30": 42,
+    "con_n_100": 22
+   }
+  }
+ },
+ "igual_al_repo": null
+}

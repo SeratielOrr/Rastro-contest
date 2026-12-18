@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-05826",
+ "ids": [
+  "MIN-0419-05826"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8ba9e00b6847dd932e2a1231b644bb702affa7cebac5b0aa285f558d8ec908f6",
+ "bytes_prompt": 2139,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 39.558,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 754,
+    "output": 92,
+    "reasoning": 621,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004383,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-05826\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.42, \"reason\": \"Le interesa el ahorro y probar gratis despierta curiosidad, pero su alta sensibilidad al precio y escepticismo lo frenan; leería sin interactuar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 74.49,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1138,
+    "output": 92,
+    "reasoning": 631,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00047786000000000004,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-05826\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.27, \"reason\": \"Le interesa el ahorro, pero el mensaje no explica nada y su desconfianza y sensibilidad al precio lo frenan; prefiere informarse antes de actuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.27,
+   "reason": "Le interesa el ahorro, pero el mensaje no explica nada y su desconfianza y sensibilidad al precio lo frenan; prefiere informarse antes de actuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

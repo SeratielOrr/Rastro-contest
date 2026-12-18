@@ -1,0 +1,2351 @@
+{
+ "format": "full-report-1",
+ "run": {
+  "id": "plausible-quick",
+  "title": "Plausible Analytics · ad A · 300 Mins · Quick · rules 1.1c",
+  "size": 300,
+  "mode": "quick",
+  "seed": 419,
+  "rules": "1.1c"
+ },
+ "project_source": "none",
+ "proposal": {
+  "format": "run-bundle-proposal-1",
+  "source": "rastro-app/src/intake/evidence/r10/plausible/proposal.json",
+  "card": {
+   "name": "Plausible Analytics",
+   "brief": "Easy to use, privacy-friendly Google Analytics alternative with no cookies and EU hosting.",
+   "price_mxn": 162,
+   "cta": "Probarlo",
+   "promise": "Easy to use, privacy-friendly Google Analytics alternative with no cookies and EU hosting."
+  },
+  "price": {
+   "amount": 9,
+   "currency": "USD",
+   "mxn": 162,
+   "rate": 18,
+   "asks_money": true,
+   "text": "Starter $9/month, Growth $14/month, Business $19/month, Enterprise custom; 30-day free trial."
+  },
+  "messages": [
+   {
+    "id": "sim_8c61d72a2a",
+    "kind": "anuncio",
+    "author": "Anuncio patrocinado de Plausible Analytics",
+    "text": "Easy to use and privacy-friendly Google Analytics alternative."
+   }
+  ],
+  "quotes": [],
+  "objections": [
+   {
+    "id": "o01",
+    "label": "Not free like GA",
+    "quote": {
+     "file": "README.md",
+     "line": 69,
+     "text": "We charge a subscription to sustainably develop, maintain and improve the product over the long term."
+    }
+   },
+   {
+    "id": "o02",
+    "label": "Self-hosting is real work",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 106,
+     "text": "When you self-host, the work we do for cloud customers becomes your work."
+    }
+   },
+   {
+    "id": "o03",
+    "label": "CE lacks key features",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 98,
+     "text": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+    }
+   },
+   {
+    "id": "o04",
+    "label": "No official CE support",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 102,
+     "text": "Self-hosting is community supported only."
+    }
+   },
+   {
+    "id": "o05",
+    "label": "Twice-yearly CE releases",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 97,
+     "text": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+    }
+   },
+   {
+    "id": "o06",
+    "label": "No raw data in cloud",
+    "quote": {
+     "file": "README.md",
+     "line": 105,
+     "text": "You can only see the stats aggregated in the dashboard."
+    }
+   },
+   {
+    "id": "o07",
+    "label": "Still records city",
+    "quote": {
+     "file": "data-policy.html",
+     "line": 110,
+     "text": "Location is recorded only as country, region and city, never as an exact location."
+    }
+   },
+   {
+    "id": "o08",
+    "label": "IPs are still processed",
+    "quote": {
+     "file": "data-policy.html",
+     "line": 119,
+     "text": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+    }
+   },
+   {
+    "id": "o09",
+    "label": "Too few bells and whistles",
+    "quote": {
+     "file": "landing.html",
+     "line": 133,
+     "text": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+    }
+   },
+   {
+    "id": "o10",
+    "label": "SSO only on Enterprise",
+    "quote": {
+     "file": "landing.html",
+     "line": 260,
+     "text": "Single Sign-On (SSO)"
+    }
+   },
+   {
+    "id": "o11",
+    "label": "Security fixes lag self-hosted",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 108,
+     "text": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+    }
+   },
+   {
+    "id": "no-need",
+    "label": "Does not need it"
+   },
+   {
+    "id": "none",
+    "label": "None"
+   }
+  ],
+  "changes": [
+   {
+    "id": "k01",
+    "label": "Add a free entry tier",
+    "quote": {
+     "file": "landing.html",
+     "line": 174,
+     "text": "$9 /month"
+    }
+   },
+   {
+    "id": "k02",
+    "label": "Offer managed self-hosting",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 106,
+     "text": "When you self-host, the work we do for cloud customers becomes your work."
+    }
+   },
+   {
+    "id": "k03",
+    "label": "Unlock CE premium features",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 98,
+     "text": "Marketing funnels , user journeys , ecommerce revenue goals , SSO and sites API are not available to help support the project’s long-term sustainability ."
+    }
+   },
+   {
+    "id": "k04",
+    "label": "Paid CE support plan",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 102,
+     "text": "Self-hosting is community supported only."
+    }
+   },
+   {
+    "id": "k05",
+    "label": "Ship CE more often",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 97,
+     "text": "It’s a long term release published twice per year so latest features and improvements won’t be immediately available."
+    }
+   },
+   {
+    "id": "k06",
+    "label": "Raw event export on cloud",
+    "quote": {
+     "file": "README.md",
+     "line": 105,
+     "text": "You can only see the stats aggregated in the dashboard."
+    }
+   },
+   {
+    "id": "k07",
+    "label": "Drop city-level location",
+    "quote": {
+     "file": "data-policy.html",
+     "line": 110,
+     "text": "Location is recorded only as country, region and city, never as an exact location."
+    }
+   },
+   {
+    "id": "k08",
+    "label": "Publish the identifier audit",
+    "quote": {
+     "file": "data-policy.html",
+     "line": 119,
+     "text": "The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored."
+    }
+   },
+   {
+    "id": "k09",
+    "label": "Show advanced features first",
+    "quote": {
+     "file": "landing.html",
+     "line": 133,
+     "text": "Not free and not a ton of bells and whistles, but SOOOO easy to use (for clients too) and the data is near real-time."
+    }
+   },
+   {
+    "id": "k10",
+    "label": "SSO in Business tier",
+    "quote": {
+     "file": "landing.html",
+     "line": 260,
+     "text": "Single Sign-On (SSO)"
+    }
+   },
+   {
+    "id": "k11",
+    "label": "Security release alerts",
+    "quote": {
+     "file": "self-hosted.html",
+     "line": 108,
+     "text": "On a self-hosted instance that fix only protects you once you apply the release yourself, so the gap is yours to close."
+    }
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help"
+   },
+   {
+    "id": "as-is",
+    "label": "Would try it as it is"
+   }
+  ],
+  "warnings": [
+   "Price converted to MXN at a fixed rate of 18 per USD (an assumption, not an official rate).",
+   "The formula axes (what the offer gives and asks: time, effort, risk, clarity, proof) are Bolsillo's hand-written values with this proposal's price."
+  ]
+ },
+ "read": {
+  "tokens_in": null,
+  "model": null,
+  "finish": null,
+  "receipt": null,
+  "rows": 300,
+  "events": 88,
+  "project_files": [],
+  "claims": 0,
+  "verified": 0,
+  "withheld": 0,
+  "rate": null
+ },
+ "audience": {
+  "totals": [
+   {
+    "id": "adoption",
+    "label": "Would adopt (intent ≥ half)",
+    "n": 300,
+    "share": 0.21
+   },
+   {
+    "id": "can_afford",
+    "label": "Can afford it",
+    "n": 300,
+    "share": 0.738
+   },
+   {
+    "id": "recommend",
+    "label": "Would recommend it",
+    "n": 300,
+    "share": 0.49
+   },
+   {
+    "id": "critique",
+    "label": "Criticises in public",
+    "n": 300,
+    "share": 0.274
+   },
+   {
+    "id": "share",
+    "label": "Shares or supports",
+    "n": 300,
+    "share": 0.109
+   },
+   {
+    "id": "reached",
+    "label": "Reached through a contact",
+    "n": 300,
+    "share": 0.004
+   }
+  ],
+  "reactions": [
+   {
+    "id": "read_silent",
+    "label": "read silent",
+    "n": 123,
+    "share": 0.41
+   },
+   {
+    "id": "comment_critique",
+    "label": "comment critique",
+    "n": 81,
+    "share": 0.27
+   },
+   {
+    "id": "ignore",
+    "label": "ignore",
+    "n": 66,
+    "share": 0.22
+   },
+   {
+    "id": "comment_support",
+    "label": "comment support",
+    "n": 26,
+    "share": 0.0867
+   },
+   {
+    "id": "share",
+    "label": "share",
+    "n": 4,
+    "share": 0.0133
+   }
+  ],
+  "intent": [
+   {
+    "label": "0–20%",
+    "n": 217,
+    "share": 0.7233
+   },
+   {
+    "label": "20–40%",
+    "n": 23,
+    "share": 0.0767
+   },
+   {
+    "label": "40–60%",
+    "n": 16,
+    "share": 0.0533
+   },
+   {
+    "label": "60–80%",
+    "n": 14,
+    "share": 0.0467
+   },
+   {
+    "label": "80–100%",
+    "n": 30,
+    "share": 0.1
+   }
+  ],
+  "gaps": [
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.404
+   },
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.296
+   },
+   {
+    "id": "o01",
+    "label": "Not free like GA",
+    "n": 300,
+    "share": 0.28
+   },
+   {
+    "id": "o02",
+    "label": "Self-hosting is real work",
+    "n": 300,
+    "share": 0.02
+   },
+   {
+    "id": "o03",
+    "label": "CE lacks key features",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o04",
+    "label": "No official CE support",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o05",
+    "label": "Twice-yearly CE releases",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "No raw data in cloud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Still records city",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o08",
+    "label": "IPs are still processed",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o09",
+    "label": "Too few bells and whistles",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o10",
+    "label": "SSO only on Enterprise",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o11",
+    "label": "Security fixes lag self-hosted",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.492
+   },
+   {
+    "id": "k01",
+    "label": "Add a free entry tier",
+    "n": 300,
+    "share": 0.426
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.076
+   },
+   {
+    "id": "k02",
+    "label": "Offer managed self-hosting",
+    "n": 300,
+    "share": 0.005
+   },
+   {
+    "id": "k03",
+    "label": "Unlock CE premium features",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Paid CE support plan",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k05",
+    "label": "Ship CE more often",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Raw event export on cloud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k07",
+    "label": "Drop city-level location",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k08",
+    "label": "Publish the identifier audit",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Show advanced features first",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k10",
+    "label": "SSO in Business tier",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k11",
+    "label": "Security release alerts",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "segments": {
+  "dims": [
+   {
+    "dim": "sector",
+    "label": "Economic sector",
+    "official": "SCIAN",
+    "rows": [
+     {
+      "id": "SEC01",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "(no trabaja por pago)",
+      "en": "Not in paid work",
+      "n": 105,
+      "small": false,
+      "adoption": 0.214,
+      "afford": 0.713,
+      "recommend": 0.509,
+      "ci": [
+       0.1491,
+       0.2865
+      ],
+      "diff": 0.006,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC10",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Industrias manufactureras",
+      "en": "Manufacturing",
+      "n": 36,
+      "small": false,
+      "adoption": 0.225,
+      "afford": 0.757,
+      "recommend": 0.441,
+      "ci": [
+       0.1162,
+       0.3575
+      ],
+      "diff": 0.0171,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC05",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por menor",
+      "en": "Retail trade",
+      "n": 26,
+      "small": true,
+      "adoption": 0.235,
+      "afford": 0.727,
+      "recommend": 0.512,
+      "ci": [
+       0.0851,
+       0.3861
+      ],
+      "diff": 0.0273,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC06",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Construcción",
+      "en": "Construction",
+      "n": 21,
+      "small": true,
+      "adoption": 0.107,
+      "afford": 0.882,
+      "recommend": 0.446,
+      "ci": [
+       0.0265,
+       0.2347
+      ],
+      "diff": -0.1099,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC03",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Agricultura, ganadería, forestal, pesca y caza",
+      "en": "Agriculture, livestock, forestry, fishing and hunting",
+      "n": 19,
+      "small": true,
+      "adoption": 0.165,
+      "afford": 0.469,
+      "recommend": 0.441,
+      "ci": [
+       0.0449,
+       0.3011
+      ],
+      "diff": -0.0485,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC13",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Otros servicios (excepto gobierno)",
+      "en": "Other services (except government)",
+      "n": 19,
+      "small": true,
+      "adoption": 0.159,
+      "afford": 0.611,
+      "recommend": 0.445,
+      "ci": [
+       0.0386,
+       0.3206
+      ],
+      "diff": -0.0551,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC09",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Hospedaje y preparación de alimentos",
+      "en": "Lodging and food service",
+      "n": 13,
+      "small": true,
+      "adoption": 0.286,
+      "afford": 0.747,
+      "recommend": 0.549,
+      "ci": [
+       0.0812,
+       0.5358
+      ],
+      "diff": 0.0797,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC14",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de apoyo a los negocios y desechos",
+      "en": "Business support and waste services",
+      "n": 9,
+      "small": true,
+      "adoption": 0.228,
+      "afford": 0.907,
+      "recommend": 0.52,
+      "ci": [
+       0.006,
+       0.5172
+      ],
+      "diff": 0.019,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC20",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Transportes, correos y almacenamiento",
+      "en": "Transport, mail and storage",
+      "n": 9,
+      "small": true,
+      "adoption": 0.15,
+      "afford": 0.76,
+      "recommend": 0.471,
+      "ci": [
+       0.0284,
+       0.3059
+      ],
+      "diff": -0.0621,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC04",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por mayor",
+      "en": "Wholesale trade",
+      "n": 7,
+      "small": true,
+      "adoption": 0.349,
+      "afford": 0.748,
+      "recommend": 0.551,
+      "ci": [
+       0.0134,
+       0.7083
+      ],
+      "diff": 0.1423,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC19",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios profesionales, científicos y técnicos",
+      "en": "Professional, scientific and technical services",
+      "n": 7,
+      "small": true,
+      "adoption": 0.175,
+      "afford": 0.805,
+      "recommend": 0.47,
+      "ci": [
+       0.0015,
+       0.6038
+      ],
+      "diff": -0.0351,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC02",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Actividades gubernamentales",
+      "en": "Government",
+      "n": 6,
+      "small": true,
+      "adoption": 0.401,
+      "afford": 1,
+      "recommend": 0.62,
+      "ci": [
+       0.0139,
+       0.8448
+      ],
+      "diff": 0.1964,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC15",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de salud y asistencia social",
+      "en": "Health and social assistance",
+      "n": 6,
+      "small": true,
+      "adoption": 0.376,
+      "afford": 0.924,
+      "recommend": 0.507,
+      "ci": [
+       0.0198,
+       0.728
+      ],
+      "diff": 0.17,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC11",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Información en medios masivos",
+      "en": "Media and information",
+      "n": 4,
+      "small": true,
+      "adoption": 0.28,
+      "afford": 1,
+      "recommend": 0.465,
+      "ci": [
+       0.0113,
+       0.7871
+      ],
+      "diff": 0.0714,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC16",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios educativos",
+      "en": "Education",
+      "n": 4,
+      "small": true,
+      "adoption": 0.238,
+      "afford": 0.735,
+      "recommend": 0.551,
+      "ci": [
+       0,
+       0.9134
+      ],
+      "diff": 0.0289,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC17",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios financieros y de seguros",
+      "en": "Finance and insurance",
+      "n": 4,
+      "small": true,
+      "adoption": 0.01,
+      "afford": 0.63,
+      "recommend": 0.563,
+      "ci": [
+       0,
+       0.0328
+      ],
+      "diff": -0.2029,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC08",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Esparcimiento, cultura y deporte",
+      "en": "Leisure, culture and sport",
+      "n": 2,
+      "small": true,
+      "adoption": 0.047,
+      "afford": 1,
+      "recommend": 0.464,
+      "ci": [
+       0.0405,
+       0.0528
+      ],
+      "diff": -0.164,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC07",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Electricidad, agua y gas",
+      "en": "Electricity, water and gas",
+      "n": 1,
+      "small": true,
+      "adoption": 0.001,
+      "afford": 1,
+      "recommend": 0.25,
+      "ci": [
+       0.0012,
+       0.0012
+      ],
+      "diff": -0.2093,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC12",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Minería",
+      "en": "Mining",
+      "n": 1,
+      "small": true,
+      "adoption": 0.011,
+      "afford": 1,
+      "recommend": 0.484,
+      "ci": [
+       0.0113,
+       0.0113
+      ],
+      "diff": -0.1995,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "SEC18",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios inmobiliarios y de alquiler",
+      "en": "Real estate and rental",
+      "n": 1,
+      "small": true,
+      "adoption": 0.004,
+      "afford": 1,
+      "recommend": 0.338,
+      "ci": [
+       0.0043,
+       0.0043
+      ],
+      "diff": -0.2063,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "division",
+    "label": "Occupation division",
+    "official": "SINCO 2019",
+    "rows": [
+     {
+      "id": "DIV01",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "(sin oficio)",
+      "en": "No occupation",
+      "n": 105,
+      "small": false,
+      "adoption": 0.214,
+      "afford": 0.713,
+      "recommend": 0.509,
+      "ci": [
+       0.1491,
+       0.2865
+      ],
+      "diff": 0.006,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV09",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades elementales y de apoyo",
+      "en": "Elementary and support workers",
+      "n": 45,
+      "small": false,
+      "adoption": 0.187,
+      "afford": 0.699,
+      "recommend": 0.474,
+      "ci": [
+       0.0867,
+       0.3024
+      ],
+      "diff": -0.0267,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV05",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Profesionistas y técnicos",
+      "en": "Professionals and technicians",
+      "n": 32,
+      "small": false,
+      "adoption": 0.243,
+      "afford": 0.844,
+      "recommend": 0.472,
+      "ci": [
+       0.1143,
+       0.398
+      ],
+      "diff": 0.0382,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV06",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores artesanales, en la construcción y otros oficios",
+      "en": "Craft, construction and trade workers",
+      "n": 26,
+      "small": true,
+      "adoption": 0.073,
+      "afford": 0.717,
+      "recommend": 0.468,
+      "ci": [
+       0.0318,
+       0.1302
+      ],
+      "diff": -0.1493,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV02",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Comerciantes, empleados en ventas y agentes de ventas",
+      "en": "Traders, sales staff and sales agents",
+      "n": 19,
+      "small": true,
+      "adoption": 0.244,
+      "afford": 0.676,
+      "recommend": 0.529,
+      "ci": [
+       0.0619,
+       0.4404
+      ],
+      "diff": 0.0363,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV04",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+      "en": "Machine operators, assemblers and drivers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.226,
+      "afford": 0.644,
+      "recommend": 0.476,
+      "ci": [
+       0.0807,
+       0.3986
+      ],
+      "diff": 0.0172,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV07",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores auxiliares en actividades administrativas",
+      "en": "Clerical support workers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.287,
+      "afford": 0.825,
+      "recommend": 0.506,
+      "ci": [
+       0.1053,
+       0.4816
+      ],
+      "diff": 0.0839,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV10",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en servicios personales y de vigilancia",
+      "en": "Personal service and security workers",
+      "n": 16,
+      "small": true,
+      "adoption": 0.249,
+      "afford": 0.902,
+      "recommend": 0.516,
+      "ci": [
+       0.0813,
+       0.4687
+      ],
+      "diff": 0.0415,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV08",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+      "en": "Farming, livestock, forestry, hunting and fishing workers",
+      "n": 12,
+      "small": true,
+      "adoption": 0.191,
+      "afford": 0.529,
+      "recommend": 0.424,
+      "ci": [
+       0.0443,
+       0.3637
+      ],
+      "diff": -0.0193,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "DIV03",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Funcionarios, directores y jefes",
+      "en": "Officials, directors and managers",
+      "n": 7,
+      "small": true,
+      "adoption": 0.155,
+      "afford": 1,
+      "recommend": 0.471,
+      "ci": [
+       0.0031,
+       0.3842
+      ],
+      "diff": -0.0564,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "position",
+    "label": "Work position",
+    "official": "ENOE",
+    "rows": [
+     {
+      "id": "POS01",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "asalariado",
+      "en": "Employee",
+      "n": 153,
+      "small": false,
+      "adoption": 0.229,
+      "afford": 0.782,
+      "recommend": 0.486,
+      "ci": [
+       0.1712,
+       0.292
+      ],
+      "diff": 0.0436,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "POS04",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "no trabaja por pago",
+      "en": "Not in paid work",
+      "n": 100,
+      "small": false,
+      "adoption": 0.2,
+      "afford": 0.725,
+      "recommend": 0.512,
+      "ci": [
+       0.1337,
+       0.2723
+      ],
+      "diff": -0.0143,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "POS05",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "por su cuenta",
+      "en": "Self-employed",
+      "n": 22,
+      "small": true,
+      "adoption": 0.035,
+      "afford": 0.573,
+      "recommend": 0.439,
+      "ci": [
+       0.0089,
+       0.0685
+      ],
+      "diff": -0.1875,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "POS03",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "empleador (dueño)",
+      "en": "Employer (owner)",
+      "n": 17,
+      "small": true,
+      "adoption": 0.194,
+      "afford": 0.741,
+      "recommend": 0.487,
+      "ci": [
+       0.051,
+       0.3623
+      ],
+      "diff": -0.0167,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "POS02",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "desocupado",
+      "en": "Unemployed",
+      "n": 5,
+      "small": true,
+      "adoption": 0.394,
+      "afford": 0.562,
+      "recommend": 0.474,
+      "ci": [
+       0,
+       0.8269
+      ],
+      "diff": 0.1882,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "POS06",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "sin pago",
+      "en": "Unpaid",
+      "n": 3,
+      "small": true,
+      "adoption": 0.276,
+      "afford": 0.289,
+      "recommend": 0.476,
+      "ci": [
+       0,
+       0.9555
+      ],
+      "diff": 0.0673,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "income_quintile",
+    "label": "Income quintile",
+    "official": null,
+    "rows": [
+     {
+      "id": "INC02",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q2",
+      "en": "Second fifth",
+      "n": 75,
+      "small": false,
+      "adoption": 0.194,
+      "afford": 0.702,
+      "recommend": 0.515,
+      "ci": [
+       0.1234,
+       0.278
+      ],
+      "diff": -0.0201,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "INC01",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q1",
+      "en": "Lowest fifth",
+      "n": 61,
+      "small": false,
+      "adoption": 0.153,
+      "afford": 0.489,
+      "recommend": 0.461,
+      "ci": [
+       0.0764,
+       0.2385
+      ],
+      "diff": -0.0716,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "INC04",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q4",
+      "en": "Fourth fifth",
+      "n": 60,
+      "small": false,
+      "adoption": 0.268,
+      "afford": 0.818,
+      "recommend": 0.511,
+      "ci": [
+       0.1704,
+       0.3722
+      ],
+      "diff": 0.0736,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "INC05",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q5",
+      "en": "Highest fifth",
+      "n": 59,
+      "small": false,
+      "adoption": 0.252,
+      "afford": 0.928,
+      "recommend": 0.47,
+      "ci": [
+       0.16,
+       0.3642
+      ],
+      "diff": 0.0528,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "INC03",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q3",
+      "en": "Middle fifth",
+      "n": 45,
+      "small": false,
+      "adoption": 0.174,
+      "afford": 0.761,
+      "recommend": 0.487,
+      "ci": [
+       0.0981,
+       0.2623
+      ],
+      "diff": -0.0425,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "place",
+    "label": "Type of place",
+    "official": null,
+    "rows": [
+     {
+      "id": "PLC03",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_grande",
+      "en": "Large city",
+      "n": 126,
+      "small": false,
+      "adoption": 0.244,
+      "afford": 0.749,
+      "recommend": 0.495,
+      "ci": [
+       0.1778,
+       0.31
+      ],
+      "diff": 0.0589,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "PLC02",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_chica",
+      "en": "Small city",
+      "n": 90,
+      "small": false,
+      "adoption": 0.171,
+      "afford": 0.793,
+      "recommend": 0.504,
+      "ci": [
+       0.1051,
+       0.2423
+      ],
+      "diff": -0.0554,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "PLC04",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "rural",
+      "en": "Rural",
+      "n": 59,
+      "small": false,
+      "adoption": 0.21,
+      "afford": 0.637,
+      "recommend": 0.468,
+      "ci": [
+       0.1243,
+       0.2986
+      ],
+      "diff": 0.0004,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "PLC01",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "cdmx",
+      "en": "Mexico City",
+      "n": 25,
+      "small": true,
+      "adoption": 0.171,
+      "afford": 0.732,
+      "recommend": 0.466,
+      "ci": [
+       0.0451,
+       0.3517
+      ],
+      "diff": -0.0424,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "household",
+    "label": "Household",
+    "official": null,
+    "rows": [
+     {
+      "id": "HHD07",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear con menores",
+      "en": "Couple with children",
+      "n": 155,
+      "small": false,
+      "adoption": 0.243,
+      "afford": 0.755,
+      "recommend": 0.503,
+      "ci": [
+       0.1868,
+       0.3023
+      ],
+      "diff": 0.0777,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD08",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "pareja",
+      "en": "Couple",
+      "n": 41,
+      "small": false,
+      "adoption": 0.173,
+      "afford": 0.624,
+      "recommend": 0.456,
+      "ci": [
+       0.086,
+       0.2916
+      ],
+      "diff": -0.0401,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD03",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido con menores",
+      "en": "Extended, with children",
+      "n": 32,
+      "small": false,
+      "adoption": 0.2,
+      "afford": 0.861,
+      "recommend": 0.488,
+      "ci": [
+       0.0857,
+       0.3344
+      ],
+      "diff": -0.0112,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD05",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental con menores",
+      "en": "Single parent with children",
+      "n": 30,
+      "small": false,
+      "adoption": 0.137,
+      "afford": 0.594,
+      "recommend": 0.502,
+      "ci": [
+       0.0366,
+       0.2669
+      ],
+      "diff": -0.0816,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD09",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "unipersonal",
+      "en": "Lives alone",
+      "n": 16,
+      "small": true,
+      "adoption": 0.11,
+      "afford": 0.523,
+      "recommend": 0.416,
+      "ci": [
+       0.0075,
+       0.2469
+      ],
+      "diff": -0.1041,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD06",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear",
+      "en": "Couple with adult children",
+      "n": 9,
+      "small": true,
+      "adoption": 0.176,
+      "afford": 0.687,
+      "recommend": 0.468,
+      "ci": [
+       0.0059,
+       0.4037
+      ],
+      "diff": -0.0348,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD02",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido",
+      "en": "Extended",
+      "n": 8,
+      "small": true,
+      "adoption": 0.021,
+      "afford": 1,
+      "recommend": 0.313,
+      "ci": [
+       0.0059,
+       0.0514
+      ],
+      "diff": -0.1919,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD01",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "companeros",
+      "en": "Housemates",
+      "n": 5,
+      "small": true,
+      "adoption": 0.396,
+      "afford": 1,
+      "recommend": 0.591,
+      "ci": [
+       0.1135,
+       0.6288
+      ],
+      "diff": 0.191,
+      "noise": false,
+      "main_gap": "Not free like GA",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "HHD04",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental",
+      "en": "Single parent, adult children",
+      "n": 4,
+      "small": true,
+      "adoption": 0.034,
+      "afford": 1,
+      "recommend": 0.436,
+      "ci": [
+       0.0005,
+       0.0767
+      ],
+      "diff": -0.1782,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "colony",
+    "label": "Neighbourhood safety",
+    "official": null,
+    "rows": [
+     {
+      "id": "COL02",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "segura",
+      "en": "Feels safe",
+      "n": 196,
+      "small": false,
+      "adoption": 0.219,
+      "afford": 0.753,
+      "recommend": 0.485,
+      "ci": [
+       0.1699,
+       0.2701
+      ],
+      "diff": 0.0254,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "COL01",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "insegura",
+      "en": "Feels unsafe",
+      "n": 104,
+      "small": false,
+      "adoption": 0.193,
+      "afford": 0.709,
+      "recommend": 0.499,
+      "ci": [
+       0.1306,
+       0.2611
+      ],
+      "diff": -0.0254,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "online",
+    "label": "Buying online",
+    "official": null,
+    "rows": [
+     {
+      "id": "ONL01",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "compra en línea sin miedo",
+      "en": "Buys online without fear",
+      "n": 234,
+      "small": false,
+      "adoption": 0.222,
+      "afford": 0.734,
+      "recommend": 0.493,
+      "ci": [
+       0.1754,
+       0.2725
+      ],
+      "diff": 0.0543,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "ONL02",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "dejó de comprar en línea",
+      "en": "Stopped buying online out of fear",
+      "n": 66,
+      "small": false,
+      "adoption": 0.167,
+      "afford": 0.751,
+      "recommend": 0.479,
+      "ci": [
+       0.1036,
+       0.241
+      ],
+      "diff": -0.0543,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   },
+   {
+    "dim": "zone",
+    "label": "Zone",
+    "official": null,
+    "rows": [
+     {
+      "id": "ZON02",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "2 media baja",
+      "en": "2 lower-middle",
+      "n": 144,
+      "small": false,
+      "adoption": 0.164,
+      "afford": 0.671,
+      "recommend": 0.488,
+      "ci": [
+       0.1156,
+       0.2208
+      ],
+      "diff": -0.0865,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "ZON03",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "3 media alta",
+      "en": "3 upper-middle",
+      "n": 74,
+      "small": false,
+      "adoption": 0.215,
+      "afford": 0.861,
+      "recommend": 0.483,
+      "ci": [
+       0.1313,
+       0.308
+      ],
+      "diff": 0.007,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "ZON01",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "1 baja (marginada)",
+      "en": "1 low (marginalised)",
+      "n": 41,
+      "small": false,
+      "adoption": 0.241,
+      "afford": 0.635,
+      "recommend": 0.478,
+      "ci": [
+       0.1375,
+       0.356
+      ],
+      "diff": 0.037,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     },
+     {
+      "id": "ZON04",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "4 alta",
+      "en": "4 high",
+      "n": 41,
+      "small": false,
+      "adoption": 0.325,
+      "afford": 0.869,
+      "recommend": 0.522,
+      "ci": [
+       0.1992,
+       0.4679
+      ],
+      "diff": 0.1337,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Add a free entry tier"
+     }
+    ]
+   }
+  ],
+  "first": [
+   {
+    "id": "ZON04",
+    "dim": "zone",
+    "dimLabel": "Zone",
+    "value": "4 alta",
+    "en": "4 high",
+    "n": 41,
+    "small": false,
+    "adoption": 0.325,
+    "afford": 0.869,
+    "recommend": 0.522,
+    "ci": [
+     0.1992,
+     0.4679
+    ],
+    "diff": 0.1337,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "INC04",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q4",
+    "en": "Fourth fifth",
+    "n": 60,
+    "small": false,
+    "adoption": 0.268,
+    "afford": 0.818,
+    "recommend": 0.511,
+    "ci": [
+     0.1704,
+     0.3722
+    ],
+    "diff": 0.0736,
+    "noise": false,
+    "main_gap": "Not free like GA",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "INC05",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q5",
+    "en": "Highest fifth",
+    "n": 59,
+    "small": false,
+    "adoption": 0.252,
+    "afford": 0.928,
+    "recommend": 0.47,
+    "ci": [
+     0.16,
+     0.3642
+    ],
+    "diff": 0.0528,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "PLC03",
+    "dim": "place",
+    "dimLabel": "Type of place",
+    "value": "ciudad_grande",
+    "en": "Large city",
+    "n": 126,
+    "small": false,
+    "adoption": 0.244,
+    "afford": 0.749,
+    "recommend": 0.495,
+    "ci": [
+     0.1778,
+     0.31
+    ],
+    "diff": 0.0589,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "HHD07",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "nuclear con menores",
+    "en": "Couple with children",
+    "n": 155,
+    "small": false,
+    "adoption": 0.243,
+    "afford": 0.755,
+    "recommend": 0.503,
+    "ci": [
+     0.1868,
+     0.3023
+    ],
+    "diff": 0.0777,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "DIV05",
+    "dim": "division",
+    "dimLabel": "Occupation division",
+    "value": "Profesionistas y técnicos",
+    "en": "Professionals and technicians",
+    "n": 32,
+    "small": false,
+    "adoption": 0.243,
+    "afford": 0.844,
+    "recommend": 0.472,
+    "ci": [
+     0.1143,
+     0.398
+    ],
+    "diff": 0.0382,
+    "noise": false,
+    "main_gap": "Not free like GA",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "ZON01",
+    "dim": "zone",
+    "dimLabel": "Zone",
+    "value": "1 baja (marginada)",
+    "en": "1 low (marginalised)",
+    "n": 41,
+    "small": false,
+    "adoption": 0.241,
+    "afford": 0.635,
+    "recommend": 0.478,
+    "ci": [
+     0.1375,
+     0.356
+    ],
+    "diff": 0.037,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   },
+   {
+    "id": "POS01",
+    "dim": "position",
+    "dimLabel": "Work position",
+    "value": "asalariado",
+    "en": "Employee",
+    "n": 153,
+    "small": false,
+    "adoption": 0.229,
+    "afford": 0.782,
+    "recommend": 0.486,
+    "ci": [
+     0.1712,
+     0.292
+    ],
+    "diff": 0.0436,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Add a free entry tier"
+   }
+  ]
+ },
+ "triggers": {
+  "levers": [
+   {
+    "id": "mas_barato",
+    "label": "Cheaper",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Trial without a card",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Cash payment",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "recomendacion",
+    "label": "A recommendation",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "An honest promise",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "version_negocio",
+    "label": "Business version",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler",
+    "share": 0,
+    "top": []
+   }
+  ],
+  "objections": [
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Distrust, fear of fraud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "No card, pays cash",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "segments_for": {
+   "mas_barato": [],
+   "prueba_sin_tarjeta": [],
+   "pago_efectivo": [],
+   "recomendacion": [],
+   "promesa_honesta": [],
+   "version_negocio": [],
+   "mas_simple": []
+  }
+ },
+ "reach": {
+  "seeds": 87,
+  "events": 88,
+  "rounds": [
+   {
+    "id": "0",
+    "label": "Round 0 (saw the ad)",
+    "n": 87,
+    "share": 0.9886
+   },
+   {
+    "id": "1",
+    "label": "Round 1",
+    "n": 1,
+    "share": 0.0114
+   }
+  ],
+  "layers": [
+   {
+    "id": "comercio",
+    "label": "Shops",
+    "n": 1,
+    "share": 1
+   }
+  ],
+  "adopters": 54,
+  "adopters_network": 0,
+  "adopters_direct": 54,
+  "chain_min": 0,
+  "chain_median": 0,
+  "chain_max": 0,
+  "top_cascades": [
+   {
+    "min": "MIN-0419-00041",
+    "steps": 0,
+    "end_intent": 0.5314508829522758
+   },
+   {
+    "min": "MIN-0419-00116",
+    "steps": 0,
+    "end_intent": 0.5549321022064225
+   },
+   {
+    "min": "MIN-0419-00129",
+    "steps": 0,
+    "end_intent": 0.8417387439264336
+   },
+   {
+    "min": "MIN-0419-00183",
+    "steps": 0,
+    "end_intent": 0.9834319711458097
+   },
+   {
+    "min": "MIN-0419-00316",
+    "steps": 0,
+    "end_intent": 0.8999363994546927
+   }
+  ],
+  "recommend_share": 0.49,
+  "share_share": 0.109
+ },
+ "opportunities": {
+  "advice": [],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.492
+   },
+   {
+    "id": "k01",
+    "label": "Add a free entry tier",
+    "n": 300,
+    "share": 0.426
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.076
+   },
+   {
+    "id": "k02",
+    "label": "Offer managed self-hosting",
+    "n": 300,
+    "share": 0.005
+   },
+   {
+    "id": "k03",
+    "label": "Unlock CE premium features",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Paid CE support plan",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k05",
+    "label": "Ship CE more often",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Raw event export on cloud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k07",
+    "label": "Drop city-level location",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k08",
+    "label": "Publish the identifier audit",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Show advanced features first",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k10",
+    "label": "SSO in Business tier",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k11",
+    "label": "Security release alerts",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "gaps": [
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.404
+   },
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.296
+   },
+   {
+    "id": "o01",
+    "label": "Not free like GA",
+    "n": 300,
+    "share": 0.28
+   },
+   {
+    "id": "o02",
+    "label": "Self-hosting is real work",
+    "n": 300,
+    "share": 0.02
+   },
+   {
+    "id": "o03",
+    "label": "CE lacks key features",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o04",
+    "label": "No official CE support",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o05",
+    "label": "Twice-yearly CE releases",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "No raw data in cloud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Still records city",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o08",
+    "label": "IPs are still processed",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o09",
+    "label": "Too few bells and whistles",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o10",
+    "label": "SSO only on Enterprise",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o11",
+    "label": "Security fixes lag self-hosted",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "claims": [],
+ "withheld": [],
+ "missing": [
+  "No Savant reading for this run: the analysis paragraphs say so and only the exact tables are shown.",
+  "No Savant receipt for this run: the token count of the one request is not available (no estimate is written).",
+  "Real-world network data: the simulation records who told whom, but there is no real social graph to compare it with, so group names or accounts are never invented here.",
+  "One world seed only: a second seed has not been run for the contest bundles.",
+  "Price response: the price is fixed per proposal; the report shows who cannot afford it, not what would happen at another price.",
+  "Spending and reach on real channels (ads, media, budgets) are not measured by the simulation.",
+  "A small run: with fewer than 1,000 Mins, segments under 30 are marked small n."
+ ],
+ "not_proven": [
+  "The Mins are synthetic people. Nothing here is validated against real people.",
+  "Agreement is measured against another model, not against what people did.",
+  "Network closeness and who sees the ad are assumptions of the simulation.",
+  "The gate that admits the rules was measured on Bolsillo only.",
+  "One seed: a second world with another seed has not been compared yet.",
+  "The reading is a model's interpretation. Only claims that pass the script are shown, and the numbers next to them come from the exact tables."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-04627",
+ "ids": [
+  "MIN-0419-04627"
+ ],
+ "huella": "0ac04e0baf2482fadfae42d0740faaf286f56ab2f44f8bfd7ed7d06f6bd63ca1",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8f07dc6b669895b0ce9ec17b8dd5442daae510024f866d1b2c84671a74822eb4",
+ "bytes_prompt": 2135,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 13.98,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 76,
+    "reasoning": 392,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003155,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.38,\"reason\":\"Le atrae aprender y el precio le cabe, pero su baja apertura y cautela la llevan a observar en silencio antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.38,
+   "reason": "Le atrae aprender y el precio le cabe, pero su baja apertura y cautela la llevan a observar en silencio antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

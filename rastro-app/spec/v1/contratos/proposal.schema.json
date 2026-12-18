@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/proposal.schema.json",
+  "title": "Rastro v1 / proposal (intake read)",
+  "description": "proposal.json written by the intake read (T09). Every quote shown has been checked against the project file at the cited line. $defs.model_output is the JSON the reader model must return.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "project", "reader", "card", "claims", "contradictions", "objections", "changes", "verification", "warnings"],
+  "properties": {
+    "version": { "const": "proposal-1" },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "files", "skipped", "tokens_estimate"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]{1,64}$" },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "lines", "bytes", "sha256"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 240 },
+              "lines": { "type": "integer", "minimum": 0 },
+              "bytes": { "type": "integer", "minimum": 0 },
+              "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+              "converted": { "type": "string", "enum": ["html-to-text"] }
+            }
+          }
+        },
+        "skipped": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "reason"],
+            "properties": { "name": { "type": "string" }, "reason": { "type": "string" } }
+          }
+        },
+        "tokens_estimate": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "reader": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "model", "read", "left_out", "thin"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["live", "replay", "fixture", "manual"] },
+        "model": { "type": ["string", "null"] },
+        "endpoint": { "type": ["string", "null"] },
+        "read": { "type": "string", "enum": ["full", "sampled", "none"] },
+        "left_out": { "type": "array", "items": { "type": "string" } },
+        "thin": { "type": "boolean" },
+        "request_hash": { "type": ["string", "null"] },
+        "response_hash": { "type": ["string", "null"] },
+        "usage": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["input", "output"],
+          "properties": { "input": { "type": "integer", "minimum": 0 }, "output": { "type": "integer", "minimum": 0 } }
+        },
+        "invalid": { "type": ["string", "null"] }
+      }
+    },
+    "card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "promise", "price", "asks", "audience", "channels", "messages"],
+      "properties": {
+        "name": { "$ref": "#/$defs/field" },
+        "promise": { "$ref": "#/$defs/field" },
+        "price": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "amount", "currency", "evidence"],
+          "properties": {
+            "text": { "type": "string", "maxLength": 400 },
+            "amount": { "type": ["number", "null"], "minimum": 0 },
+            "currency": { "type": ["string", "null"], "maxLength": 8 },
+            "evidence": { "$ref": "#/$defs/maybe_evidence" }
+          }
+        },
+        "asks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["money", "time", "data", "risk"],
+          "properties": {
+            "money": { "$ref": "#/$defs/field" },
+            "time": { "$ref": "#/$defs/field" },
+            "data": { "$ref": "#/$defs/field" },
+            "risk": { "$ref": "#/$defs/field" }
+          }
+        },
+        "audience": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/field" } },
+        "channels": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/field" } },
+        "messages": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["A", "B"],
+          "properties": { "A": { "$ref": "#/$defs/field" }, "B": { "$ref": "#/$defs/field" } }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "claim", "file", "line", "quote"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "claim": { "type": "string", "minLength": 1, "maxLength": 600 },
+          "file": { "type": "string", "minLength": 1 },
+          "line": { "type": "integer", "minimum": 1 },
+          "quote": { "type": "string", "minLength": 1, "maxLength": 1200 }
+        }
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "a", "b", "why"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "a": { "$ref": "#/$defs/evidence" },
+          "b": { "$ref": "#/$defs/evidence" },
+          "why": { "type": "string", "minLength": 1, "maxLength": 800 }
+        }
+      }
+    },
+    "objections": { "$ref": "#/$defs/catalogue" },
+    "changes": { "$ref": "#/$defs/catalogue" },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checked", "verified", "dropped", "normalisation"],
+      "properties": {
+        "checked": { "type": "integer", "minimum": 0 },
+        "verified": { "type": "integer", "minimum": 0 },
+        "dropped": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "id", "reason"],
+            "properties": { "kind": { "type": "string" }, "id": { "type": "string" }, "reason": { "type": "string" } }
+          }
+        },
+        "normalisation": { "type": "string" }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,47}$" },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "line", "quote"],
+      "properties": {
+        "file": { "type": "string", "minLength": 1 },
+        "line": { "type": "integer", "minimum": 1 },
+        "quote": { "type": "string", "minLength": 1, "maxLength": 1200 }
+      }
+    },
+    "maybe_evidence": { "anyOf": [{ "$ref": "#/$defs/evidence" }, { "type": "null" }] },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "evidence"],
+      "properties": {
+        "text": { "type": "string", "maxLength": 600 },
+        "evidence": { "$ref": "#/$defs/maybe_evidence" }
+      }
+    },
+    "catalogue": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "why", "origin", "evidence"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "why": { "type": "string", "maxLength": 600 },
+          "origin": { "type": "string", "enum": ["model", "manual", "generic"] },
+          "evidence": { "$ref": "#/$defs/maybe_evidence" }
+        }
+      }
+    },
+    "model_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "file", "line", "quote"],
+      "properties": {
+        "text": { "type": "string" },
+        "file": { "type": "string" },
+        "line": { "type": "integer" },
+        "quote": { "type": "string" }
+      }
+    },
+    "model_quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "line", "quote"],
+      "properties": { "file": { "type": "string" }, "line": { "type": "integer" }, "quote": { "type": "string" } }
+    },
+    "model_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "why", "file", "line", "quote"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "why": { "type": "string" },
+        "file": { "type": "string" },
+        "line": { "type": "integer" },
+        "quote": { "type": "string" }
+      }
+    },
+    "model_output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["card", "claims", "contradictions", "objections", "changes"],
+      "properties": {
+        "card": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "promise", "price", "price_amount", "price_currency", "asks_money", "asks_time", "asks_data", "asks_risk", "audience", "channels", "message_a", "message_b"],
+          "properties": {
+            "name": { "$ref": "#/$defs/model_ref" },
+            "promise": { "$ref": "#/$defs/model_ref" },
+            "price": { "$ref": "#/$defs/model_ref" },
+            "price_amount": { "type": ["number", "null"] },
+            "price_currency": { "type": ["string", "null"] },
+            "asks_money": { "$ref": "#/$defs/model_ref" },
+            "asks_time": { "$ref": "#/$defs/model_ref" },
+            "asks_data": { "$ref": "#/$defs/model_ref" },
+            "asks_risk": { "$ref": "#/$defs/model_ref" },
+            "audience": { "type": "array", "items": { "$ref": "#/$defs/model_ref" } },
+            "channels": { "type": "array", "items": { "$ref": "#/$defs/model_ref" } },
+            "message_a": { "$ref": "#/$defs/model_ref" },
+            "message_b": { "$ref": "#/$defs/model_ref" }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "claim", "file", "line", "quote"],
+            "properties": {
+              "id": { "type": "string" },
+              "claim": { "type": "string" },
+              "file": { "type": "string" },
+              "line": { "type": "integer" },
+              "quote": { "type": "string" }
+            }
+          }
+        },
+        "contradictions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "a", "b", "why"],
+            "properties": {
+              "id": { "type": "string" },
+              "a": { "$ref": "#/$defs/model_quote" },
+              "b": { "$ref": "#/$defs/model_quote" },
+              "why": { "type": "string" }
+            }
+          }
+        },
+        "objections": { "type": "array", "items": { "$ref": "#/$defs/model_item" } },
+        "changes": { "type": "array", "items": { "$ref": "#/$defs/model_item" } }
+      }
+    }
+  }
+}

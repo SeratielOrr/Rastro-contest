@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-06876",
+ "ids": [
+  "MIN-0419-06876"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "e201d1b088a865dcdcdde0aaadccaf38792e2f7524af708fbfc242f0278b4a7d",
+ "bytes_prompt": 2145,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 20.855,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 79,
+    "reasoning": 644,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000443,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-06876\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le interesa el ahorro, pero su curiosidad casi nula y el mensaje vago no lo impulsan a actuar; lo lee sin interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro, pero su curiosidad casi nula y el mensaje vago no lo impulsan a actuar; lo lee sin interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

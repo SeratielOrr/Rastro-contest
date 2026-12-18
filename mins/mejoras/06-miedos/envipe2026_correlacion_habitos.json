@@ -1,0 +1,74 @@
+{
+ "fuente": "ENVIPE 2026 microdatos, TPer_Vic1.csv, FAC_ELE",
+ "sha256_zip": "0292e27304228a3ef5dc08dfd224dba90ad339076595a47bddf5930916b5443c",
+ "prevalencia": {
+  "dejo_salir_noche": 44.7,
+  "dejo_efectivo": 43.1,
+  "dejo_tarjeta": 24.4,
+  "dejo_centros_comerciales": 16.1,
+  "dejo_comprar_en_linea": 24.6,
+  "dejo_banca_electronica": 12.0
+ },
+ "phi": {
+  "dejo_salir_noche|dejo_efectivo": {
+   "phi": 0.45,
+   "n": 84187
+  },
+  "dejo_salir_noche|dejo_tarjeta": {
+   "phi": 0.351,
+   "n": 69786
+  },
+  "dejo_salir_noche|dejo_centros_comerciales": {
+   "phi": 0.334,
+   "n": 74424
+  },
+  "dejo_salir_noche|dejo_comprar_en_linea": {
+   "phi": 0.257,
+   "n": 63595
+  },
+  "dejo_salir_noche|dejo_banca_electronica": {
+   "phi": 0.181,
+   "n": 60948
+  },
+  "dejo_efectivo|dejo_tarjeta": {
+   "phi": 0.406,
+   "n": 72499
+  },
+  "dejo_efectivo|dejo_centros_comerciales": {
+   "phi": 0.334,
+   "n": 77515
+  },
+  "dejo_efectivo|dejo_comprar_en_linea": {
+   "phi": 0.291,
+   "n": 65074
+  },
+  "dejo_efectivo|dejo_banca_electronica": {
+   "phi": 0.202,
+   "n": 62283
+  },
+  "dejo_tarjeta|dejo_centros_comerciales": {
+   "phi": 0.447,
+   "n": 67249
+  },
+  "dejo_tarjeta|dejo_comprar_en_linea": {
+   "phi": 0.29,
+   "n": 58727
+  },
+  "dejo_tarjeta|dejo_banca_electronica": {
+   "phi": 0.301,
+   "n": 59484
+  },
+  "dejo_centros_comerciales|dejo_comprar_en_linea": {
+   "phi": 0.279,
+   "n": 60880
+  },
+  "dejo_centros_comerciales|dejo_banca_electronica": {
+   "phi": 0.289,
+   "n": 59061
+  },
+  "dejo_comprar_en_linea|dejo_banca_electronica": {
+   "phi": 0.476,
+   "n": 57926
+  }
+ }
+}

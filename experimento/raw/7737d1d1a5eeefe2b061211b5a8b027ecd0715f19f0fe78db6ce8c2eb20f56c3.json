@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "7737d1d1a5eeefe2b061211b5a8b027ecd0715f19f0fe78db6ce8c2eb20f56c3",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 3,
+ "llamada": "g01",
+ "ids": [
+  "MIN-0419-02759",
+  "MIN-0419-06099",
+  "MIN-0419-07969",
+  "MIN-0419-09209",
+  "MIN-0419-04379",
+  "MIN-0419-04627",
+  "MIN-0419-03183",
+  "MIN-0419-07162",
+  "MIN-0419-07539",
+  "MIN-0419-04770"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "ea28c761defa39abb480c2e9d80fc9996b91567e50394eaaa157a834336846ec",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:52.776Z",
+   "segundos": 61.594,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2554,
+    "completion_tokens": 4934,
+    "total_tokens": 7488,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4325
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2554,
+  "completion_tokens": 4934,
+  "total_tokens": 7488,
+  "reasoning_tokens": 4325,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Le interesa probar el presupuesto de ejemplo; el precio le pesa por su bajo margen."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le falta un ejemplo concreto; lo lee y no responde."
+  },
+  {
+   "min_id": "MIN-0419-07969",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Muy escéptica: duda de la app y del precio; pediría una explicación breve."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Le interesa evaluarla, pero el precio le parece alto y falta un ejemplo concreto."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Poca curiosidad; prefiere comprobar detalles y el mensaje no los da."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.08,
+   "reason": "Curiosidad media, pero apertura muy baja; no reacciona sin una explicación breve."
+  },
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le atrae el tema, pero su alta desconfianza la lleva a pedir pruebas y detalles."
+  },
+  {
+   "min_id": "MIN-0419-07162",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Le parece caro y no trae ejemplos; lo lee sin interés."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Desconfía de la app y no ve detalles; con una explicación breve quizá la revisaría."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le interesa el ahorro, pero su baja apertura y el precio lo frenan."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Le interesa probar el presupuesto de ejemplo; el precio le pesa por su bajo margen.\"},{\"min_id\":\"MIN-0419-06099\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le falta un ejemplo concreto; lo lee y no responde.\"},{\"min_id\":\"MIN-0419-07969\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Muy escéptica: duda de la app y del precio; pediría una explicación breve.\"},{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Le interesa evaluarla, pero el precio le parece alto y falta un ejemplo concreto.\"},{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Poca curiosidad; prefiere comprobar detalles y el mensaje no los da.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.08,\"reason\":\"Curiosidad media, pero apertura muy baja; no reacciona sin una explicación breve.\"},{\"min_id\":\"MIN-0419-03183\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Le atrae el tema, pero su alta desconfianza la lleva a pedir pruebas y detalles.\"},{\"min_id\":\"MIN-0419-07162\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Le parece caro y no trae ejemplos; lo lee sin interés.\"},{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Desconfía de la app y no ve detalles; con una explicación breve quizá la revisaría.\"},{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le interesa el ahorro, pero su baja apertura y el precio lo frenan.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5pisu_dwl64e",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2554,
+  "completion_tokens": 4934,
+  "total_tokens": 7488,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4325
+  }
+ }
+}

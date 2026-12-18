@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "86a0b3f3097e75d969c3b370b4a2a263d463c94d1f567a730dc9ce316183815b",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "g04",
+ "ids": [
+  "MIN-0419-07984",
+  "MIN-0419-06286",
+  "MIN-0419-00261",
+  "MIN-0419-02002",
+  "MIN-0419-00072",
+  "MIN-0419-09815",
+  "MIN-0419-00441",
+  "MIN-0419-00428",
+  "MIN-0419-03554",
+  "MIN-0419-02478"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "d77979bb9aaf8b5443fcd77b66f7c2b7870268d5d0e0abd8c26619a56f7f221b",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:27.789Z",
+   "segundos": 27.766,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2543,
+    "completion_tokens": 1637,
+    "total_tokens": 4180,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 896
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 1637,
+  "total_tokens": 4180,
+  "reasoning_tokens": 896,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa el ahorro pero su curiosidad es baja; lo lee y prefiere esperar a ver detalles concretos antes de opinar."
+  },
+  {
+   "min_id": "MIN-0419-06286",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Le atrae ahorrar para viajar, pero es escéptico y sensible al precio: duda de que valga la pena sin ver resultados claros."
+  },
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "El tema de hábitos le encaja, pero con tanto escepticismo y baja apertura pide pruebas antes de confiar en otra app de finanzas."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Muy escéptico y con curiosidad casi nula; ve la publicación, pero no le mueve a probar ni a comentar nada."
+  },
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Abierto y con poca desconfianza: le parece útil practicar un presupuesto de ejemplo antes de pagar y lo comenta con interés."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Como facilitadora revisa qué aporta la herramienta; el mensaje es vago y sin ejemplos concretos, así que pide más antes de recomendarla."
+  },
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.22,
+   "reason": "Le interesan el ahorro y los hábitos, pero es muy escéptica y poco curiosa; lo lee sin mostrar interés visible."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Curiosidad altísima y ganas de aprender: pregunta y comenta, aunque su presupuesto apretado frena el intento real."
+  },
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Valora la claridad y el ahorro, pero con curiosidad baja solo lee; el precio pesaría mucho con su ingreso limitado."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le interesa el ahorro y no le preocupa el precio, pero su fuerte escepticismo la lleva a exigir detalles antes de confiar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-07984\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le interesa el ahorro pero su curiosidad es baja; lo lee y prefiere esperar a ver detalles concretos antes de opinar.\"},{\"min_id\":\"MIN-0419-06286\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Le atrae ahorrar para viajar, pero es escéptico y sensible al precio: duda de que valga la pena sin ver resultados claros.\"},{\"min_id\":\"MIN-0419-00261\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"El tema de hábitos le encaja, pero con tanto escepticismo y baja apertura pide pruebas antes de confiar en otra app de finanzas.\"},{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Muy escéptico y con curiosidad casi nula; ve la publicación, pero no le mueve a probar ni a comentar nada.\"},{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Abierto y con poca desconfianza: le parece útil practicar un presupuesto de ejemplo antes de pagar y lo comenta con interés.\"},{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Como facilitadora revisa qué aporta la herramienta; el mensaje es vago y sin ejemplos concretos, así que pide más antes de recomendarla.\"},{\"min_id\":\"MIN-0419-00441\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.22,\"reason\":\"Le interesan el ahorro y los hábitos, pero es muy escéptica y poco curiosa; lo lee sin mostrar interés visible.\"},{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Curiosidad altísima y ganas de aprender: pregunta y comenta, aunque su presupuesto apretado frena el intento real.\"},{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Valora la claridad y el ahorro, pero con curiosidad baja solo lee; el precio pesaría mucho con su ingreso limitado.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Le interesa el ahorro y no le preocupa el precio, pero su fuerte escepticismo la lleva a exigir detalles antes de confiar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5j488_avn7g2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 1637,
+  "total_tokens": 4180,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 896
+  }
+ }
+}

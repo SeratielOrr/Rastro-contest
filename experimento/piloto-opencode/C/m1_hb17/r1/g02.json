@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g02",
+ "ids": [
+  "MIN-0419-01682",
+  "MIN-0419-02002",
+  "MIN-0419-01681",
+  "MIN-0419-03522",
+  "MIN-0419-02375",
+  "MIN-0419-02759",
+  "MIN-0419-00129",
+  "MIN-0419-02786",
+  "MIN-0419-00427",
+  "MIN-0419-03735"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "86cf9994b95cefd2109cdeb99952501b176aa1ac1e22a1eb1671fbd980605bcc",
+ "bytes_prompt": 7632,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 85.888,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2601,
+    "output": 700,
+    "reasoning": 4235,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.002734,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-01682\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"La curiosidad alta y el ejemplo concreto le atraen; el precio le pesa, así que comenta con interés sin comprometerse.\"},{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Con curiosidad casi nula y escepticismo alto, duda públicamente de que valga la pena; solo la presión social lo mueve a comentar.\"},{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Poco curiosa y desconfiada, prefiere revisar los detalles en privado antes de opinar; lee sin dejar rastro visible.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Escéptico y sin presión social, con pereza dominante, descarta un mensaje tan vago sin interactuar.\"},{\"min_id\":\"MIN-0419-02375\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Interesada en hábitos y ahorro, con buena disposición y escepticismo medio, comenta a favor pidiendo más detalles.\"},{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le atrae practicar un presupuesto, pero con 282 MXN disponibles y alta sensibilidad al precio comenta con reservas.\"},{\"min_id\":\"MIN-0419-00129\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"El ejemplo concreto le resulta útil y su disposición es buena; comenta con interés aunque el precio la hace dudar.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Muy curioso, baja desconfianza y alta presión social: comparte el hallazgo para mostrarse informado ante sus contactos.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.5,\"reason\":\"Abierta y curiosa, pero prefiere comprobar los detalles: lee en silencio y decide después sin interactuar.\"},{\"min_id\":\"MIN-0419-03735\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.6,\"reason\":\"Curiosidad y apertura altas con poco escepticismo: comparte la idea entusiasmada y probablemente pruebe el presupuesto.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-01682",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "La curiosidad alta y el ejemplo concreto le atraen; el precio le pesa, así que comenta con interés sin comprometerse."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Con curiosidad casi nula y escepticismo alto, duda públicamente de que valga la pena; solo la presión social lo mueve a comentar."
+  },
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Poco curiosa y desconfiada, prefiere revisar los detalles en privado antes de opinar; lee sin dejar rastro visible."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Escéptico y sin presión social, con pereza dominante, descarta un mensaje tan vago sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-02375",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Interesada en hábitos y ahorro, con buena disposición y escepticismo medio, comenta a favor pidiendo más detalles."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le atrae practicar un presupuesto, pero con 282 MXN disponibles y alta sensibilidad al precio comenta con reservas."
+  },
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "El ejemplo concreto le resulta útil y su disposición es buena; comenta con interés aunque el precio la hace dudar."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Muy curioso, baja desconfianza y alta presión social: comparte el hallazgo para mostrarse informado ante sus contactos."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.5,
+   "reason": "Abierta y curiosa, pero prefiere comprobar los detalles: lee en silencio y decide después sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-03735",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.6,
+   "reason": "Curiosidad y apertura altas con poco escepticismo: comparte la idea entusiasmada y probablemente pruebe el presupuesto."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

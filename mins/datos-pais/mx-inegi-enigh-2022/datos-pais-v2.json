@@ -1,0 +1,70 @@
+{
+ "formato": "datos-pais-2",
+ "id": "mx-inegi-enigh-2022-v2",
+ "pais": "México",
+ "fuente": "INEGI, Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2022. Comunicado de prensa núm. 420/23, 26 de julio de 2023, cuadro 6: «Ingreso corriente promedio trimestral por deciles de hogares, según año de levantamiento».",
+ "anio": 2022,
+ "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/ENIGH/ENIGH2022.pdf",
+ "url_programa": "https://www.inegi.org.mx/programas/enigh/nc/2022/",
+ "archivo_original": "boletin.pdf",
+ "sha256_original": "c4820e2cf820283683ced73940774aae1dcefe39f8954e478ba90b5be99c5cd5",
+ "unidad": "pesos de 2022 por hogar",
+ "periodo": "trimestral",
+ "meses_por_periodo": 3,
+ "medida": "ingreso corriente total por hogar (monetario + no monetario). INCLUYE la estimación del alquiler de la vivienda propia: 7,540 de 63,695 pesos trimestrales en promedio (11.8 %), según el cuadro 1 del comunicado 420/23. También incluye transferencias (17.2 %). No es todo dinero en mano.",
+ "tabla": {
+  "tipo": "deciles_promedio",
+  "deciles": [
+   13411,
+   22421,
+   29201,
+   35947,
+   43341,
+   51924,
+   62412,
+   76736,
+   100866,
+   200696
+  ],
+  "nacional": 63695
+ },
+ "notas": "Los deciles son grupos de hogares del mismo tamaño ordenados por ingreso. Los valores son el promedio de cada decil, no sus cortes. Para otro país u otra fuente: copia este archivo, cambia los campos y apunta reglas-0.4.json → datos_pais.archivo a él. Formato datos-pais-2: agrega «gasto» (deciles) y «precios» (factor de inflación). Sin esos bloques se comporta como datos-pais-1.",
+ "gasto": {
+  "fuente": "INEGI, ENIGH 2022, presentación de resultados, lámina 30: «Gasto corriente monetario promedio trimestral por deciles de ingreso por hogar» (pesos de 2022).",
+  "url": "https://www.inegi.org.mx/contenidos/programas/enigh/nc/2022/doc/enigh2022_ns_presentacion_resultados.pdf",
+  "archivo_original": "presentacion.pdf",
+  "sha256_original": "c5998c0079cbc44d7c93a68871f6f0fd51077e5eab5baabbaa971027469fad1c",
+  "deciles": [
+   14722,
+   19219,
+   23337,
+   27282,
+   30801,
+   35466,
+   40150,
+   47723,
+   58706,
+   102241
+  ],
+  "nacional": 39965,
+  "nota": "Gasto MONETARIO; el ingreso de la tabla es corriente TOTAL (incluye no monetario). Por eso ingreso − gasto sobrestima el efectivo que sobra, sobre todo donde pesa el alquiler imputado. En el decil I el gasto supera al ingreso (−9.8 %)."
+ },
+ "precios": {
+  "indice": "INPC, base 2ª quincena de julio de 2018 = 100",
+  "referencia_datos": {
+   "mes": "2022-08",
+   "valor": 123.803,
+   "fuente": "INPC de agosto de 2022 (INEGI vía Banxico SIE SP1; tomado de https://calcu.mx/inpc/2022, fuente secundaria, verificar)",
+   "nota": "Se supone que «pesos de 2022» de la ENIGH son pesos de agosto de 2022, el mes de inicio del levantamiento (21-ago a 28-nov-2022) [verificar en la nota metodológica]."
+  },
+  "destino": {
+   "mes": "2026-11",
+   "valor": 148.176,
+   "fuente": "INEGI, Boletín de indicador 788/26, 9-dic-2026: «En noviembre de 2026, el INPC presentó un nivel de 148.176 puntos»",
+   "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf",
+   "archivo_original": "../mx-inegi-inpc/inpc-boletin-nov2026.pdf",
+   "sha256_original": "2c24ada121e934914603df52c22aa496725f4c8c140ca44693164eb9f72070d6"
+  },
+  "factor": 1.1969
+ }
+}

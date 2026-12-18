@@ -1,0 +1,281 @@
+{
+ "exacto": {
+  "1.1": {
+   "adopcion": 0.282,
+   "critica": 0.335,
+   "le_alcanza": 0.731,
+   "hueco": "promesa_exagerada",
+   "cambio": "promesa_honesta",
+   "sin_tarjeta_efectivo": 0.028,
+   "precio": 0.238
+  },
+  "1.1b": {
+   "adopcion": 0.289,
+   "critica": 0.333,
+   "le_alcanza": 0.746,
+   "hueco": "promesa_exagerada",
+   "cambio": "promesa_honesta",
+   "sin_tarjeta_efectivo": 0.028,
+   "precio": 0.226
+  }
+ },
+ "dims": {
+  "zona": [
+   {
+    "valor": "1_bajo",
+    "n_11": 1549,
+    "adop_11": 0.221,
+    "n_11b": 1429,
+    "adop_11b": 0.227,
+    "ic95_11b": [
+     0.215,
+     0.242
+    ],
+    "cambio_pts": 0.6
+   },
+   {
+    "valor": "2_medio_bajo",
+    "n_11": 4413,
+    "adop_11": 0.273,
+    "n_11b": 4497,
+    "adop_11b": 0.276,
+    "ic95_11b": [
+     0.268,
+     0.276
+    ],
+    "cambio_pts": 0.3
+   },
+   {
+    "valor": "3_medio_alto",
+    "n_11": 2272,
+    "adop_11": 0.292,
+    "n_11b": 2467,
+    "adop_11b": 0.3,
+    "ic95_11b": [
+     0.271,
+     0.313
+    ],
+    "cambio_pts": 0.8
+   },
+   {
+    "valor": "4_alto",
+    "n_11": 1766,
+    "adop_11": 0.345,
+    "n_11b": 1607,
+    "adop_11b": 0.363,
+    "ic95_11b": [
+     0.346,
+     0.384
+    ],
+    "cambio_pts": 1.8
+   }
+  ],
+  "quintil": [
+   {
+    "valor": "Q1",
+    "n_11": 2001,
+    "adop_11": 0.203,
+    "n_11b": 2001,
+    "adop_11b": 0.213,
+    "ic95_11b": [
+     0.2,
+     0.224
+    ],
+    "cambio_pts": 1
+   },
+   {
+    "valor": "Q2",
+    "n_11": 2464,
+    "adop_11": 0.269,
+    "n_11b": 2485,
+    "adop_11b": 0.267,
+    "ic95_11b": [
+     0.264,
+     0.289
+    ],
+    "cambio_pts": -0.3
+   },
+   {
+    "valor": "Q3",
+    "n_11": 1608,
+    "adop_11": 0.272,
+    "n_11b": 1515,
+    "adop_11b": 0.296,
+    "ic95_11b": [
+     0.28,
+     0.322
+    ],
+    "cambio_pts": 2.4
+   },
+   {
+    "valor": "Q4",
+    "n_11": 1928,
+    "adop_11": 0.326,
+    "n_11b": 2000,
+    "adop_11b": 0.312,
+    "ic95_11b": [
+     0.303,
+     0.33
+    ],
+    "cambio_pts": -1.4
+   },
+   {
+    "valor": "Q5",
+    "n_11": 1999,
+    "adop_11": 0.348,
+    "n_11b": 1999,
+    "adop_11b": 0.359,
+    "ic95_11b": [
+     0.353,
+     0.375
+    ],
+    "cambio_pts": 1.2
+   }
+  ],
+  "esc": [
+   {
+    "valor": "media_superior",
+    "n_11": 2341,
+    "adop_11": 0.299,
+    "n_11b": 2122,
+    "adop_11b": 0.322,
+    "ic95_11b": [
+     0.312,
+     0.339
+    ],
+    "cambio_pts": 2.3
+   },
+   {
+    "valor": "posgrado",
+    "n_11": 237,
+    "adop_11": 0.376,
+    "n_11b": 226,
+    "adop_11b": 0.367,
+    "ic95_11b": [
+     0.317,
+     0.427
+    ],
+    "cambio_pts": -0.9
+   },
+   {
+    "valor": "primaria",
+    "n_11": 1288,
+    "adop_11": 0.229,
+    "n_11b": 1329,
+    "adop_11b": 0.209,
+    "ic95_11b": [
+     0.196,
+     0.234
+    ],
+    "cambio_pts": -2
+   },
+   {
+    "valor": "primaria_incompleta",
+    "n_11": 837,
+    "adop_11": 0.154,
+    "n_11b": 1027,
+    "adop_11b": 0.153,
+    "ic95_11b": [
+     0.134,
+     0.18
+    ],
+    "cambio_pts": 0
+   },
+   {
+    "valor": "secundaria",
+    "n_11": 2802,
+    "adop_11": 0.294,
+    "n_11b": 2798,
+    "adop_11b": 0.278,
+    "ic95_11b": [
+     0.264,
+     0.296
+    ],
+    "cambio_pts": -1.5
+   },
+   {
+    "valor": "sin_escolaridad",
+    "n_11": 452,
+    "adop_11": 0.082,
+    "n_11b": 553,
+    "adop_11b": 0.105,
+    "ic95_11b": [
+     0.081,
+     0.143
+    ],
+    "cambio_pts": 2.3
+   },
+   {
+    "valor": "superior",
+    "n_11": 2043,
+    "adop_11": 0.364,
+    "n_11b": 1945,
+    "adop_11b": 0.372,
+    "ic95_11b": [
+     0.363,
+     0.382
+    ],
+    "cambio_pts": 0.8
+   }
+  ],
+  "edad": [
+   {
+    "valor": "18-29",
+    "n_11": 1993,
+    "adop_11": 0.322,
+    "n_11b": 1993,
+    "adop_11b": 0.341,
+    "ic95_11b": [
+     0.329,
+     0.353
+    ],
+    "cambio_pts": 1.9
+   },
+   {
+    "valor": "30-59",
+    "n_11": 5207,
+    "adop_11": 0.272,
+    "n_11b": 5207,
+    "adop_11b": 0.279,
+    "ic95_11b": [
+     0.273,
+     0.284
+    ],
+    "cambio_pts": 0.7
+   },
+   {
+    "valor": "60+",
+    "n_11": 2800,
+    "adop_11": 0.237,
+    "n_11b": 2800,
+    "adop_11b": 0.219,
+    "ic95_11b": [
+     0.216,
+     0.235
+    ],
+    "cambio_pts": -1.9
+   }
+  ]
+ },
+ "campos_decision": [
+  "min_id",
+  "reaction",
+  "p_reaction",
+  "intent",
+  "intent_snap",
+  "intent_formula",
+  "le_alcanza",
+  "hueco",
+  "p_hueco",
+  "cambio",
+  "p_cambio",
+  "cree",
+  "recomienda",
+  "estrato",
+  "tipo_hogar",
+  "menores",
+  "edad",
+  "disponibleMXN",
+  "ingresoMXN"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-04627",
+ "ids": [
+  "MIN-0419-04627"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "8f07dc6b669895b0ce9ec17b8dd5442daae510024f866d1b2c84671a74822eb4",
+ "bytes_prompt": 2135,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 21.538,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 76,
+    "reasoning": 1374,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0008065,
+   "errores": [],
+   "texto": "{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Le atrae el primer paso sencillo y el precio no la frena, pero su cautela y baja apertura hacen que solo lea sin interactuar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 9.889,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1135,
+    "output": 88,
+    "reasoning": 291,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00030556,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-04627\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.15, \"reason\": \"Curiosidad media pero apertura mínima y cautela alta; el mensaje no explica nada y valora explicaciones breves, así que solo lo lee.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 11.176,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 88,
+    "reasoning": 519,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000385,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-04627\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.12, \"reason\": \"Abre el mensaje por curiosidad, pero su baja apertura y cautela no la impulsan a interactuar ni a probar la app sin más contexto.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 2,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Abre el mensaje por curiosidad, pero su baja apertura y cautela no la impulsan a interactuar ni a probar la app sin más contexto."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

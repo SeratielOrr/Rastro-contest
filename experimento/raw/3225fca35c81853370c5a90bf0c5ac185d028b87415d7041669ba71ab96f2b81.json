@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "3225fca35c81853370c5a90bf0c5ac185d028b87415d7041669ba71ab96f2b81",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 3,
+ "llamada": "g05",
+ "ids": [
+  "MIN-0419-03481",
+  "MIN-0419-02478",
+  "MIN-0419-07374",
+  "MIN-0419-00261",
+  "MIN-0419-07436",
+  "MIN-0419-06876",
+  "MIN-0419-09752",
+  "MIN-0419-07876",
+  "MIN-0419-02435",
+  "MIN-0419-01045"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "b73ef91e470399879c92e0e3d60d8f508151797c8e88a61b58ae136b358d43c2",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:20.247Z",
+   "segundos": 32.528,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2495,
+    "completion_tokens": 3261,
+    "total_tokens": 5756,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2602
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2495,
+  "completion_tokens": 3261,
+  "total_tokens": 5756,
+  "reasoning_tokens": 2602,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03481",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa aprender, pero el mensaje no explica nada; prefiere claridad antes de actuar."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.45,
+   "reason": "Le atrae el ahorro, pero desconfía: el mensaje no muestra cómo funciona ni qué datos pide."
+  },
+  {
+   "min_id": "MIN-0419-07374",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le interesa el primer paso, pero quiere comprobar detalles; el mensaje es demasiado vago."
+  },
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Escéptica y poco abierta: el mensaje no da información concreta y no le motiva a probar."
+  },
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "No conecta con sus intereses y el mensaje no explica la app; probablemente lo lee y sigue."
+  },
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "La presión social pesa: quizá comente por apoyar al contacto, aunque su curiosidad es baja."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Como facilitador revisa qué aporta; baja afinidad y falta detalle para recomendar la app."
+  },
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curioso pero cauto: quiere entender el ejemplo antes de dar datos o pagar; el mensaje no lo aclara."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "La presión social y su interés por aprender la inclinan a comentar, aunque el precio y su ingreso la frenan."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le interesa el tema, pero su alta sensibilidad al precio la hace desconfiar de una app de pago; pide claridad."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-03481\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa aprender, pero el mensaje no explica nada; prefiere claridad antes de actuar.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.45,\"reason\":\"Le atrae el ahorro, pero desconfía: el mensaje no muestra cómo funciona ni qué datos pide.\"},{\"min_id\":\"MIN-0419-07374\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.35,\"reason\":\"Le interesa el primer paso, pero quiere comprobar detalles; el mensaje es demasiado vago.\"},{\"min_id\":\"MIN-0419-00261\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Escéptica y poco abierta: el mensaje no da información concreta y no le motiva a probar.\"},{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"No conecta con sus intereses y el mensaje no explica la app; probablemente lo lee y sigue.\"},{\"min_id\":\"MIN-0419-06876\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"La presión social pesa: quizá comente por apoyar al contacto, aunque su curiosidad es baja.\"},{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Como facilitador revisa qué aporta; baja afinidad y falta detalle para recomendar la app.\"},{\"min_id\":\"MIN-0419-07876\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curioso pero cauto: quiere entender el ejemplo antes de dar datos o pagar; el mensaje no lo aclara.\"},{\"min_id\":\"MIN-0419-02435\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"La presión social y su interés por aprender la inclinan a comentar, aunque el precio y su ingreso la frenan.\"},{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Le interesa el tema, pero su alta sensibilidad al precio la hace desconfiar de una app de pago; pide claridad.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5o79t_mf18x7",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2495,
+  "completion_tokens": 3261,
+  "total_tokens": 5756,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2602
+  }
+ }
+}

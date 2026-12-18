@@ -1,0 +1,32 @@
+{
+ "formato": "datos-pais-1",
+ "id": "mx-inegi-enigh-2022",
+ "pais": "México",
+ "fuente": "INEGI, Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2022. Comunicado de prensa núm. 420/23, 26 de julio de 2023, cuadro 6: «Ingreso corriente promedio trimestral por deciles de hogares, según año de levantamiento».",
+ "anio": 2022,
+ "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/ENIGH/ENIGH2022.pdf",
+ "url_programa": "https://www.inegi.org.mx/programas/enigh/nc/2022/",
+ "archivo_original": "boletin.pdf",
+ "sha256_original": "c4820e2cf820283683ced73940774aae1dcefe39f8954e478ba90b5be99c5cd5",
+ "unidad": "pesos de 2022 por hogar",
+ "periodo": "trimestral",
+ "meses_por_periodo": 3,
+ "medida": "ingreso corriente total por hogar (todos los integrantes, incluidos menores y transferencias)",
+ "tabla": {
+  "tipo": "deciles_promedio",
+  "deciles": [
+   13411,
+   22421,
+   29201,
+   35947,
+   43341,
+   51924,
+   62412,
+   76736,
+   100866,
+   200696
+  ],
+  "nacional": 63695
+ },
+ "notas": "Los deciles son grupos de hogares del mismo tamaño ordenados por ingreso. Los valores son el promedio de cada decil, no sus cortes. Para otro país u otra fuente: copia este archivo, cambia los campos y apunta reglas-0.4.json → datos_pais.archivo a él."
+}

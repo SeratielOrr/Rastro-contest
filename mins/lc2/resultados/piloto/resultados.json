@@ -1,0 +1,266 @@
+{
+ "protocolo": "lc2-v1.1",
+ "datos": {
+  "corrida": "mins/corridas-1.0/diez-mil/m2_anuncioA",
+  "mundo": "mins/corridas-1.0/bolsillo-10000",
+  "pack": "mins/lc2/pack/piloto",
+  "sha256": {
+   "decisiones": "0e1f7afc763b983dd24cda911c16b79521d0f5e3ec2e23e0e142ce778c1aaca1",
+   "difusion": "d92dfd24a346b1ff700690305e9899d224d97cd372bbc3717f915c9ee08ac759",
+   "trabajo": "b778fb78b85cccd34e521cb03d06fd1894a83480702fa11194271a5633eb1096"
+  }
+ },
+ "condiciones": {},
+ "tareas": {
+  "K0": {
+   "L": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     1652512
+    ],
+    "diferencias": [
+     null
+    ],
+    "total": null
+   }
+  },
+  "K1": {
+   "L": {
+    "repeticiones": 2,
+    "validas": 0,
+    "estados": [
+     "truncado",
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     846063,
+     null
+    ],
+    "est_tokens": [
+     827282,
+     476356
+    ],
+    "a_cita2": 0,
+    "b_mae": 0.5,
+    "hueco": 0,
+    "por_rep": [
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     },
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "R": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     30415
+    ],
+    "a_cita2": 0,
+    "b_mae": 0.5,
+    "hueco": 0,
+    "por_rep": [
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "R+": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     30416
+    ],
+    "a_cita2": 0,
+    "b_mae": 0.5,
+    "hueco": 0,
+    "por_rep": [
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "M": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     815
+    ],
+    "a_cita2": 0,
+    "b_mae": 0.5,
+    "hueco": 0,
+    "por_rep": [
+     {
+      "a": 0,
+      "b": 0.5,
+      "hueco": 0,
+      "invalidas": 0,
+      "inventadas": 0
+     }
+    ]
+   },
+   "_linea_base": {
+    "media_general": {
+     "valor": 0.271,
+     "mae": 0.07
+    },
+    "hueco_mas_comun": {
+     "valor": "promesa_exagerada",
+     "acierto": 0.5
+    }
+   }
+  },
+  "K2": {
+   "L": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     826491
+    ],
+    "exacta": 0,
+    "sufijo": 0,
+    "por_rep": [
+     0
+    ]
+   },
+   "R": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     30420
+    ],
+    "exacta": 0,
+    "sufijo": 0,
+    "por_rep": [
+     0
+    ]
+   }
+  },
+  "K3": {
+   "L": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     230281
+    ],
+    "recall": 0,
+    "precision": 0,
+    "precision_media_rep": 0,
+    "por_rep": [
+     {
+      "recall": 0,
+      "pares": 0,
+      "buenos": 0
+     }
+    ]
+   },
+   "R": {
+    "repeticiones": 1,
+    "validas": 0,
+    "estados": [
+     "sin_respuesta"
+    ],
+    "tokens_entrada": [
+     null
+    ],
+    "est_tokens": [
+     30495
+    ],
+    "recall": 0,
+    "precision": 0,
+    "precision_media_rep": 0,
+    "por_rep": [
+     {
+      "recall": 0,
+      "pares": 0,
+      "buenos": 0
+     }
+    ]
+   }
+  }
+ },
+ "umbrales": {
+  "K3": {
+   "comparacion": "R",
+   "pasa": false,
+   "ic": {
+    "dif": 0,
+    "ic95": [
+     0,
+     0
+    ]
+   }
+  },
+  "K0": {
+   "total": null,
+   "validas": 0,
+   "pasa": false
+  }
+ },
+ "nivel": {
+  "nivel": null,
+  "motivo": "K1-K3 not all measured",
+  "pasan": 0
+ }
+}

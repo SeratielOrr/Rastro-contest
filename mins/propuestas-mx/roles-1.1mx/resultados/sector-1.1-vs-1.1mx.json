@@ -1,0 +1,512 @@
+{
+ "total": {
+  "adopcion": {
+   "1.1": 28.2,
+   "1.1mx": 27.4,
+   "dif_pp": -0.8
+  },
+  "critica": {
+   "1.1": 33.5,
+   "1.1mx": 33.3,
+   "dif_pp": -0.2
+  },
+  "le_alcanza": {
+   "1.1": 73.1,
+   "1.1mx": 72.1,
+   "dif_pp": -1
+  },
+  "alcanzado": {
+   "1.1": 49,
+   "1.1mx": 49.3,
+   "dif_pp": 0.3
+  },
+  "recomienda": {
+   "1.1": 38.4,
+   "1.1mx": 38.2,
+   "dif_pp": -0.2
+  }
+ },
+ "hueco_principal": [
+  "promesa_exagerada",
+  "promesa_exagerada"
+ ],
+ "cambio_principal": [
+  "promesa_honesta",
+  "promesa_honesta"
+ ],
+ "dimensiones": {
+  "sector": {
+   "celdas": 21,
+   "max_abs_dif_pp": 16.4
+  },
+  "division": {
+   "celdas": 10,
+   "max_abs_dif_pp": 4.2
+  },
+  "posicion": {
+   "celdas": 6,
+   "max_abs_dif_pp": 2.5
+  },
+  "quintil": {
+   "celdas": 5,
+   "max_abs_dif_pp": 2.9
+  },
+  "lugar": {
+   "celdas": 4,
+   "max_abs_dif_pp": 1
+  },
+  "hogar": {
+   "celdas": 9,
+   "max_abs_dif_pp": 4.3
+  },
+  "colonia": {
+   "celdas": 2,
+   "max_abs_dif_pp": 1.1
+  },
+  "compra_linea": {
+   "celdas": 2,
+   "max_abs_dif_pp": 1.1
+  },
+  "zona": {
+   "celdas": 4,
+   "max_abs_dif_pp": 1.3
+  },
+  "medio": {
+   "celdas": 6,
+   "max_abs_dif_pp": 3.1
+  },
+  "caso_raro": {
+   "celdas": 3,
+   "max_abs_dif_pp": 6.6
+  },
+  "confia_mp": {
+   "celdas": 2,
+   "max_abs_dif_pp": 1.5
+  },
+  "oficio": {
+   "celdas": 36,
+   "max_abs_dif_pp": 11.3
+  }
+ },
+ "mayores": [
+  {
+   "dim": "oficio",
+   "celda": "Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos",
+   "n": 115,
+   "adop_11": 36,
+   "adop_mx": 27.4,
+   "dif": -8.6,
+   "alc_11": 85,
+   "alc_mx": 80,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "sector",
+   "celda": "Servicios profesionales, científicos y técnicos",
+   "n": 209,
+   "adop_11": 38.1,
+   "adop_mx": 30.9,
+   "dif": -7.2,
+   "alc_11": 92.8,
+   "alc_mx": 87.1,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "oficio",
+   "celda": "Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco",
+   "n": 168,
+   "adop_11": 27.1,
+   "adop_mx": 21.3,
+   "dif": -5.8,
+   "alc_11": 68.9,
+   "alc_mx": 64.4,
+   "hueco_11": "precio",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "oficio",
+   "celda": "Profesores de nivel básico",
+   "n": 142,
+   "adop_11": 42.5,
+   "adop_mx": 47.3,
+   "dif": 4.8,
+   "alc_11": 97.2,
+   "alc_mx": 98.7,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "hogar",
+   "celda": "companeros",
+   "n": 235,
+   "adop_11": 37.5,
+   "adop_mx": 41.8,
+   "dif": 4.3,
+   "alc_11": 83.8,
+   "alc_mx": 90.8,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "division",
+   "celda": "Funcionarios, directores y jefes",
+   "n": 185,
+   "adop_11": 30.1,
+   "adop_mx": 25.9,
+   "dif": -4.2,
+   "alc_11": 93.7,
+   "alc_mx": 91,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "sector",
+   "celda": "Servicios educativos",
+   "n": 290,
+   "adop_11": 34.3,
+   "adop_mx": 38.3,
+   "dif": 4,
+   "alc_11": 89.9,
+   "alc_mx": 92,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "sector",
+   "celda": "Hospedaje y preparación de alimentos",
+   "n": 478,
+   "adop_11": 28.9,
+   "adop_mx": 25.5,
+   "dif": -3.4,
+   "alc_11": 71.5,
+   "alc_mx": 68.4,
+   "hueco_11": "precio",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "sector",
+   "celda": "Servicios de apoyo a los negocios y desechos",
+   "n": 206,
+   "adop_11": 27.9,
+   "adop_mx": 31.3,
+   "dif": 3.4,
+   "alc_11": 75.2,
+   "alc_mx": 78,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "sector",
+   "celda": "Comercio al por mayor",
+   "n": 168,
+   "adop_11": 24.8,
+   "adop_mx": 28.2,
+   "dif": 3.4,
+   "alc_11": 77.5,
+   "alc_mx": 80.8,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "oficio",
+   "celda": "Trabajadores de apoyo en la industria",
+   "n": 173,
+   "adop_11": 29.5,
+   "adop_mx": 26.3,
+   "dif": -3.2,
+   "alc_11": 77.2,
+   "alc_mx": 75,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "medio",
+   "celda": "sin internet ni TV",
+   "n": 280,
+   "adop_11": 24.2,
+   "adop_mx": 21.1,
+   "dif": -3.1,
+   "alc_11": 65.8,
+   "alc_mx": 62.4,
+   "hueco_11": "precio",
+   "hueco_mx": "precio"
+  }
+ ],
+ "cambia_hueco": [
+  {
+   "dim": "sector",
+   "celda": "Industrias manufactureras",
+   "n": 1058,
+   "adop_11": 28.7,
+   "adop_mx": 27,
+   "dif": -1.7,
+   "alc_11": 79.2,
+   "alc_mx": 76.4,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "sector",
+   "celda": "Construcción",
+   "n": 522,
+   "adop_11": 24.4,
+   "adop_mx": 25.8,
+   "dif": 1.4,
+   "alc_11": 72.8,
+   "alc_mx": 71.3,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "sector",
+   "celda": "Servicios de apoyo a los negocios y desechos",
+   "n": 206,
+   "adop_11": 27.9,
+   "adop_mx": 31.3,
+   "dif": 3.4,
+   "alc_11": 75.2,
+   "alc_mx": 78,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "sector",
+   "celda": "Servicios de salud y asistencia social",
+   "n": 183,
+   "adop_11": 33.5,
+   "adop_mx": 33.7,
+   "dif": 0.2,
+   "alc_11": 86,
+   "alc_mx": 87.1,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "sector",
+   "celda": "Comercio al por mayor",
+   "n": 168,
+   "adop_11": 24.8,
+   "adop_mx": 28.2,
+   "dif": 3.4,
+   "alc_11": 77.5,
+   "alc_mx": 80.8,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "division",
+   "celda": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+   "n": 759,
+   "adop_11": 30.9,
+   "adop_mx": 28.9,
+   "dif": -2,
+   "alc_11": 79.7,
+   "alc_mx": 78,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "posicion",
+   "celda": "sin pago",
+   "n": 159,
+   "adop_11": 33.2,
+   "adop_mx": 30.7,
+   "dif": -2.5,
+   "alc_11": 69.7,
+   "alc_mx": 64.4,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "hogar",
+   "celda": "nuclear con menores",
+   "n": 4804,
+   "adop_11": 27.8,
+   "adop_mx": 25.6,
+   "dif": -2.2,
+   "alc_11": 71.9,
+   "alc_mx": 68.2,
+   "hueco_11": "sin_tiempo",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "colonia",
+   "celda": "insegura",
+   "n": 3525,
+   "adop_11": 26.4,
+   "adop_mx": 25.3,
+   "dif": -1.1,
+   "alc_11": 72,
+   "alc_mx": 70.8,
+   "hueco_11": "desconfianza_fraude",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "medio",
+   "celda": "usa Facebook (sin TikTok ni Instagram)",
+   "n": 3147,
+   "adop_11": 27.1,
+   "adop_mx": 26.1,
+   "dif": -1,
+   "alc_11": 72,
+   "alc_mx": 70.8,
+   "hueco_11": "precio",
+   "hueco_mx": "sin_tiempo"
+  },
+  {
+   "dim": "medio",
+   "celda": "sin internet, ve TV",
+   "n": 1856,
+   "adop_11": 22.4,
+   "adop_mx": 21.9,
+   "dif": -0.5,
+   "alc_11": 67.6,
+   "alc_mx": 66.7,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "medio",
+   "celda": "internet sin esas redes",
+   "n": 1111,
+   "adop_11": 25.6,
+   "adop_mx": 24.1,
+   "dif": -1.5,
+   "alc_11": 72.4,
+   "alc_mx": 70.1,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "precio"
+  },
+  {
+   "dim": "oficio",
+   "celda": "Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado",
+   "n": 175,
+   "adop_11": 21.4,
+   "adop_mx": 23.7,
+   "dif": 2.3,
+   "alc_11": 63.5,
+   "alc_mx": 71.3,
+   "hueco_11": "precio",
+   "hueco_mx": "promesa_exagerada"
+  },
+  {
+   "dim": "oficio",
+   "celda": "Auxiliares en administración, contabilidad y finanzas",
+   "n": 107,
+   "adop_11": 29.9,
+   "adop_mx": 31.7,
+   "dif": 1.8,
+   "alc_11": 91.1,
+   "alc_mx": 92.9,
+   "hueco_11": "promesa_exagerada",
+   "hueco_mx": "sin_tiempo"
+  }
+ ],
+ "por_papel_mx": {
+  "ambos": {
+   "n": 1761,
+   "adop_11": 20.9,
+   "adop_mx": 22.7,
+   "alcanza_11": 59.1,
+   "alcanza_mx": 65.1,
+   "hueco_precio_11": 33.8,
+   "hueco_precio_mx": 28.8
+  },
+  "cuida": {
+   "n": 1579,
+   "adop_11": 24.8,
+   "adop_mx": 22.9,
+   "alcanza_11": 68.8,
+   "alcanza_mx": 55.2,
+   "hueco_precio_11": 26.7,
+   "hueco_precio_mx": 39.3
+  },
+  "cuida_y_trabaja_poco": {
+   "n": 679,
+   "adop_11": 28.3,
+   "adop_mx": 28,
+   "alcanza_11": 76.9,
+   "alcanza_mx": 72.6,
+   "hueco_precio_11": 21.6,
+   "hueco_precio_mx": 27.5
+  },
+  "provee": {
+   "n": 2184,
+   "adop_11": 25.6,
+   "adop_mx": 23,
+   "alcanza_11": 69.6,
+   "alcanza_mx": 65.2,
+   "hueco_precio_11": 25.8,
+   "hueco_precio_mx": 28
+  },
+  "sin_empleo": {
+   "n": 74,
+   "adop_11": 29.4,
+   "adop_mx": 21.4,
+   "alcanza_11": 81.1,
+   "alcanza_mx": 62.2,
+   "hueco_precio_11": 16.2,
+   "hueco_precio_mx": 28.4
+  },
+  "sin_pareja": {
+   "n": 1633,
+   "adop_11": 35,
+   "adop_mx": 36,
+   "alcanza_11": 85.7,
+   "alcanza_mx": 88.1,
+   "hueco_precio_11": 17.4,
+   "hueco_precio_mx": 14.4
+  },
+  "trabaja": {
+   "n": 1045,
+   "adop_11": 28.9,
+   "adop_mx": 28.6,
+   "alcanza_11": 79.2,
+   "alcanza_mx": 83.6,
+   "hueco_precio_11": 17.1,
+   "hueco_precio_mx": 13.8
+  },
+  "trabaja_y_cuida": {
+   "n": 1045,
+   "adop_11": 28.4,
+   "adop_mx": 24.2,
+   "alcanza_11": 79.3,
+   "alcanza_mx": 83.8,
+   "hueco_precio_11": 17.4,
+   "hueco_precio_mx": 12.9
+  }
+ },
+ "por_sexo": {
+  "mujer": {
+   "n": 5267,
+   "adop_11": 27,
+   "adop_mx": 26,
+   "alcanza_11": 72.8,
+   "alcanza_mx": 70.8,
+   "hueco_precio_11": 24.1,
+   "hueco_precio_mx": 25.9
+  },
+  "hombre": {
+   "n": 4733,
+   "adop_11": 27.1,
+   "adop_mx": 26.2,
+   "alcanza_11": 73,
+   "alcanza_mx": 72.7,
+   "hueco_precio_11": 23.6,
+   "hueco_precio_mx": 23.2
+  }
+ },
+ "solo_cuida_11": {
+  "n": 1469,
+  "adop_11": 25.4,
+  "adop_mx": 24,
+  "alcanza_11": 67.9,
+  "alcanza_mx": 69.3,
+  "hueco_precio_11": 28.1,
+  "hueco_precio_mx": 26.3
+ },
+ "reaccion_cambia": 354,
+ "decision_cambia_05": 572
+}

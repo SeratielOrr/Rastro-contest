@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b6465e25f2c7237ccc6f40ba48ad8ced33fb8f4255167cd2f7ab2e7090e62877",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "g08",
+ "ids": [
+  "MIN-0419-00428",
+  "MIN-0419-09446",
+  "MIN-0419-08942",
+  "MIN-0419-05598",
+  "MIN-0419-02435",
+  "MIN-0419-03692",
+  "MIN-0419-04857",
+  "MIN-0419-07456",
+  "MIN-0419-02568",
+  "MIN-0419-09290"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "9427727309e8d209e12bab6f42857b6505c6e09637979ac67a1b663fa2e45fd6",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:51.107Z",
+   "segundos": 15.474,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2494,
+    "completion_tokens": 1921,
+    "total_tokens": 4415,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1075
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2494,
+  "completion_tokens": 1921,
+  "total_tokens": 4415,
+  "reasoning_tokens": 1075,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curioso pero poco abierto; el 'ahorro garantizado' le suena vago y 149 MXN casi agota su disponible. El presupuesto de ejemplo sí le interesa."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy escéptico y sensible al precio: cuestiona la promesa de 'ahorro garantizado' y la afinidad con la oferta es baja."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curiosidad mínima y baja afinidad con la oferta; el anuncio genérico no le aporta nada que valga revisar."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Escepticismo altísimo: desconfía de la promesa de ahorro garantizado. Valora la autonomía y querría ver ejemplos concretos."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Curiosidad baja pero buena apertura y afinidad; valora la claridad y el mensaje no se la da. Lee sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escepticismo total y fuerte sensibilidad al precio; la frase 'ahorro garantizado' le parece una exageración publicitaria."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptico, curioso bajo y afinidad media: duda de la promesa y de que valga 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Escéptico y poco curioso; el anuncio no explica nada. Preferiría una explicación breve y concreta antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Afinidad alta pero disponible de 150 MXN frente a 149 MXN de precio; duda y no actúa sin ver un ejemplo concreto."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Muy abierto y poco escéptico, pero la afinidad con la oferta y el precio moderan su entusiasmo; comenta con interés."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-00428\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Curioso pero poco abierto; el 'ahorro garantizado' le suena vago y 149 MXN casi agota su disponible. El presupuesto de ejemplo sí le interesa.\"}, {\"min_id\": \"MIN-0419-09446\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Muy escéptico y sensible al precio: cuestiona la promesa de 'ahorro garantizado' y la afinidad con la oferta es baja.\"}, {\"min_id\": \"MIN-0419-08942\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Curiosidad mínima y baja afinidad con la oferta; el anuncio genérico no le aporta nada que valga revisar.\"}, {\"min_id\": \"MIN-0419-05598\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.2, \"reason\": \"Escepticismo altísimo: desconfía de la promesa de ahorro garantizado. Valora la autonomía y querría ver ejemplos concretos.\"}, {\"min_id\": \"MIN-0419-02435\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.4, \"reason\": \"Curiosidad baja pero buena apertura y afinidad; valora la claridad y el mensaje no se la da. Lee sin actuar.\"}, {\"min_id\": \"MIN-0419-03692\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escepticismo total y fuerte sensibilidad al precio; la frase 'ahorro garantizado' le parece una exageración publicitaria.\"}, {\"min_id\": \"MIN-0419-04857\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Muy escéptico, curioso bajo y afinidad media: duda de la promesa y de que valga 149 MXN.\"}, {\"min_id\": \"MIN-0419-07456\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Escéptico y poco curioso; el anuncio no explica nada. Preferiría una explicación breve y concreta antes de probar.\"}, {\"min_id\": \"MIN-0419-02568\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.25, \"reason\": \"Afinidad alta pero disponible de 150 MXN frente a 149 MXN de precio; duda y no actúa sin ver un ejemplo concreto.\"}, {\"min_id\": \"MIN-0419-09290\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"Muy abierto y poco escéptico, pero la afinidad con la oferta y el precio moderan su entusiasmo; comenta con interés.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5lxbw_cgcg7y",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2494,
+  "completion_tokens": 1921,
+  "total_tokens": 4415,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1075
+  }
+ }
+}

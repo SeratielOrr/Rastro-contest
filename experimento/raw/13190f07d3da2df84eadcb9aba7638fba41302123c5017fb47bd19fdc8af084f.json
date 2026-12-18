@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "13190f07d3da2df84eadcb9aba7638fba41302123c5017fb47bd19fdc8af084f",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-04379",
+ "ids": [
+  "MIN-0419-04379"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "7b130fc9a74ab20af5e32a8618aed168d4eac5bf08d51a044b60428b7e4ba2fa",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:00.232Z",
+   "segundos": 12.287,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 665,
+    "completion_tokens": 981,
+    "total_tokens": 1646,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 902
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 665,
+  "completion_tokens": 981,
+  "total_tokens": 1646,
+  "reasoning_tokens": 902,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Curiosidad muy baja y el 'ahorro garantizado' le suena exagerado; valora privacidad y no presta atención al anuncio."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.12,\"reason\":\"Curiosidad muy baja y el 'ahorro garantizado' le suena exagerado; valora privacidad y no presta atención al anuncio.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5jhbf_0v2drq",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 665,
+  "completion_tokens": 981,
+  "total_tokens": 1646,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 902
+  }
+ }
+}

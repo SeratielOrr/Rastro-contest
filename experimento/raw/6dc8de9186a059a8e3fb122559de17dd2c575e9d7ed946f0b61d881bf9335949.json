@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "6dc8de9186a059a8e3fb122559de17dd2c575e9d7ed946f0b61d881bf9335949",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-00072",
+ "ids": [
+  "MIN-0419-00072"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "5fa54a22bb205e882f1e226adb66a860b50f777f4ad8e41d601b9cd696d38219",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "884c33ce34976c5eeea986bf9c1e8973c772bc10d28c4e830bed659702e552d0",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:26:48.926Z",
+   "segundos": 2.409,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 125,
+    "total_tokens": 725,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 59
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 600,
+  "completion_tokens": 125,
+  "total_tokens": 725,
+  "reasoning_tokens": 59,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Curiosidad baja (0.33) y se centra en su propio aprendizaje; prefiere comprobar detalles por su cuenta antes que atender una publicación de un contacto, así que no le presta atención.",
+ "texto": "{\"min_id\": \"MIN-0419-00072\", \"reason\": \"Curiosidad baja (0.33) y se centra en su propio aprendizaje; prefiere comprobar detalles por su cuenta antes que atender una publicación de un contacto, así que no le presta atención.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ygjj_shl4dm",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 600,
+  "completion_tokens": 125,
+  "total_tokens": 725,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 59
+  }
+ }
+}

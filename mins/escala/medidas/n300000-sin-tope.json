@@ -1,0 +1,374 @@
+{
+ "n": 300000,
+ "reglas": "1.1",
+ "sin_tope": true,
+ "max_old_space_MB": null,
+ "node": "v24.12.0",
+ "comando": "node mins/escala/probe.mjs --n 300000 --sin-tope",
+ "segundos_total": 7377.6,
+ "segundos_construccion": 5090.8,
+ "memoria_pico_MB": 3190,
+ "fallo": null,
+ "etapas": [
+  {
+   "id": "mundo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/mundo.mjs",
+   "segundos": 82.4,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 2089,
+   "heap_final_MB": 243,
+   "stderr": "",
+   "stdout": "mundo: 300000 Mins"
+  },
+  {
+   "id": "genotipo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/genotipo.mjs",
+   "segundos": 91.8,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 2725,
+   "heap_final_MB": 2401,
+   "stderr": "",
+   "stdout": "genotipo bolsillo-10000: 300000 · identidad ok"
+  },
+  {
+   "id": "hogares",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/hogares.mjs",
+   "segundos": 4027.1,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 1507,
+   "heap_final_MB": 819,
+   "stderr": "",
+   "stdout": "hogares: 152552 hogares, 3219 parejas del mismo sexo"
+  },
+  {
+   "id": "fenotipo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/fenotipo-hogar.mjs",
+   "segundos": 20.9,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 2417,
+   "heap_final_MB": 606,
+   "stderr": "",
+   "stdout": "fenotipo 0.3 bolsillo-10000: 300000"
+  },
+  {
+   "id": "grupos",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/grupos.mjs",
+   "segundos": 26.4,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 2118,
+   "heap_final_MB": 1783,
+   "stderr": "",
+   "stdout": "grupos: 19062 grupos, 1196485 aristas de grupo"
+  },
+  {
+   "id": "zona",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/zona.mjs",
+   "segundos": 16.6,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 1736,
+   "heap_final_MB": 246,
+   "stderr": "",
+   "stdout": "zona: {\"mins\":300000,\"cuadras\":58395,\"por_zona\":{\"2_medio_bajo\":132471,\"4_alto\":50800,\"3_medio_alto\":69922,\"1_bajo\":46807},\"casos_raros\":{\"ninguno\":298098,\"pobre_en_zona_alta\":457,\"rico_en_zona_baja\":1445},\"usa_internet\":237719}"
+  },
+  {
+   "id": "trabajo",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/trabajo.mjs",
+   "segundos": 825.6,
+   "salida": 0,
+   "senal": null,
+   "memoria_pico_MB": 3190,
+   "heap_final_MB": 10,
+   "stderr": "",
+   "stdout": "trabajo: 300000 Mins, 42635 centros, 1304 escuelas, aristas {\"jefe\":34693,\"trabajo\":351389,\"comercio\":305100,\"salud\":152550,\"escuela\":329077}"
+  },
+  {
+   "id": "medir-07",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/medir-07.mjs",
+   "segundos": 13.4,
+   "salida": 4294967295,
+   "senal": null,
+   "memoria_pico_MB": null,
+   "heap_final_MB": null,
+   "stderr": "",
+   "stdout": ""
+  },
+  {
+   "id": "medir-10",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/medir-10.mjs",
+   "segundos": 2224.1,
+   "salida": 1,
+   "senal": null,
+   "memoria_pico_MB": 4241,
+   "heap_final_MB": 285,
+   "stderr": "",
+   "stdout": "ok  parte que siente insegura su colonia = ENVIPE 2026 por lugar ±4 puntos · cdmx 43.6 (ENVIPE 45.1); ciudad_grande 37.3 (ENVIPE 39); ciudad_chica 35.2 (ENVIPE 34.3); rural 25.7 (ENVIPE 26.4)\nok  colonia segura → insegura → sube la parte que dejó de comprar en línea · segura 21.2 %, insegura 31.9 % (ENVIPE nacional 21.1 y 30.7)\nok  hábitos por miedo (comprar en línea, salir de noche, efectivo) = E"
+  },
+  {
+   "id": "medir-11",
+   "comando": "MINS_REGLAS=1.1 node --import mins/escala/medidor.mjs mins/scripts/medir-11.mjs",
+   "segundos": 42,
+   "salida": 1,
+   "senal": null,
+   "memoria_pico_MB": 2594,
+   "heap_final_MB": 2109,
+   "stderr": "",
+   "stdout": "ok  colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins) · 14 celdas; la más lejana ciudad_chica 1_bajo a 2.8 puntos\nok  colonia insegura por lugar sigue = ENVIPE ±4 puntos (como en 1.0) · cdmx 43.6; ciudad_grande 37.3; ciudad_chica 35.2; rural 25.7\nok  zona baja → alta: sube la confianza en vecinos y baja la confianza en el Ministerio Público ("
+  }
+ ],
+ "bytes_jsonl": 1656814004,
+ "archivos": [
+  {
+   "archivo": "bolsillo-10000/conexiones.jsonl",
+   "bytes": 122879740,
+   "sha256": "e6448ef86615691342bdc9dfba4fb8cd3c8566cc960cb83a51a2949404118a1f"
+  },
+  {
+   "archivo": "bolsillo-10000/fenotipos.jsonl",
+   "bytes": 290611917,
+   "sha256": "9796302f3ff3590576430512d1c2c5d487b078cc4658a8ef9a0baab7e9ce9487"
+  },
+  {
+   "archivo": "bolsillo-10000/genotipos.jsonl",
+   "bytes": 296141473,
+   "sha256": "179d8fdfaae1356587dbb6c1c1ba7d6754ca677730f652e3041384a59417f0ca"
+  },
+  {
+   "archivo": "bolsillo-10000/grupos.jsonl",
+   "bytes": 128608272,
+   "sha256": "938db93f376935c5e23350455b872dc9f1a0577eb3a6194d35b60191da77e15d"
+  },
+  {
+   "archivo": "bolsillo-10000/hogares.jsonl",
+   "bytes": 118262416,
+   "sha256": "065b7a0721363df10340d27e639b1f82ccf4d0e6b66fe8116f0a731a5e2a982c"
+  },
+  {
+   "archivo": "bolsillo-10000/manifiesto.json",
+   "bytes": 619,
+   "sha256": "812d1e84622f3811d0859e8ca0c729aaf918c491222996fe453dce7451336c17"
+  },
+  {
+   "archivo": "bolsillo-10000/trabajo-resumen.json",
+   "bytes": 175,
+   "sha256": "6efc0f39422d1b75b0a262b4bda0f87aeb95a4ce58e067a14a59553fb6a720d3"
+  },
+  {
+   "archivo": "bolsillo-10000/trabajo.jsonl",
+   "bytes": 328560107,
+   "sha256": "11e6a11583f609b12e89052b72381ffc5b8f9b32457d58e8d0c47ea346d89c00"
+  },
+  {
+   "archivo": "bolsillo-10000/zona-resumen.json",
+   "bytes": 271,
+   "sha256": "b25bd961a594448cacb610f2c49f37df1a4f852ec8bb97a9ba78f75517267c27"
+  },
+  {
+   "archivo": "bolsillo-10000/zona.jsonl",
+   "bytes": 119985157,
+   "sha256": "da8a66bedf3294a7d9b6a8470558c8755f4912a740bc90c9a487e67a4dab4b74"
+  },
+  {
+   "archivo": "identidad.json",
+   "bytes": 256,
+   "sha256": "3706b5a579bdd5d45f8df469ff66991d81e9e7575ba8cc6fefb1f456436b7b2c"
+  },
+  {
+   "archivo": "medir-10.json",
+   "bytes": 3106,
+   "sha256": "17459f0f1d48c8105ca15786ab5357d924f1bfbd6c3017cf0738692094f91e89"
+  },
+  {
+   "archivo": "medir-11.json",
+   "bytes": 2240,
+   "sha256": "3b04cdb2ad0059e9743121819adb7403268045b309cc8042abf8e10ba806f1ff"
+  },
+  {
+   "archivo": "muestra-100/genotipos.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "archivo": "mundo/manifiesto.json",
+   "bytes": 327,
+   "sha256": "013fe499958dcdf58159ddde12abef9df3ed0af63d345365516e6c3e83addaa7"
+  },
+  {
+   "archivo": "mundo/mundo.jsonl",
+   "bytes": 251764922,
+   "sha256": "58f9609a538ffd7b72d7763c9e82b23dcb2a30def0ec81b9a4bfefdf39b5631e"
+  },
+  {
+   "archivo": "peso-edad.json",
+   "bytes": 1361,
+   "sha256": "83fe760e0fa6493abc19efe4002ef3a937fb21b584dccf033ef2bd31ec8dd76a"
+  }
+ ],
+ "pruebas": {
+  "medir-10": [
+   {
+    "nombre": "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)",
+    "pasa": false,
+    "detalle": "genotipos.jsonl DISTINTO, fenotipos.jsonl DISTINTO, hogares.jsonl DISTINTO, grupos.jsonl DISTINTO"
+   },
+   {
+    "nombre": "posición de los ocupados con pago = ENIGH 2024 (fuente de la ocupación de los Mins) ±5 puntos",
+    "pasa": true,
+    "detalle": "asalariado 76.1 (ENIGH 77, ENOE 68.4); empleador 9.3 (ENIGH 8.9, ENOE 6.2); por_su_cuenta 14.7 (ENIGH 13.8, ENOE 22.2); sin pago 2.5 de todos los ocupados (ENOE 3.2)"
+   },
+   {
+    "nombre": "ningún Min gana (ingreso equivalente ENOE) más que el tope p99 de su oficio",
+    "pasa": true,
+    "detalle": "0 de 188687 sobre el tope; marcados «sobre el tope»: 0"
+   },
+   {
+    "nombre": "ingreso del Min más alto → mediana de su oficio más alta (ρ > 0.3)",
+    "pasa": true,
+    "detalle": "ρ de Spearman = 0.688"
+   },
+   {
+    "nombre": "ejemplo de Alan: ningún trabajador de limpieza (SINCO 962) está en el 1 % de ingreso de los Mins",
+    "pasa": true,
+    "detalle": "5196 Mins de limpieza; el que más gana: 45,299 MXN; tope ENOE del oficio (asalariado): 23,005"
+   },
+   {
+    "nombre": "reparto por sector = ENOE ±3 puntos en cada sector",
+    "pasa": true,
+    "detalle": "peor: Otros servicios (excepto gobierno) 12 (ENOE 9.6); Comercio al por menor 14.6 (ENOE 16.9); Agricultura, ganadería, forestal, pesca y caza 11.5 (ENOE 10.4)"
+   },
+   {
+    "nombre": "Mins por estado dentro de cada lugar = Censo 2020 (error absoluto medio < 1 punto)",
+    "pasa": true,
+    "detalle": "error medio 0.05 puntos; 32 estados con Mins: 32"
+   },
+   {
+    "nombre": "parte que siente insegura su colonia = ENVIPE 2026 por lugar ±4 puntos",
+    "pasa": true,
+    "detalle": "cdmx 43.6 (ENVIPE 45.1); ciudad_grande 37.3 (ENVIPE 39); ciudad_chica 35.2 (ENVIPE 34.3); rural 25.7 (ENVIPE 26.4)"
+   },
+   {
+    "nombre": "colonia segura → insegura → sube la parte que dejó de comprar en línea",
+    "pasa": true,
+    "detalle": "segura 21.2 %, insegura 31.9 % (ENVIPE nacional 21.1 y 30.7)"
+   },
+   {
+    "nombre": "hábitos por miedo (comprar en línea, salir de noche, efectivo) = ENVIPE 2026 nacional ±3 puntos (sin peso por edad)",
+    "pasa": true,
+    "detalle": "dejo_comprar_en_linea 25 (ENVIPE 24.6); dejo_salir_noche 44 (ENVIPE 44.7); dejo_efectivo 42.5 (ENVIPE 43.1)"
+   },
+   {
+    "nombre": "todo asalariado está en un centro; todo hogar con menores en una escuela si hay maestros en su lugar; todo hogar tiene tienda",
+    "pasa": true,
+    "detalle": "asalariados sin centro 0; hogares con menores sin escuela 0; sin tienda 0; centros 42635, escuelas 1304"
+   },
+   {
+    "nombre": "con las capas de trabajo, escuela y comercio → suben los contactos por Min frente a 0.9",
+    "pasa": true,
+    "detalle": "aristas 0.9 (hogar y grupo): 1572649; nuevas 1.0: 1172809 (jefe 34693, trabajo 351389, comercio 305100, salud 152550, escuela 329077); contactos por Min: 157.26 → 391.83"
+   },
+   {
+    "nombre": "la capa 1.0 es determinista (dos construcciones, mismo sha256)",
+    "pasa": true,
+    "detalle": "3b796b25dd33839d"
+   }
+  ],
+  "medir-11": [
+   {
+    "nombre": "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+    "pasa": false,
+    "detalle": "genotipos.jsonl DISTINTO, fenotipos.jsonl DISTINTO, hogares.jsonl DISTINTO, grupos.jsonl DISTINTO, conexiones.jsonl DISTINTO"
+   },
+   {
+    "nombre": "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+    "pasa": true,
+    "detalle": "error medio 2.2 puntos en 48 celdas"
+   },
+   {
+    "nombre": "decil más alto → zona más alta (ρ de Spearman > 0.3)",
+    "pasa": true,
+    "detalle": "ρ = 0.413 (hogares)"
+   },
+   {
+    "nombre": "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)",
+    "pasa": false,
+    "detalle": "rico en zona baja: 549 hogares de 152552 (ENIGH 0.3 % → esperado 407.3, IC [367.8, 446.8]); pobre en zona alta: 347 (ENIGH 0.2 % → 259.3, IC [227.8, 290.9])"
+   },
+   {
+    "nombre": "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+    "pasa": true,
+    "detalle": "14 celdas; la más lejana ciudad_chica 1_bajo a 2.8 puntos"
+   },
+   {
+    "nombre": "colonia insegura por lugar sigue = ENVIPE ±4 puntos (como en 1.0)",
+    "pasa": true,
+    "detalle": "cdmx 43.6; ciudad_grande 37.3; ciudad_chica 35.2; rural 25.7"
+   },
+   {
+    "nombre": "zona baja → alta: sube la confianza en vecinos y baja la confianza en el Ministerio Público (ENVIPE: 61.5 → 77.3 y 70.6 → 47.8)",
+    "pasa": true,
+    "detalle": "vecinos 61 → 79.5; Ministerio Público 71.6 → 49.9"
+   },
+   {
+    "nombre": "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)",
+    "pasa": true,
+    "detalle": "error medio 0.4 puntos en 96 celdas; la más lejana 4_alto 18-29 youtube a 2.4"
+   },
+   {
+    "nombre": "más edad → menos TikTok; zona más alta → más Instagram y más internet (ENDUTIH)",
+    "pasa": true,
+    "detalle": "TikTok por edad 37.4 / 17.9 / 3.3; Instagram por zona 10.6 / 20.1 / 32.4 / 45; internet por zona 60.1 / 77.1 / 86 / 93.1"
+   },
+   {
+    "nombre": "la capa 1.1 es determinista (dos construcciones, mismo sha256)",
+    "pasa": true,
+    "detalle": "4fdbff8ecbb0fb5b"
+   }
+  ]
+ },
+ "celdas_raras": {
+  "mins": 300000,
+  "maestros": 5209,
+  "medicos": 2286,
+  "en_farmacia": 805,
+  "mins_rico_en_zona_baja": 1445,
+  "mins_pobre_en_zona_alta": 457,
+  "celdas": {
+   "oficio": {
+    "celdas": 147,
+    "con_n_30": 134,
+    "con_n_100": 117
+   },
+   "oficio_lugar": {
+    "celdas": 553,
+    "con_n_30": 400,
+    "con_n_100": 256
+   },
+   "oficio_lugar_zona": {
+    "celdas": 1939,
+    "con_n_30": 817,
+    "con_n_100": 402
+   },
+   "estado": {
+    "celdas": 32,
+    "con_n_30": 32,
+    "con_n_100": 32
+   },
+   "estado_lugar": {
+    "celdas": 93,
+    "con_n_30": 93,
+    "con_n_100": 93
+   },
+   "sector_lugar": {
+    "celdas": 80,
+    "con_n_30": 79,
+    "con_n_100": 72
+   }
+  }
+ },
+ "igual_al_repo": null
+}

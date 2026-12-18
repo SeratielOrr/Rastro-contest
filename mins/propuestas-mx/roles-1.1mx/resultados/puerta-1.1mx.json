@@ -1,0 +1,121 @@
+{
+ "umbrales": "protocolo.json → reglas_11 (iguales a reglas_10): N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0",
+ "puerta": {
+  "1.1|original": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.957,
+   "N6": 0,
+   "M4c": 0.786,
+   "umbral": 0.73,
+   "K": 1,
+   "A": 76,
+   "CA": 0.77,
+   "indice": 0.645,
+   "CA_menos_indice_ic95": [
+    0.079,
+    0.173
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  },
+  "1.1|replica": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.919,
+   "N6": 0,
+   "M4c": 0.683,
+   "umbral": 0.656,
+   "K": 1,
+   "A": 76,
+   "CA": 0.777,
+   "indice": 0.59,
+   "CA_menos_indice_ic95": [
+    0.122,
+    0.248
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  },
+  "1.1mx|original": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.927,
+   "N6": 0,
+   "M4c": 0.703,
+   "umbral": 0.648,
+   "K": 1,
+   "A": 73,
+   "CA": 0.75,
+   "indice": 0.604,
+   "CA_menos_indice_ic95": [
+    0.092,
+    0.214
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  },
+  "1.1mx|replica": {
+   "N1_S": "12 de 12",
+   "N1_falla": [],
+   "F1": false,
+   "N4": 1.875,
+   "N6": 0,
+   "M4c": 0.696,
+   "umbral": 0.683,
+   "K": 1,
+   "A": 73,
+   "CA": 0.794,
+   "indice": 0.61,
+   "CA_menos_indice_ic95": [
+    0.111,
+    0.262
+   ],
+   "pasa_por_metrica": {
+    "N1": true,
+    "N4": true,
+    "N6": true,
+    "M4c": true,
+    "CA": true
+   },
+   "pasa": true
+  }
+ },
+ "reacciones": {
+  "original": {
+   "mins": 100,
+   "reaccion_cambia": 6,
+   "intencion_mueve_media": 0.06685761869820453,
+   "snap_mueve_media": 0.03274354739114642
+  },
+  "replica": {
+   "mins": 100,
+   "reaccion_cambia": 6,
+   "intencion_mueve_media": 0.05024852686240336,
+   "snap_mueve_media": 0.028744706120342016
+  }
+ },
+ "llamadas": null,
+ "pasa_1_1mx": true
+}

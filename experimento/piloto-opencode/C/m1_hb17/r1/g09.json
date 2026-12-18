@@ -1,0 +1,129 @@
+{
+ "forma": "C",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g09",
+ "ids": [
+  "MIN-0419-09465",
+  "MIN-0419-08942",
+  "MIN-0419-08194",
+  "MIN-0419-09815",
+  "MIN-0419-09042",
+  "MIN-0419-09446",
+  "MIN-0419-08626",
+  "MIN-0419-09459",
+  "MIN-0419-09209",
+  "MIN-0419-08899"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "bfeeaead9a5997ff6bca05740091515620c9ee98f127df90bb4f7afd6dd6c9d4",
+ "bytes_prompt": 7600,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 71.079,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 2587,
+    "output": 785,
+    "reasoning": 6115,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0037151,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-09465\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Le interesa evaluar herramientas y el precio no le pesa, pero la publicación no explica nada y prefiere no interactuar.\"}, {\"min_id\": \"MIN-0419-08942\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"Su alta apertura y presión social lo llevan a mostrar interés, aunque la baja curiosidad y el precio lo frenan.\"}, {\"min_id\": \"MIN-0419-08194\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"La curiosidad lo atrae al ejemplo gratuito, pero su bajo ingreso, la pereza y el precio lo dejan solo mirando.\"}, {\"min_id\": \"MIN-0419-09815\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.08, \"reason\": \"Con escepticismo alto y curiosidad baja, duda de lo que ofrece el ejemplo y lo cuestiona sin comprometerse.\"}, {\"min_id\": \"MIN-0419-09042\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.05, \"reason\": \"Escepticismo muy alto: desconfía del ejemplo y del precio; su presión social lo lleva a comentarlo en contra.\"}, {\"min_id\": \"MIN-0419-09446\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.18, \"reason\": \"Le da curiosidad y apertura, pero su fuerte escepticismo y su nula presión social lo dejan leyendo sin actuar.\"}, {\"min_id\": \"MIN-0419-08626\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.12, \"reason\": \"Apertura moderada, pero baja curiosidad y poco ingreso disponible: lo lee y sigue de largo sin interactuar.\"}, {\"min_id\": \"MIN-0419-09459\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Poca curiosidad y apertura, sin presión social; aunque tiene ingresos, el precio le desanima y pasa de largo.\"}, {\"min_id\": \"MIN-0419-09209\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.15, \"reason\": \"Le parece útil y comenta a favor, pero su altísima sensibilidad al precio la frena antes de probar.\"}, {\"min_id\": \"MIN-0419-08899\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.07, \"reason\": \"Curiosidad alta, pero apertura mínima y escepticismo fuerte: duda del ejemplo y de lo que costará después.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le interesa evaluar herramientas y el precio no le pesa, pero la publicación no explica nada y prefiere no interactuar."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Su alta apertura y presión social lo llevan a mostrar interés, aunque la baja curiosidad y el precio lo frenan."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "La curiosidad lo atrae al ejemplo gratuito, pero su bajo ingreso, la pereza y el precio lo dejan solo mirando."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Con escepticismo alto y curiosidad baja, duda de lo que ofrece el ejemplo y lo cuestiona sin comprometerse."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Escepticismo muy alto: desconfía del ejemplo y del precio; su presión social lo lleva a comentarlo en contra."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.18,
+   "reason": "Le da curiosidad y apertura, pero su fuerte escepticismo y su nula presión social lo dejan leyendo sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-08626",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Apertura moderada, pero baja curiosidad y poco ingreso disponible: lo lee y sigue de largo sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-09459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Poca curiosidad y apertura, sin presión social; aunque tiene ingresos, el precio le desanima y pasa de largo."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.15,
+   "reason": "Le parece útil y comenta a favor, pero su altísima sensibilidad al precio la frena antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.07,
+   "reason": "Curiosidad alta, pero apertura mínima y escepticismo fuerte: duda del ejemplo y de lo que costará después."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

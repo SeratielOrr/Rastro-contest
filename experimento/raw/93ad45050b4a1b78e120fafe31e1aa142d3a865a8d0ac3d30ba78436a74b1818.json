@@ -1,0 +1,89 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "93ad45050b4a1b78e120fafe31e1aa142d3a865a8d0ac3d30ba78436a74b1818",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-05857",
+ "ids": [
+  "MIN-0419-05857"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "caf3390e06b2b8d2a1644f783f7d015cffb13f7def2028b9e42fd9ebc0803fc4",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:56.928Z",
+   "segundos": 3.247,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 257,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 171
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 656,
+  "completion_tokens": 257,
+  "total_tokens": 913,
+  "reasoning_tokens": 171,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Le atrae el primer paso sencillo y el presupuesto de ejemplo; el precio le queda accesible, aunque el 'ahorro garantizado' le suena exagerado."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-05857\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.62,\"reason\":\"Le atrae el primer paso sencillo y el presupuesto de ejemplo; el precio le queda accesible, aunque el 'ahorro garantizado' le suena exagerado.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5lsdx_42qgtj",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 656,
+  "completion_tokens": 257,
+  "total_tokens": 913,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 171
+  }
+ }
+}

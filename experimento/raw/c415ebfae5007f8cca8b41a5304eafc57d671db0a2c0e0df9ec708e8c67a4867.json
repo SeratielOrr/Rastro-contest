@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "c415ebfae5007f8cca8b41a5304eafc57d671db0a2c0e0df9ec708e8c67a4867",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 3,
+ "llamada": "g08",
+ "ids": [
+  "MIN-0419-00428",
+  "MIN-0419-09446",
+  "MIN-0419-08942",
+  "MIN-0419-05598",
+  "MIN-0419-02435",
+  "MIN-0419-03692",
+  "MIN-0419-04857",
+  "MIN-0419-07456",
+  "MIN-0419-02568",
+  "MIN-0419-09290"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "9427727309e8d209e12bab6f42857b6505c6e09637979ac67a1b663fa2e45fd6",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:45.882Z",
+   "segundos": 27.779,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2494,
+    "completion_tokens": 3096,
+    "total_tokens": 5590,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2272
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2494,
+  "completion_tokens": 3096,
+  "total_tokens": 5590,
+  "reasoning_tokens": 2272,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le atrae aprender, pero 'ahorro garantizado' le suena exagerado; querría ver el presupuesto de ejemplo antes de confiar."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Escéptico y crítico: 'garantizado' no le convence; revisaría la app, pero el precio y la poca afinidad lo frenan."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Ve el anuncio, pero su curiosidad es baja y la oferta no le resulta relevante; no interactúa."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le interesa aprender, pero desconfía de 'garantizado'; pediría el ejemplo concreto y detalles antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Valora la claridad y puede permitirse 149 MXN; probar un presupuesto de ejemplo le parece un primer paso sencillo."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.1,
+   "reason": "Muy escéptico y sensible al precio: 'garantizado' le parece una promesa vacía; no probaría sin ver datos claros."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Desconfía casi por completo; el eslogan 'garantizado' y la falta de detalles lo llevan a criticar, no a probar."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le gustaría una explicación breve; el anuncio promete de más y no muestra cómo funciona, así que duda."
+  },
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le interesa el ahorro, pero con 150 MXN disponibles prefiere no comprometerse; lee el anuncio sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Abierto y curioso, comparte herramientas que parecen útiles; aunque el precio lo frena, el ejemplo gratuito le da algo que enseñar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-00428\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.35, \"reason\": \"Le atrae aprender, pero 'ahorro garantizado' le suena exagerado; querría ver el presupuesto de ejemplo antes de confiar.\"}, {\"min_id\": \"MIN-0419-09446\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.2, \"reason\": \"Escéptico y crítico: 'garantizado' no le convence; revisaría la app, pero el precio y la poca afinidad lo frenan.\"}, {\"min_id\": \"MIN-0419-08942\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.15, \"reason\": \"Ve el anuncio, pero su curiosidad es baja y la oferta no le resulta relevante; no interactúa.\"}, {\"min_id\": \"MIN-0419-05598\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.3, \"reason\": \"Le interesa aprender, pero desconfía de 'garantizado'; pediría el ejemplo concreto y detalles antes de probar.\"}, {\"min_id\": \"MIN-0419-02435\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Valora la claridad y puede permitirse 149 MXN; probar un presupuesto de ejemplo le parece un primer paso sencillo.\"}, {\"min_id\": \"MIN-0419-03692\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -2, \"intent\": 0.1, \"reason\": \"Muy escéptico y sensible al precio: 'garantizado' le parece una promesa vacía; no probaría sin ver datos claros.\"}, {\"min_id\": \"MIN-0419-04857\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -2, \"intent\": 0.05, \"reason\": \"Desconfía casi por completo; el eslogan 'garantizado' y la falta de detalles lo llevan a criticar, no a probar.\"}, {\"min_id\": \"MIN-0419-07456\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Le gustaría una explicación breve; el anuncio promete de más y no muestra cómo funciona, así que duda.\"}, {\"min_id\": \"MIN-0419-02568\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.25, \"reason\": \"Le interesa el ahorro, pero con 150 MXN disponibles prefiere no comprometerse; lee el anuncio sin interactuar.\"}, {\"min_id\": \"MIN-0419-09290\", \"reaction\": \"share\", \"would_share\": true, \"sentiment\": 1, \"intent\": 0.3, \"reason\": \"Abierto y curioso, comparte herramientas que parecen útiles; aunque el precio lo frena, el ejemplo gratuito le da algo que enseñar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5one1_7amaae",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2494,
+  "completion_tokens": 3096,
+  "total_tokens": 5590,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2272
+  }
+ }
+}

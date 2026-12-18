@@ -1,0 +1,21 @@
+{
+  "titular": "Sí importa cómo se pregunta. Con el mismo modelo, cambiar cuántos Mins van por llamada (A, B, C) mueve el reparto de reacciones más que el ruido, aunque la fidelidad a la ficha no cambia. Solo Snap (E) es barato y muy fiel a la ficha, pero sin texto y con mucho ruido entre corridas. El fenotipo previo (D) aplana a los Mins.",
+  "puntos": [
+    "A, B y C dan resultados distintos más allá del ruido. Al juntar Mins en una llamada, más Mins comparten o ignoran y menos comentan con crítica, y sube la variedad de reacciones (entropía de A 1.54 bits; B 1.90; C 2.04).",
+    "La fidelidad a la ficha es igual en A, B y C: la correlación entre el índice de la ficha y la intención es 0.64–0.69, y las tres respetan los 6 signos esperados. La diferencia entre ellas no se distingue del ruido.",
+    "El ruido de base existe: la misma forma corrida dos veces repite la reacción del Min en el 72 % de los casos en A, el 64 % en B y el 53 % en C.",
+    "En B, los Mins del final de la lista reciben razones más cortas (correlación −0.36 entre posición y palabras de la razón; p < 0.001). La reacción no depende de la posición. En C, que un Min caiga en un grupo u otro sí cambia su respuesta: con los mismos grupos coincide en el 68 % de los casos y con grupos nuevos en el 53 %.",
+    "Solo Snap (E) es el más fiel a la ficha (ρ 0.87), barato y rápido (1.6 s por Min, 0 tokens de Savant), y con 0 fallos de formato. Pero no da texto y su reacción muestreada cambia mucho entre corridas: el mismo Min coincide consigo mismo solo el 38 % de las veces.",
+    "El fenotipo previo (D) empeora todo: el 82 % de los Mins quedan en «lee sin reaccionar», la entropía baja a 0.90 bits, aparecen contradicciones con la ficha y anticipa lo que haría A peor que el simple reparto de A (BSS −0.88).",
+    "Costo con la tarifa posterior a la promoción, por 600 respuestas: A 0.16 USD, C 0.10, D 0.07, B 0.06 y E 0 USD de Savant (Snap sin tarifa publicada). Por Min, B es la más barata en tokens (357) y A la más cara (1 118)."
+  ],
+  "recomendacion": "Para Rastro, separar la decisión del texto, pero sin el fenotipo. Las decisiones, con Snap directo sobre ficha y mensaje (E): es la forma más fiel a la ficha y la más barata. Conviene usar sus probabilidades completas y no una sola reacción sorteada, porque el sorteo es ruidoso. Savant en lotes de unos 10 (C), cuando hagan falta voces y razones: es la más variada y gasta la mitad de tokens por Min que A. Hay que mezclar los grupos y no leer un Min de forma aislada. Seguridad media: las diferencias medidas son claras, pero esto no dice cuál se parece más a personas reales.",
+  "limites": [
+    "Esto mide qué hace el modelo, no a personas. Saber qué forma se parece más a gente real exige voluntarios, como plantea la tarea C24.",
+    "SubQ no respeta la semilla. En el ensayo, dos llamadas idénticas con seed 235100 y temperature 1 dieron reacciones distintas (experimento/ensayo.json). La reproducibilidad descansa en las respuestas crudas guardadas y en la caché por huella: node experimento/harness.mjs --sin-red rehace numeros.json idéntico.",
+    "Snap es determinista ante la misma entrada. En D y E la variación entre corridas viene solo del sorteo con semilla, así que su «ruido» no es comparable 1 a 1 con el de Savant.",
+    "En la comparación A–E cambian dos cosas a la vez: el modelo y que E no escribe texto.",
+    "100 Mins, 3 mensajes y 2 corridas. Diferencias menores de unos 0.10 en las métricas no se pueden detectar.",
+    "El índice de fidelidad a la ficha mide coherencia, no realismo: un valor muy alto también puede indicar Mins mecánicos."
+  ]
+}

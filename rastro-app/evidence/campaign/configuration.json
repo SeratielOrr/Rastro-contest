@@ -1,0 +1,114 @@
+{
+  "version": "camp-1",
+  "topics": [
+    "aprendizaje",
+    "ahorro",
+    "hábitos"
+  ],
+  "ageFocus": [
+    18,
+    90
+  ],
+  "name": "Bolsillo",
+  "brief": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+  "goal": "engagement",
+  "start": "2026-12-14",
+  "days": 14,
+  "population": 10000,
+  "seed": 419,
+  "bridges": true,
+  "coverage": 60,
+  "priceMXN": 149,
+  "signalMode": "auto",
+  "signals": {
+    "A": {
+      "clarity": 80,
+      "proof": 10,
+      "pressure": 90
+    },
+    "B": {
+      "clarity": 80,
+      "proof": 85,
+      "pressure": 10
+    }
+  },
+  "delivery": "budget",
+  "budgetMXN": 12000,
+  "unitCostMXN": 2,
+  "cta": "Probar un presupuesto de ejemplo",
+  "headlines": {
+    "A": "¡Controla tus gastos ahora! Ahorro garantizado.",
+    "B": "Prueba un plan de ahorro de 7 días con tus gastos."
+  },
+  "promise": "Aprende a organizar tu dinero con un plan semanal de ahorro.",
+  "mode": "auto",
+  "scoring": "auto",
+  "segments": [
+    {
+      "id": "fest",
+      "minAge": 18,
+      "maxAge": 75,
+      "interests": [
+        "aprendizaje",
+        "ahorro",
+        "hábitos",
+        "viajes"
+      ],
+      "openness": 70,
+      "income": 18000,
+      "margin": 5,
+      "name": "Aprendices activos",
+      "description": "Ya buscan una forma de aprender y practicar.",
+      "fit": 80,
+      "weight": 40,
+      "count": 4000,
+      "direct": 2400
+    },
+    {
+      "id": "foto",
+      "minAge": 18,
+      "maxAge": 75,
+      "interests": [
+        "aprendizaje",
+        "ahorro",
+        "viajes",
+        "música"
+      ],
+      "openness": 50,
+      "income": 18000,
+      "margin": 5,
+      "name": "Principiantes",
+      "description": "Exploran opciones y necesitan un primer paso sencillo.",
+      "fit": 55,
+      "weight": 40,
+      "count": 4000,
+      "direct": 2400
+    },
+    {
+      "id": "org",
+      "minAge": 18,
+      "maxAge": 75,
+      "interests": [
+        "aprendizaje",
+        "viajes",
+        "música",
+        "deporte"
+      ],
+      "openness": 35,
+      "income": 18000,
+      "margin": 5,
+      "name": "Facilitadores",
+      "description": "Recomiendan herramientas y revisan qué aportan.",
+      "fit": 30,
+      "weight": 20,
+      "count": 2000,
+      "direct": 1200
+    }
+  ],
+  "weights": {
+    "reach": 20,
+    "attention": 25,
+    "engagement": 45,
+    "intent": 10
+  }
+}

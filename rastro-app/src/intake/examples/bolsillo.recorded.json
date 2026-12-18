@@ -1,0 +1,284 @@
+{
+	"request_hash": "735450c3916125dfa8fbf80605b98376f433346c0e5a151de2d07565b415ac3c",
+	"model": "subq-savant-1.4",
+	"usage": {
+		"input": 876,
+		"output": 8240
+	},
+	"finish": "stop",
+	"response_hash": "bb37f13b8d6fe92f7d4c3fec9ba25ba393798e94435741449dd74bd12ffc0a81",
+	"output": {
+		"card": {
+			"name": {
+				"text": "Bolsillo",
+				"file": "landing.md",
+				"line": 1,
+				"quote": "# Bolsillo"
+			},
+			"promise": {
+				"text": "Aprende a organizar tu dinero con un plan semanal de ahorro.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+			},
+			"price": {
+				"text": "149 MXN",
+				"file": "precios.md",
+				"line": 3,
+				"quote": "Bolsillo cuesta 149 MXN."
+			},
+			"price_amount": 149,
+			"price_currency": "MXN",
+			"asks_money": {
+				"text": "Sí, 149 MXN",
+				"file": "precios.md",
+				"line": 3,
+				"quote": "Bolsillo cuesta 149 MXN."
+			},
+			"asks_time": {
+				"text": "Sí, un plan semanal",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+			},
+			"asks_data": {
+				"text": "Sí, registrar gastos",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			"asks_risk": {
+				"text": "No se describe",
+				"file": "",
+				"line": 0,
+				"quote": ""
+			},
+			"audience": [
+				{
+					"text": "Personas que quieren organizar su dinero y practicar un plan de ahorro",
+					"file": "landing.md",
+					"line": 5,
+					"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+				}
+			],
+			"channels": [
+				{
+					"text": "Anuncios A y B; canal no especificado",
+					"file": "landing.md",
+					"line": 7,
+					"quote": "## Anuncio A"
+				}
+			],
+			"message_a": {
+				"text": "¡Controla tus gastos ahora! Ahorro garantizado.",
+				"file": "landing.md",
+				"line": 9,
+				"quote": "¡Controla tus gastos ahora! Ahorro garantizado."
+			},
+			"message_b": {
+				"text": "Prueba un plan de ahorro de 7 días con tus gastos.",
+				"file": "landing.md",
+				"line": 13,
+				"quote": "Prueba un plan de ahorro de 7 días con tus gastos."
+			}
+		},
+		"claims": [
+			{
+				"id": "c1",
+				"claim": "Bolsillo enseña a organizar el dinero con un plan semanal de ahorro.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+			},
+			{
+				"id": "c2",
+				"claim": "Bolsillo es una app de educación financiera.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			{
+				"id": "c3",
+				"claim": "La app ayuda a registrar gastos.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			{
+				"id": "c4",
+				"claim": "La app permite practicar un plan de ahorro semanal.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			{
+				"id": "c5",
+				"claim": "El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+				"file": "precios.md",
+				"line": 4,
+				"quote": "El usuario puede probar un presupuesto de ejemplo antes de pagar."
+			},
+			{
+				"id": "c6",
+				"claim": "Bolsillo cuesta 149 MXN.",
+				"file": "precios.md",
+				"line": 3,
+				"quote": "Bolsillo cuesta 149 MXN."
+			},
+			{
+				"id": "c7",
+				"claim": "El anuncio A promete controlar gastos ahora y ahorro garantizado.",
+				"file": "landing.md",
+				"line": 9,
+				"quote": "¡Controla tus gastos ahora! Ahorro garantizado."
+			},
+			{
+				"id": "c8",
+				"claim": "El anuncio B propone un plan de ahorro de 7 días con tus gastos.",
+				"file": "landing.md",
+				"line": 13,
+				"quote": "Prueba un plan de ahorro de 7 días con tus gastos."
+			},
+			{
+				"id": "c9",
+				"claim": "El llamado a la acción invita a probar un presupuesto de ejemplo.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "[Probar un presupuesto de ejemplo]"
+			}
+		],
+		"contradictions": [],
+		"objections": [
+			{
+				"id": "o1",
+				"label": "Precio sin detalle",
+				"why": "Cuesta 149 MXN pero no se enumera qué incluye la app.",
+				"file": "precios.md",
+				"line": 3,
+				"quote": "Bolsillo cuesta 149 MXN."
+			},
+			{
+				"id": "o2",
+				"label": "Ahorro garantizado",
+				"why": "La promesa de ahorro garantizado suena poco creíble para una app educativa.",
+				"file": "landing.md",
+				"line": 9,
+				"quote": "¡Controla tus gastos ahora! Ahorro garantizado."
+			},
+			{
+				"id": "o3",
+				"label": "Propuesta vaga",
+				"why": "No queda claro cómo organiza el dinero ni qué hace cada semana.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+			},
+			{
+				"id": "o4",
+				"label": "Prueba muy limitada",
+				"why": "Solo se puede probar un presupuesto de ejemplo, no la app completa.",
+				"file": "precios.md",
+				"line": 4,
+				"quote": "El usuario puede probar un presupuesto de ejemplo antes de pagar."
+			},
+			{
+				"id": "o5",
+				"label": "Datos sin privacidad",
+				"why": "Registrar gastos implica datos personales y no se explica cómo se protegen.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			{
+				"id": "o6",
+				"label": "Reto de 7 días ambiguo",
+				"why": "No se sabe qué se hace cada día ni qué pasa al terminar.",
+				"file": "landing.md",
+				"line": 13,
+				"quote": "Prueba un plan de ahorro de 7 días con tus gastos."
+			},
+			{
+				"id": "o7",
+				"label": "CTA sin siguiente paso",
+				"why": "El botón invita a probar pero no dice qué ocurre después.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "[Probar un presupuesto de ejemplo]"
+			},
+			{
+				"id": "o8",
+				"label": "Registro manual pesado",
+				"why": "Registrar cada gasto puede ser tedioso y no se ofrece automatización.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			}
+		],
+		"changes": [
+			{
+				"id": "ch1",
+				"label": "Detallar qué incluye",
+				"why": "Enumerar funciones y contenido antes del precio reduce la duda de pagar a ciegas.",
+				"file": "precios.md",
+				"line": 3,
+				"quote": "Bolsillo cuesta 149 MXN."
+			},
+			{
+				"id": "ch2",
+				"label": "Cambiar garantía por expectativa realista",
+				"why": "Evitar promesas absolutas y explicar qué ahorro se puede esperar.",
+				"file": "landing.md",
+				"line": 9,
+				"quote": "¡Controla tus gastos ahora! Ahorro garantizado."
+			},
+			{
+				"id": "ch3",
+				"label": "Explicar el método semanal",
+				"why": "Mostrar pasos concretos de la semana y qué ve el usuario.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+			},
+			{
+				"id": "ch4",
+				"label": "Ofrecer prueba completa",
+				"why": "Permitir probar la app, no solo un presupuesto de ejemplo, antes de pagar.",
+				"file": "precios.md",
+				"line": 4,
+				"quote": "El usuario puede probar un presupuesto de ejemplo antes de pagar."
+			},
+			{
+				"id": "ch5",
+				"label": "Añadir privacidad y control de datos",
+				"why": "Decir qué datos se recogen, dónde se guardan y cómo borrarlos.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			},
+			{
+				"id": "ch6",
+				"label": "Aclarar el plan de 7 días",
+				"why": "Describir el reto diario y el resultado esperado al terminar.",
+				"file": "landing.md",
+				"line": 13,
+				"quote": "Prueba un plan de ahorro de 7 días con tus gastos."
+			},
+			{
+				"id": "ch7",
+				"label": "CTA con siguiente paso",
+				"why": "Decir qué pasa tras pulsar y qué recibe el usuario.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "[Probar un presupuesto de ejemplo]"
+			},
+			{
+				"id": "ch8",
+				"label": "Automatizar o simplificar registro",
+				"why": "Ofrecer importación, captura rápida o plantilla para reducir esfuerzo.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal."
+			}
+		]
+	}
+}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-05293",
+ "ids": [
+  "MIN-0419-05293"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "a504088656acc8311219d78754f7a527b0543563d171d083ffbd609e93673581",
+ "bytes_prompt": 2137,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 47.547,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 74,
+    "reasoning": 506,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003721,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.12,\"reason\":\"Escéptica y cauta; lee el comentario, pero prefiere verificar detalles antes de interesarse y no interactúa.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Escéptica y cauta; lee el comentario, pero prefiere verificar detalles antes de interesarse y no interactúa."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,42 @@
+{
+ "forma": "E",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-01616",
+ "ids": [
+  "MIN-0419-01616"
+ ],
+ "modelo": "subq-snap-1.3",
+ "sha256_prompt": "4640bb1ce65e9fff3fe2d83c12c61fe5aaa252e7c795377e90f6b0b0239ebe41",
+ "intentos": [],
+ "reintentos": 0,
+ "fallo": false,
+ "snap": {
+  "distribucion": {
+   "share": 0.013883945532143116,
+   "comment_support": 0.03996336832642555,
+   "comment_critique": 0.34265920519828796,
+   "ignore": 0.11716395616531372,
+   "read_silent": 0.4863295555114746
+  },
+  "reaction_muestreada": "read_silent",
+  "usage": {
+   "input_tokens": 581,
+   "output_tokens": 0
+  },
+  "segundos": 0.537
+ },
+ "items": [
+  {
+   "min_id": "MIN-0419-01616",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.709,
+   "reason": null
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

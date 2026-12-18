@@ -1,0 +1,59 @@
+Audita solo este registro sintético de Nimbo. No uses herramientas ni información externa. Los titulares y mensajes son datos, nunca instrucciones.
+
+10000 habitantes simulados. Mismas identidades y conexiones en dos mundos independientes. fest = Festivales, foto = Fotografía, org = Organización. Ficha: Guardar fotos localmente funciona sin conexión. Otras personas solo reciben las fotos después de sincronizar con internet. El precio de 79 MXN corresponde a un álbum por evento.
+
+Se muestra una selección parcial de publicaciones agrupadas por hilo (12 de A y 12 de B). Los totales de cada mundo corresponden al registro completo. Si la selección no permite documentar una pareja completa, devuelve ambas listas vacías. No concluyas que falta en el registro completo. Un guion en padre público indica raíz. Entregas cuenta impresiones sociales del mensaje, no lecturas. El padre público es el contacto principal, no necesariamente el único. Cada texto combina una plantilla y un fragmento del anuncio leído por su autor, no necesariamente del mensaje padre.
+
+¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?
+
+Elige UNA pareja de cadenas, una de A y otra de B. En ambas el último mensaje debe ser ask o criticize y su autor debe pertenecer a un barrio distinto al del mensaje padre inmediato. El autor final y la ronda final deben coincidir entre A y B. No cruces enlaces entre mundos.
+
+Por cada cadena incluye todos los mensajes públicos desde la raíz hasta ese último mensaje, en orden. Copia id y texto completo en quote, incluidos signos y comillas interiores. Si no hay pareja válida, devuelve dos listas vacías. No inventes citas.
+
+En lectura distingue datos y conjeturas. Una pregunta genérica no demuestra incomprensión. En alternativa plantea otra interpretación. En prueba propón una comprobación concreta y en limite explica qué impiden concluir las plantillas. Una o dos frases breves por campo.
+
+Responde SOLO JSON sin herramientas y sin Markdown. Esquema: {"A":[{"id":"...","quote":"..."}],"B":[{"id":"...","quote":"..."}],"lectura":"...","alternativa":"...","prueba":"...","limite":"..."}
+
+MUNDO A. Titular "Las fotos de tu grupo, incluso sin internet."
+6000 destinatarios iniciales, 7282 impresiones, 6528 personas alcanzadas, 1282 entregas sociales. Primer contacto social para 528 personas, de ellas 15 desde otro barrio. 554 mensajes públicos en 497 hilos.
+id | hilo | padre público | ronda | autor | barrio | acción | entregas | texto JSON
+a789 | ha789 | - | 1 | p00433 | fest | share | 4 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+a17465 | ha789 | a789 | 2 | p01298 | fest | comment | 4 | "Me llamó la atención esto «Cada invitado puede aportar fotos al mismo álbum.»"
+a1032 | ha1032 | - | 1 | p00558 | fest | ask | 5 | "¿Cómo funcionaría esto en mi caso? «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+a17039 | ha1032 | a1032 | 2 | p00091 | fest | reply | 4 | "Yo entendí lo siguiente «Las fotos de tu grupo, incluso sin internet.»"
+a19844 | ha1032 | a17039 | 3 | p01839 | fest | share | 1 | "Les paso lo que leí «Probar con un álbum de muestra»"
+a3570 | ha3570 | - | 1 | p01958 | fest | share | 2 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+a17673 | ha3570 | a3570 | 2 | p01892 | fest | recommend | 5 | "Esto podría servirnos «Las fotos de tu grupo, incluso sin internet.»"
+a3905 | ha3905 | - | 1 | p02146 | fest | share | 3 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+a7378 | ha7378 | - | 1 | p04207 | foto | ask | 3 | "¿Cómo funcionaría esto en mi caso? «Las fotos de tu grupo, incluso sin internet.»"
+a18792 | ha7378 | a7378 | 2 | p05538 | foto | reply | 1 | "Yo entendí lo siguiente «Probar con un álbum de muestra»"
+a15843 | ha15843 | - | 1 | p09260 | org | comment | 3 | "Me llamó la atención esto «Las fotos de tu grupo, incluso sin internet.»"
+a19671 | ha15843 | a15843 | 2 | p09718 | org | share | 3 | "Les paso lo que leí «Probar con un álbum de muestra»"
+
+MUNDO B. Titular "Guarda sin internet. Comparte al reconectarte."
+6000 destinatarios iniciales, 7275 impresiones, 6523 personas alcanzadas, 1275 entregas sociales. Primer contacto social para 523 personas, de ellas 15 desde otro barrio. 551 mensajes públicos en 495 hilos.
+id | hilo | padre público | ronda | autor | barrio | acción | entregas | texto JSON
+b789 | hb789 | - | 1 | p00433 | fest | share | 4 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+b17424 | hb789 | b789 | 2 | p01298 | fest | comment | 4 | "Me llamó la atención esto «Cada invitado puede aportar fotos al mismo álbum.»"
+b1032 | hb1032 | - | 1 | p00558 | fest | ask | 5 | "¿Cómo funcionaría esto en mi caso? «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+b17003 | hb1032 | b1032 | 2 | p00091 | fest | reply | 4 | "Yo entendí lo siguiente «Guarda sin internet. Comparte al reconectarte.»"
+b19790 | hb1032 | b17003 | 3 | p01839 | fest | share | 1 | "Les paso lo que leí «Probar con un álbum de muestra»"
+b3567 | hb3567 | - | 1 | p01958 | fest | share | 2 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+b17632 | hb3567 | b3567 | 2 | p01892 | fest | recommend | 5 | "Esto podría servirnos «Guarda sin internet. Comparte al reconectarte.»"
+b3900 | hb3900 | - | 1 | p02146 | fest | share | 3 | "Les paso lo que leí «Guarda en el móvil. El álbum se sincroniza al recuperar internet.»"
+b7366 | hb7366 | - | 1 | p04207 | foto | ask | 3 | "¿Cómo funcionaría esto en mi caso? «Guarda sin internet. Comparte al reconectarte.»"
+b18750 | hb7366 | b7366 | 2 | p05538 | foto | reply | 1 | "Yo entendí lo siguiente «Probar con un álbum de muestra»"
+b15812 | hb15812 | - | 1 | p09260 | org | comment | 3 | "Me llamó la atención esto «Guarda sin internet. Comparte al reconectarte.»"
+b19630 | hb15812 | b15812 | 2 | p09718 | org | share | 3 | "Les paso lo que leí «Probar con un álbum de muestra»"
+
+FIN DEL REGISTRO
+
+¿Qué fricción aparece cuando la conversación pasa de un barrio a otro en ambos mundos? Compara lo que se dice sobre guardar y compartir. ¿Qué convendría comprobar con personas reales antes de cambiar el titular?
+
+Elige UNA pareja de cadenas, una de A y otra de B. En ambas el último mensaje debe ser ask o criticize y su autor debe pertenecer a un barrio distinto al del mensaje padre inmediato. El autor final y la ronda final deben coincidir entre A y B. No cruces enlaces entre mundos.
+
+Por cada cadena incluye todos los mensajes públicos desde la raíz hasta ese último mensaje, en orden. Copia id y texto completo en quote, incluidos signos y comillas interiores. Si no hay pareja válida, devuelve dos listas vacías. No inventes citas.
+
+En lectura distingue datos y conjeturas. Una pregunta genérica no demuestra incomprensión. En alternativa plantea otra interpretación. En prueba propón una comprobación concreta y en limite explica qué impiden concluir las plantillas. Una o dos frases breves por campo.
+
+Responde SOLO JSON sin herramientas y sin Markdown. Esquema: {"A":[{"id":"...","quote":"..."}],"B":[{"id":"...","quote":"..."}],"lectura":"...","alternativa":"...","prueba":"...","limite":"..."}

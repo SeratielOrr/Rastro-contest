@@ -1,0 +1,154 @@
+{
+ "id": "piloto",
+ "datos": {
+  "corrida": "mins/corridas-1.0/diez-mil/m2_anuncioA",
+  "mundo": "mins/corridas-1.0/bolsillo-10000",
+  "pack": "mins/lc2/pack/piloto",
+  "sha256": {
+   "decisiones": "0e1f7afc763b983dd24cda911c16b79521d0f5e3ec2e23e0e142ce778c1aaca1",
+   "difusion": "d92dfd24a346b1ff700690305e9899d224d97cd372bbc3717f915c9ee08ac759",
+   "trabajo": "b778fb78b85cccd34e521cb03d06fd1894a83480702fa11194271a5633eb1096"
+  }
+ },
+ "costuras": [
+  {
+   "id": "P01",
+   "tema": "payment method",
+   "a": {
+    "file": "pricing.md",
+    "line": 93,
+    "text": "Payments are accepted only by card."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 696,
+    "text": "You can pay in cash at any OXXO store."
+   }
+  },
+  {
+   "id": "P02",
+   "tema": "devices",
+   "a": {
+    "file": "prd.md",
+    "line": 796,
+    "text": "One account can be used on up to 3 devices at the same time."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 182,
+    "text": "Each account works on a single device only."
+   }
+  },
+  {
+   "id": "P03",
+   "tema": "reminders",
+   "a": {
+    "file": "onboarding.md",
+    "line": 135,
+    "text": "Reminders are off by default."
+   },
+   "b": {
+    "file": "prd.md",
+    "line": 320,
+    "text": "Daily reminders are on by default for every new user."
+   }
+  }
+ ],
+ "finales": [
+  {
+   "huella": "c7cc82083882803b7a399219b062b217646cbdcbdfa6f40d997f4721e932bf1a",
+   "tarea": "K0",
+   "cond": "L",
+   "rep": 1,
+   "est_tokens": 1652512,
+   "cod": "plain"
+  },
+  {
+   "huella": "2f9dca50c9574504a500ab895c3ca688e4e887a3192c86b378d69f90e5f5209a",
+   "tarea": "K1",
+   "cond": "L",
+   "rep": 1,
+   "est_tokens": 827282,
+   "cod": "plain"
+  },
+  {
+   "huella": "b37be512444a70a76aaf899fa3662f7ae3acb93af40b0729772f0f5314ae44bc",
+   "tarea": "K1",
+   "cond": "R",
+   "rep": 1,
+   "est_tokens": 30415,
+   "cod": "plain"
+  },
+  {
+   "huella": "0e1153fa8bb37b9be60908aa429f1fe9a963d0560e79cb5857f53304e9ddef47",
+   "tarea": "K1",
+   "cond": "R+",
+   "rep": 1,
+   "est_tokens": 30416,
+   "cod": "plain"
+  },
+  {
+   "huella": "1a36d7ea8847cb08200365544ae41eb54b0922135daffc2027537ccb1252b329",
+   "tarea": "K1",
+   "cond": "L",
+   "rep": 1,
+   "est_tokens": 476356,
+   "cod": "compact"
+  },
+  {
+   "huella": "6128b9064c95135e7d5a8ac56bf37bcf2e93dd11536b1fc65226edaa1242272d",
+   "tarea": "K2",
+   "cond": "L",
+   "rep": 1,
+   "est_tokens": 826491,
+   "cod": "plain"
+  },
+  {
+   "huella": "11bba43fdc080fa322e1d2395a9d05ff9cb497122ca7e480b47866c83f0065ea",
+   "tarea": "K2",
+   "cond": "R",
+   "rep": 1,
+   "est_tokens": 30420,
+   "cod": "plain"
+  },
+  {
+   "huella": "545d5a492289e7a29c78727a2c6c55c75ddc6c4521ed676deacbbdc938e86b7a",
+   "tarea": "K3",
+   "cond": "L",
+   "rep": 1,
+   "est_tokens": 230281,
+   "cod": "plain"
+  },
+  {
+   "huella": "4bcfa00eae59647496102350d16008e2a8beac3e14830c68b958d6ccaa5a1795",
+   "tarea": "K3",
+   "cond": "R",
+   "rep": 1,
+   "est_tokens": 30495,
+   "cod": "plain"
+  },
+  {
+   "huella": "268b1fa8b0be78cdcf47f8a61eac46aed238bf5bc04c582f446a627ef559a7a0",
+   "tarea": "K1",
+   "cond": "M",
+   "rep": 1,
+   "est_tokens": 815,
+   "cod": null,
+   "llamadas": 2
+  }
+ ],
+ "todas": [
+  "c7cc82083882803b7a399219b062b217646cbdcbdfa6f40d997f4721e932bf1a",
+  "2f9dca50c9574504a500ab895c3ca688e4e887a3192c86b378d69f90e5f5209a",
+  "b37be512444a70a76aaf899fa3662f7ae3acb93af40b0729772f0f5314ae44bc",
+  "0e1153fa8bb37b9be60908aa429f1fe9a963d0560e79cb5857f53304e9ddef47",
+  "1a36d7ea8847cb08200365544ae41eb54b0922135daffc2027537ccb1252b329",
+  "6128b9064c95135e7d5a8ac56bf37bcf2e93dd11536b1fc65226edaa1242272d",
+  "11bba43fdc080fa322e1d2395a9d05ff9cb497122ca7e480b47866c83f0065ea",
+  "545d5a492289e7a29c78727a2c6c55c75ddc6c4521ed676deacbbdc938e86b7a",
+  "4bcfa00eae59647496102350d16008e2a8beac3e14830c68b958d6ccaa5a1795",
+  "715b2d4b52f30f6f5e243577c48f5b37aa3ecdfd5f0d96372e82ae957975bf78",
+  "268b1fa8b0be78cdcf47f8a61eac46aed238bf5bc04c582f446a627ef559a7a0"
+ ],
+ "respaldo_compacto": []
+}

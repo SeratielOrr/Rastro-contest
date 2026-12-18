@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-00261",
+ "ids": [
+  "MIN-0419-00261"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "658333b88eb19d126f9aba2bacd0bc0b29efd405b93fe4a029cb911e01d4ebd3",
+ "bytes_prompt": 2118,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 10.708,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 753,
+    "output": 90,
+    "reasoning": 572,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004127,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-00261\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.28, \"reason\": \"Escéptica y poco abierta: duda de una app que solo muestra un llamado sin explicación breve; el precio no le pesa, pero desconfía.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.28,
+   "reason": "Escéptica y poco abierta: duda de una app que solo muestra un llamado sin explicación breve; el precio no le pesa, pero desconfía."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

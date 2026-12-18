@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00428",
+ "ids": [
+  "MIN-0419-00428"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "68e76d970af97642d8f62e4488e4274dabaeea6ce5ef1dc8590504120519a2ec",
+ "bytes_prompt": 2115,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 48.589,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 749,
+    "output": 89,
+    "reasoning": 719,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004853,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-00428\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.38, \"reason\": \"Curioso por aprender pero cauto: prefiere verificar detalles antes de actuar, y su bajo disponible (175 MXN) limita pagar 149 MXN.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 16.773,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1133,
+    "output": 71,
+    "reasoning": 929,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0006158599999999999,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.42,\"reason\":\"Le interesa aprender y probar el presupuesto gratis, pero con 175 MXN disponibles revisará detalles antes de pagar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.42,
+   "reason": "Le interesa aprender y probar el presupuesto gratis, pero con 175 MXN disponibles revisará detalles antes de pagar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "6883c9d3af5e4341bfebf1af19407ba292f35a9a048c8df556c62f72b6fd3cca",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 3,
+ "llamada": "g10",
+ "ids": [
+  "MIN-0419-09317",
+  "MIN-0419-09290",
+  "MIN-0419-08626",
+  "MIN-0419-08883",
+  "MIN-0419-07374",
+  "MIN-0419-04975",
+  "MIN-0419-09090",
+  "MIN-0419-08194",
+  "MIN-0419-06701",
+  "MIN-0419-05293"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "a8720f8be6b2678eb0d1306ae8f20adcc3dff2124bba4bfc5985e3c266492ae5",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:05.484Z",
+   "segundos": 32.337,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2532,
+    "completion_tokens": 2365,
+    "total_tokens": 4897,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1581
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2532,
+  "completion_tokens": 2365,
+  "total_tokens": 4897,
+  "reasoning_tokens": 1581,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09317",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Escéptico y sensible al precio: duda que valga 149 MXN sin ver el presupuesto real funcionando."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Muy curioso y abierto, le atrae probar el ejemplo gratis, aunque el precio le pesa con su ingreso."
+  },
+  {
+   "min_id": "MIN-0419-08626",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Poca curiosidad y sueldo bajo: lo lee, pero prefiere ver detalles concretos antes de opinar o probar."
+  },
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Muy sensible al precio: critica los 149 MXN aunque el ejemplo se pueda probar antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-07374",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Busca un primer paso sencillo y no le preocupa el precio; probaría el presupuesto de ejemplo con dudas."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Poca curiosidad: lo ve sin desconfianza pero sin impulso de comentar ni de probarlo ahora."
+  },
+  {
+   "min_id": "MIN-0419-09090",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Abierto y curioso, con ingreso alto que le quita peso al precio; comenta con interés el ejemplo gratuito."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Avaro y con ingreso bajo: le parece caro y pide ver antes qué gana exactamente con la app."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Curiosa y poco escéptica; le gusta que pueda probar un presupuesto de ejemplo, aunque el precio le frene."
+  },
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Muy cerrada y desconfiada; el mensaje tibio de un contacto no despierta su interés ni su confianza."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-09317\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.2, \"reason\": \"Escéptico y sensible al precio: duda que valga 149 MXN sin ver el presupuesto real funcionando.\"}, {\"min_id\": \"MIN-0419-09290\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.35, \"reason\": \"Muy curioso y abierto, le atrae probar el ejemplo gratis, aunque el precio le pesa con su ingreso.\"}, {\"min_id\": \"MIN-0419-08626\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.15, \"reason\": \"Poca curiosidad y sueldo bajo: lo lee, pero prefiere ver detalles concretos antes de opinar o probar.\"}, {\"min_id\": \"MIN-0419-08883\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.2, \"reason\": \"Muy sensible al precio: critica los 149 MXN aunque el ejemplo se pueda probar antes de pagar.\"}, {\"min_id\": \"MIN-0419-07374\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Busca un primer paso sencillo y no le preocupa el precio; probaría el presupuesto de ejemplo con dudas.\"}, {\"min_id\": \"MIN-0419-04975\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Poca curiosidad: lo ve sin desconfianza pero sin impulso de comentar ni de probarlo ahora.\"}, {\"min_id\": \"MIN-0419-09090\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Abierto y curioso, con ingreso alto que le quita peso al precio; comenta con interés el ejemplo gratuito.\"}, {\"min_id\": \"MIN-0419-08194\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Avaro y con ingreso bajo: le parece caro y pide ver antes qué gana exactamente con la app.\"}, {\"min_id\": \"MIN-0419-06701\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Curiosa y poco escéptica; le gusta que pueda probar un presupuesto de ejemplo, aunque el precio le frene.\"}, {\"min_id\": \"MIN-0419-05293\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.05, \"reason\": \"Muy cerrada y desconfiada; el mensaje tibio de un contacto no despierta su interés ni su confianza.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5nvqf_wimbjg",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2532,
+  "completion_tokens": 2365,
+  "total_tokens": 4897,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1581
+  }
+ }
+}

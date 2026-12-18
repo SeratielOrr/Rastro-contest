@@ -1,0 +1,85 @@
+/* T12 · Sala de la prueba Savant (/proof). Mismo tono que /report. Aprobar y fallar pesan lo mismo a la vista (P3). */
+.pr-room { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; color: #1f2a24; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.pr-room h1 { font-size: 28px; margin: 8px 0 4px; }
+.pr-room h2 { font-size: 20px; margin: 28px 0 8px; }
+.pr-room h3 { font-size: 17px; margin: 22px 0 8px; }
+.pr-room h4 { font-size: 14px; margin: 12px 0 6px; text-transform: none; }
+.pr-headline { font-size: 22px; line-height: 1.35; margin: 8px 0 4px; font-weight: 600; }
+.pr-sub, .pr-note, .pr-legend { color: #55605a; font-size: 13px; }
+.pr-sec { border-top: 1px solid #e3e1d6; padding-top: 4px; }
+.pr-verdict { border: 1px solid #cfcab8; border-radius: 10px; padding: 14px 18px; background: #fbfaf4; margin: 18px 0; }
+.pr-verdict h2 { margin-top: 0; }
+.pr-verdict.pr-tier-C, .pr-verdict.pr-invalid { border-color: #b5502f; }
+.pr-notvalid { color: #9a3b1d; }
+.pr-missing { border-style: dashed; }
+.pr-what { font-size: 16px; margin: 4px 0; }
+.pr-allowed q { font-style: italic; }
+.pr-meta { color: #55605a; font-size: 13px; margin-bottom: 0; }
+.pr-conds { padding-left: 18px; font-size: 14px; }
+.pr-conds li { margin: 3px 0; }
+.pr-task { margin: 18px 0 26px; }
+.pr-scroll { overflow-x: auto; }
+.pr-table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pr-table th, .pr-table td { border-bottom: 1px solid #e9e6db; padding: 6px 8px; text-align: left; vertical-align: top; }
+.pr-table thead th { background: #f4f2e9; font-weight: 600; }
+.pr-table th small, .pr-table td small { display: block; color: #555f59; font-weight: 400; font-size: 13px; }
+.pr-small { font-size: 13px; }
+.pr-main { font-weight: 600; font-size: 15px; }
+.pr-reps { display: block; font-size: 13px; color: #555f59; }
+.pr-rep { margin-right: 4px; }
+.pr-states { white-space: normal; }
+.pr-st { display: inline-block; font-size: 13px; padding: 0 5px; margin: 1px 2px 1px 0; border-radius: 4px; background: #eceae0; color: #3c463f; }
+.pr-st-ok { background: #e6efe8; }
+.pr-st-truncado, .pr-st-fallo_llamada, .pr-st-no_json, .pr-st-invalido, .pr-st-sin_respuesta { background: #f6e5dd; color: #7a2f17; }
+.pr-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; }
+.pr-thr, .pr-lost { padding-left: 18px; font-size: 14px; }
+.pr-pass { font-size: 14px; }
+.pf { font-weight: 600; padding: 0 4px; border-radius: 4px; }
+.pf-yes { background: #e6efe8; color: #1f4d2e; }
+.pf-no { background: #f6e5dd; color: #7a2f17; }
+.pr-strip { margin: 10px 0 14px; padding: 0; }
+.pr-strip figcaption { font-size: 13px; color: #55605a; margin-bottom: 6px; }
+.pr-bar { display: grid; grid-template-columns: 32px minmax(120px, 1fr) minmax(200px, 1.1fr); gap: 10px; align-items: center; margin: 3px 0; font-size: 13px; }
+.pr-bar-k { font-weight: 700; }
+.pr-track { position: relative; height: 12px; background: #ecebe3; border-radius: 3px; overflow: hidden; display: block; }
+.pr-fill { position: absolute; left: 0; top: 0; bottom: 0; background: #3c6e57; min-width: 1px; }
+.pr-track-m { display: flex; gap: 1px; background: transparent; }
+.pr-track-m i { flex: 1; background: #8fa79a; }
+.pr-bar-t { color: #3c463f; }
+.pr-cost summary, .pr-rows summary { cursor: pointer; font-size: 14px; color: #2f5b47; }
+.pr-dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; font-size: 14px; }
+.pr-dl dt { color: #55605a; }
+.pr-dl dd { margin: 0; overflow-wrap: anywhere; }
+.pr-items { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.pr-item { border: 1px solid #e3e1d6; border-radius: 8px; padding: 6px 10px; margin: 4px 0; background: #fff; }
+.pr-item > summary { cursor: pointer; font-size: 14px; }
+.pr-item > summary small { color: #66706a; margin-left: 6px; }
+.pr-item-body { margin-top: 8px; font-size: 13.5px; }
+.pr-gaps { color: #55605a; font-size: 12.5px; }
+.pr-ok { color: #1f4d2e; background: #e6efe8; border-radius: 3px; padding: 0 3px; }
+.pr-bad { color: #7a2f17; background: #f6e5dd; border-radius: 3px; padding: 0 3px; }
+.pr-row { display: block; font-size: 11.5px; white-space: pre-wrap; overflow-wrap: anywhere; background: #f6f5ef; padding: 3px 6px; margin: 2px 0; border-radius: 4px; }
+.pr-hdr code { font-size: 11px; color: #66706a; }
+.pr-item-body blockquote { margin: 4px 0; padding: 4px 10px; border-left: 3px solid #cfcab8; background: #faf9f3; }
+.pr-walk ol { padding-left: 20px; }
+.pr-walk li { margin: 6px 0; }
+.pr-claim { font-size: 15px; }
+.pr-foot { margin-top: 36px; color: #55605a; font-size: 13px; border-top: 1px solid #e3e1d6; padding-top: 10px; }
+.pv[data-at]:hover, .pt[data-at]:hover { outline: 1px dotted #8fa79a; cursor: help; }
+.pr-min { color: #2f5b47; }
+@media (max-width: 640px) {
+ .pr-bar { grid-template-columns: 28px 1fr; }
+ .pr-bar-t { grid-column: 1 / -1; }
+ .pr-headline { font-size: 19px; }
+}.pr-subtitle { font-size: 15px; color: #3c463f; margin: 0 0 14px; max-width: 860px; }
+.pr-pending { border: 1px dashed #cfcab8; border-radius: 8px; padding: 6px 14px; margin: 12px 0; font-size: 14px; background: #fbfaf4; }
+.pr-pending ul { margin: 4px 0; padding-left: 18px; }
+.pr-pending small { display: block; color: #55605a; }
+.pr-versions { font-size: 14px; margin: 10px 0; }
+
+/* Lectura de una corrida en /proof?run= y aviso del ejemplo incluido. */
+.pr-note[data-no-reading] { margin: 12px 0 18px; padding: 10px 14px; border: 1px solid #cfcab8; border-radius: 10px; background: #fbfaf4; color: #3c463f; font-size: 14px; }
+.pr-tag { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; background: #0b6b61; color: #fff; font-size: 12px; font-weight: 600; }
+.pr-claims { margin: 8px 0 0; padding-left: 22px; }
+.pr-claims li { margin: 0 0 10px; }
+.pr-claims small { color: #66706a; }

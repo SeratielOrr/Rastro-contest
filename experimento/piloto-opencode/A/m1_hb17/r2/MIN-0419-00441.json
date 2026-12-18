@@ -1,0 +1,68 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-00441",
+ "ids": [
+  "MIN-0419-00441"
+ ],
+ "huella": "0ee7eab5033fbda1c8c434e75b87a0c5cbca098c1ce55746958d4c0157c30ffd",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4d906a8b6799ffc0718a6b3585ca003c28c959547b2d6a77b15237b09517d968",
+ "bytes_prompt": 2140,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 13.234,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 102,
+    "reasoning": 576,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004211,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-00441\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Le interesa el ahorro, pero su alta desconfianza y baja curiosidad hacen que no reaccione a un mensaje vago sin explicación; prefiere la simplicidad y cuidar su privacidad.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 11.133,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 759,
+    "output": 92,
+    "reasoning": 457,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00035679999999999994,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-00441\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.35, \"reason\": \"Le interesa el ahorro y la oferta encaja, pero su alta desconfianza y baja curiosidad la llevan a mirar en silencio sin interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el ahorro y la oferta encaja, pero su alta desconfianza y baja curiosidad la llevan a mirar en silencio sin interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

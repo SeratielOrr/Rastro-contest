@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "47859a4c5d7af077b178d6d687d299e3146870c58ff05eed3573eb27ea2cbd00",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-05902",
+ "ids": [
+  "MIN-0419-05902"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "b62cc1c257654772295db69d6788cdabfc8e537084d18cb05514deb5d9459855",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "bb20d0b8a241f49dd37fbd15e587e63eb2570cc3fe14c7b45d9e1fbeb7a63d3b",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:05.115Z",
+   "segundos": 1.324,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 574,
+    "completion_tokens": 81,
+    "total_tokens": 655,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 574,
+  "completion_tokens": 81,
+  "total_tokens": 655,
+  "reasoning_tokens": 14,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa aprender a ahorrar y probar el presupuesto de ejemplo, pero con 176 MXN disponibles, alto escepticismo y sensibilidad al precio, prefiere revisar los detalles sin responder.",
+ "texto": "{\"min_id\": \"MIN-0419-05902\", \"reason\": \"Le interesa aprender a ahorrar y probar el presupuesto de ejemplo, pero con 176 MXN disponibles, alto escepticismo y sensibilidad al precio, prefiere revisar los detalles sin responder.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl602hf_se5wji",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 574,
+  "completion_tokens": 81,
+  "total_tokens": 655,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14
+  }
+ }
+}

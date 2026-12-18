@@ -1,0 +1,1343 @@
+{
+  "case": "nimbo",
+  "version": "0.1",
+  "population": 300,
+  "initial": 180,
+  "mode": "local",
+  "network_calls": 0,
+  "runs": [
+    {
+      "run": "n419-153c10783af8ec55",
+      "seed": 419,
+      "world": "80b7e6d358ae330408b432f08ba6b1104e6d511ba7647906821fed72845030a4",
+      "aa": true,
+      "swap": true,
+      "no_bridges_no_crossings": true,
+      "A": {
+        "events": 587,
+        "threads": 14,
+        "stop": "inactive",
+        "hash": "ae5039bd1a142ef643c1971966daf5801974b687e436d4e973e2fbaabf024e91",
+        "metrics": {
+          "impressions": 210,
+          "unique_exposed": 188,
+          "initial": 180,
+          "first_social": 8,
+          "cross_first": 0,
+          "never_public": 171,
+          "population": 300,
+          "ignored_first": 56,
+          "observed_first": 47,
+          "attended_first": 85,
+          "missing_first": 0,
+          "initial_headline_reads": 82,
+          "initial_value_reads": 37,
+          "distinct_public_authors": 14,
+          "distinct_sharers": 1,
+          "public_messages": 14,
+          "intents": 0,
+          "read_headline": 85,
+          "read_value": 39,
+          "read_solution": 18,
+          "read_price": 8,
+          "read_cta": 2,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 9,
+          "negative_final": 33,
+          "neutral_final": 146,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.6266666666666667,
+          "attention": 0.4521276595744681,
+          "silence": 0.9095744680851063,
+          "progress": 0.20555555555555555,
+          "first_social_rate": 0.0425531914893617,
+          "public_stance": {
+            "positive": 3,
+            "negative": 7,
+            "neutral": 7,
+            "coverage": 0.09042553191489362
+          },
+          "polarization": 0.03361249434133092,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 85,
+              "initial": 82,
+              "denominator": 188,
+              "retention": 0.4521276595744681,
+              "left": 46,
+              "abandonment": 0.5411764705882353
+            },
+            {
+              "stage": "value",
+              "readers": 39,
+              "initial": 37,
+              "denominator": 85,
+              "retention": 0.4588235294117647,
+              "left": 21,
+              "abandonment": 0.5384615384615384
+            },
+            {
+              "stage": "solution",
+              "readers": 18,
+              "initial": 17,
+              "denominator": 39,
+              "retention": 0.46153846153846156,
+              "left": 10,
+              "abandonment": 0.5555555555555556
+            },
+            {
+              "stage": "price",
+              "readers": 8,
+              "initial": 7,
+              "denominator": 18,
+              "retention": 0.4444444444444444,
+              "left": 6,
+              "abandonment": 0.75
+            },
+            {
+              "stage": "cta",
+              "readers": 2,
+              "initial": 2,
+              "denominator": 8,
+              "retention": 0.25,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 1,
+        "delivery_count": 30,
+        "voice_slots": 12
+      },
+      "B": {
+        "events": 599,
+        "threads": 15,
+        "stop": "inactive",
+        "hash": "cb6d1c9976b2b1a11715edceed7a45ebf1c02e9bf9c270835b9f6990eb7ca790",
+        "metrics": {
+          "impressions": 214,
+          "unique_exposed": 190,
+          "initial": 180,
+          "first_social": 10,
+          "cross_first": 0,
+          "never_public": 172,
+          "population": 300,
+          "ignored_first": 56,
+          "observed_first": 47,
+          "attended_first": 87,
+          "missing_first": 0,
+          "initial_headline_reads": 82,
+          "initial_value_reads": 36,
+          "distinct_public_authors": 15,
+          "distinct_sharers": 1,
+          "public_messages": 15,
+          "intents": 0,
+          "read_headline": 87,
+          "read_value": 39,
+          "read_solution": 19,
+          "read_price": 8,
+          "read_cta": 2,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 9,
+          "negative_final": 33,
+          "neutral_final": 148,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.6333333333333333,
+          "attention": 0.45789473684210524,
+          "silence": 0.9052631578947369,
+          "progress": 0.2,
+          "first_social_rate": 0.05263157894736842,
+          "public_stance": {
+            "positive": 3,
+            "negative": 7,
+            "neutral": 8,
+            "coverage": 0.09473684210526316
+          },
+          "polarization": 0.03290858725761773,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 87,
+              "initial": 82,
+              "denominator": 190,
+              "retention": 0.45789473684210524,
+              "left": 48,
+              "abandonment": 0.5517241379310345
+            },
+            {
+              "stage": "value",
+              "readers": 39,
+              "initial": 36,
+              "denominator": 87,
+              "retention": 0.4482758620689655,
+              "left": 20,
+              "abandonment": 0.5128205128205128
+            },
+            {
+              "stage": "solution",
+              "readers": 19,
+              "initial": 17,
+              "denominator": 39,
+              "retention": 0.48717948717948717,
+              "left": 11,
+              "abandonment": 0.5789473684210527
+            },
+            {
+              "stage": "price",
+              "readers": 8,
+              "initial": 7,
+              "denominator": 19,
+              "retention": 0.42105263157894735,
+              "left": 6,
+              "abandonment": 0.75
+            },
+            {
+              "stage": "cta",
+              "readers": 2,
+              "initial": 2,
+              "denominator": 8,
+              "retention": 0.25,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 1,
+        "delivery_count": 34,
+        "voice_slots": 12
+      }
+    },
+    {
+      "run": "n911-319429389f27b237",
+      "seed": 911,
+      "world": "a77af25a231d8836959762f45c89ed3b70b79529a311e34552a3ecb1c34de8e1",
+      "aa": true,
+      "swap": true,
+      "no_bridges_no_crossings": true,
+      "A": {
+        "events": 601,
+        "threads": 15,
+        "stop": "inactive",
+        "hash": "663fe7b9166ee66e58b9beab95304589ac8331436067984f785bd9b8f955313f",
+        "metrics": {
+          "impressions": 223,
+          "unique_exposed": 199,
+          "initial": 180,
+          "first_social": 19,
+          "cross_first": 1,
+          "never_public": 175,
+          "population": 300,
+          "ignored_first": 54,
+          "observed_first": 49,
+          "attended_first": 96,
+          "missing_first": 0,
+          "initial_headline_reads": 85,
+          "initial_value_reads": 23,
+          "distinct_public_authors": 17,
+          "distinct_sharers": 3,
+          "public_messages": 17,
+          "intents": 0,
+          "read_headline": 96,
+          "read_value": 25,
+          "read_solution": 9,
+          "read_price": 1,
+          "read_cta": 1,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 8,
+          "negative_final": 36,
+          "neutral_final": 155,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.6633333333333333,
+          "attention": 0.4824120603015075,
+          "silence": 0.8793969849246231,
+          "progress": 0.12777777777777777,
+          "first_social_rate": 0.09547738693467336,
+          "public_stance": {
+            "positive": 3,
+            "negative": 11,
+            "neutral": 10,
+            "coverage": 0.12060301507537688
+          },
+          "polarization": 0.02909017449054317,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 96,
+              "initial": 85,
+              "denominator": 199,
+              "retention": 0.4824120603015075,
+              "left": 71,
+              "abandonment": 0.7395833333333334
+            },
+            {
+              "stage": "value",
+              "readers": 25,
+              "initial": 23,
+              "denominator": 96,
+              "retention": 0.2604166666666667,
+              "left": 16,
+              "abandonment": 0.64
+            },
+            {
+              "stage": "solution",
+              "readers": 9,
+              "initial": 9,
+              "denominator": 25,
+              "retention": 0.36,
+              "left": 8,
+              "abandonment": 0.8888888888888888
+            },
+            {
+              "stage": "price",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 9,
+              "retention": 0.1111111111111111,
+              "left": 0,
+              "abandonment": 0
+            },
+            {
+              "stage": "cta",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 1,
+              "retention": 1,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 43,
+        "voice_slots": 14
+      },
+      "B": {
+        "events": 601,
+        "threads": 15,
+        "stop": "inactive",
+        "hash": "bc68b16f396b47cb32df7ce0ab50b2b1b9f0cc71d9b55b1e9280e03305d5e430",
+        "metrics": {
+          "impressions": 223,
+          "unique_exposed": 199,
+          "initial": 180,
+          "first_social": 19,
+          "cross_first": 1,
+          "never_public": 175,
+          "population": 300,
+          "ignored_first": 54,
+          "observed_first": 49,
+          "attended_first": 96,
+          "missing_first": 0,
+          "initial_headline_reads": 85,
+          "initial_value_reads": 23,
+          "distinct_public_authors": 17,
+          "distinct_sharers": 3,
+          "public_messages": 17,
+          "intents": 0,
+          "read_headline": 96,
+          "read_value": 25,
+          "read_solution": 9,
+          "read_price": 1,
+          "read_cta": 1,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 8,
+          "negative_final": 36,
+          "neutral_final": 155,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.6633333333333333,
+          "attention": 0.4824120603015075,
+          "silence": 0.8793969849246231,
+          "progress": 0.12777777777777777,
+          "first_social_rate": 0.09547738693467336,
+          "public_stance": {
+            "positive": 3,
+            "negative": 11,
+            "neutral": 10,
+            "coverage": 0.12060301507537688
+          },
+          "polarization": 0.02909017449054317,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 96,
+              "initial": 85,
+              "denominator": 199,
+              "retention": 0.4824120603015075,
+              "left": 71,
+              "abandonment": 0.7395833333333334
+            },
+            {
+              "stage": "value",
+              "readers": 25,
+              "initial": 23,
+              "denominator": 96,
+              "retention": 0.2604166666666667,
+              "left": 16,
+              "abandonment": 0.64
+            },
+            {
+              "stage": "solution",
+              "readers": 9,
+              "initial": 9,
+              "denominator": 25,
+              "retention": 0.36,
+              "left": 8,
+              "abandonment": 0.8888888888888888
+            },
+            {
+              "stage": "price",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 9,
+              "retention": 0.1111111111111111,
+              "left": 0,
+              "abandonment": 0
+            },
+            {
+              "stage": "cta",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 1,
+              "retention": 1,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 43,
+        "voice_slots": 14
+      }
+    },
+    {
+      "run": "n2027-2e1f7b5a9ab224f9",
+      "seed": 2027,
+      "world": "4eefd5ec8f6e0149410e296cd40d7a5f2878cd0e545772cb30a4d3f262742ff7",
+      "aa": true,
+      "swap": true,
+      "no_bridges_no_crossings": true,
+      "A": {
+        "events": 549,
+        "threads": 8,
+        "stop": "inactive",
+        "hash": "9893c693aca599efcf5293efd120adc68352559f1990640894b73bceffd58f87",
+        "metrics": {
+          "impressions": 196,
+          "unique_exposed": 186,
+          "initial": 180,
+          "first_social": 6,
+          "cross_first": 0,
+          "never_public": 173,
+          "population": 300,
+          "ignored_first": 50,
+          "observed_first": 53,
+          "attended_first": 83,
+          "missing_first": 0,
+          "initial_headline_reads": 81,
+          "initial_value_reads": 40,
+          "distinct_public_authors": 8,
+          "distinct_sharers": 4,
+          "public_messages": 8,
+          "intents": 1,
+          "read_headline": 83,
+          "read_value": 42,
+          "read_solution": 14,
+          "read_price": 4,
+          "read_cta": 2,
+          "price_conditional_intent": 0.5,
+          "shifts": 0,
+          "positive_final": 9,
+          "negative_final": 26,
+          "neutral_final": 151,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.62,
+          "attention": 0.44623655913978494,
+          "silence": 0.9301075268817204,
+          "progress": 0.2222222222222222,
+          "first_social_rate": 0.03225806451612903,
+          "public_stance": {
+            "positive": 2,
+            "negative": 6,
+            "neutral": 5,
+            "coverage": 0.06989247311827956
+          },
+          "polarization": 0.027055150884495317,
+          "depth_median": 0,
+          "direct_intents": 1,
+          "initial_intent_rate": 0.005555555555555556,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 83,
+              "initial": 81,
+              "denominator": 186,
+              "retention": 0.44623655913978494,
+              "left": 41,
+              "abandonment": 0.4939759036144578
+            },
+            {
+              "stage": "value",
+              "readers": 42,
+              "initial": 40,
+              "denominator": 83,
+              "retention": 0.5060240963855421,
+              "left": 28,
+              "abandonment": 0.6666666666666666
+            },
+            {
+              "stage": "solution",
+              "readers": 14,
+              "initial": 12,
+              "denominator": 42,
+              "retention": 0.3333333333333333,
+              "left": 10,
+              "abandonment": 0.7142857142857143
+            },
+            {
+              "stage": "price",
+              "readers": 4,
+              "initial": 4,
+              "denominator": 14,
+              "retention": 0.2857142857142857,
+              "left": 2,
+              "abandonment": 0.5
+            },
+            {
+              "stage": "cta",
+              "readers": 2,
+              "initial": 2,
+              "denominator": 4,
+              "retention": 0.5,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 1,
+        "delivery_count": 16,
+        "voice_slots": 8
+      },
+      "B": {
+        "events": 546,
+        "threads": 8,
+        "stop": "inactive",
+        "hash": "bf31e3935367ebf5322691e432b128bc7e05b8001c440cdaed1133ca624d4d0b",
+        "metrics": {
+          "impressions": 196,
+          "unique_exposed": 186,
+          "initial": 180,
+          "first_social": 6,
+          "cross_first": 0,
+          "never_public": 173,
+          "population": 300,
+          "ignored_first": 50,
+          "observed_first": 54,
+          "attended_first": 82,
+          "missing_first": 0,
+          "initial_headline_reads": 80,
+          "initial_value_reads": 39,
+          "distinct_public_authors": 8,
+          "distinct_sharers": 4,
+          "public_messages": 8,
+          "intents": 1,
+          "read_headline": 82,
+          "read_value": 41,
+          "read_solution": 13,
+          "read_price": 4,
+          "read_cta": 2,
+          "price_conditional_intent": 0.5,
+          "shifts": 0,
+          "positive_final": 9,
+          "negative_final": 26,
+          "neutral_final": 151,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.62,
+          "attention": 0.44086021505376344,
+          "silence": 0.9301075268817204,
+          "progress": 0.21666666666666667,
+          "first_social_rate": 0.03225806451612903,
+          "public_stance": {
+            "positive": 2,
+            "negative": 6,
+            "neutral": 5,
+            "coverage": 0.06989247311827956
+          },
+          "polarization": 0.027055150884495317,
+          "depth_median": 0,
+          "direct_intents": 1,
+          "initial_intent_rate": 0.005555555555555556,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 82,
+              "initial": 80,
+              "denominator": 186,
+              "retention": 0.44086021505376344,
+              "left": 41,
+              "abandonment": 0.5
+            },
+            {
+              "stage": "value",
+              "readers": 41,
+              "initial": 39,
+              "denominator": 82,
+              "retention": 0.5,
+              "left": 28,
+              "abandonment": 0.6829268292682927
+            },
+            {
+              "stage": "solution",
+              "readers": 13,
+              "initial": 11,
+              "denominator": 41,
+              "retention": 0.3170731707317073,
+              "left": 9,
+              "abandonment": 0.6923076923076923
+            },
+            {
+              "stage": "price",
+              "readers": 4,
+              "initial": 4,
+              "denominator": 13,
+              "retention": 0.3076923076923077,
+              "left": 2,
+              "abandonment": 0.5
+            },
+            {
+              "stage": "cta",
+              "readers": 2,
+              "initial": 2,
+              "denominator": 4,
+              "retention": 0.5,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 1,
+        "delivery_count": 16,
+        "voice_slots": 8
+      }
+    },
+    {
+      "run": "n4507-c92fc229668bcd37",
+      "seed": 4507,
+      "world": "794592b8aa97fa4cbdf145b546395bc2a0bcc6967b59572ad06750e8121e29ba",
+      "aa": true,
+      "swap": true,
+      "no_bridges_no_crossings": true,
+      "A": {
+        "events": 616,
+        "threads": 15,
+        "stop": "inactive",
+        "hash": "e8a7d80ae4959eb2dc6ed74fcfd337bbe2c5683f532a859459f3aa8de8086103",
+        "metrics": {
+          "impressions": 218,
+          "unique_exposed": 195,
+          "initial": 180,
+          "first_social": 15,
+          "cross_first": 0,
+          "never_public": 172,
+          "population": 300,
+          "ignored_first": 52,
+          "observed_first": 48,
+          "attended_first": 95,
+          "missing_first": 0,
+          "initial_headline_reads": 86,
+          "initial_value_reads": 40,
+          "distinct_public_authors": 16,
+          "distinct_sharers": 0,
+          "public_messages": 16,
+          "intents": 0,
+          "read_headline": 95,
+          "read_value": 44,
+          "read_solution": 13,
+          "read_price": 5,
+          "read_cta": 1,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 13,
+          "negative_final": 36,
+          "neutral_final": 146,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.65,
+          "attention": 0.48717948717948717,
+          "silence": 0.882051282051282,
+          "progress": 0.2222222222222222,
+          "first_social_rate": 0.07692307692307693,
+          "public_stance": {
+            "positive": 3,
+            "negative": 11,
+            "neutral": 9,
+            "coverage": 0.11794871794871795
+          },
+          "polarization": 0.04923076923076923,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 95,
+              "initial": 86,
+              "denominator": 195,
+              "retention": 0.48717948717948717,
+              "left": 51,
+              "abandonment": 0.5368421052631579
+            },
+            {
+              "stage": "value",
+              "readers": 44,
+              "initial": 40,
+              "denominator": 95,
+              "retention": 0.4631578947368421,
+              "left": 31,
+              "abandonment": 0.7045454545454546
+            },
+            {
+              "stage": "solution",
+              "readers": 13,
+              "initial": 12,
+              "denominator": 44,
+              "retention": 0.29545454545454547,
+              "left": 8,
+              "abandonment": 0.6153846153846154
+            },
+            {
+              "stage": "price",
+              "readers": 5,
+              "initial": 4,
+              "denominator": 13,
+              "retention": 0.38461538461538464,
+              "left": 4,
+              "abandonment": 0.8
+            },
+            {
+              "stage": "cta",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 5,
+              "retention": 0.2,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 38,
+        "voice_slots": 13
+      },
+      "B": {
+        "events": 615,
+        "threads": 15,
+        "stop": "inactive",
+        "hash": "9f21a49cd5104345e36fc2920730931dd47b9ec8f9de880442e7ba25aa15f82a",
+        "metrics": {
+          "impressions": 218,
+          "unique_exposed": 195,
+          "initial": 180,
+          "first_social": 15,
+          "cross_first": 0,
+          "never_public": 172,
+          "population": 300,
+          "ignored_first": 52,
+          "observed_first": 48,
+          "attended_first": 95,
+          "missing_first": 0,
+          "initial_headline_reads": 86,
+          "initial_value_reads": 39,
+          "distinct_public_authors": 16,
+          "distinct_sharers": 0,
+          "public_messages": 16,
+          "intents": 0,
+          "read_headline": 95,
+          "read_value": 43,
+          "read_solution": 13,
+          "read_price": 5,
+          "read_cta": 1,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 13,
+          "negative_final": 36,
+          "neutral_final": 146,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.65,
+          "attention": 0.48717948717948717,
+          "silence": 0.882051282051282,
+          "progress": 0.21666666666666667,
+          "first_social_rate": 0.07692307692307693,
+          "public_stance": {
+            "positive": 3,
+            "negative": 11,
+            "neutral": 9,
+            "coverage": 0.11794871794871795
+          },
+          "polarization": 0.04923076923076923,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 95,
+              "initial": 86,
+              "denominator": 195,
+              "retention": 0.48717948717948717,
+              "left": 52,
+              "abandonment": 0.5473684210526316
+            },
+            {
+              "stage": "value",
+              "readers": 43,
+              "initial": 39,
+              "denominator": 95,
+              "retention": 0.45263157894736844,
+              "left": 30,
+              "abandonment": 0.6976744186046512
+            },
+            {
+              "stage": "solution",
+              "readers": 13,
+              "initial": 12,
+              "denominator": 43,
+              "retention": 0.3023255813953488,
+              "left": 8,
+              "abandonment": 0.6153846153846154
+            },
+            {
+              "stage": "price",
+              "readers": 5,
+              "initial": 4,
+              "denominator": 13,
+              "retention": 0.38461538461538464,
+              "left": 4,
+              "abandonment": 0.8
+            },
+            {
+              "stage": "cta",
+              "readers": 1,
+              "initial": 1,
+              "denominator": 5,
+              "retention": 0.2,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 38,
+        "voice_slots": 13
+      }
+    },
+    {
+      "run": "n8123-6e4cd5f66b4436f9",
+      "seed": 8123,
+      "world": "ba2473c543561c4e8ff72a27a3a5499dee1f613952947677bb02ec4d09e8dd3e",
+      "aa": true,
+      "swap": true,
+      "no_bridges_no_crossings": true,
+      "A": {
+        "events": 611,
+        "threads": 16,
+        "stop": "inactive",
+        "hash": "1d8ff57c2a3f3e9a4cac6e9e000bff5c098cc1d77e12e5d9ce776b59a11f6b91",
+        "metrics": {
+          "impressions": 220,
+          "unique_exposed": 198,
+          "initial": 180,
+          "first_social": 18,
+          "cross_first": 1,
+          "never_public": 175,
+          "population": 300,
+          "ignored_first": 49,
+          "observed_first": 52,
+          "attended_first": 97,
+          "missing_first": 0,
+          "initial_headline_reads": 88,
+          "initial_value_reads": 27,
+          "distinct_public_authors": 19,
+          "distinct_sharers": 4,
+          "public_messages": 19,
+          "intents": 0,
+          "read_headline": 97,
+          "read_value": 32,
+          "read_solution": 14,
+          "read_price": 5,
+          "read_cta": 5,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 11,
+          "negative_final": 45,
+          "neutral_final": 142,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.66,
+          "attention": 0.4898989898989899,
+          "silence": 0.8838383838383839,
+          "progress": 0.15,
+          "first_social_rate": 0.09090909090909091,
+          "public_stance": {
+            "positive": 2,
+            "negative": 13,
+            "neutral": 8,
+            "coverage": 0.11616161616161616
+          },
+          "polarization": 0.050505050505050504,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 97,
+              "initial": 88,
+              "denominator": 198,
+              "retention": 0.4898989898989899,
+              "left": 65,
+              "abandonment": 0.6701030927835051
+            },
+            {
+              "stage": "value",
+              "readers": 32,
+              "initial": 27,
+              "denominator": 97,
+              "retention": 0.32989690721649484,
+              "left": 18,
+              "abandonment": 0.5625
+            },
+            {
+              "stage": "solution",
+              "readers": 14,
+              "initial": 13,
+              "denominator": 32,
+              "retention": 0.4375,
+              "left": 9,
+              "abandonment": 0.6428571428571429
+            },
+            {
+              "stage": "price",
+              "readers": 5,
+              "initial": 5,
+              "denominator": 14,
+              "retention": 0.35714285714285715,
+              "left": 0,
+              "abandonment": 0
+            },
+            {
+              "stage": "cta",
+              "readers": 5,
+              "initial": 5,
+              "denominator": 5,
+              "retention": 1,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 40,
+        "voice_slots": 15
+      },
+      "B": {
+        "events": 609,
+        "threads": 16,
+        "stop": "inactive",
+        "hash": "344b0872aca16b44fbc1c8a54d984427ec5d388f63d661193306f7529e17fd7e",
+        "metrics": {
+          "impressions": 220,
+          "unique_exposed": 198,
+          "initial": 180,
+          "first_social": 18,
+          "cross_first": 1,
+          "never_public": 175,
+          "population": 300,
+          "ignored_first": 49,
+          "observed_first": 53,
+          "attended_first": 96,
+          "missing_first": 0,
+          "initial_headline_reads": 87,
+          "initial_value_reads": 26,
+          "distinct_public_authors": 19,
+          "distinct_sharers": 4,
+          "public_messages": 19,
+          "intents": 0,
+          "read_headline": 96,
+          "read_value": 31,
+          "read_solution": 14,
+          "read_price": 5,
+          "read_cta": 5,
+          "price_conditional_intent": 0,
+          "shifts": 0,
+          "positive_final": 11,
+          "negative_final": 45,
+          "neutral_final": 142,
+          "reevaluated": 0,
+          "revision_rate": null,
+          "reach": 0.66,
+          "attention": 0.48484848484848486,
+          "silence": 0.8838383838383839,
+          "progress": 0.14444444444444443,
+          "first_social_rate": 0.09090909090909091,
+          "public_stance": {
+            "positive": 2,
+            "negative": 13,
+            "neutral": 8,
+            "coverage": 0.11616161616161616
+          },
+          "polarization": 0.050505050505050504,
+          "depth_median": 0,
+          "direct_intents": 0,
+          "initial_intent_rate": 0,
+          "funnel": [
+            {
+              "stage": "headline",
+              "readers": 96,
+              "initial": 87,
+              "denominator": 198,
+              "retention": 0.48484848484848486,
+              "left": 65,
+              "abandonment": 0.6770833333333334
+            },
+            {
+              "stage": "value",
+              "readers": 31,
+              "initial": 26,
+              "denominator": 96,
+              "retention": 0.3229166666666667,
+              "left": 17,
+              "abandonment": 0.5483870967741935
+            },
+            {
+              "stage": "solution",
+              "readers": 14,
+              "initial": 13,
+              "denominator": 31,
+              "retention": 0.45161290322580644,
+              "left": 9,
+              "abandonment": 0.6428571428571429
+            },
+            {
+              "stage": "price",
+              "readers": 5,
+              "initial": 5,
+              "denominator": 14,
+              "retention": 0.35714285714285715,
+              "left": 0,
+              "abandonment": 0
+            },
+            {
+              "stage": "cta",
+              "readers": 5,
+              "initial": 5,
+              "denominator": 5,
+              "retention": 1,
+              "left": 0,
+              "abandonment": 0
+            }
+          ]
+        },
+        "depth": 2,
+        "delivery_count": 40,
+        "voice_slots": 15
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "metric": "progress",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0.20555555555555555,
+          "B": 0.2,
+          "delta_pp": -0.5555555555555536,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0.12777777777777777,
+          "B": 0.12777777777777777,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.2222222222222222,
+          "B": 0.21666666666666667,
+          "delta_pp": -0.5555555555555536,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0.2222222222222222,
+          "B": 0.21666666666666667,
+          "delta_pp": -0.5555555555555536,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0.15,
+          "B": 0.14444444444444443,
+          "delta_pp": -0.5555555555555564,
+          "excluded": null
+        }
+      ],
+      "median_pp": -0.5555555555555536,
+      "min_pp": -0.5555555555555564,
+      "max_pp": 0,
+      "positive": 0,
+      "excluded": 0
+    },
+    {
+      "metric": "attention",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0.4521276595744681,
+          "B": 0.45789473684210524,
+          "delta_pp": 0.5767077267637144,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0.4824120603015075,
+          "B": 0.4824120603015075,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.44623655913978494,
+          "B": 0.44086021505376344,
+          "delta_pp": -0.5376344086021501,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0.48717948717948717,
+          "B": 0.48717948717948717,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0.4898989898989899,
+          "B": 0.48484848484848486,
+          "delta_pp": -0.5050505050505028,
+          "excluded": null
+        }
+      ],
+      "median_pp": 0,
+      "min_pp": -0.5376344086021501,
+      "max_pp": 0.5767077267637144,
+      "positive": 1,
+      "excluded": 0
+    },
+    {
+      "metric": "silence",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0.9095744680851063,
+          "B": 0.9052631578947369,
+          "delta_pp": -0.4311310190369455,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0.8793969849246231,
+          "B": 0.8793969849246231,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.9301075268817204,
+          "B": 0.9301075268817204,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0.882051282051282,
+          "B": 0.882051282051282,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0.8838383838383839,
+          "B": 0.8838383838383839,
+          "delta_pp": 0,
+          "excluded": null
+        }
+      ],
+      "median_pp": 0,
+      "min_pp": -0.4311310190369455,
+      "max_pp": 0,
+      "positive": 0,
+      "excluded": 0
+    },
+    {
+      "metric": "reach",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0.6266666666666667,
+          "B": 0.6333333333333333,
+          "delta_pp": 0.6666666666666599,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0.6633333333333333,
+          "B": 0.6633333333333333,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.62,
+          "B": 0.62,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0.65,
+          "B": 0.65,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0.66,
+          "B": 0.66,
+          "delta_pp": 0,
+          "excluded": null
+        }
+      ],
+      "median_pp": 0,
+      "min_pp": 0,
+      "max_pp": 0.6666666666666599,
+      "positive": 1,
+      "excluded": 0
+    },
+    {
+      "metric": "initial_intent_rate",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0,
+          "B": 0,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0,
+          "B": 0,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.005555555555555556,
+          "B": 0.005555555555555556,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0,
+          "B": 0,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0,
+          "B": 0,
+          "delta_pp": 0,
+          "excluded": null
+        }
+      ],
+      "median_pp": 0,
+      "min_pp": 0,
+      "max_pp": 0,
+      "positive": 0,
+      "excluded": 0
+    },
+    {
+      "metric": "first_social_rate",
+      "rows": [
+        {
+          "seed": 419,
+          "A": 0.0425531914893617,
+          "B": 0.05263157894736842,
+          "delta_pp": 1.0078387458006717,
+          "excluded": null
+        },
+        {
+          "seed": 911,
+          "A": 0.09547738693467336,
+          "B": 0.09547738693467336,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 2027,
+          "A": 0.03225806451612903,
+          "B": 0.03225806451612903,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 4507,
+          "A": 0.07692307692307693,
+          "B": 0.07692307692307693,
+          "delta_pp": 0,
+          "excluded": null
+        },
+        {
+          "seed": 8123,
+          "A": 0.09090909090909091,
+          "B": 0.09090909090909091,
+          "delta_pp": 0,
+          "excluded": null
+        }
+      ],
+      "median_pp": 0,
+      "min_pp": 0,
+      "max_pp": 1.0078387458006717,
+      "positive": 1,
+      "excluded": 0
+    }
+  ],
+  "limit": "La fidelidad semántica carece de etiquetas exhaustivas. No se determina ganador."
+}

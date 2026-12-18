@@ -1,0 +1,118 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "be74ed4014642d357772d70d6b632d92d1b5dd3b5f93a181656a7660cd57a82d",
+ "condicion": "E",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-06881",
+ "ids": [
+  "MIN-0419-06881"
+ ],
+ "modelo_pedido": "subq-snap-1.3",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": null,
+ "sha256_usuario": null,
+ "sha256_estado_snap": "b7f49b5dae98edaa56c1a75bcd52c1d650f6f21589979a394be03d0f194a9b0c",
+ "params": null,
+ "response_format": null,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:02.042Z",
+   "segundos": 1.643,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": null,
+   "error": null,
+   "validacion": null,
+   "finish_reason": null,
+   "usage": {
+    "input_tokens": 581,
+    "output_tokens": 0
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "input_tokens": 581,
+  "output_tokens": 0
+ },
+ "estado_final": "ok",
+ "answers": {
+  "reaction": {
+   "type": "choice",
+   "choice": "read_silent",
+   "probabilities": {
+    "share": 0.02069769613444805,
+    "comment_support": 0.03782212734222412,
+    "comment_critique": 0.05599680170416832,
+    "ignore": 0.20088866353034973,
+    "read_silent": 0.6845946907997131
+   },
+   "confidence": 0.6057433634996414
+  },
+  "would_share": {
+   "type": "noul",
+   "noul": 0.01288364827632904
+  },
+  "sentiment": {
+   "type": "score",
+   "score": 2.2570789381861687,
+   "legend": {
+    "0": "Muy negativo",
+    "1": "Negativo",
+    "2": "Neutral",
+    "3": "Positivo",
+    "4": "Muy positivo"
+   },
+   "probabilities": {
+    "0": 0.015445967204868793,
+    "1": 0.06272182613611221,
+    "2": 0.581591784954071,
+    "3": 0.329787939786911,
+    "4": 0.010452430695295334
+   },
+   "confidence": 0.629744531897207
+  },
+  "intent": {
+   "type": "noul",
+   "noul": 0.5120880603790283
+  }
+ },
+ "decision": {
+  "ok": true,
+  "reaction": "read_silent",
+  "p_reaction": {
+   "share": 0.02069769613444805,
+   "comment_support": 0.03782212734222412,
+   "comment_critique": 0.05599680170416832,
+   "ignore": 0.20088866353034973,
+   "read_silent": 0.6845946907997131
+  },
+  "reaction_moda": "read_silent",
+  "p_would_share": 0.01288364827632904,
+  "would_share": false,
+  "p_sentiment": {
+   "0": 0.581591784954071,
+   "1": 0.329787939786911,
+   "2": 0.010452430695295334,
+   "-2": 0.015445967204868793,
+   "-1": 0.06272182613611221
+  },
+  "sentiment": 0,
+  "sentiment_esperado": 0.25707893818616867,
+  "intent": 0.5120880603790283,
+  "u_muestreo": {
+   "reaction": 0.76170102342739,
+   "would_share": 0.2582301104200231,
+   "sentiment": 0.5571088052457991
+  }
+ },
+ "modelo_devuelto": "subq-snap-1.3",
+ "usage_final": {
+  "input_tokens": 581,
+  "output_tokens": 0
+ }
+}

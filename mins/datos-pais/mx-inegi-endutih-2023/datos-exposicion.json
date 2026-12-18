@@ -1,0 +1,29 @@
+{
+ "formato": "datos-exposicion-1",
+ "id": "mx-inegi-endutih-2023",
+ "pais": "México",
+ "fuente": "INEGI, Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2023. Comunicado de prensa 372/24, 13-jun-2024.",
+ "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/ENDUTIH/ENDUTIH_23.pdf",
+ "archivo_original": "boletin.pdf",
+ "sha256_original": "2bdbac2195f42aed16f36b8e03a67c1cca8cffd5c96d31afb92e91573bb587a9",
+ "horas_internet_por_edad": {
+  "nota": "Horas promedio por día de uso de internet entre personas usuarias (gráfica 7 y texto, pág. 9). Solo vienen en el texto los tres grupos más altos; los demás no se extrajeron del PDF (la gráfica es imagen).",
+  "12-17": 4.7,
+  "18-24": 5.9,
+  "25-34": 5.6
+ },
+ "usuarios_internet_por_edad_pct": {
+  "nota": "Porcentaje de usuarios de internet por grupo de edad (pág. 7).",
+  "12-17": 92.4,
+  "18-24": 96.7,
+  "25-34": 94.1,
+  "35-44": 89.7,
+  "65+": 39.2
+ },
+ "usuarios_por_ambito_pct": {
+  "urbano": 85.5,
+  "rural": 66
+ },
+ "redes_sociales_entre_usuarios_pct": 91.5,
+ "no_hay": "El boletín NO trae uso de internet ni horas por ingreso o estrato. Lo urbano usa más que lo rural (85.5 % frente a 66.0 %), lo que no apoya «menos dinero → más exposición» a nivel nacional."
+}

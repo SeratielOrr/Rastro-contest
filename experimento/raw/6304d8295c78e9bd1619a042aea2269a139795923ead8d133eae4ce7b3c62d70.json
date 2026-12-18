@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "6304d8295c78e9bd1619a042aea2269a139795923ead8d133eae4ce7b3c62d70",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "g10",
+ "ids": [
+  "MIN-0419-05598",
+  "MIN-0419-04857",
+  "MIN-0419-07876",
+  "MIN-0419-04740",
+  "MIN-0419-08194",
+  "MIN-0419-08899",
+  "MIN-0419-07969",
+  "MIN-0419-09042",
+  "MIN-0419-07984",
+  "MIN-0419-00383"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "4b531def56817d198951233d8e309dc1b10ba25105070cc546a4999fc7eb70de",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:00.176Z",
+   "segundos": 18.965,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2531,
+    "completion_tokens": 2208,
+    "total_tokens": 4739,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1456
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2531,
+  "completion_tokens": 2208,
+  "total_tokens": 4739,
+  "reasoning_tokens": 1456,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Curiosa pero muy escéptica; duda antes de comprometerse y comenta sus reservas pese al precio accesible."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Poca curiosidad y escepticismo casi total; lee, desconfía y no interactúa."
+  },
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curioso y poco escéptico, aunque con baja apertura; comenta interés sin decidirse a probar."
+  },
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Baja afinidad con la oferta y abre poco a lo nuevo; lee pero no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy curioso pero sensible al precio y con poca apertura; cuestiona qué aporta realmente."
+  },
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptico y con presión social alta; prefiere verificar detalles antes de confiar."
+  },
+  {
+   "min_id": "MIN-0419-07969",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Aunque valora lo breve, su alto escepticismo le hace dudar de la propuesta."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptico, sensible al precio y muy influido por su entorno; expresa desconfianza abiertamente."
+  },
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Apertura media pero curiosidad baja; lee sin ánimo de comentar ni probar."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Aprendiz activo con alta afinidad y apertura; valora poder practicar gratis antes de pagar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-05598\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.35, \"reason\": \"Curiosa pero muy escéptica; duda antes de comprometerse y comenta sus reservas pese al precio accesible.\"}, {\"min_id\": \"MIN-0419-04857\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.08, \"reason\": \"Poca curiosidad y escepticismo casi total; lee, desconfía y no interactúa.\"}, {\"min_id\": \"MIN-0419-07876\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Curioso y poco escéptico, aunque con baja apertura; comenta interés sin decidirse a probar.\"}, {\"min_id\": \"MIN-0419-04740\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Baja afinidad con la oferta y abre poco a lo nuevo; lee pero no reacciona.\"}, {\"min_id\": \"MIN-0419-08194\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Muy curioso pero sensible al precio y con poca apertura; cuestiona qué aporta realmente.\"}, {\"min_id\": \"MIN-0419-08899\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptico y con presión social alta; prefiere verificar detalles antes de confiar.\"}, {\"min_id\": \"MIN-0419-07969\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.2, \"reason\": \"Aunque valora lo breve, su alto escepticismo le hace dudar de la propuesta.\"}, {\"min_id\": \"MIN-0419-09042\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptico, sensible al precio y muy influido por su entorno; expresa desconfianza abiertamente.\"}, {\"min_id\": \"MIN-0419-07984\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Apertura media pero curiosidad baja; lee sin ánimo de comentar ni probar.\"}, {\"min_id\": \"MIN-0419-00383\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Aprendiz activo con alta afinidad y apertura; valora poder practicar gratis antes de pagar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5m70t_2fugnw",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2531,
+  "completion_tokens": 2208,
+  "total_tokens": 4739,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1456
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09446",
+ "ids": [
+  "MIN-0419-09446"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "9502b1b95808a33c09187a48e3e7cf5aecb67783e6c4a17211d6c47add95e568",
+ "bytes_prompt": 2149,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 55.228,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 93,
+    "reasoning": 551,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00040359999999999994,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-09446\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.35, \"reason\": \"Le intriga la propuesta, pero su escepticismo y su sensibilidad al precio la llevan a pedir detalles de privacidad y utilidad antes de probar nada.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Le intriga la propuesta, pero su escepticismo y su sensibilidad al precio la llevan a pedir detalles de privacidad y utilidad antes de probar nada."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09837",
+ "ids": [
+  "MIN-0419-09837"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "c946b032a82c17b381ef8990d9c783b403f62e45f470d000b390dd35dfdce707",
+ "bytes_prompt": 2129,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 71.489,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 749,
+    "output": 88,
+    "reasoning": 677,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00046379999999999994,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-09837\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Le intriga la idea, pero el mensaje no explica nada; con su escepticismo y alta sensibilidad al precio, pide contexto antes de probar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 51.945,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 751,
+    "output": 92,
+    "reasoning": 676,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004655,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-09837\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Escéptico y muy sensible al precio: preguntaría qué aporta la app antes de probarla; 149 MXN le parece alto para un presupuesto de ejemplo.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Escéptico y muy sensible al precio: preguntaría qué aporta la app antes de probarla; 149 MXN le parece alto para un presupuesto de ejemplo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

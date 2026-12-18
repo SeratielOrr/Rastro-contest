@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "887255fa3af3c29bb60a0a08df6dd5f4d2330395de6d75a7a59394b49d2498f7",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-00072",
+ "ids": [
+  "MIN-0419-00072"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "6b79a042f056514a207c7f19e628729d1d3b0973bc33f5ce545b2f9acc51028c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "72eb155cd4d01f029abba68bf8ad16a9ae74ac34267420549093e3eaa0d18d6f",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:43.162Z",
+   "segundos": 5.709,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 280,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 215
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 567,
+  "completion_tokens": 280,
+  "total_tokens": 847,
+  "reasoning_tokens": 215,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Curiosidad baja y prefiere comprobar detalles: el anuncio promete «ahorro garantizado» sin mostrar el presupuesto de ejemplo que pueda revisar, así que no le presta atención.",
+ "texto": "{\"min_id\": \"MIN-0419-00072\", \"reason\": \"Curiosidad baja y prefiere comprobar detalles: el anuncio promete «ahorro garantizado» sin mostrar el presupuesto de ejemplo que pueda revisar, así que no le presta atención.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zoxt_ap66he",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 567,
+  "completion_tokens": 280,
+  "total_tokens": 847,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 215
+  }
+ }
+}

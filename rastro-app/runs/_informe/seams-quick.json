@@ -1,0 +1,2301 @@
+{
+ "format": "full-report-1",
+ "run": {
+  "id": "seams-quick",
+  "title": "Bolsillo · ad A · 300 Mins · Quick · rules 1.1c",
+  "size": 300,
+  "mode": "quick",
+  "seed": 419,
+  "rules": "1.1c"
+ },
+ "project_source": "fixture: src/report/fixtures/bolsillo/project",
+ "proposal": {
+  "format": "run-bundle-proposal-1",
+  "source": "rastro-app/src/intake/evidence/r10/seams/proposal.json",
+  "card": {
+   "name": "Bolsillo",
+   "brief": "Plain words, large numbers and one clear action on every screen.",
+   "price_mxn": 0,
+   "cta": "Probarlo",
+   "promise": "Plain words, large numbers and one clear action on every screen."
+  },
+  "price": {
+   "amount": null,
+   "currency": "MXN",
+   "mxn": 0,
+   "rate": null,
+   "asks_money": false,
+   "text": "Two plans, Basic and Plus, gated feature by feature; no amount or currency is given anywhere in the project."
+  },
+  "messages": [
+   {
+    "id": "sim_84fc4e6b1b",
+    "kind": "anuncio",
+    "author": "Anuncio patrocinado de Bolsillo",
+    "text": "Let's set up your piggy banks."
+   }
+  ],
+  "quotes": [],
+  "objections": [
+   {
+    "id": "o01",
+    "label": "220 screens before using it",
+    "quote": {
+     "file": "onboarding.md",
+     "line": 223,
+     "text": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+    }
+   },
+   {
+    "id": "o02",
+    "label": "No price anywhere",
+    "quote": {
+     "file": "pricing.md",
+     "line": 5,
+     "text": "Bolsillo has two plans: Basic and Plus."
+    }
+   },
+   {
+    "id": "o03",
+    "label": "Basic looks stripped",
+    "quote": {
+     "file": "pricing.md",
+     "line": 7,
+     "text": "| home · export to PDF | Basic: no | Plus: yes | Feature note F-001 |"
+    }
+   },
+   {
+    "id": "o04",
+    "label": "Card only",
+    "quote": {
+     "file": "pricing.md",
+     "line": 93,
+     "text": "Payments are accepted only by card."
+    }
+   },
+   {
+    "id": "o05",
+    "label": "Cash line contradicts",
+    "quote": {
+     "file": "faq.md",
+     "line": 696,
+     "text": "You can pay in cash at any OXXO store."
+    }
+   },
+   {
+    "id": "o06",
+    "label": "One device only",
+    "quote": {
+     "file": "support-macros.md",
+     "line": 182,
+     "text": "Each account works on a single device only."
+    }
+   },
+   {
+    "id": "o07",
+    "label": "Reminders forced on",
+    "quote": {
+     "file": "prd.md",
+     "line": 320,
+     "text": "Daily reminders are on by default for every new user."
+    }
+   },
+   {
+    "id": "o08",
+    "label": "FAQ is filler",
+    "quote": {
+     "file": "faq.md",
+     "line": 6,
+     "text": "The change is saved on your phone right away and you can undo it from the same menu."
+    }
+   },
+   {
+    "id": "o09",
+    "label": "You are responsible for content",
+    "quote": {
+     "file": "terms.md",
+     "line": 6,
+     "text": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+    }
+   },
+   {
+    "id": "o10",
+    "label": "Endless small bug fixes",
+    "quote": {
+     "file": "changelog.md",
+     "line": 3,
+     "text": "Version 1.0.1 (build 1001): fixed a blank chart when closing a dialog with the back gesture."
+    }
+   },
+   {
+    "id": "no-need",
+    "label": "Does not need it"
+   },
+   {
+    "id": "none",
+    "label": "None"
+   }
+  ],
+  "changes": [
+   {
+    "id": "k01",
+    "label": "Show the actual price",
+    "quote": {
+     "file": "pricing.md",
+     "line": 5,
+     "text": "Bolsillo has two plans: Basic and Plus."
+    }
+   },
+   {
+    "id": "k02",
+    "label": "One-line Basic vs Plus summary",
+    "quote": {
+     "file": "pricing.md",
+     "line": 7,
+     "text": "| home · export to PDF | Basic: no | Plus: yes | Feature note F-001 |"
+    }
+   },
+   {
+    "id": "k03",
+    "label": "Clarify payment methods",
+    "quote": {
+     "file": "pricing.md",
+     "line": 93,
+     "text": "Payments are accepted only by card."
+    }
+   },
+   {
+    "id": "k04",
+    "label": "Remove the OXXO line",
+    "quote": {
+     "file": "faq.md",
+     "line": 696,
+     "text": "You can pay in cash at any OXXO store."
+    }
+   },
+   {
+    "id": "k05",
+    "label": "One device policy",
+    "quote": {
+     "file": "support-macros.md",
+     "line": 182,
+     "text": "Each account works on a single device only."
+    }
+   },
+   {
+    "id": "k06",
+    "label": "Make reminders opt-in",
+    "quote": {
+     "file": "prd.md",
+     "line": 320,
+     "text": "Daily reminders are on by default for every new user."
+    }
+   },
+   {
+    "id": "k07",
+    "label": "Shorten onboarding",
+    "quote": {
+     "file": "onboarding.md",
+     "line": 223,
+     "text": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+    }
+   },
+   {
+    "id": "k08",
+    "label": "Real FAQ answers",
+    "quote": {
+     "file": "faq.md",
+     "line": 6,
+     "text": "The change is saved on your phone right away and you can undo it from the same menu."
+    }
+   },
+   {
+    "id": "k09",
+    "label": "Explain responsibility in plain words",
+    "quote": {
+     "file": "terms.md",
+     "line": 6,
+     "text": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+    }
+   },
+   {
+    "id": "k10",
+    "label": "Group the changelog",
+    "quote": {
+     "file": "changelog.md",
+     "line": 3,
+     "text": "Version 1.0.1 (build 1001): fixed a blank chart when closing a dialog with the back gesture."
+    }
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help"
+   },
+   {
+    "id": "as-is",
+    "label": "Would try it as it is"
+   }
+  ],
+  "warnings": [
+   "No price amount in the proposal: it is treated as free, so the money lock does not apply.",
+   "The formula axes (what the offer gives and asks: time, effort, risk, clarity, proof) are Bolsillo's hand-written values with this proposal's price."
+  ]
+ },
+ "read": {
+  "tokens_in": null,
+  "model": null,
+  "finish": null,
+  "receipt": null,
+  "rows": 300,
+  "events": 104,
+  "project_files": [
+   {
+    "path": "anuncio-A.txt",
+    "lines": 6
+   }
+  ],
+  "claims": 0,
+  "verified": 0,
+  "withheld": 0,
+  "rate": null
+ },
+ "audience": {
+  "totals": [
+   {
+    "id": "adoption",
+    "label": "Would adopt (intent ≥ half)",
+    "n": 300,
+    "share": 0.429
+   },
+   {
+    "id": "can_afford",
+    "label": "Can afford it",
+    "n": 300,
+    "share": 1
+   },
+   {
+    "id": "recommend",
+    "label": "Would recommend it",
+    "n": 300,
+    "share": 0.466
+   },
+   {
+    "id": "critique",
+    "label": "Criticises in public",
+    "n": 300,
+    "share": 0.24
+   },
+   {
+    "id": "share",
+    "label": "Shares or supports",
+    "n": 300,
+    "share": 0.133
+   },
+   {
+    "id": "reached",
+    "label": "Reached through a contact",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "reactions": [
+   {
+    "id": "read_silent",
+    "label": "read silent",
+    "n": 131,
+    "share": 0.4367
+   },
+   {
+    "id": "comment_critique",
+    "label": "comment critique",
+    "n": 72,
+    "share": 0.24
+   },
+   {
+    "id": "ignore",
+    "label": "ignore",
+    "n": 58,
+    "share": 0.1933
+   },
+   {
+    "id": "comment_support",
+    "label": "comment support",
+    "n": 31,
+    "share": 0.1033
+   },
+   {
+    "id": "share",
+    "label": "share",
+    "n": 8,
+    "share": 0.0267
+   }
+  ],
+  "intent": [
+   {
+    "label": "0–20%",
+    "n": 133,
+    "share": 0.4433
+   },
+   {
+    "label": "20–40%",
+    "n": 36,
+    "share": 0.12
+   },
+   {
+    "label": "40–60%",
+    "n": 25,
+    "share": 0.0833
+   },
+   {
+    "label": "60–80%",
+    "n": 20,
+    "share": 0.0667
+   },
+   {
+    "label": "80–100%",
+    "n": 86,
+    "share": 0.2867
+   }
+  ],
+  "gaps": [
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.733
+   },
+   {
+    "id": "o04",
+    "label": "Card only",
+    "n": 300,
+    "share": 0.183
+   },
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.067
+   },
+   {
+    "id": "o05",
+    "label": "Cash line contradicts",
+    "n": 300,
+    "share": 0.016
+   },
+   {
+    "id": "o01",
+    "label": "220 screens before using it",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o02",
+    "label": "No price anywhere",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o03",
+    "label": "Basic looks stripped",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "One device only",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Reminders forced on",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o08",
+    "label": "FAQ is filler",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o09",
+    "label": "You are responsible for content",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o10",
+    "label": "Endless small bug fixes",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.787
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.184
+   },
+   {
+    "id": "k07",
+    "label": "Shorten onboarding",
+    "n": 300,
+    "share": 0.018
+   },
+   {
+    "id": "k01",
+    "label": "Show the actual price",
+    "n": 300,
+    "share": 0.011
+   },
+   {
+    "id": "k02",
+    "label": "One-line Basic vs Plus summary",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k03",
+    "label": "Clarify payment methods",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Remove the OXXO line",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k05",
+    "label": "One device policy",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Make reminders opt-in",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k08",
+    "label": "Real FAQ answers",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Explain responsibility in plain words",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k10",
+    "label": "Group the changelog",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "segments": {
+  "dims": [
+   {
+    "dim": "sector",
+    "label": "Economic sector",
+    "official": "SCIAN",
+    "rows": [
+     {
+      "id": "SEC01",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "(no trabaja por pago)",
+      "en": "Not in paid work",
+      "n": 105,
+      "small": false,
+      "adoption": 0.509,
+      "afford": 1,
+      "recommend": 0.459,
+      "ci": [
+       0.4236,
+       0.5933
+      ],
+      "diff": 0.1152,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC10",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Industrias manufactureras",
+      "en": "Manufacturing",
+      "n": 36,
+      "small": false,
+      "adoption": 0.427,
+      "afford": 1,
+      "recommend": 0.434,
+      "ci": [
+       0.2929,
+       0.5599
+      ],
+      "diff": -0.0025,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "SEC05",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por menor",
+      "en": "Retail trade",
+      "n": 26,
+      "small": true,
+      "adoption": 0.452,
+      "afford": 1,
+      "recommend": 0.509,
+      "ci": [
+       0.3092,
+       0.6029
+      ],
+      "diff": 0.0249,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC06",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Construcción",
+      "en": "Construction",
+      "n": 21,
+      "small": true,
+      "adoption": 0.182,
+      "afford": 1,
+      "recommend": 0.433,
+      "ci": [
+       0.0723,
+       0.335
+      ],
+      "diff": -0.2647,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC03",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Agricultura, ganadería, forestal, pesca y caza",
+      "en": "Agriculture, livestock, forestry, fishing and hunting",
+      "n": 19,
+      "small": true,
+      "adoption": 0.429,
+      "afford": 1,
+      "recommend": 0.484,
+      "ci": [
+       0.2463,
+       0.5923
+      ],
+      "diff": -0.0004,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC13",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Otros servicios (excepto gobierno)",
+      "en": "Other services (except government)",
+      "n": 19,
+      "small": true,
+      "adoption": 0.325,
+      "afford": 1,
+      "recommend": 0.425,
+      "ci": [
+       0.1457,
+       0.5177
+      ],
+      "diff": -0.1119,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "SEC09",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Hospedaje y preparación de alimentos",
+      "en": "Lodging and food service",
+      "n": 13,
+      "small": true,
+      "adoption": 0.463,
+      "afford": 1,
+      "recommend": 0.546,
+      "ci": [
+       0.2696,
+       0.6711
+      ],
+      "diff": 0.0361,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC14",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de apoyo a los negocios y desechos",
+      "en": "Business support and waste services",
+      "n": 9,
+      "small": true,
+      "adoption": 0.399,
+      "afford": 1,
+      "recommend": 0.469,
+      "ci": [
+       0.1268,
+       0.7063
+      ],
+      "diff": -0.0307,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC20",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Transportes, correos y almacenamiento",
+      "en": "Transport, mail and storage",
+      "n": 9,
+      "small": true,
+      "adoption": 0.517,
+      "afford": 1,
+      "recommend": 0.468,
+      "ci": [
+       0.2557,
+       0.7541
+      ],
+      "diff": 0.0917,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC04",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por mayor",
+      "en": "Wholesale trade",
+      "n": 7,
+      "small": true,
+      "adoption": 0.608,
+      "afford": 1,
+      "recommend": 0.511,
+      "ci": [
+       0.2066,
+       0.8815
+      ],
+      "diff": 0.1828,
+      "noise": false,
+      "main_gap": "Cash line contradicts",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC19",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios profesionales, científicos y técnicos",
+      "en": "Professional, scientific and technical services",
+      "n": 7,
+      "small": true,
+      "adoption": 0.169,
+      "afford": 1,
+      "recommend": 0.419,
+      "ci": [
+       0.0083,
+       0.5357
+      ],
+      "diff": -0.2656,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC02",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Actividades gubernamentales",
+      "en": "Government",
+      "n": 6,
+      "small": true,
+      "adoption": 0.416,
+      "afford": 1,
+      "recommend": 0.572,
+      "ci": [
+       0.0081,
+       0.8543
+      ],
+      "diff": -0.013,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC15",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de salud y asistencia social",
+      "en": "Health and social assistance",
+      "n": 6,
+      "small": true,
+      "adoption": 0.512,
+      "afford": 1,
+      "recommend": 0.519,
+      "ci": [
+       0.1426,
+       0.8237
+      ],
+      "diff": 0.0852,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC11",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Información en medios masivos",
+      "en": "Media and information",
+      "n": 4,
+      "small": true,
+      "adoption": 0.333,
+      "afford": 1,
+      "recommend": 0.395,
+      "ci": [
+       0.0686,
+       0.7321
+      ],
+      "diff": -0.0976,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "SEC16",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios educativos",
+      "en": "Education",
+      "n": 4,
+      "small": true,
+      "adoption": 0.52,
+      "afford": 1,
+      "recommend": 0.53,
+      "ci": [
+       0.0047,
+       0.9929
+      ],
+      "diff": 0.092,
+      "noise": false,
+      "main_gap": "220 screens before using it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC17",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios financieros y de seguros",
+      "en": "Finance and insurance",
+      "n": 4,
+      "small": true,
+      "adoption": 0.385,
+      "afford": 1,
+      "recommend": 0.487,
+      "ci": [
+       0.0039,
+       0.9999
+      ],
+      "diff": -0.0443,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "SEC08",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Esparcimiento, cultura y deporte",
+      "en": "Leisure, culture and sport",
+      "n": 2,
+      "small": true,
+      "adoption": 0.225,
+      "afford": 1,
+      "recommend": 0.386,
+      "ci": [
+       0.0546,
+       0.3961
+      ],
+      "diff": -0.2047,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC07",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Electricidad, agua y gas",
+      "en": "Electricity, water and gas",
+      "n": 1,
+      "small": true,
+      "adoption": 0.003,
+      "afford": 1,
+      "recommend": 0.202,
+      "ci": [
+       0.0034,
+       0.0034
+      ],
+      "diff": -0.427,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC12",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Minería",
+      "en": "Mining",
+      "n": 1,
+      "small": true,
+      "adoption": 0.076,
+      "afford": 1,
+      "recommend": 0.376,
+      "ci": [
+       0.0757,
+       0.0757
+      ],
+      "diff": -0.355,
+      "noise": false,
+      "main_gap": "220 screens before using it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "SEC18",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios inmobiliarios y de alquiler",
+      "en": "Real estate and rental",
+      "n": 1,
+      "small": true,
+      "adoption": 0.004,
+      "afford": 1,
+      "recommend": 0.332,
+      "ci": [
+       0.0039,
+       0.0039
+      ],
+      "diff": -0.4266,
+      "noise": false,
+      "main_gap": "220 screens before using it",
+      "main_change": "Show the actual price"
+     }
+    ]
+   },
+   {
+    "dim": "division",
+    "label": "Occupation division",
+    "official": "SINCO 2019",
+    "rows": [
+     {
+      "id": "DIV01",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "(sin oficio)",
+      "en": "No occupation",
+      "n": 105,
+      "small": false,
+      "adoption": 0.509,
+      "afford": 1,
+      "recommend": 0.459,
+      "ci": [
+       0.4236,
+       0.5933
+      ],
+      "diff": 0.1152,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "DIV09",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades elementales y de apoyo",
+      "en": "Elementary and support workers",
+      "n": 45,
+      "small": false,
+      "adoption": 0.384,
+      "afford": 1,
+      "recommend": 0.476,
+      "ci": [
+       0.2559,
+       0.5094
+      ],
+      "diff": -0.0524,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "DIV05",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Profesionistas y técnicos",
+      "en": "Professionals and technicians",
+      "n": 32,
+      "small": false,
+      "adoption": 0.353,
+      "afford": 1,
+      "recommend": 0.437,
+      "ci": [
+       0.207,
+       0.5174
+      ],
+      "diff": -0.0863,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "DIV06",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores artesanales, en la construcción y otros oficios",
+      "en": "Craft, construction and trade workers",
+      "n": 26,
+      "small": true,
+      "adoption": 0.261,
+      "afford": 1,
+      "recommend": 0.45,
+      "ci": [
+       0.1409,
+       0.3942
+      ],
+      "diff": -0.1827,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "DIV02",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Comerciantes, empleados en ventas y agentes de ventas",
+      "en": "Traders, sales staff and sales agents",
+      "n": 19,
+      "small": true,
+      "adoption": 0.482,
+      "afford": 1,
+      "recommend": 0.524,
+      "ci": [
+       0.2925,
+       0.6623
+      ],
+      "diff": 0.0569,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "DIV04",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+      "en": "Machine operators, assemblers and drivers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.499,
+      "afford": 1,
+      "recommend": 0.475,
+      "ci": [
+       0.3118,
+       0.683
+      ],
+      "diff": 0.0759,
+      "noise": false,
+      "main_gap": "Cash line contradicts",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "DIV07",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores auxiliares en actividades administrativas",
+      "en": "Clerical support workers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.497,
+      "afford": 1,
+      "recommend": 0.489,
+      "ci": [
+       0.3025,
+       0.6855
+      ],
+      "diff": 0.0737,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "DIV10",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en servicios personales y de vigilancia",
+      "en": "Personal service and security workers",
+      "n": 16,
+      "small": true,
+      "adoption": 0.411,
+      "afford": 1,
+      "recommend": 0.501,
+      "ci": [
+       0.2111,
+       0.6162
+      ],
+      "diff": -0.019,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "DIV08",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+      "en": "Farming, livestock, forestry, hunting and fishing workers",
+      "n": 12,
+      "small": true,
+      "adoption": 0.387,
+      "afford": 1,
+      "recommend": 0.452,
+      "ci": [
+       0.1866,
+       0.602
+      ],
+      "diff": -0.0443,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "DIV03",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Funcionarios, directores y jefes",
+      "en": "Officials, directors and managers",
+      "n": 7,
+      "small": true,
+      "adoption": 0.21,
+      "afford": 1,
+      "recommend": 0.398,
+      "ci": [
+       0.0033,
+       0.5236
+      ],
+      "diff": -0.2249,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shorten onboarding"
+     }
+    ]
+   },
+   {
+    "dim": "position",
+    "label": "Work position",
+    "official": "ENOE",
+    "rows": [
+     {
+      "id": "POS01",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "asalariado",
+      "en": "Employee",
+      "n": 153,
+      "small": false,
+      "adoption": 0.405,
+      "afford": 1,
+      "recommend": 0.475,
+      "ci": [
+       0.3412,
+       0.4723
+      ],
+      "diff": -0.0549,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "POS04",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "no trabaja por pago",
+      "en": "Not in paid work",
+      "n": 100,
+      "small": false,
+      "adoption": 0.496,
+      "afford": 1,
+      "recommend": 0.462,
+      "ci": [
+       0.4096,
+       0.5837
+      ],
+      "diff": 0.0932,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "POS05",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "por su cuenta",
+      "en": "Self-employed",
+      "n": 22,
+      "small": true,
+      "adoption": 0.284,
+      "afford": 1,
+      "recommend": 0.443,
+      "ci": [
+       0.1534,
+       0.4387
+      ],
+      "diff": -0.1562,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "POS03",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "empleador (dueño)",
+      "en": "Employer (owner)",
+      "n": 17,
+      "small": true,
+      "adoption": 0.352,
+      "afford": 1,
+      "recommend": 0.437,
+      "ci": [
+       0.198,
+       0.5343
+      ],
+      "diff": -0.0813,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "POS02",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "desocupado",
+      "en": "Unemployed",
+      "n": 5,
+      "small": true,
+      "adoption": 0.673,
+      "afford": 1,
+      "recommend": 0.419,
+      "ci": [
+       0.3432,
+       0.9619
+      ],
+      "diff": 0.2498,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "POS06",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "sin pago",
+      "en": "Unpaid",
+      "n": 3,
+      "small": true,
+      "adoption": 0.681,
+      "afford": 1,
+      "recommend": 0.475,
+      "ci": [
+       0.2154,
+       0.9671
+      ],
+      "diff": 0.2557,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     }
+    ]
+   },
+   {
+    "dim": "income_quintile",
+    "label": "Income quintile",
+    "official": null,
+    "rows": [
+     {
+      "id": "INC02",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q2",
+      "en": "Second fifth",
+      "n": 75,
+      "small": false,
+      "adoption": 0.459,
+      "afford": 1,
+      "recommend": 0.49,
+      "ci": [
+       0.3554,
+       0.5491
+      ],
+      "diff": 0.0388,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "INC01",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q1",
+      "en": "Lowest fifth",
+      "n": 61,
+      "small": false,
+      "adoption": 0.514,
+      "afford": 1,
+      "recommend": 0.441,
+      "ci": [
+       0.4084,
+       0.6176
+      ],
+      "diff": 0.1068,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "INC04",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q4",
+      "en": "Fourth fifth",
+      "n": 60,
+      "small": false,
+      "adoption": 0.437,
+      "afford": 1,
+      "recommend": 0.479,
+      "ci": [
+       0.3328,
+       0.5452
+      ],
+      "diff": 0.0103,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "INC05",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q5",
+      "en": "Highest fifth",
+      "n": 59,
+      "small": false,
+      "adoption": 0.325,
+      "afford": 1,
+      "recommend": 0.444,
+      "ci": [
+       0.2256,
+       0.4404
+      ],
+      "diff": -0.1292,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "INC03",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q3",
+      "en": "Middle fifth",
+      "n": 45,
+      "small": false,
+      "adoption": 0.395,
+      "afford": 1,
+      "recommend": 0.471,
+      "ci": [
+       0.2752,
+       0.5223
+      ],
+      "diff": -0.0403,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     }
+    ]
+   },
+   {
+    "dim": "place",
+    "label": "Type of place",
+    "official": null,
+    "rows": [
+     {
+      "id": "PLC03",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_grande",
+      "en": "Large city",
+      "n": 126,
+      "small": false,
+      "adoption": 0.467,
+      "afford": 1,
+      "recommend": 0.469,
+      "ci": [
+       0.3922,
+       0.5402
+      ],
+      "diff": 0.0667,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "PLC02",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_chica",
+      "en": "Small city",
+      "n": 90,
+      "small": false,
+      "adoption": 0.36,
+      "afford": 1,
+      "recommend": 0.47,
+      "ci": [
+       0.2812,
+       0.4496
+      ],
+      "diff": -0.0972,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "PLC04",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "rural",
+      "en": "Rural",
+      "n": 59,
+      "small": false,
+      "adoption": 0.438,
+      "afford": 1,
+      "recommend": 0.46,
+      "ci": [
+       0.3405,
+       0.5389
+      ],
+      "diff": 0.0118,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "PLC01",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "cdmx",
+      "en": "Mexico City",
+      "n": 25,
+      "small": true,
+      "adoption": 0.455,
+      "afford": 1,
+      "recommend": 0.45,
+      "ci": [
+       0.2802,
+       0.6358
+      ],
+      "diff": 0.0285,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     }
+    ]
+   },
+   {
+    "dim": "household",
+    "label": "Household",
+    "official": null,
+    "rows": [
+     {
+      "id": "HHD07",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear con menores",
+      "en": "Couple with children",
+      "n": 155,
+      "small": false,
+      "adoption": 0.451,
+      "afford": 1,
+      "recommend": 0.491,
+      "ci": [
+       0.3847,
+       0.5182
+      ],
+      "diff": 0.0501,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "HHD08",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "pareja",
+      "en": "Couple",
+      "n": 41,
+      "small": false,
+      "adoption": 0.538,
+      "afford": 1,
+      "recommend": 0.437,
+      "ci": [
+       0.3913,
+       0.6743
+      ],
+      "diff": 0.1201,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "HHD03",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido con menores",
+      "en": "Extended, with children",
+      "n": 32,
+      "small": false,
+      "adoption": 0.359,
+      "afford": 1,
+      "recommend": 0.474,
+      "ci": [
+       0.2096,
+       0.5136
+      ],
+      "diff": -0.0775,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "HHD05",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental con menores",
+      "en": "Single parent with children",
+      "n": 30,
+      "small": false,
+      "adoption": 0.39,
+      "afford": 1,
+      "recommend": 0.469,
+      "ci": [
+       0.2421,
+       0.5421
+      ],
+      "diff": -0.0443,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "HHD09",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "unipersonal",
+      "en": "Lives alone",
+      "n": 16,
+      "small": true,
+      "adoption": 0.399,
+      "afford": 1,
+      "recommend": 0.328,
+      "ci": [
+       0.1751,
+       0.6105
+      ],
+      "diff": -0.0312,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "HHD06",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear",
+      "en": "Couple with adult children",
+      "n": 9,
+      "small": true,
+      "adoption": 0.363,
+      "afford": 1,
+      "recommend": 0.404,
+      "ci": [
+       0.1741,
+       0.5514
+      ],
+      "diff": -0.0682,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "HHD02",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido",
+      "en": "Extended",
+      "n": 8,
+      "small": true,
+      "adoption": 0.051,
+      "afford": 1,
+      "recommend": 0.298,
+      "ci": [
+       0.0193,
+       0.1238
+      ],
+      "diff": -0.3853,
+      "noise": false,
+      "main_gap": "220 screens before using it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "HHD01",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "companeros",
+      "en": "Housemates",
+      "n": 5,
+      "small": true,
+      "adoption": 0.582,
+      "afford": 1,
+      "recommend": 0.492,
+      "ci": [
+       0.1938,
+       0.89
+      ],
+      "diff": 0.1568,
+      "noise": false,
+      "main_gap": "220 screens before using it",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "HHD04",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental",
+      "en": "Single parent, adult children",
+      "n": 4,
+      "small": true,
+      "adoption": 0.099,
+      "afford": 1,
+      "recommend": 0.278,
+      "ci": [
+       0.0007,
+       0.2845
+      ],
+      "diff": -0.3353,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Show the actual price"
+     }
+    ]
+   },
+   {
+    "dim": "colony",
+    "label": "Neighbourhood safety",
+    "official": null,
+    "rows": [
+     {
+      "id": "COL02",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "segura",
+      "en": "Feels safe",
+      "n": 196,
+      "small": false,
+      "adoption": 0.434,
+      "afford": 1,
+      "recommend": 0.464,
+      "ci": [
+       0.3748,
+       0.4957
+      ],
+      "diff": 0.0135,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "COL01",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "insegura",
+      "en": "Feels unsafe",
+      "n": 104,
+      "small": false,
+      "adoption": 0.42,
+      "afford": 1,
+      "recommend": 0.47,
+      "ci": [
+       0.3412,
+       0.5059
+      ],
+      "diff": -0.0135,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     }
+    ]
+   },
+   {
+    "dim": "online",
+    "label": "Buying online",
+    "official": null,
+    "rows": [
+     {
+      "id": "ONL01",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "compra en línea sin miedo",
+      "en": "Buys online without fear",
+      "n": 234,
+      "small": false,
+      "adoption": 0.421,
+      "afford": 1,
+      "recommend": 0.465,
+      "ci": [
+       0.371,
+       0.4735
+      ],
+      "diff": -0.0368,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "ONL02",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "dejó de comprar en línea",
+      "en": "Stopped buying online out of fear",
+      "n": 66,
+      "small": false,
+      "adoption": 0.458,
+      "afford": 1,
+      "recommend": 0.471,
+      "ci": [
+       0.3512,
+       0.5599
+      ],
+      "diff": 0.0368,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     }
+    ]
+   },
+   {
+    "dim": "zone",
+    "label": "Zone",
+    "official": null,
+    "rows": [
+     {
+      "id": "ZON02",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "2 media baja",
+      "en": "2 lower-middle",
+      "n": 144,
+      "small": false,
+      "adoption": 0.429,
+      "afford": 1,
+      "recommend": 0.47,
+      "ci": [
+       0.3583,
+       0.4987
+      ],
+      "diff": 0.0006,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "ZON03",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "3 media alta",
+      "en": "3 upper-middle",
+      "n": 74,
+      "small": false,
+      "adoption": 0.395,
+      "afford": 1,
+      "recommend": 0.452,
+      "ci": [
+       0.3037,
+       0.4956
+      ],
+      "diff": -0.0441,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Shorten onboarding"
+     },
+     {
+      "id": "ZON01",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "1 baja (marginada)",
+      "en": "1 low (marginalised)",
+      "n": 41,
+      "small": false,
+      "adoption": 0.466,
+      "afford": 1,
+      "recommend": 0.465,
+      "ci": [
+       0.3423,
+       0.5879
+      ],
+      "diff": 0.0431,
+      "noise": false,
+      "main_gap": "Card only",
+      "main_change": "Show the actual price"
+     },
+     {
+      "id": "ZON04",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "4 alta",
+      "en": "4 high",
+      "n": 41,
+      "small": false,
+      "adoption": 0.447,
+      "afford": 1,
+      "recommend": 0.479,
+      "ci": [
+       0.3051,
+       0.5839
+      ],
+      "diff": 0.0213,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shorten onboarding"
+     }
+    ]
+   }
+  ],
+  "first": [
+   {
+    "id": "HHD08",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "pareja",
+    "en": "Couple",
+    "n": 41,
+    "small": false,
+    "adoption": 0.538,
+    "afford": 1,
+    "recommend": 0.437,
+    "ci": [
+     0.3913,
+     0.6743
+    ],
+    "diff": 0.1201,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Shorten onboarding"
+   },
+   {
+    "id": "INC01",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q1",
+    "en": "Lowest fifth",
+    "n": 61,
+    "small": false,
+    "adoption": 0.514,
+    "afford": 1,
+    "recommend": 0.441,
+    "ci": [
+     0.4084,
+     0.6176
+    ],
+    "diff": 0.1068,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "SEC01",
+    "dim": "sector",
+    "dimLabel": "Economic sector",
+    "value": "(no trabaja por pago)",
+    "en": "Not in paid work",
+    "n": 105,
+    "small": false,
+    "adoption": 0.509,
+    "afford": 1,
+    "recommend": 0.459,
+    "ci": [
+     0.4236,
+     0.5933
+    ],
+    "diff": 0.1152,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "DIV01",
+    "dim": "division",
+    "dimLabel": "Occupation division",
+    "value": "(sin oficio)",
+    "en": "No occupation",
+    "n": 105,
+    "small": false,
+    "adoption": 0.509,
+    "afford": 1,
+    "recommend": 0.459,
+    "ci": [
+     0.4236,
+     0.5933
+    ],
+    "diff": 0.1152,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "POS04",
+    "dim": "position",
+    "dimLabel": "Work position",
+    "value": "no trabaja por pago",
+    "en": "Not in paid work",
+    "n": 100,
+    "small": false,
+    "adoption": 0.496,
+    "afford": 1,
+    "recommend": 0.462,
+    "ci": [
+     0.4096,
+     0.5837
+    ],
+    "diff": 0.0932,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "PLC03",
+    "dim": "place",
+    "dimLabel": "Type of place",
+    "value": "ciudad_grande",
+    "en": "Large city",
+    "n": 126,
+    "small": false,
+    "adoption": 0.467,
+    "afford": 1,
+    "recommend": 0.469,
+    "ci": [
+     0.3922,
+     0.5402
+    ],
+    "diff": 0.0667,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "ZON01",
+    "dim": "zone",
+    "dimLabel": "Zone",
+    "value": "1 baja (marginada)",
+    "en": "1 low (marginalised)",
+    "n": 41,
+    "small": false,
+    "adoption": 0.466,
+    "afford": 1,
+    "recommend": 0.465,
+    "ci": [
+     0.3423,
+     0.5879
+    ],
+    "diff": 0.0431,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   },
+   {
+    "id": "INC02",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q2",
+    "en": "Second fifth",
+    "n": 75,
+    "small": false,
+    "adoption": 0.459,
+    "afford": 1,
+    "recommend": 0.49,
+    "ci": [
+     0.3554,
+     0.5491
+    ],
+    "diff": 0.0388,
+    "noise": false,
+    "main_gap": "Card only",
+    "main_change": "Show the actual price"
+   }
+  ]
+ },
+ "triggers": {
+  "levers": [
+   {
+    "id": "mas_barato",
+    "label": "Cheaper",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Trial without a card",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Cash payment",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "recomendacion",
+    "label": "A recommendation",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "An honest promise",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "version_negocio",
+    "label": "Business version",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler",
+    "share": 0,
+    "top": []
+   }
+  ],
+  "objections": [
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Distrust, fear of fraud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "No card, pays cash",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "segments_for": {
+   "mas_barato": [],
+   "prueba_sin_tarjeta": [],
+   "pago_efectivo": [],
+   "recomendacion": [],
+   "promesa_honesta": [],
+   "version_negocio": [],
+   "mas_simple": []
+  }
+ },
+ "reach": {
+  "seeds": 104,
+  "events": 104,
+  "rounds": [
+   {
+    "id": "0",
+    "label": "Round 0 (saw the ad)",
+    "n": 104,
+    "share": 1
+   }
+  ],
+  "layers": [],
+  "adopters": 121,
+  "adopters_network": 0,
+  "adopters_direct": 121,
+  "chain_min": 0,
+  "chain_median": 0,
+  "chain_max": 0,
+  "top_cascades": [
+   {
+    "min": "MIN-0419-00003",
+    "steps": 0,
+    "end_intent": 0.8540808013486196
+   },
+   {
+    "min": "MIN-0419-00041",
+    "steps": 0,
+    "end_intent": 0.9109896374538079
+   },
+   {
+    "min": "MIN-0419-00101",
+    "steps": 0,
+    "end_intent": 0.8457750852980795
+   },
+   {
+    "min": "MIN-0419-00116",
+    "steps": 0,
+    "end_intent": 0.8708205471864549
+   },
+   {
+    "min": "MIN-0419-00129",
+    "steps": 0,
+    "end_intent": 0.9148219620107821
+   }
+  ],
+  "recommend_share": 0.466,
+  "share_share": 0.133
+ },
+ "opportunities": {
+  "advice": [],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.787
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.184
+   },
+   {
+    "id": "k07",
+    "label": "Shorten onboarding",
+    "n": 300,
+    "share": 0.018
+   },
+   {
+    "id": "k01",
+    "label": "Show the actual price",
+    "n": 300,
+    "share": 0.011
+   },
+   {
+    "id": "k02",
+    "label": "One-line Basic vs Plus summary",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k03",
+    "label": "Clarify payment methods",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Remove the OXXO line",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k05",
+    "label": "One device policy",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Make reminders opt-in",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k08",
+    "label": "Real FAQ answers",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Explain responsibility in plain words",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k10",
+    "label": "Group the changelog",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "gaps": [
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.733
+   },
+   {
+    "id": "o04",
+    "label": "Card only",
+    "n": 300,
+    "share": 0.183
+   },
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.067
+   },
+   {
+    "id": "o05",
+    "label": "Cash line contradicts",
+    "n": 300,
+    "share": 0.016
+   },
+   {
+    "id": "o01",
+    "label": "220 screens before using it",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o02",
+    "label": "No price anywhere",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o03",
+    "label": "Basic looks stripped",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "One device only",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Reminders forced on",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o08",
+    "label": "FAQ is filler",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o09",
+    "label": "You are responsible for content",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o10",
+    "label": "Endless small bug fixes",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "claims": [],
+ "withheld": [],
+ "missing": [
+  "No Savant reading for this run: the analysis paragraphs say so and only the exact tables are shown.",
+  "No Savant receipt for this run: the token count of the one request is not available (no estimate is written).",
+  "Real-world network data: the simulation records who told whom, but there is no real social graph to compare it with, so group names or accounts are never invented here.",
+  "One world seed only: a second seed has not been run for the contest bundles.",
+  "Price response: the price is fixed per proposal; the report shows who cannot afford it, not what would happen at another price.",
+  "Spending and reach on real channels (ads, media, budgets) are not measured by the simulation.",
+  "A small run: with fewer than 1,000 Mins, segments under 30 are marked small n."
+ ],
+ "not_proven": [
+  "The Mins are synthetic people. Nothing here is validated against real people.",
+  "Agreement is measured against another model, not against what people did.",
+  "Network closeness and who sees the ad are assumptions of the simulation.",
+  "The gate that admits the rules was measured on Bolsillo only.",
+  "One seed: a second world with another seed has not been compared yet.",
+  "The reading is a model's interpretation. Only claims that pass the script are shown, and the numbers next to them come from the exact tables."
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "reglas": "1.1mx",
+ "modo": "mx",
+ "chequeos": [
+  {
+   "id": "h",
+   "nombre": "arreglos por lugar ±5 pp y los_dos sube con el decil",
+   "ok": true,
+   "detalle": "mayor diferencia -3.7 pp (cdmx solo_uno); fuera de ±5: 0 de 12; los_dos I-III 33.6 % → VIII-X 67.9 %"
+  },
+  {
+   "id": "i",
+   "nombre": "solo_uno en parejas de distinto sexo: cuida una mujer > 90 %",
+   "ok": true,
+   "detalle": "94.0 % (1373/1461); mismo sexo 28/44; todos los arreglos, distinto sexo: cuida la mujer en 97.3 %"
+  },
+  {
+   "id": "j",
+   "nombre": "quien trabaja y cuida tiene menos tiempo que los demás en pareja",
+   "ok": true,
+   "detalle": "trabaja_y_cuida 0.241 < resto 0.423 y < trabaja 0.355"
+  },
+  {
+   "id": "k",
+   "nombre": "cuidado pagado: decil 10 > decil 1, con costo",
+   "ok": true,
+   "detalle": "pagado decil 1 0.0 % → decil 10 10.5 %; 52 hogares pagan; sin costo 0; quién cubre {\"otro_adulto\":225,\"pagado\":52,\"nadie\":473}"
+  },
+  {
+   "id": "m",
+   "nombre": "1.1mx no cambia genotipos ni la composición de los hogares",
+   "ok": true,
+   "detalle": "genotipos iguales: true; hogares (id, tipo, menores, lugar, integrantes) iguales: true"
+  }
+ ],
+ "cambios": {
+  "arreglos": {
+   "los_dos": 1045,
+   "uno_y_medio": 679,
+   "solo_uno": 1505,
+   "ninguno": 74
+  },
+  "quien_cuida": {
+   "solo_uno": {
+    "distinto": 1461,
+    "mujer": 1373,
+    "mismo": 44,
+    "mujer_mismo": 28
+   },
+   "distinto_sexo_cuida_mujer_pct": 97.25343320848938
+  },
+  "cubre": {
+   "otro_adulto": 225,
+   "pagado": 52,
+   "nadie": 473
+  },
+  "cubre_pagado_por_decil": [
+   0,
+   0,
+   0,
+   2.1739130434782608,
+   0,
+   0,
+   5.434782608695652,
+   15.277777777777779,
+   10.619469026548673,
+   10.502283105022832
+  ],
+  "por_papel": [
+   {
+    "papel": "ambos",
+    "mins": 1761,
+    "mujeres_pct": 60.59057353776264,
+    "ingreso_mediano_11": 15423.640487077133,
+    "ingreso_mediano_mx": 17410.75929079031,
+    "tiempo_11": 0.4567643301393924,
+    "tiempo_mx": 0.45732140914128966
+   },
+   {
+    "papel": "cuida",
+    "mins": 1579,
+    "mujeres_pct": 93.28689043698543,
+    "ingreso_mediano_11": 9577.216,
+    "ingreso_mediano_mx": 736.8327358424384,
+    "tiempo_11": 0.3833937699798217,
+    "tiempo_mx": 0.530278995035133
+   },
+   {
+    "papel": "cuida_y_trabaja_poco",
+    "mins": 679,
+    "mujeres_pct": 98.67452135493373,
+    "ingreso_mediano_11": 9872.716554654658,
+    "ingreso_mediano_mx": 4762.553336097701,
+    "tiempo_11": 0.37809663998486087,
+    "tiempo_mx": 0.43121275992044283
+   },
+   {
+    "papel": "provee",
+    "mins": 2184,
+    "mujeres_pct": 5.86080586080586,
+    "ingreso_mediano_11": 9964.464417970134,
+    "ingreso_mediano_mx": 15470.446261513769,
+    "tiempo_11": 0.3801424604655991,
+    "tiempo_mx": 0.37352021675405633
+   },
+   {
+    "papel": "sin_empleo",
+    "mins": 74,
+    "mujeres_pct": 0,
+    "ingreso_mediano_11": 11896.678040607809,
+    "ingreso_mediano_mx": 12645.340163775125,
+    "tiempo_11": 0.455269236267798,
+    "tiempo_mx": 0.4554102725051089
+   },
+   {
+    "papel": "sin_pareja",
+    "mins": 1633,
+    "mujeres_pct": 53.27617881200245,
+    "ingreso_mediano_11": 9323.657558194489,
+    "ingreso_mediano_mx": 9577.216,
+    "tiempo_11": 0.7147896674892358,
+    "tiempo_mx": 0.7149427599570862
+   },
+   {
+    "papel": "trabaja",
+    "mins": 1045,
+    "mujeres_pct": 2.200956937799043,
+    "ingreso_mediano_11": 12618.739249550483,
+    "ingreso_mediano_mx": 16274.95837320882,
+    "tiempo_11": 0.38293907590323106,
+    "tiempo_mx": 0.3550665696442609
+   },
+   {
+    "papel": "trabaja_y_cuida",
+    "mins": 1045,
+    "mujeres_pct": 99.13875598086125,
+    "ingreso_mediano_11": 11799.236811075014,
+    "ingreso_mediano_mx": 13402.448,
+    "tiempo_11": 0.38911928860985306,
+    "tiempo_mx": 0.24050763234606867
+   }
+  ],
+  "mins": {
+   "total": 10000,
+   "ingreso_cambia_mas_1pct": 9380,
+   "tiempo_cambia": 6266,
+   "disponible_cambia": 9849
+  },
+  "solo_cuida": {
+   "1.1": {
+    "mins": 1469,
+    "mujeres_pct": 49.89788972089857,
+    "ingreso_mediano": 6565.443792679694
+   },
+   "1.1mx": {
+    "mins": 1579,
+    "mujeres_pct": 93.28689043698543,
+    "ingreso_mediano": 736.8327358424384
+   }
+  },
+  "cuidan": {
+   "1.1": {
+    "mins": 1469,
+    "mujeres_pct": 49.89788972089857
+   },
+   "1.1mx": {
+    "mins": 3303,
+    "mujeres_pct": 96.24583711777173
+   }
+  },
+  "muestras": {
+   "original|m1_hb17": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 9,
+    "p_intencion_formula_mueve_media": 0.040888063065052875,
+    "p_intencion_formula_mueve_max": 0.5622792782319231
+   },
+   "original|m2_anuncioA": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 9,
+    "p_intencion_formula_mueve_media": 0.040888063065052875,
+    "p_intencion_formula_mueve_max": 0.5622792782319231
+   },
+   "original|m3_a22": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 69,
+    "le_alcanza_cambia": 9,
+    "p_intencion_formula_mueve_media": 0.040888063065052875,
+    "p_intencion_formula_mueve_max": 0.5622792782319231
+   },
+   "replica|m1_hb17": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.027706130064525346,
+    "p_intencion_formula_mueve_max": 0.2790844680824371
+   },
+   "replica|m2_anuncioA": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.027706130064525346,
+    "p_intencion_formula_mueve_max": 0.2790844680824371
+   },
+   "replica|m3_a22": {
+    "mins": 100,
+    "fenotipo_cambia": 100,
+    "papel_nuevo": 66,
+    "le_alcanza_cambia": 7,
+    "p_intencion_formula_mueve_media": 0.027706130064525346,
+    "p_intencion_formula_mueve_max": 0.2790844680824371
+   }
+  }
+ }
+}

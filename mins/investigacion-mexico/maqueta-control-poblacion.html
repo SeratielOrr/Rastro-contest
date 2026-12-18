@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maqueta · ¿Dónde vive tu población?</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f6f5f2;color:#222}
+main{max-width:980px;margin:24px auto;padding:0 16px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#666;margin:0 0 16px}
+.card{background:#fff;border:1px solid #e3e0da;border-radius:10px;padding:16px;margin-bottom:14px}
+.presets button{margin:0 6px 6px 0;padding:6px 10px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer}
+.presets button.on{background:#222;color:#fff;border-color:#222}
+.row{display:grid;grid-template-columns:150px 1fr 60px 120px;gap:10px;align-items:center;margin:6px 0}
+.row input{width:100%} .row b{text-align:right} .mins{color:#666;font-size:13px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:10px 0}
+.c0{background:#c0392b}.c1{background:#2e86c1}.c2{background:#27ae60}.c3{background:#d4a017}
+table{width:100%;border-collapse:collapse} td,th{padding:6px 8px;border-bottom:1px solid #eee;text-align:right} td:first-child,th:first-child{text-align:left}
+.up{color:#1f5fa8}.down{color:#a8641f}.zero{color:#999}
+.warn{background:#fff6e0;border:1px solid #f0d58a;padding:8px 10px;border-radius:8px;margin-top:8px;font-size:14px}
+.note{font-size:13px;color:#666} details summary{cursor:pointer;font-weight:600}
+li{margin:4px 0}
+</style></head><body><main>
+<h1>¿Dónde vive tu población?</h1>
+<p class="sub">Maqueta de la propuesta del item 238. Los datos son reales (Censo 2020, ENIGH 2024, ENDUTIH 2024, PREP 2024). <b>Todavía no cambia la simulación.</b></p>
+
+<div class="card">
+ <div class="presets" id="presets"></div>
+ <div id="rows"></div>
+ <div class="bar" id="bar"></div>
+ <div id="warns"></div>
+</div>
+
+<div class="card">
+ <h3 style="margin-top:0">Cómo es esta población, contra el país</h3>
+ <table><thead><tr><th>Indicador</th><th>Tu mezcla</th><th>País</th><th>Diferencia</th></tr></thead><tbody id="ficha"></tbody></table>
+ <p class="note">Azul = más que el país, ocre = menos (sin juicio de bueno o malo). Cada cifra es el promedio de los lugares, ponderado por tu mezcla. La mediana del ingreso es aproximada. El voto es contexto: los Mins no votan.</p>
+</div>
+
+<div class="card">
+ <details open><summary>¿Cómo afecta esto a tu campaña?</summary>
+ <ul id="efectos"></ul>
+ <p class="note">Son direcciones esperadas, no resultados. El número sale de correr la simulación; usa «Comparar con el país» con la misma semilla.</p>
+ </details>
+</div>
+</main>
+<script>
+const D = {"nota":"Ficha por lugar para el control de población del dashboard. Una mezcla se aproxima como promedio ponderado por la mezcla. No reemplaza correr la simulación.","lugares":{"cdmx":{"nombre":"Ciudad de México","pct_adultos_pais":8.2,"ficha":{"ingreso_hogar_mediana_mes":27289.3,"pct_pobreza_ingreso":26.3,"pct_hogares_decil_I":4,"pct_hogares_decil_X":21.7,"pct_alcanza_149":69.6,"pct_alcanza_1500":62.4,"pct_adultos_60_mas":20.8,"pct_adultos_licenciatura_o_mas":37.4,"pct_ocupados_formales":51.7,"pct_usa_internet":87.1,"horas_internet_dia":5.5,"pct_tarjeta_credito":46.3,"pct_voto_sheinbaum":55.1}},"ciudad_grande":{"nombre":"Ciudad grande","pct_adultos_pais":42.8,"ficha":{"ingreso_hogar_mediana_mes":24143.9,"pct_pobreza_ingreso":24.7,"pct_hogares_decil_I":4,"pct_hogares_decil_X":13.9,"pct_alcanza_149":73.7,"pct_alcanza_1500":66.5,"pct_adultos_60_mas":16.6,"pct_adultos_licenciatura_o_mas":30.7,"pct_ocupados_formales":53.6,"pct_usa_internet":88.1,"horas_internet_dia":5.3,"pct_tarjeta_credito":42.7,"pct_voto_sheinbaum":57.6}},"ciudad_chica":{"nombre":"Ciudad chica","pct_adultos_pais":29.1,"ficha":{"ingreso_hogar_mediana_mes":18173.9,"pct_pobreza_ingreso":45.6,"pct_hogares_decil_I":9.7,"pct_hogares_decil_X":6.4,"pct_alcanza_149":69.3,"pct_alcanza_1500":59.7,"pct_adultos_60_mas":16.1,"pct_adultos_licenciatura_o_mas":19.8,"pct_ocupados_formales":35.6,"pct_usa_internet":82.9,"horas_internet_dia":4.2,"pct_tarjeta_credito":30.3,"pct_voto_sheinbaum":57.6}},"rural":{"nombre":"Rural","pct_adultos_pais":19.8,"ficha":{"ingreso_hogar_mediana_mes":12327.2,"pct_pobreza_ingreso":48.2,"pct_hogares_decil_I":25.1,"pct_hogares_decil_X":2.7,"pct_alcanza_149":63.5,"pct_alcanza_1500":51.8,"pct_adultos_60_mas":19.1,"pct_adultos_licenciatura_o_mas":7.8,"pct_ocupados_formales":15.9,"pct_usa_internet":67,"horas_internet_dia":3.2,"pct_tarjeta_credito":16,"pct_voto_sheinbaum":64}}},"indicadores":{"ingreso_hogar_mediana_mes":{"etiqueta":"Ingreso mediano del hogar (MXN de 2024 al mes)","fuente":"ENIGH 2024"},"pct_pobreza_ingreso":{"etiqueta":"Personas bajo la línea de pobreza por ingreso (%)","fuente":"ENIGH 2024, aprox. propia"},"pct_hogares_decil_I":{"etiqueta":"Hogares en el decil I del país (%)","fuente":"ENIGH 2024"},"pct_hogares_decil_X":{"etiqueta":"Hogares en el decil X del país (%)","fuente":"ENIGH 2024"},"pct_alcanza_149":{"etiqueta":"Hogares a los que les sobran 149 MXN al mes en efectivo (%)","fuente":"ENIGH 2024"},"pct_alcanza_1500":{"etiqueta":"Hogares a los que les sobran 1,500 MXN al mes en efectivo (%)","fuente":"ENIGH 2024"},"pct_adultos_60_mas":{"etiqueta":"Adultos de 60 años o más (%)","fuente":"Censo 2020"},"pct_adultos_licenciatura_o_mas":{"etiqueta":"Adultos con licenciatura o posgrado (%)","fuente":"ENIGH 2024"},"pct_ocupados_formales":{"etiqueta":"Ocupados con servicio médico por su trabajo (%)","fuente":"ENIGH 2024"},"pct_usa_internet":{"etiqueta":"Adultos que usan internet (%)","fuente":"ENDUTIH 2024"},"horas_internet_dia":{"etiqueta":"Horas de internet al día, entre usuarios","fuente":"ENDUTIH 2024"},"pct_tarjeta_credito":{"etiqueta":"Hogares con tarjeta de crédito (%)","fuente":"ENIGH 2024"},"pct_voto_sheinbaum":{"etiqueta":"Voto por Sheinbaum 2024 (%; ciudad grande y chica comparten el dato urbano)","fuente":"PREP 2024"}}};
+const L = ["cdmx","ciudad_grande","ciudad_chica","rural"];
+const PAIS = Object.fromEntries(L.map(l=>[l, D.lugares[l].pct_adultos_pais]));
+const PRE = {"Como el país":PAIS,"Solo Ciudad de México":{cdmx:100,ciudad_grande:0,ciudad_chica:0,rural:0},
+ "Solo ciudades":{cdmx:10,ciudad_grande:53,ciudad_chica:37,rural:0},"Solo rural":{cdmx:0,ciudad_grande:0,ciudad_chica:0,rural:100},
+ "Partes iguales":{cdmx:25,ciudad_grande:25,ciudad_chica:25,rural:25}};
+const N = 10000;
+let mix = norm({...PAIS}), preset = "Como el país";
+function norm(m){ // enteros que suman 100 (mayor residuo), como distribute() de campaign-form.js
+ const s = L.reduce((a,l)=>a+m[l],0)||1, raw = L.map(l=>m[l]*100/s), base = raw.map(Math.floor);
+ let rest = 100-base.reduce((a,b)=>a+b,0);
+ raw.map((v,i)=>({i,r:v-base[i]})).sort((a,b)=>b.r-a.r).slice(0,rest).forEach(x=>base[x.i]++);
+ return Object.fromEntries(L.map((l,i)=>[l,base[i]]));
+}
+function setOne(l,v){ // mueve un lugar y reparte el resto en proporción a los otros
+ v=Math.max(0,Math.min(100,v)); const otros=L.filter(x=>x!==l), so=otros.reduce((a,x)=>a+mix[x],0);
+ const m={[l]:v}; otros.forEach(x=>m[x]= so? mix[x]*(100-v)/so : (100-v)/3); mix=norm(m); preset="Personalizar"; draw();
+}
+const money = k=>k.startsWith("ingreso");
+const fmt = (k,v)=> money(k)? "$"+Math.round(v).toLocaleString("es-MX") : (k.includes("horas")? v.toFixed(1)+" h" : v.toFixed(1)+" %");
+function draw(){
+ document.getElementById("presets").innerHTML = [...Object.keys(PRE),"Personalizar"].map(p=>'<button class="'+(p===preset?"on":"")+'" data-p="'+p+'">'+p+'</button>').join("");
+ document.getElementById("rows").innerHTML = L.map((l,i)=>'<div class="row"><span><span class="c'+i+'" style="display:inline-block;width:10px;height:10px;border-radius:5px"></span> '+D.lugares[l].nombre+'</span><input type="range" min="0" max="100" value="'+mix[l]+'" data-l="'+l+'"><b>'+mix[l]+' %</b><span class="mins">'+Math.round(mix[l]*N/100).toLocaleString("es-MX")+' Mins</span></div>').join("");
+ document.getElementById("bar").innerHTML = L.map((l,i)=>'<span class="c'+i+'" style="width:'+mix[l]+'%"></span>').join("");
+ const w=[];
+ L.forEach(l=>{const n=mix[l]*N/100; if(n===0) w.push("No habrá Mins de <b>"+D.lugares[l].nombre+"</b>."); else if(n<400) w.push("<b>"+D.lugares[l].nombre+"</b> tendrá "+Math.round(n)+" Mins: su lectura tiene ±"+(196*Math.sqrt(.25/n)).toFixed(0)+" puntos de error.");});
+ if(preset==="Partes iguales") w.push("Esta mezcla sirve para <b>comparar lugares</b>. El total del país se recalcula con pesos (CDMX ×"+(PAIS.cdmx/25).toFixed(2)+", rural ×"+(PAIS.rural/25).toFixed(2)+").");
+ document.getElementById("warns").innerHTML = w.map(x=>'<div class="warn">'+x+'</div>').join("");
+ const val = (m,k)=> L.reduce((a,l)=>a+m[l]*D.lugares[l].ficha[k],0)/100;
+ document.getElementById("ficha").innerHTML = Object.entries(D.indicadores).map(([k,i])=>{
+  const a=val(mix,k), p=val(PAIS,k), d=a-p, rel=Math.abs(d)/(Math.abs(p)||1);
+  const cls = rel<0.03?"zero":(d>0?"up":"down");
+  const r1 = Math.abs(d)<0.05?0:d, rp = Math.round(100*d/p)||0;
+  const dt = money(k)? (rp>=0?"+":"")+rp+" %" : (r1>=0?"+":"")+r1.toFixed(1)+(k.includes("horas")?" h":" pts");
+  return '<tr title="Fuente: '+i.fuente+'"><td>'+i.etiqueta+'</td><td>'+fmt(k,a)+'</td><td>'+fmt(k,p)+'</td><td class="'+cls+'">'+dt+'</td></tr>';}).join("");
+ const e=[], dv=k=>val(mix,k)-val(PAIS,k);
+ if(dv("pct_alcanza_1500")<-1.5) e.push("<b>Menos Mins pueden pagar.</b> A "+(100-val(mix,"pct_alcanza_1500")).toFixed(0)+" % no les sobran 1,500 MXN al mes (país: "+(100-val(PAIS,"pct_alcanza_1500")).toFixed(0)+" %). Espera menos intención en productos de pago, sobre todo los caros.");
+ if(dv("pct_alcanza_1500")>1.5) e.push("<b>Más Mins pueden pagar.</b> El precio frenará menos la intención.");
+ if(dv("pct_hogares_decil_X")>3) e.push("<b>Población más rica:</b> "+val(mix,"pct_hogares_decil_X").toFixed(0)+" % de hogares en el decil más alto del país (país: 10 %).");
+ if(dv("pct_usa_internet")<-2) e.push("<b>Menos alcance digital:</b> usa internet el "+val(mix,"pct_usa_internet").toFixed(0)+" % y con "+val(mix,"horas_internet_dia").toFixed(1)+" h al día. Una campaña solo digital llegará a menos gente.");
+ if(dv("pct_usa_internet")>2) e.push("<b>Más alcance digital</b> y más horas en pantalla; la conversación se mueve más rápido, pero hay más competencia por la atención (hipótesis).");
+ if(dv("pct_adultos_licenciatura_o_mas")<-4) e.push("<b>Menos escolaridad:</b> mensajes con jerga o muchos pasos se entenderán menos (cuida la claridad). Todavía no está modelado en los Mins.");
+ if(dv("pct_ocupados_formales")<-5) e.push("<b>Más trabajo informal:</b> ingreso más variable; pagar por adelantado se siente más riesgoso.");
+ if(!e.length) e.push("La población se parece a la del país: la mezcla casi no debería mover el resultado.");
+ e.push("<span class='note'>No se infiere personalidad ni voto de cada Min a partir del lugar.</span>");
+ document.getElementById("efectos").innerHTML = e.map(x=>"<li>"+x+"</li>").join("");
+}
+document.addEventListener("click",ev=>{const p=ev.target.dataset?.p; if(p&&PRE[p]){mix=norm({...PRE[p]});preset=p;draw();}});
+document.addEventListener("input",ev=>{const l=ev.target.dataset?.l; if(l) setOne(l,+ev.target.value);});
+const h = decodeURIComponent(location.hash.slice(1)); if (PRE[h]) { mix = norm({...PRE[h]}); preset = h; }
+draw();
+</script></body></html>

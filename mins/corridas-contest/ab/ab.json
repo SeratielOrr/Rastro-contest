@@ -1,0 +1,704 @@
+{
+ "nota": "Tabla para T08 y T17. NO se entrega a T02 (bolsillo-b es la corrida reservada de LC-2).",
+ "remuestreos": 2000,
+ "total": {
+  "adopcion_A": 0.282,
+  "adopcion_B": 0.296,
+  "dif_B_menos_A": 0.014,
+  "ic95": [
+   0.013,
+   0.015
+  ],
+  "p": 0.0005
+ },
+ "huecos": {
+  "ninguno": {
+   "A": 0.045,
+   "B": 0.102
+  },
+  "sin_tiempo": {
+   "A": 0.202,
+   "B": 0.292
+  },
+  "sin_tarjeta_efectivo": {
+   "A": 0.028,
+   "B": 0.026
+  },
+  "ingreso_irregular": {
+   "A": 0.027,
+   "B": 0.052
+  },
+  "promesa_exagerada": {
+   "A": 0.281,
+   "B": 0.055
+  },
+  "desconfianza_fraude": {
+   "A": 0.175,
+   "B": 0.207
+  },
+  "no_lo_necesita": {
+   "A": 0.002,
+   "B": 0.005
+  },
+  "precio": {
+   "A": 0.238,
+   "B": 0.257
+  },
+  "complicado": {
+   "A": 0.002,
+   "B": 0.006
+  }
+ },
+ "segmentos": [
+  {
+   "seg": "S01",
+   "dim": "sector",
+   "valor": "Industrias manufactureras",
+   "n": 1058,
+   "adopcion_A": 0.287,
+   "adopcion_B": 0.3,
+   "dif_B_menos_A": 0.013,
+   "ic95": [
+    0.01,
+    0.017
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S02",
+   "dim": "sector",
+   "valor": "Comercio al por menor",
+   "n": 961,
+   "adopcion_A": 0.3,
+   "adopcion_B": 0.311,
+   "dif_B_menos_A": 0.011,
+   "ic95": [
+    0.008,
+    0.014
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S03",
+   "dim": "sector",
+   "valor": "Agricultura, ganadería, forestal, pesca y caza",
+   "n": 794,
+   "adopcion_A": 0.249,
+   "adopcion_B": 0.26,
+   "dif_B_menos_A": 0.012,
+   "ic95": [
+    0.008,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S04",
+   "dim": "sector",
+   "valor": "Otros servicios (excepto gobierno)",
+   "n": 736,
+   "adopcion_A": 0.266,
+   "adopcion_B": 0.281,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.011,
+    0.019
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S05",
+   "dim": "sector",
+   "valor": "Construcción",
+   "n": 522,
+   "adopcion_A": 0.244,
+   "adopcion_B": 0.252,
+   "dif_B_menos_A": 0.008,
+   "ic95": [
+    0.004,
+    0.013
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S06",
+   "dim": "sector",
+   "valor": "Hospedaje y preparación de alimentos",
+   "n": 478,
+   "adopcion_A": 0.289,
+   "adopcion_B": 0.304,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.009,
+    0.021
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S07",
+   "dim": "sector",
+   "valor": "Transportes, correos y almacenamiento",
+   "n": 341,
+   "adopcion_A": 0.285,
+   "adopcion_B": 0.3,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.008,
+    0.023
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S08",
+   "dim": "sector",
+   "valor": "Servicios educativos",
+   "n": 290,
+   "adopcion_A": 0.343,
+   "adopcion_B": 0.365,
+   "dif_B_menos_A": 0.023,
+   "ic95": [
+    0.015,
+    0.031
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S09",
+   "dim": "sector",
+   "valor": "Actividades gubernamentales",
+   "n": 240,
+   "adopcion_A": 0.347,
+   "adopcion_B": 0.363,
+   "dif_B_menos_A": 0.016,
+   "ic95": [
+    0.008,
+    0.025
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S10",
+   "dim": "sector",
+   "valor": "Servicios profesionales, científicos y técnicos",
+   "n": 209,
+   "adopcion_A": 0.381,
+   "adopcion_B": 0.39,
+   "dif_B_menos_A": 0.009,
+   "ic95": [
+    0.001,
+    0.017
+   ],
+   "p": 0.0235,
+   "p_holm": 0.047,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S11",
+   "dim": "division",
+   "valor": "Comerciantes, empleados en ventas y agentes de ventas",
+   "n": 790,
+   "adopcion_A": 0.306,
+   "adopcion_B": 0.318,
+   "dif_B_menos_A": 0.012,
+   "ic95": [
+    0.008,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S12",
+   "dim": "division",
+   "valor": "Funcionarios, directores y jefes",
+   "n": 185,
+   "adopcion_A": 0.301,
+   "adopcion_B": 0.309,
+   "dif_B_menos_A": 0.009,
+   "ic95": [
+    -0.001,
+    0.018
+   ],
+   "p": 0.082,
+   "p_holm": 0.082,
+   "ruido_C3": "no pasa (IC incluye 0)"
+  },
+  {
+   "seg": "S13",
+   "dim": "division",
+   "valor": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+   "n": 759,
+   "adopcion_A": 0.309,
+   "adopcion_B": 0.322,
+   "dif_B_menos_A": 0.013,
+   "ic95": [
+    0.009,
+    0.018
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S14",
+   "dim": "division",
+   "valor": "Profesionistas y técnicos",
+   "n": 1074,
+   "adopcion_A": 0.353,
+   "adopcion_B": 0.37,
+   "dif_B_menos_A": 0.017,
+   "ic95": [
+    0.014,
+    0.022
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S15",
+   "dim": "division",
+   "valor": "Trabajadores artesanales, en la construcción y otros oficios",
+   "n": 680,
+   "adopcion_A": 0.254,
+   "adopcion_B": 0.263,
+   "dif_B_menos_A": 0.01,
+   "ic95": [
+    0.006,
+    0.014
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S16",
+   "dim": "division",
+   "valor": "Trabajadores auxiliares en actividades administrativas",
+   "n": 418,
+   "adopcion_A": 0.321,
+   "adopcion_B": 0.337,
+   "dif_B_menos_A": 0.016,
+   "ic95": [
+    0.01,
+    0.022
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S17",
+   "dim": "division",
+   "valor": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+   "n": 403,
+   "adopcion_A": 0.254,
+   "adopcion_B": 0.268,
+   "dif_B_menos_A": 0.013,
+   "ic95": [
+    0.009,
+    0.018
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S18",
+   "dim": "division",
+   "valor": "Trabajadores en actividades elementales y de apoyo",
+   "n": 1577,
+   "adopcion_A": 0.239,
+   "adopcion_B": 0.249,
+   "dif_B_menos_A": 0.009,
+   "ic95": [
+    0.007,
+    0.012
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S19",
+   "dim": "division",
+   "valor": "Trabajadores en servicios personales y de vigilancia",
+   "n": 547,
+   "adopcion_A": 0.286,
+   "adopcion_B": 0.304,
+   "dif_B_menos_A": 0.018,
+   "ic95": [
+    0.013,
+    0.024
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S20",
+   "dim": "posicion",
+   "valor": "asalariado",
+   "n": 4761,
+   "adopcion_A": 0.296,
+   "adopcion_B": 0.308,
+   "dif_B_menos_A": 0.012,
+   "ic95": [
+    0.011,
+    0.014
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S21",
+   "dim": "posicion",
+   "valor": "desocupado",
+   "n": 182,
+   "adopcion_A": 0.324,
+   "adopcion_B": 0.341,
+   "dif_B_menos_A": 0.017,
+   "ic95": [
+    0.01,
+    0.024
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S22",
+   "dim": "posicion",
+   "valor": "empleador (dueño)",
+   "n": 578,
+   "adopcion_A": 0.271,
+   "adopcion_B": 0.286,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.01,
+    0.019
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S23",
+   "dim": "posicion",
+   "valor": "no trabaja por pago",
+   "n": 3385,
+   "adopcion_A": 0.265,
+   "adopcion_B": 0.282,
+   "dif_B_menos_A": 0.017,
+   "ic95": [
+    0.015,
+    0.019
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S24",
+   "dim": "posicion",
+   "valor": "por su cuenta",
+   "n": 935,
+   "adopcion_A": 0.24,
+   "adopcion_B": 0.254,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.011,
+    0.018
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S25",
+   "dim": "posicion",
+   "valor": "sin pago",
+   "n": 159,
+   "adopcion_A": 0.332,
+   "adopcion_B": 0.348,
+   "dif_B_menos_A": 0.016,
+   "ic95": [
+    0.007,
+    0.025
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S26",
+   "dim": "quintil",
+   "valor": "Q1",
+   "n": 2001,
+   "adopcion_A": 0.203,
+   "adopcion_B": 0.214,
+   "dif_B_menos_A": 0.011,
+   "ic95": [
+    0.009,
+    0.014
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S27",
+   "dim": "quintil",
+   "valor": "Q2",
+   "n": 2464,
+   "adopcion_A": 0.269,
+   "adopcion_B": 0.285,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.013,
+    0.018
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S28",
+   "dim": "quintil",
+   "valor": "Q3",
+   "n": 1608,
+   "adopcion_A": 0.272,
+   "adopcion_B": 0.283,
+   "dif_B_menos_A": 0.012,
+   "ic95": [
+    0.009,
+    0.015
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S29",
+   "dim": "quintil",
+   "valor": "Q4",
+   "n": 1928,
+   "adopcion_A": 0.326,
+   "adopcion_B": 0.344,
+   "dif_B_menos_A": 0.018,
+   "ic95": [
+    0.015,
+    0.021
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S30",
+   "dim": "quintil",
+   "valor": "Q5",
+   "n": 1999,
+   "adopcion_A": 0.348,
+   "adopcion_B": 0.362,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.011,
+    0.017
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S31",
+   "dim": "lugar",
+   "valor": "cdmx",
+   "n": 828,
+   "adopcion_A": 0.279,
+   "adopcion_B": 0.29,
+   "dif_B_menos_A": 0.011,
+   "ic95": [
+    0.007,
+    0.015
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S32",
+   "dim": "lugar",
+   "valor": "ciudad_grande",
+   "n": 4217,
+   "adopcion_A": 0.302,
+   "adopcion_B": 0.317,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.013,
+    0.017
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S33",
+   "dim": "lugar",
+   "valor": "ciudad_chica",
+   "n": 2995,
+   "adopcion_A": 0.276,
+   "adopcion_B": 0.291,
+   "dif_B_menos_A": 0.015,
+   "ic95": [
+    0.013,
+    0.017
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S34",
+   "dim": "lugar",
+   "valor": "rural",
+   "n": 1960,
+   "adopcion_A": 0.25,
+   "adopcion_B": 0.262,
+   "dif_B_menos_A": 0.012,
+   "ic95": [
+    0.01,
+    0.015
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S35",
+   "dim": "colonia",
+   "valor": "segura",
+   "n": 6475,
+   "adopcion_A": 0.292,
+   "adopcion_B": 0.306,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.013,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S36",
+   "dim": "colonia",
+   "valor": "insegura",
+   "n": 3525,
+   "adopcion_A": 0.264,
+   "adopcion_B": 0.279,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.012,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S37",
+   "dim": "compra_linea",
+   "valor": "dejó de comprar en línea",
+   "n": 2545,
+   "adopcion_A": 0.26,
+   "adopcion_B": 0.274,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.011,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S38",
+   "dim": "compra_linea",
+   "valor": "compra en línea sin miedo",
+   "n": 7455,
+   "adopcion_A": 0.29,
+   "adopcion_B": 0.304,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.013,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S39",
+   "dim": "hogar",
+   "valor": "unipersonal",
+   "n": 708,
+   "adopcion_A": 0.217,
+   "adopcion_B": 0.227,
+   "dif_B_menos_A": 0.01,
+   "ic95": [
+    0.006,
+    0.013
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  },
+  {
+   "seg": "S40",
+   "dim": "hogar",
+   "valor": "nuclear con menores",
+   "n": 4804,
+   "adopcion_A": 0.278,
+   "adopcion_B": 0.291,
+   "dif_B_menos_A": 0.014,
+   "ic95": [
+    0.012,
+    0.016
+   ],
+   "p": 0.0005,
+   "p_holm": 0.02,
+   "ruido_C3": "pasa"
+  }
+ ],
+ "se_mueven_distinto_del_total": [
+  "S08",
+  "S05",
+  "S10",
+  "S18",
+  "S15",
+  "S39",
+  "S19",
+  "S29"
+ ]
+}

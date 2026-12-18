@@ -1,0 +1,748 @@
+RUN: tandas-quick. All 300 Mins.
+
+## PROPOSAL
+Name: Tandas
+Brief: The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week.
+Price MXN: 29
+Call to action: Probarlo
+Promise: The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week.
+Message sim_91ebfcdfe8: the app reminds each person when their weekly payment is due and who receives the pot that week
+
+OBJECTION CATALOGUE (id | label | project quote that triggers it)
+o01 | Only a reminder, no money | idea.md:1 «Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record.»
+o02 | Fee above ten members | idea.md:1 «larger circles pay 29 MXN a month.»
+o03 | Cash stays manual | idea.md:1 «people keep paying each other in cash or by bank transfer»
+o04 | Organiser does setup | idea.md:1 «The organiser adds members»
+o05 | Who owns the record | idea.md:1 «the app only keeps the record.»
+o06 | Ten-person free cap | idea.md:1 «It is free for circles of up to 10 people»
+o07 | Assumes weekly payments | idea.md:1 «when their weekly payment is due»
+o08 | Older members need phones | idea.md:1 «Tandas is a phone app»
+o09 | Pot handover stays offline | idea.md:1 «who receives the pot that week»
+no-need | Does not need it | -
+none | None | -
+
+CHANGE CATALOGUE (id | label | objections it addresses)
+k01 | Track, don't just remind | 
+k02 | Free month for big circles | 
+k03 | One-tap payment log | 
+k04 | Join by invite link | 
+k05 | Shared, visible ledger | 
+k06 | Raise the free limit | 
+k07 | Any cycle length | 
+k08 | SMS and call reminders | 
+k09 | Payout confirmation | 
+no-change | No change would help | 
+as-is | Would try it as it is | 
+
+## PROJECT FILES (verbatim; each line is prefixed with its number and a tab)
+
+## SEGMENT CATALOGUE (id | dimension | official label | English | Mins in the full run)
+SEC01 | sector | (no trabaja por pago) | Not in paid work | 105
+SEC02 | sector | Actividades gubernamentales | Government | 6
+SEC03 | sector | Agricultura, ganadería, forestal, pesca y caza | Agriculture, livestock, forestry, fishing and hunting | 19
+SEC04 | sector | Comercio al por mayor | Wholesale trade | 7
+SEC05 | sector | Comercio al por menor | Retail trade | 26
+SEC06 | sector | Construcción | Construction | 21
+SEC07 | sector | Electricidad, agua y gas | Electricity, water and gas | 1
+SEC08 | sector | Esparcimiento, cultura y deporte | Leisure, culture and sport | 2
+SEC09 | sector | Hospedaje y preparación de alimentos | Lodging and food service | 13
+SEC10 | sector | Industrias manufactureras | Manufacturing | 36
+SEC11 | sector | Información en medios masivos | Media and information | 4
+SEC12 | sector | Minería | Mining | 1
+SEC13 | sector | Otros servicios (excepto gobierno) | Other services (except government) | 19
+SEC14 | sector | Servicios de apoyo a los negocios y desechos | Business support and waste services | 9
+SEC15 | sector | Servicios de salud y asistencia social | Health and social assistance | 6
+SEC16 | sector | Servicios educativos | Education | 4
+SEC17 | sector | Servicios financieros y de seguros | Finance and insurance | 4
+SEC18 | sector | Servicios inmobiliarios y de alquiler | Real estate and rental | 1
+SEC19 | sector | Servicios profesionales, científicos y técnicos | Professional, scientific and technical services | 7
+SEC20 | sector | Transportes, correos y almacenamiento | Transport, mail and storage | 9
+DIV01 | division | (sin oficio) | No occupation | 105
+DIV02 | division | Comerciantes, empleados en ventas y agentes de ventas | Traders, sales staff and sales agents | 19
+DIV03 | division | Funcionarios, directores y jefes | Officials, directors and managers | 7
+DIV04 | division | Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte | Machine operators, assemblers and drivers | 19
+DIV05 | division | Profesionistas y técnicos | Professionals and technicians | 32
+DIV06 | division | Trabajadores artesanales, en la construcción y otros oficios | Craft, construction and trade workers | 26
+DIV07 | division | Trabajadores auxiliares en actividades administrativas | Clerical support workers | 19
+DIV08 | division | Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca | Farming, livestock, forestry, hunting and fishing workers | 12
+DIV09 | division | Trabajadores en actividades elementales y de apoyo | Elementary and support workers | 45
+DIV10 | division | Trabajadores en servicios personales y de vigilancia | Personal service and security workers | 16
+POS01 | position | asalariado | Employee | 153
+POS02 | position | desocupado | Unemployed | 5
+POS03 | position | empleador (dueño) | Employer (owner) | 17
+POS04 | position | no trabaja por pago | Not in paid work | 100
+POS05 | position | por su cuenta | Self-employed | 22
+POS06 | position | sin pago | Unpaid | 3
+INC01 | income_quintile | Q1 | Lowest fifth | 61
+INC02 | income_quintile | Q2 | Second fifth | 75
+INC03 | income_quintile | Q3 | Middle fifth | 45
+INC04 | income_quintile | Q4 | Fourth fifth | 60
+INC05 | income_quintile | Q5 | Highest fifth | 59
+PLC01 | place | cdmx | Mexico City | 25
+PLC02 | place | ciudad_chica | Small city | 90
+PLC03 | place | ciudad_grande | Large city | 126
+PLC04 | place | rural | Rural | 59
+HHD01 | household | companeros | Housemates | 5
+HHD02 | household | extendido | Extended | 8
+HHD03 | household | extendido con menores | Extended, with children | 32
+HHD04 | household | monoparental | Single parent, adult children | 4
+HHD05 | household | monoparental con menores | Single parent with children | 30
+HHD06 | household | nuclear | Couple with adult children | 9
+HHD07 | household | nuclear con menores | Couple with children | 155
+HHD08 | household | pareja | Couple | 41
+HHD09 | household | unipersonal | Lives alone | 16
+COL01 | colony | insegura | Feels unsafe | 104
+COL02 | colony | segura | Feels safe | 196
+ONL01 | online | compra en línea sin miedo | Buys online without fear | 234
+ONL02 | online | dejó de comprar en línea | Stopped buying online out of fear | 66
+ZON01 | zone | 1 baja (marginada) | 1 low (marginalised) | 41
+ZON02 | zone | 2 media baja | 2 lower-middle | 144
+ZON03 | zone | 3 media alta | 3 upper-middle | 74
+ZON04 | zone | 4 alta | 4 high | 41
+
+METRICS: adoption (Adoption); can_afford (Can afford it); critique (Criticises in public); share_or_support (Shares or supports); reached_by_network (Reached through a contact); recommend (Would recommend)
+
+## EXACT AGGREGATES (script, age-weighted, full run; values in percent; ▲/▼ = differs from the rest beyond noise)
+segment | adoption | can_afford | critique | share_or_support | reached_by_network | recommend | top objections | top changes
+ALL | 26.4 | 78.1 | 23.9 | 9.9 | 0.0 | 46.3 | no-need 69.3, o01 12.1, o09 8.1 | as-is 52.5, no-change 22.9, k01 16.5
+SEC01 | 27.8 | 74.8 | 19.6 | 9.7 | 0.0 | 45.7 | no-need 63.7, o09 15.6, o01 7.7 | as-is 47.8, no-change 36.8, k01 7.8
+SEC02 | 40.2 | 100.0 | 26.9 | 0.0 | 0.0 | 55.7 | no-need 52.4, none 20.7, o01 16.7 | as-is 54.0, no-change 19.6, k01 16.2
+SEC03 | 23.0 | 59.6 | 23.8 | 6.8 | 0.0 | 44.6 | no-need 73.5, o01 13.7, o09 7.7 | as-is 54.4, k01 18.4, no-change 17.3
+SEC04 | 37.9 | 74.8 | 18.0 | 32.6 | 0.0 | 49.4 | no-need 82.1, none 17.9, o01 0.0 | as-is 78.0, k01 14.7, no-change 7.2
+SEC05 | 32.1 | 78.1 | 19.3 | 22.7 | 0.0 | 51.0 | no-need 59.5, o01 19.5, none 14.5 | as-is 66.7, k01 11.3, k05 9.9
+SEC06 | 12.3 | 88.2 | 24.7 | 7.4 | 0.0 | 45.6 | no-need 76.0, o01 21.5, o08 2.5 | as-is 40.4, k01 36.5, no-change 14.5
+SEC07 | 0.1 | 100.0 | 0.0 | 0.0 | 0.0 | 18.1 | no-need 100.0, o01 0.0, o02 0.0 | no-change 100.0, k01 0.0, k02 0.0
+SEC08 | 3.4 | 100.0 | 0.0 | 0.0 | 0.0 | 39.2 | no-need 100.0, o01 0.0, o02 0.0 | k01 50.0, as-is 50.0, k02 0.0
+SEC09 | 34.1 | 84.6 | 47.0 | 9.8 | 0.0 | 50.2 | no-need 68.5, o01 16.6, none 9.8 | as-is 69.6, no-change 15.4, k01 15.0
+SEC10 | 29.4 | 80.3 | 32.0 | 7.6 | 0.0 | 43.9 | no-need 76.5, o01 9.4, none 6.8 | as-is 52.5, k01 17.9, no-change 16.5
+SEC11 | 27.3 | 100.0 | 11.2 | 0.0 | 0.0 | 38.4 | no-need 100.0, o01 0.0, o02 0.0 | as-is 72.3, k01 27.7, k02 0.0
+SEC12 | 3.3 | 100.0 | 0.0 | 0.0 | 0.0 | 32.9 | no-need 100.0, o01 0.0, o02 0.0 | k01 100.0, k02 0.0, k03 0.0
+SEC13 | 21.8 | 69.4 | 12.3 | 3.6 | 0.0 | 44.9 | no-need 51.5, o09 19.8, o01 16.3 | as-is 38.5, no-change 26.3, k01 25.6
+SEC14 | 22.4 | 90.7 | 14.8 | 7.8 | 0.0 | 49.1 | no-need 75.7, o01 12.2, none 12.2 | as-is 51.9, no-change 21.1, k01 14.8
+SEC15 | 47.0 | 100.0 | 22.7 | 16.9 | 0.0 | 51.2 | no-need 83.1, o01 16.9, o02 0.0 | as-is 75.5, no-change 24.5, k01 0.0
+SEC16 | 25.9 | 73.5 | 26.5 | 26.5 | 0.0 | 48.7 | no-need 100.0, o01 0.0, o02 0.0 | as-is 78.8, no-change 21.2, k01 0.0
+SEC17 | 0.2 | 63.0 | 29.2 | 0.0 | 0.0 | 52.9 | no-need 81.7, o01 18.3, o02 0.0 | k01 63.0, as-is 37.0, k02 0.0
+SEC18 | 1.3 | 100.0 | 100.0 | 0.0 | 0.0 | 25.4 | no-need 100.0, o01 0.0, o02 0.0 | no-change 100.0, k01 0.0, k02 0.0
+SEC19 | 16.9 | 80.5 | 42.7 | 0.0 | 0.0 | 39.8 | no-need 48.5, o01 46.7, o08 4.8 | no-change 34.4, k05 23.8, k01 22.9
+SEC20 | 21.1 | 76.0 | 33.7 | 11.2 | 0.0 | 46.5 | no-need 89.1, o09 10.9, o01 0.0 | as-is 70.1, k01 20.9, no-change 8.9
+DIV01 | 27.8 | 74.8 | 19.6 | 9.7 | 0.0 | 45.7 | no-need 63.7, o09 15.6, o01 7.7 | as-is 47.8, no-change 36.8, k01 7.8
+DIV02 | 33.5 | 75.2 | 28.9 | 25.9 | 0.0 | 54.3 | no-need 67.8, o01 18.0, o09 7.6 | as-is 78.1, no-change 13.0, k01 6.4
+DIV03 | 17.2 | 100.0 | 59.4 | 16.3 | 0.0 | 41.2 | no-need 80.0, o01 10.0, o09 10.0 | k01 42.3, as-is 33.4, no-change 14.2
+DIV04 | 28.6 | 70.0 | 34.0 | 12.5 | 0.0 | 46.7 | no-need 77.7, none 11.2, o09 5.6 | as-is 63.0, no-change 19.8, k05 12.2
+DIV05 | 27.9 | 85.8 | 22.4 | 10.2 | 0.0 | 42.7 | no-need 73.7, o01 18.6, none 7.7 | as-is 50.5, no-change 23.0, k01 22.3
+DIV06 | 11.4 | 75.7 | 31.1 | 0.0 | 0.0 | 47.1 | no-need 64.0, o01 21.6, o09 9.2 | as-is 45.8, k01 35.3, no-change 12.9
+DIV07 | 30.7 | 82.5 | 20.4 | 11.3 | 0.0 | 45.4 | no-need 83.6, o01 10.9, none 5.5 | as-is 66.8, no-change 20.0, k01 13.1
+DIV08 | 27.8 | 62.5 | 21.6 | 11.2 | 0.0 | 43.7 | no-need 72.8, o01 11.2, none 8.3 | as-is 68.1, k01 18.9, no-change 13.0
+DIV09 | 23.4 | 79.3 | 20.5 | 7.0 | 0.0 | 46.5 | no-need 70.8, o01 12.5, none 6.6 | as-is 46.0, k01 17.3, k05 17.2
+DIV10 | 30.7 | 90.2 | 19.8 | 4.8 | 0.0 | 51.4 | no-need 56.8, o01 20.1, none 15.3 | as-is 41.9, k01 39.5, no-change 13.8
+POS01 | 28.3 | 82.9 | 25.7 | 10.7 | 0.0 | 47.3 | no-need 70.3, o01 13.8, none 7.7 | as-is 55.7, k01 18.8, no-change 16.2
+POS02 | 47.2 | 56.2 | 0.0 | 23.1 | 0.0 | 45.9 | no-need 43.8, o09 38.1, none 18.1 | no-change 43.8, as-is 41.3, k05 15.0
+POS03 | 22.7 | 74.1 | 33.8 | 14.3 | 0.0 | 42.8 | no-need 92.2, o01 7.8, o02 0.0 | as-is 43.2, k01 36.9, no-change 19.9
+POS04 | 26.3 | 76.3 | 21.2 | 8.6 | 0.0 | 45.7 | no-need 65.3, o09 13.8, o01 8.3 | as-is 48.3, no-change 36.2, k01 8.4
+POS05 | 6.6 | 65.8 | 24.4 | 3.2 | 0.0 | 43.4 | no-need 63.1, o01 23.6, none 9.6 | as-is 50.8, k01 23.6, no-change 16.0
+POS06 | 28.6 | 28.9 | 0.0 | 0.0 | 0.0 | 45.3 | no-need 100.0, o01 0.0, o02 0.0 | as-is 67.9, no-change 32.1, k01 0.0
+INC01 | 21.3 | 56.9▼ | 24.9 | 8.9 | 0.0 | 44.9 | no-need 61.6, o09 11.6, none 11.6 | as-is 49.4, no-change 36.4, k01 6.1
+INC02 | 30.1 | 78.5 | 25.1 | 7.6 | 0.0 | 49.6 | no-need 61.4, o01 17.0, o09 14.1 | as-is 56.2, k01 21.2, no-change 14.3
+INC03 | 22.7 | 81.1 | 23.7 | 11.8 | 0.0 | 48.1 | no-need 78.6, o09 11.0, o01 7.3 | as-is 54.6, no-change 24.7, k01 14.5
+INC04 | 29.9 | 81.8 | 26.1 | 6.1 | 0.0 | 46.0 | no-need 71.7, o01 14.0, none 8.1 | as-is 49.8, no-change 22.6, k01 15.9
+INC05 | 26.0 | 92.8 | 19.2 | 16.2 | 0.0 | 42.6 | no-need 76.7, o01 10.6, none 8.7 | as-is 52.3, k01 23.6, no-change 18.2
+PLC01 | 20.8 | 74.6 | 9.4 | 12.6 | 0.0 | 42.2 | no-need 56.7, o01 29.7, o09 8.0 | as-is 41.1, no-change 28.1, k01 24.1
+PLC02 | 23.4 | 86.1 | 28.5 | 12.1 | 0.0 | 47.0 | no-need 63.5, o01 15.4, o09 10.2 | as-is 50.0, k01 19.5, no-change 17.9
+PLC03 | 28.7 | 77.6 | 26.0 | 7.7 | 0.0 | 46.2 | no-need 76.0, o09 7.5, none 7.5 | as-is 56.6, no-change 23.8, k01 13.4
+PLC04 | 27.7 | 69.0 | 18.1 | 10.3 | 0.0 | 46.9 | no-need 68.3, o01 14.4, none 9.2 | as-is 51.5, no-change 26.1, k01 15.8
+HHD01 | 55.2 | 100.0 | 19.8 | 19.8 | 0.0 | 50.7 | no-need 100.0, o01 0.0, o02 0.0 | as-is 80.2, k01 19.8, k02 0.0
+HHD02 | 2.9 | 100.0 | 50.3 | 0.0 | 0.0 | 30.9 | no-need 59.4, o01 23.1, o08 17.6 | no-change 44.7, as-is 32.3, k01 23.1
+HHD03 | 28.5 | 92.8 | 36.6 | 4.3 | 0.0 | 47.2 | no-need 53.7, o01 24.5, none 10.2 | as-is 39.6, k01 35.9, no-change 10.9
+HHD04 | 2.0 | 100.0 | 0.0 | 0.0 | 0.0 | 27.3 | no-need 88.8, o08 11.2, o01 0.0 | no-change 44.6, k01 27.7, as-is 27.7
+HHD05 | 14.2 | 59.4 | 12.2 | 15.1 | 0.0 | 42.6 | no-need 81.3, none 8.9, o09 7.5 | as-is 47.1, no-change 37.4, k01 11.1
+HHD06 | 19.0 | 68.7 | 53.4 | 0.0 | 0.0 | 40.6 | no-need 71.4, o01 12.7, o02 9.7 | k01 37.8, no-change 31.3, as-is 31.0
+HHD07 | 30.2 | 80.4 | 22.9 | 11.9 | 0.0 | 49.4 | no-need 64.6, o01 14.6, o09 10.2 | as-is 53.8, no-change 20.4, k01 15.7
+HHD08 | 26.8 | 72.2 | 20.8 | 2.9 | 0.0 | 45.0 | no-need 76.2, o09 7.7, o08 7.0 | as-is 80.4, no-change 8.7, k08 5.4
+HHD09 | 7.0 | 52.3 | 25.1 | 6.0 | 0.0 | 29.6▼ | no-need 100.0, o01 0.0, o02 0.0 | no-change 66.8, as-is 33.2, k01 0.0
+COL01 | 25.2 | 77.4 | 28.7 | 8.3 | 0.0 | 46.0 | no-need 65.9, o09 22.5, none 5.2 | as-is 50.3, no-change 27.8, k01 13.2
+COL02 | 26.9 | 78.5 | 21.3 | 10.8 | 0.0 | 46.4 | no-need 71.1, o01 16.0, none 8.3 | as-is 53.6, no-change 20.2, k01 18.2
+ONL01 | 27.0 | 78.4 | 24.8 | 10.3 | 0.0 | 46.0 | no-need 70.2, o01 9.6, none 8.6 | as-is 50.5, no-change 23.3, k01 16.9
+ONL02 | 24.0 | 77.0 | 20.6 | 8.6 | 0.0 | 47.3 | no-need 66.1, o01 21.3, o09 9.2 | as-is 59.5, no-change 21.4, k01 14.9
+ZON01 | 30.4 | 73.6 | 21.5 | 5.3 | 0.0 | 46.7 | no-need 70.1, none 14.6, o01 11.8 | as-is 52.3, no-change 28.0, k05 11.8
+ZON02 | 23.0 | 72.2 | 25.5 | 12.4 | 0.0 | 46.8 | no-need 69.4, o01 12.0, o09 11.2 | as-is 54.9, no-change 19.9, k01 16.2
+ZON03 | 24.5 | 87.2 | 22.1 | 9.0 | 0.0 | 44.6 | no-need 68.1, o01 14.9, none 7.8 | as-is 47.5, no-change 26.5, k01 18.3
+ZON04 | 37.2 | 87.7 | 24.0 | 7.8 | 0.0 | 47.1 | no-need 70.2, none 14.0, o01 8.1 | as-is 52.7, k01 23.7, no-change 21.0
+
+## RARE CELLS (two segments of different dimensions | Mins in the full run; only crosses with eight to one hundred and twenty Mins)
+SEC01 × POS04 | 100
+SEC01 × INC01 | 37
+SEC01 × INC02 | 23
+SEC01 × INC03 | 14
+SEC01 × INC04 | 18
+SEC01 × INC05 | 13
+SEC01 × PLC01 | 12
+SEC01 × PLC02 | 30
+SEC01 × PLC03 | 48
+SEC01 × PLC04 | 15
+SEC01 × HHD03 | 11
+SEC01 × HHD05 | 9
+SEC01 × HHD07 | 44
+SEC01 × HHD08 | 21
+SEC01 × HHD09 | 8
+SEC01 × COL01 | 46
+SEC01 × COL02 | 59
+SEC01 × ONL01 | 84
+SEC01 × ONL02 | 21
+SEC01 × ZON01 | 13
+SEC01 × ZON02 | 46
+SEC01 × ZON03 | 31
+SEC01 × ZON04 | 15
+SEC03 × POS01 | 9
+SEC03 × INC01 | 9
+SEC03 × PLC04 | 14
+SEC03 × HHD07 | 11
+SEC03 × COL02 | 15
+SEC03 × ONL01 | 17
+SEC03 × ZON01 | 10
+SEC05 × POS01 | 19
+SEC05 × INC02 | 8
+SEC05 × INC04 | 8
+SEC05 × PLC02 | 8
+SEC05 × PLC04 | 8
+SEC05 × HHD07 | 18
+SEC05 × COL01 | 8
+SEC05 × COL02 | 18
+SEC05 × ONL01 | 20
+SEC05 × ZON02 | 14
+SEC05 × ZON03 | 9
+SEC06 × POS01 | 15
+SEC06 × PLC02 | 9
+SEC06 × COL02 | 16
+SEC06 × ONL01 | 13
+SEC06 × ONL02 | 8
+SEC06 × ZON02 | 15
+SEC09 × POS01 | 12
+SEC09 × COL02 | 8
+SEC09 × ONL01 | 9
+SEC10 × POS01 | 25
+SEC10 × INC02 | 8
+SEC10 × INC04 | 11
+SEC10 × PLC02 | 10
+SEC10 × PLC03 | 18
+SEC10 × HHD07 | 27
+SEC10 × COL01 | 10
+SEC10 × COL02 | 26
+SEC10 × ONL01 | 31
+SEC10 × ZON02 | 20
+SEC10 × ZON03 | 9
+SEC13 × POS01 | 16
+SEC13 × PLC03 | 8
+SEC13 × HHD07 | 11
+SEC13 × COL02 | 12
+SEC13 × ONL01 | 16
+SEC13 × ZON02 | 11
+SEC14 × POS01 | 9
+SEC20 × POS01 | 9
+POS01 × INC02 | 41
+POS01 × INC03 | 28
+POS01 × INC04 | 37
+POS01 × INC05 | 40
+POS01 × PLC01 | 9
+POS01 × PLC02 | 47
+POS01 × PLC03 | 70
+POS01 × PLC04 | 27
+POS01 × HHD03 | 19
+POS01 × HHD05 | 15
+POS01 × HHD07 | 91
+POS01 × HHD08 | 12
+POS01 × COL01 | 48
+POS01 × COL02 | 105
+POS01 × ONL01 | 119
+POS01 × ONL02 | 34
+POS01 × ZON01 | 20
+POS01 × ZON02 | 74
+POS01 × ZON03 | 34
+POS01 × ZON04 | 25
+POS03 × COL02 | 16
+POS03 × ONL01 | 14
+POS03 × ZON02 | 12
+POS04 × INC01 | 32
+POS04 × INC02 | 23
+POS04 × INC03 | 14
+POS04 × INC04 | 18
+POS04 × INC05 | 13
+POS04 × PLC01 | 12
+POS04 × PLC02 | 27
+POS04 × PLC03 | 47
+POS04 × PLC04 | 14
+POS04 × HHD03 | 11
+POS04 × HHD05 | 9
+POS04 × HHD07 | 40
+POS04 × HHD08 | 21
+POS04 × COL01 | 43
+POS04 × COL02 | 57
+POS04 × ONL01 | 80
+POS04 × ONL02 | 20
+POS04 × ZON01 | 11
+POS04 × ZON02 | 44
+POS04 × ZON03 | 31
+POS04 × ZON04 | 14
+POS05 × INC01 | 12
+POS05 × PLC04 | 10
+POS05 × HHD07 | 12
+POS05 × COL02 | 15
+POS05 × ONL01 | 15
+POS05 × ZON02 | 11
+INC01 × PLC02 | 19
+INC01 × PLC03 | 15
+INC01 × PLC04 | 24
+INC01 × HHD03 | 8
+INC01 × HHD07 | 28
+INC01 × HHD08 | 13
+INC01 × COL01 | 23
+INC01 × COL02 | 38
+INC01 × ONL01 | 50
+INC01 × ONL02 | 11
+INC01 × ZON01 | 17
+INC01 × ZON02 | 29
+INC01 × ZON03 | 11
+INC02 × PLC02 | 25
+INC02 × PLC03 | 29
+INC02 × PLC04 | 17
+INC02 × HHD03 | 9
+INC02 × HHD07 | 38
+INC02 × HHD08 | 16
+INC02 × COL01 | 24
+INC02 × COL02 | 51
+INC02 × ONL01 | 57
+INC02 × ONL02 | 18
+INC02 × ZON01 | 11
+INC02 × ZON02 | 35
+INC02 × ZON03 | 21
+INC02 × ZON04 | 8
+INC03 × PLC02 | 14
+INC03 × PLC03 | 20
+INC03 × HHD07 | 26
+INC03 × COL01 | 23
+INC03 × COL02 | 22
+INC03 × ONL01 | 34
+INC03 × ONL02 | 11
+INC03 × ZON02 | 23
+INC03 × ZON03 | 10
+INC04 × PLC02 | 18
+INC04 × PLC03 | 30
+INC04 × HHD05 | 10
+INC04 × HHD07 | 33
+INC04 × COL01 | 18
+INC04 × COL02 | 42
+INC04 × ONL01 | 46
+INC04 × ONL02 | 14
+INC04 × ZON02 | 33
+INC04 × ZON03 | 18
+INC05 × PLC01 | 9
+INC05 × PLC02 | 14
+INC05 × PLC03 | 32
+INC05 × HHD03 | 8
+INC05 × HHD05 | 8
+INC05 × HHD07 | 30
+INC05 × COL01 | 16
+INC05 × COL02 | 43
+INC05 × ONL01 | 47
+INC05 × ONL02 | 12
+INC05 × ZON02 | 24
+INC05 × ZON03 | 14
+INC05 × ZON04 | 17
+PLC01 × HHD07 | 11
+PLC01 × COL01 | 8
+PLC01 × COL02 | 17
+PLC01 × ONL01 | 17
+PLC01 × ONL02 | 8
+PLC01 × ZON02 | 9
+PLC01 × ZON03 | 8
+PLC02 × HHD03 | 12
+PLC02 × HHD05 | 10
+PLC02 × HHD07 | 47
+PLC02 × HHD08 | 11
+PLC02 × COL01 | 20
+PLC02 × COL02 | 70
+PLC02 × ONL01 | 69
+PLC02 × ONL02 | 21
+PLC02 × ZON01 | 9
+PLC02 × ZON02 | 52
+PLC02 × ZON03 | 22
+PLC03 × HHD03 | 12
+PLC03 × HHD05 | 13
+PLC03 × HHD07 | 63
+PLC03 × HHD08 | 19
+PLC03 × COL01 | 58
+PLC03 × COL02 | 68
+PLC03 × ONL01 | 101
+PLC03 × ONL02 | 25
+PLC03 × ZON02 | 54
+PLC03 × ZON03 | 42
+PLC03 × ZON04 | 26
+PLC04 × HHD07 | 34
+PLC04 × COL01 | 18
+PLC04 × COL02 | 41
+PLC04 × ONL01 | 47
+PLC04 × ONL02 | 12
+PLC04 × ZON01 | 27
+PLC04 × ZON02 | 29
+HHD03 × COL01 | 11
+HHD03 × COL02 | 21
+HHD03 × ONL01 | 27
+HHD03 × ZON02 | 12
+HHD03 × ZON03 | 9
+HHD05 × COL01 | 12
+HHD05 × COL02 | 18
+HHD05 × ONL01 | 24
+HHD05 × ZON02 | 18
+HHD07 × COL01 | 55
+HHD07 × COL02 | 100
+HHD07 × ONL01 | 119
+HHD07 × ONL02 | 36
+HHD07 × ZON01 | 22
+HHD07 × ZON02 | 78
+HHD07 × ZON03 | 37
+HHD07 × ZON04 | 18
+HHD08 × COL01 | 11
+HHD08 × COL02 | 30
+HHD08 × ONL01 | 33
+HHD08 × ONL02 | 8
+HHD08 × ZON02 | 19
+HHD08 × ZON03 | 11
+HHD09 × COL01 | 9
+HHD09 × ONL01 | 11
+COL01 × ONL01 | 80
+COL01 × ONL02 | 24
+COL01 × ZON01 | 15
+COL01 × ZON02 | 52
+COL01 × ZON03 | 30
+COL02 × ONL02 | 42
+COL02 × ZON01 | 26
+COL02 × ZON02 | 92
+COL02 × ZON03 | 44
+COL02 × ZON04 | 34
+ONL01 × ZON01 | 28
+ONL01 × ZON02 | 111
+ONL01 × ZON03 | 62
+ONL01 × ZON04 | 33
+ONL02 × ZON01 | 13
+ONL02 × ZON02 | 33
+ONL02 × ZON03 | 12
+ONL02 × ZON04 | 8
+
+## COUNTRY SUMMARY (population.json: how the Mins are spread, built from INEGI tables)
+place: cdmx 25, ciudad_chica 90, ciudad_grande 126, rural 59
+position: asalariado 153, desocupado 5, empleador 17, no_activo 100, por_su_cuenta 22, sin_pago 3
+sector: (no trabaja por pago) 105, Actividades gubernamentales 6, Agricultura, ganadería, forestal, pesca y caza 19, Comercio al por mayor 7, Comercio al por menor 26, Construcción 21, Electricidad, agua y gas 1, Esparcimiento, cultura y deporte 2, Hospedaje y preparación de alimentos 13, Industrias manufactureras 36, Información en medios masivos 4, Minería 1, Otros servicios (excepto gobierno) 19, Servicios de apoyo a los negocios y desechos 9, Servicios de salud y asistencia social 6, Servicios educativos 4, Servicios financieros y de seguros 4, Servicios inmobiliarios y de alquiler 1, Servicios profesionales, científicos y técnicos 7, Transportes, correos y almacenamiento 9
+household_type: companeros 5, extendido 40, monoparental 34, nuclear 164, pareja 41, unipersonal 16
+colony: insegura 104, segura 196
+stratum: 1 69, 2 62, 3 66, 4 52, 5 51
+income_quintile: Q1 61, Q2 75, Q3 45, Q4 60, Q5 59
+zone: 1 baja (marginada) 41, 2 media baja 144, 3 media alta 74, 4 alta 41
+
+## DIFFUSION
+Saw the ad (round 0): 93 Mins, listed in ROWS with ROUND 0.
+Deliveries by sender (sender [round] -> receiver/layer, ...). A chain follows these arrows only.
+
+## ROWS (one per Min)
+MIN | SEGS | AGE | STATE | OCCUPATION | REACTION | INTENT | CAN_AFFORD | GAP | CHANGE | TRUSTS | RECOMMEND | ROUND | HEARD_FROM | LAYER
+MIN-0419-00003 | SEC03 DIV09 POS06 INC01 PLC04 HHD05 COL01 ONL01 ZON02 | 28 | Puebla | Trabajadores de apoyo en actividades agropecuarias | ignore | 0.00 | no | no-need | as-is | familia | 0.48 | - | - | -
+MIN-0419-00041 | SEC13 DIV09 POS01 INC02 PLC03 HHD01 COL02 ONL01 ZON04 | 18 | Puebla | Trabajadores de apoyo en la industria | read_silent | 0.89 | yes | no-need | as-is | internet | 0.66 | 0 | - | -
+MIN-0419-00091 | SEC13 DIV06 POS05 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 69 | Chiapas | Artesanos en la elaboración de productos textiles, cuero, piel y similares | comment_critique | 0.04 | yes | none | no-change | nadie | 0.35 | - | - | -
+MIN-0419-00101 | SEC03 DIV08 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON01 | 37 | Puebla | Trabajadores en actividades ganaderas y en la cría de animales | read_silent | 0.94 | yes | no-need | as-is | vecinos | 0.60 | - | - | -
+MIN-0419-00116 | SEC01 DIV01 POS02 INC01 PLC03 HHD07 COL01 ONL01 ZON04 | 54 | México | - | read_silent | 0.78 | yes | o09 | k05 | vecinos | 0.59 | 0 | - | -
+MIN-0419-00129 | SEC01 DIV01 POS04 INC02 PLC03 HHD08 COL01 ONL01 ZON02 | 24 | Tamaulipas | - | comment_critique | 0.87 | yes | o09 | as-is | escuela | 0.54 | 0 | - | -
+MIN-0419-00151 | SEC10 DIV04 POS01 INC04 PLC04 HHD07 COL02 ONL02 ZON02 | 35 | Veracruz de Ignacio de la Llave | Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos | comment_critique | 0.86 | yes | none | as-is | vecinos | 0.45 | - | - | -
+MIN-0419-00183 | SEC02 DIV05 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON03 | 18 | Baja California | Inspectores públicos | read_silent | 0.99 | yes | none | as-is | vecinos | 0.69 | 0 | - | -
+MIN-0419-00240 | SEC01 DIV01 POS04 INC04 PLC02 HHD05 COL02 ONL02 ZON02 | 73 | Puebla | - | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.48 | - | - | -
+MIN-0419-00316 | SEC01 DIV01 POS04 INC04 PLC03 HHD07 COL02 ONL01 ZON03 | 35 | México | - | read_silent | 0.98 | yes | no-need | as-is | vecinos | 0.76 | - | - | -
+MIN-0419-00325 | SEC06 DIV09 POS01 INC02 PLC02 HHD07 COL01 ONL02 ZON01 | 56 | Querétaro | Trabajadores de apoyo en la construcción y la plomería | comment_critique | 0.03 | yes | no-need | as-is | familia | 0.36 | - | - | -
+MIN-0419-00339 | SEC13 DIV09 POS01 INC02 PLC02 HHD08 COL02 ONL02 ZON02 | 33 | Coahuila de Zaragoza | Trabajadores domésticos | read_silent | 0.00 | no | o01 | as-is | familia | 0.46 | 0 | - | -
+MIN-0419-00349 | SEC01 DIV01 POS04 INC01 PLC03 HHD08 COL02 ONL01 ZON03 | 72 | Nuevo León | - | read_silent | 0.99 | yes | none | as-is | familia | 0.58 | 0 | - | -
+MIN-0419-00378 | SEC15 DIV07 POS01 INC04 PLC01 HHD08 COL02 ONL02 ZON02 | 44 | Ciudad de México | Trabajadores en archivo y control de almacén y bodega | ignore | 0.17 | yes | no-need | as-is | vecinos | 0.35 | - | - | -
+MIN-0419-00409 | SEC18 DIV03 POS01 INC05 PLC03 HHD03 COL02 ONL01 ZON04 | 47 | Chihuahua | Coordinadores y jefes de área en servicios financieros y administrativos | comment_critique | 0.01 | yes | no-need | no-change | nadie | 0.25 | 0 | - | -
+MIN-0419-00455 | SEC01 DIV01 POS04 INC01 PLC02 HHD02 COL02 ONL01 ZON04 | 73 | Nayarit | - | read_silent | 0.01 | yes | no-need | no-change | vecinos | 0.42 | - | - | -
+MIN-0419-00589 | SEC03 DIV09 POS01 INC02 PLC04 HHD03 COL02 ONL01 ZON01 | 25 | Campeche | Trabajadores de apoyo en actividades agropecuarias | read_silent | 0.80 | yes | o01 | k01 | vecinos | 0.54 | 0 | - | -
+MIN-0419-00616 | SEC06 DIV06 POS03 INC03 PLC02 HHD05 COL02 ONL01 ZON02 | 49 | Guanajuato | Albañiles y otros trabajadores en la edificación de construcciones | comment_critique | 0.31 | yes | no-need | as-is | familia | 0.49 | - | - | -
+MIN-0419-00650 | SEC01 DIV01 POS04 INC04 PLC02 HHD08 COL02 ONL01 ZON04 | 69 | Aguascalientes | - | read_silent | 0.12 | yes | no-need | no-change | familia | 0.23 | - | - | -
+MIN-0419-00657 | SEC01 DIV01 POS04 INC05 PLC02 HHD07 COL02 ONL01 ZON03 | 35 | Guerrero | - | comment_critique | 0.21 | yes | no-need | k01 | vecinos | 0.63 | - | - | -
+MIN-0419-00699 | SEC01 DIV01 POS04 INC01 PLC02 HHD08 COL02 ONL01 ZON03 | 67 | Tamaulipas | - | ignore | 0.28 | yes | o08 | k08 | vecinos | 0.15 | - | - | -
+MIN-0419-00717 | SEC05 DIV02 POS01 INC02 PLC01 HHD03 COL02 ONL01 ZON03 | 38 | Ciudad de México | Empleados de ventas y vendedores por teléfono | share | 1.00 | yes | none | as-is | familia | 0.77 | - | - | -
+MIN-0419-00763 | SEC05 DIV07 POS01 INC04 PLC03 HHD05 COL02 ONL01 ZON02 | 36 | Guanajuato | Trabajadores en archivo y control de almacén y bodega | read_silent | 0.15 | yes | no-need | as-is | vecinos | 0.38 | - | - | -
+MIN-0419-00785 | SEC03 DIV08 POS06 INC02 PLC02 HHD07 COL02 ONL01 ZON01 | 30 | Michoacán de Ocampo | Trabajadores en actividades ganaderas y en la cría de animales | read_silent | 0.00 | no | no-need | no-change | nadie | 0.33 | - | - | -
+MIN-0419-00797 | SEC05 DIV04 POS01 INC04 PLC03 HHD07 COL01 ONL01 ZON02 | 43 | Baja California | Conductores de transporte terrestre con motor | read_silent | 0.00 | no | no-need | as-is | familia | 0.48 | 0 | - | -
+MIN-0419-00800 | SEC06 DIV09 POS01 INC05 PLC03 HHD03 COL02 ONL01 ZON04 | 74 | Durango | Trabajadores de apoyo en la construcción y la plomería | comment_critique | 0.56 | yes | no-need | as-is | vecinos | 0.72 | 0 | - | -
+MIN-0419-00803 | SEC04 DIV04 POS01 INC05 PLC03 HHD07 COL01 ONL01 ZON03 | 31 | Quintana Roo | Conductores de transporte terrestre con motor | comment_support | 1.00 | yes | none | as-is | vecinos | 0.83 | - | - | -
+MIN-0419-00879 | SEC01 DIV01 POS04 INC01 PLC04 HHD06 COL01 ONL01 ZON02 | 67 | Veracruz de Ignacio de la Llave | - | read_silent | 0.00 | no | o09 | as-is | vecinos | 0.43 | - | - | -
+MIN-0419-00944 | SEC01 DIV01 POS04 INC02 PLC03 HHD07 COL01 ONL01 ZON02 | 53 | México | - | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.44 | 0 | - | -
+MIN-0419-00958 | SEC14 DIV09 POS01 INC02 PLC03 HHD08 COL02 ONL02 ZON02 | 61 | Sinaloa | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | ignore | 0.96 | yes | no-need | as-is | familia | 0.76 | - | - | -
+MIN-0419-00987 | SEC13 DIV06 POS01 INC03 PLC03 HHD07 COL01 ONL01 ZON02 | 25 | México | Moldeadores, soldadores, hojalateros y pintores de metales | read_silent | 0.16 | yes | o09 | as-is | nadie | 0.44 | 0 | - | -
+MIN-0419-01002 | SEC01 DIV01 POS04 INC05 PLC01 HHD09 COL02 ONL02 ZON02 | 71 | Ciudad de México | - | comment_critique | 0.29 | yes | no-need | as-is | vecinos | 0.63 | - | - | -
+MIN-0419-01003 | SEC01 DIV01 POS04 INC01 PLC04 HHD03 COL01 ONL01 ZON01 | 35 | México | - | comment_critique | 0.87 | yes | none | as-is | familia | 0.63 | - | - | -
+MIN-0419-01006 | SEC05 DIV07 POS01 INC04 PLC02 HHD07 COL02 ONL01 ZON03 | 35 | Hidalgo | Cajeros, cobradores y pagadores | ignore | 1.00 | yes | none | as-is | vecinos | 0.67 | - | - | -
+MIN-0419-01035 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL02 ONL02 ZON02 | 28 | Colima | - | ignore | 0.04 | yes | o01 | no-change | vecinos | 0.28 | - | - | -
+MIN-0419-01106 | SEC01 DIV01 POS04 INC04 PLC03 HHD05 COL02 ONL01 ZON02 | 26 | Guerrero | - | ignore | 0.00 | no | no-need | no-change | nadie | 0.25 | - | - | -
+MIN-0419-01132 | SEC15 DIV05 POS01 INC02 PLC02 HHD03 COL02 ONL01 ZON03 | 68 | Morelos | Trabajadores de apoyo en salud | read_silent | 0.01 | yes | no-need | no-change | vecinos | 0.32 | - | - | -
+MIN-0419-01142 | SEC01 DIV01 POS04 INC04 PLC03 HHD07 COL02 ONL01 ZON04 | 47 | Jalisco | - | comment_critique | 1.00 | yes | none | as-is | vecinos | 0.91 | 0 | - | -
+MIN-0419-01146 | SEC01 DIV01 POS04 INC04 PLC03 HHD07 COL02 ONL01 ZON03 | 53 | México | - | read_silent | 0.00 | no | no-need | as-is | familia | 0.61 | 0 | - | -
+MIN-0419-01197 | SEC09 DIV10 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON01 | 21 | Tabasco | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | read_silent | 1.00 | yes | none | as-is | vecinos | 0.45 | 0 | - | -
+MIN-0419-01271 | SEC10 DIV04 POS03 INC04 PLC03 HHD09 COL02 ONL01 ZON03 | 57 | Baja California | Conductores de transporte terrestre con motor | comment_support | 0.95 | yes | no-need | as-is | vecinos | 0.55 | 0 | - | -
+MIN-0419-01284 | SEC01 DIV01 POS04 INC01 PLC04 HHD07 COL01 ONL01 ZON02 | 59 | Yucatán | - | comment_critique | 0.99 | yes | o09 | as-is | vecinos | 0.91 | 0 | - | -
+MIN-0419-01316 | SEC01 DIV01 POS04 INC03 PLC03 HHD07 COL01 ONL01 ZON03 | 52 | México | - | read_silent | 0.41 | yes | no-need | k05 | vecinos | 0.47 | - | - | -
+MIN-0419-01343 | SEC10 DIV10 POS03 INC01 PLC03 HHD07 COL02 ONL01 ZON02 | 65 | Tamaulipas | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | comment_critique | 0.00 | no | no-need | no-change | vecinos | 0.30 | - | - | -
+MIN-0419-01350 | SEC06 DIV09 POS01 INC05 PLC02 HHD05 COL01 ONL01 ZON02 | 38 | México | Trabajadores de apoyo en la construcción y la plomería | read_silent | 0.10 | yes | no-need | as-is | familia | 0.28 | 0 | - | -
+MIN-0419-01405 | SEC01 DIV01 POS04 INC04 PLC03 HHD07 COL01 ONL01 ZON02 | 24 | Chiapas | - | read_silent | 0.80 | yes | no-need | k05 | vecinos | 0.41 | - | - | -
+MIN-0419-01408 | SEC13 DIV06 POS03 INC02 PLC03 HHD08 COL02 ONL01 ZON03 | 72 | Coahuila de Zaragoza | Yeseros, instaladores de pisos, climas, impermeabilizante, vidrio, etc., plomeros y pintores | read_silent | 0.92 | yes | no-need | as-is | vecinos | 0.28 | - | - | -
+MIN-0419-01410 | SEC01 DIV01 POS04 INC01 PLC02 HHD05 COL02 ONL02 ZON02 | 56 | México | - | ignore | 0.00 | no | no-need | as-is | vecinos | 0.55 | - | - | -
+MIN-0419-01427 | SEC10 DIV04 POS01 INC04 PLC01 HHD07 COL01 ONL01 ZON02 | 29 | Ciudad de México | Supervisores de operadores de maquinaria industrial | read_silent | 0.00 | no | no-need | k05 | vecinos | 0.39 | 0 | - | -
+MIN-0419-01510 | SEC13 DIV09 POS01 INC01 PLC03 HHD05 COL02 ONL01 ZON04 | 20 | Jalisco | Lavanderos y planchadores | read_silent | 1.00 | yes | none | as-is | vecinos | 0.82 | 0 | - | -
+MIN-0419-01523 | SEC01 DIV01 POS04 INC02 PLC03 HHD08 COL02 ONL01 ZON04 | 74 | Quintana Roo | - | comment_support | 0.97 | yes | none | as-is | vecinos | 0.63 | 0 | - | -
+MIN-0419-01542 | SEC09 DIV10 POS01 INC02 PLC04 HHD03 COL01 ONL01 ZON02 | 64 | Tabasco | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | read_silent | 0.75 | yes | no-need | as-is | familia | 0.54 | - | - | -
+MIN-0419-01555 | SEC01 DIV01 POS04 INC02 PLC03 HHD09 COL02 ONL01 ZON04 | 60 | Sonora | - | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.17 | - | - | -
+MIN-0419-01573 | SEC13 DIV10 POS01 INC04 PLC02 HHD07 COL01 ONL01 ZON02 | 37 | Veracruz de Ignacio de la Llave | Trabajadores en servicios de protección y vigilancia | read_silent | 0.03 | yes | o09 | k01 | vecinos | 0.44 | 0 | - | -
+MIN-0419-01605 | SEC01 DIV01 POS04 INC01 PLC03 HHD08 COL02 ONL01 ZON01 | 62 | México | - | read_silent | 0.98 | yes | none | as-is | vecinos | 0.61 | - | - | -
+MIN-0419-01618 | SEC01 DIV01 POS04 INC01 PLC04 HHD08 COL02 ONL01 ZON01 | 63 | Hidalgo | - | read_silent | 0.00 | no | no-need | as-is | familia | 0.90 | - | - | -
+MIN-0419-01657 | SEC14 DIV09 POS01 INC03 PLC02 HHD07 COL02 ONL01 ZON02 | 59 | Tabasco | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | read_silent | 0.00 | no | no-need | as-is | familia | 0.66 | - | - | -
+MIN-0419-01661 | SEC01 DIV01 POS04 INC01 PLC03 HHD07 COL01 ONL01 ZON03 | 20 | Puebla | - | comment_critique | 0.00 | no | no-need | no-change | escuela | 0.51 | - | - | -
+MIN-0419-01747 | SEC01 DIV01 POS04 INC03 PLC03 HHD03 COL01 ONL01 ZON02 | 60 | San Luis Potosí | - | read_silent | 0.88 | yes | no-need | as-is | vecinos | 0.74 | - | - | -
+MIN-0419-01859 | SEC09 DIV10 POS01 INC04 PLC04 HHD05 COL02 ONL01 ZON01 | 55 | México | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | ignore | 0.68 | yes | no-need | as-is | vecinos | 0.56 | - | - | -
+MIN-0419-01892 | SEC10 DIV06 POS05 INC01 PLC03 HHD07 COL02 ONL02 ZON02 | 40 | San Luis Potosí | Trabajadores en la preparación de fibras textiles y tejedores de fibras textiles | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.46 | 0 | - | -
+MIN-0419-01921 | SEC20 DIV07 POS01 INC05 PLC03 HHD07 COL02 ONL02 ZON04 | 50 | Guanajuato | Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina | read_silent | 0.85 | yes | no-need | as-is | trabajo | 0.52 | - | - | -
+MIN-0419-01959 | SEC05 DIV05 POS01 INC05 PLC04 HHD07 COL02 ONL01 ZON02 | 43 | Puebla | Auxiliares en administración, contabilidad y finanzas | comment_support | 0.65 | yes | no-need | as-is | trabajo | 0.48 | - | - | -
+MIN-0419-01986 | SEC19 DIV05 POS01 INC05 PLC02 HHD07 COL02 ONL02 ZON02 | 34 | Sinaloa | Ingenieros civiles, topógrafos y arquitectos | comment_critique | 0.04 | yes | o01 | k05 | nadie | 0.35 | 0 | - | -
+MIN-0419-01995 | SEC05 DIV02 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON03 | 60 | Guanajuato | Empleados de ventas y vendedores por teléfono | ignore | 0.99 | yes | no-need | as-is | vecinos | 0.74 | - | - | -
+MIN-0419-01998 | SEC01 DIV01 POS04 INC03 PLC01 HHD08 COL01 ONL01 ZON02 | 71 | Ciudad de México | - | read_silent | 0.74 | yes | no-need | as-is | vecinos | 0.36 | - | - | -
+MIN-0419-02016 | SEC01 DIV01 POS04 INC01 PLC04 HHD03 COL01 ONL01 ZON01 | 62 | Chihuahua | - | comment_critique | 0.00 | no | no-need | no-change | vecinos | 0.43 | - | - | -
+MIN-0419-02018 | SEC01 DIV01 POS04 INC04 PLC03 HHD07 COL01 ONL01 ZON02 | 24 | México | - | read_silent | 1.00 | yes | none | as-is | escuela | 0.80 | 0 | - | -
+MIN-0419-02023 | SEC01 DIV01 POS04 INC05 PLC03 HHD03 COL02 ONL01 ZON03 | 68 | Querétaro | - | ignore | 0.02 | yes | o01 | k05 | vecinos | 0.43 | 0 | - | -
+MIN-0419-02055 | SEC17 DIV07 POS01 INC02 PLC03 HHD05 COL01 ONL02 ZON03 | 18 | Nuevo León | Cajeros, cobradores y pagadores | ignore | 0.00 | no | no-need | as-is | trabajo | 0.63 | - | - | -
+MIN-0419-02095 | SEC10 DIV06 POS05 INC02 PLC02 HHD07 COL01 ONL01 ZON02 | 56 | México | Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco | comment_critique | 0.44 | yes | o09 | as-is | familia | 0.59 | 0 | - | -
+MIN-0419-02104 | SEC04 DIV09 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON02 | 51 | Quintana Roo | Recolectores de desechos, material reciclable y de otros materiales | comment_support | 0.98 | yes | no-need | as-is | vecinos | 0.69 | 0 | - | -
+MIN-0419-02116 | SEC05 DIV09 POS01 INC01 PLC04 HHD03 COL02 ONL01 ZON02 | 74 | Tamaulipas | Vendedores ambulantes (excluyendo los de venta de alimentos) | read_silent | 0.12 | yes | o08 | k08 | vecinos | 0.50 | - | - | -
+MIN-0419-02162 | SEC09 DIV09 POS01 INC02 PLC03 HHD08 COL01 ONL02 ZON03 | 48 | Jalisco | Ayudantes en la preparación de alimentos | comment_critique | 0.11 | yes | no-need | as-is | nadie | 0.32 | 0 | - | -
+MIN-0419-02196 | SEC04 DIV07 POS01 INC02 PLC02 HHD07 COL01 ONL02 ZON02 | 42 | México | Trabajadores en archivo y control de almacén y bodega | comment_critique | 0.00 | no | no-need | as-is | familia | 0.43 | - | - | -
+MIN-0419-02240 | SEC06 DIV05 POS01 INC04 PLC03 HHD02 COL02 ONL02 ZON03 | 26 | México | Técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos | comment_critique | 0.02 | yes | no-need | no-change | vecinos | 0.23 | - | - | -
+MIN-0419-02260 | SEC01 DIV01 POS04 INC05 PLC03 HHD06 COL02 ONL01 ZON03 | 65 | México | - | read_silent | 1.00 | yes | no-need | as-is | vecinos | 0.69 | - | - | -
+MIN-0419-02378 | SEC16 DIV05 POS01 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 52 | Yucatán | Profesores de nivel básico | read_silent | 0.01 | yes | no-need | no-change | vecinos | 0.34 | - | - | -
+MIN-0419-02405 | SEC03 DIV08 POS01 INC05 PLC04 HHD07 COL02 ONL01 ZON01 | 48 | Guanajuato | Trabajadores en actividades ganaderas y en la cría de animales | comment_critique | 0.25 | yes | none | as-is | nadie | 0.48 | - | - | -
+MIN-0419-02419 | SEC01 DIV01 POS04 INC02 PLC01 HHD08 COL01 ONL02 ZON04 | 74 | Ciudad de México | - | comment_critique | 0.23 | yes | no-need | as-is | vecinos | 0.30 | - | - | -
+MIN-0419-02484 | SEC10 DIV05 POS01 INC05 PLC02 HHD07 COL02 ONL01 ZON04 | 39 | Nuevo León | Ingenieros químicos, mecánicos, industriales, mineros y metalúrgicos | comment_support | 1.00 | yes | none | as-is | vecinos | 0.65 | 0 | - | -
+MIN-0419-02531 | SEC01 DIV01 POS04 INC03 PLC01 HHD05 COL01 ONL01 ZON04 | 21 | Ciudad de México | - | comment_critique | 0.20 | yes | o09 | no-change | escuela | 0.34 | 0 | - | -
+MIN-0419-02565 | SEC01 DIV01 POS04 INC02 PLC03 HHD03 COL02 ONL02 ZON04 | 67 | México | - | read_silent | 0.99 | yes | none | as-is | vecinos | 0.61 | - | - | -
+MIN-0419-02623 | SEC02 DIV07 POS01 INC02 PLC01 HHD07 COL02 ONL01 ZON03 | 39 | Ciudad de México | Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina | read_silent | 1.00 | yes | o01 | as-is | vecinos | 0.92 | 0 | - | -
+MIN-0419-02660 | SEC09 DIV10 POS01 INC04 PLC02 HHD07 COL02 ONL02 ZON04 | 52 | Sinaloa | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | ignore | 0.57 | yes | o01 | as-is | vecinos | 0.82 | - | - | -
+MIN-0419-02694 | SEC01 DIV01 POS04 INC02 PLC04 HHD08 COL02 ONL01 ZON02 | 68 | Puebla | - | comment_critique | 0.80 | yes | no-need | as-is | vecinos | 0.42 | - | - | -
+MIN-0419-02800 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL02 ONL01 ZON02 | 62 | Puebla | - | read_silent | 0.42 | yes | o08 | as-is | vecinos | 0.44 | 0 | - | -
+MIN-0419-02842 | SEC10 DIV04 POS01 INC03 PLC04 HHD07 COL02 ONL01 ZON01 | 44 | Veracruz de Ignacio de la Llave | Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de | read_silent | 0.99 | yes | no-need | as-is | vecinos | 0.79 | - | - | -
+MIN-0419-02859 | SEC03 DIV09 POS01 INC02 PLC03 HHD07 COL02 ONL01 ZON04 | 36 | Tamaulipas | Trabajadores de apoyo en actividades agropecuarias | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.54 | - | - | -
+MIN-0419-02885 | SEC14 DIV09 POS01 INC04 PLC02 HHD03 COL02 ONL02 ZON02 | 54 | Veracruz de Ignacio de la Llave | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | read_silent | 0.00 | yes | o01 | k05 | nadie | 0.40 | - | - | -
+MIN-0419-02887 | SEC01 DIV01 POS04 INC04 PLC03 HHD09 COL02 ONL02 ZON03 | 56 | Tamaulipas | - | ignore | 0.00 | no | no-need | no-change | familia | 0.47 | - | - | -
+MIN-0419-02962 | SEC01 DIV01 POS04 INC02 PLC03 HHD07 COL01 ONL01 ZON03 | 62 | Quintana Roo | - | read_silent | 0.30 | yes | no-need | as-is | familia | 0.39 | 0 | - | -
+MIN-0419-03104 | SEC20 DIV04 POS01 INC03 PLC03 HHD08 COL02 ONL01 ZON02 | 33 | Nuevo León | Conductores de transporte terrestre con motor | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.54 | - | - | -
+MIN-0419-03144 | SEC05 DIV09 POS01 INC04 PLC03 HHD07 COL01 ONL01 ZON03 | 39 | Sonora | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | read_silent | 0.01 | yes | no-need | k05 | vecinos | 0.22 | - | - | -
+MIN-0419-03157 | SEC10 DIV06 POS03 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 36 | Veracruz de Ignacio de la Llave | Moldeadores, soldadores, hojalateros y pintores de metales | read_silent | 0.03 | yes | no-need | k01 | nadie | 0.20 | - | - | -
+MIN-0419-03159 | SEC01 DIV01 POS02 INC01 PLC02 HHD07 COL01 ONL02 ZON01 | 19 | Guanajuato | - | comment_support | 0.75 | yes | o09 | as-is | familia | 0.52 | 0 | - | -
+MIN-0419-03166 | SEC15 DIV07 POS01 INC05 PLC03 HHD07 COL01 ONL01 ZON03 | 47 | México | Supervisores de secretarias, capturistas, cajeros y trabajadores de control de archivo y transporte | comment_support | 1.00 | yes | no-need | as-is | vecinos | 0.87 | 0 | - | -
+MIN-0419-03180 | SEC01 DIV01 POS04 INC01 PLC02 HHD08 COL02 ONL01 ZON02 | 75 | Guanajuato | - | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.66 | - | - | -
+MIN-0419-03205 | SEC01 DIV01 POS04 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 43 | Puebla | - | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.40 | - | - | -
+MIN-0419-03301 | SEC20 DIV04 POS01 INC03 PLC03 HHD07 COL02 ONL01 ZON02 | 27 | Nuevo León | Conductores de transporte terrestre con motor | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.49 | 0 | - | -
+MIN-0419-03312 | SEC03 DIV08 POS05 INC01 PLC04 HHD03 COL02 ONL02 ZON01 | 28 | Puebla | Trabajadores en actividades agrícolas | read_silent | 0.00 | no | no-need | as-is | familia | 0.47 | - | - | -
+MIN-0419-03327 | SEC10 DIV06 POS01 INC02 PLC02 HHD08 COL02 ONL02 ZON01 | 66 | Michoacán de Ocampo | Artesanos en la elaboración de productos textiles, cuero, piel y similares | ignore | 0.69 | yes | no-need | as-is | vecinos | 0.75 | - | - | -
+MIN-0419-03370 | SEC01 DIV01 POS04 INC01 PLC01 HHD09 COL02 ONL02 ZON01 | 19 | Ciudad de México | - | read_silent | 0.00 | no | no-need | no-change | familia | 0.33 | 0 | - | -
+MIN-0419-03371 | SEC01 DIV01 POS04 INC03 PLC02 HHD07 COL01 ONL02 ZON02 | 26 | Querétaro | - | share | 0.90 | yes | o09 | as-is | familia | 0.63 | - | - | -
+MIN-0419-03401 | SEC10 DIV06 POS05 INC01 PLC04 HHD07 COL01 ONL02 ZON02 | 48 | Morelos | Trabajadores en la preparación de fibras textiles y tejedores de fibras textiles | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.89 | 0 | - | -
+MIN-0419-03483 | SEC02 DIV03 POS01 INC05 PLC03 HHD07 COL01 ONL01 ZON02 | 55 | Nuevo León | Coordinadores y jefes de área en servicios de salud, enseñanza, sociales y jueces calificadores | comment_critique | 0.00 | yes | o09 | k05 | nadie | 0.27 | - | - | -
+MIN-0419-03509 | SEC01 DIV01 POS04 INC05 PLC01 HHD07 COL01 ONL02 ZON02 | 72 | Ciudad de México | - | read_silent | 0.98 | yes | o09 | as-is | familia | 0.71 | - | - | -
+MIN-0419-03543 | SEC03 DIV08 POS03 INC01 PLC02 HHD08 COL02 ONL01 ZON02 | 68 | México | Trabajadores en actividades agrícolas | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.54 | - | - | -
+MIN-0419-03617 | SEC03 DIV08 POS01 INC03 PLC04 HHD07 COL02 ONL02 ZON01 | 61 | Nayarit | Trabajadores en actividades agrícolas | read_silent | 1.00 | yes | no-need | as-is | familia | 0.59 | - | - | -
+MIN-0419-03679 | SEC01 DIV01 POS04 INC05 PLC01 HHD07 COL01 ONL01 ZON03 | 59 | Ciudad de México | - | read_silent | 0.58 | yes | no-need | as-is | vecinos | 0.40 | - | - | -
+MIN-0419-03712 | SEC10 DIV04 POS01 INC03 PLC03 HHD07 COL01 ONL01 ZON02 | 59 | Yucatán | Operadores de máquinas y equipos en la elaboración de productos textiles, cuero y piel | comment_support | 0.98 | yes | no-need | as-is | vecinos | 0.62 | 0 | - | -
+MIN-0419-03795 | SEC01 DIV01 POS04 INC02 PLC03 HHD07 COL01 ONL01 ZON02 | 56 | Chiapas | - | read_silent | 0.65 | yes | no-need | as-is | vecinos | 0.54 | - | - | -
+MIN-0419-03826 | SEC05 DIV02 POS05 INC02 PLC02 HHD08 COL02 ONL01 ZON03 | 65 | Tlaxcala | Comerciantes en establecimientos | read_silent | 0.22 | yes | no-need | k08 | vecinos | 0.38 | - | - | -
+MIN-0419-03854 | SEC01 DIV01 POS04 INC03 PLC02 HHD04 COL01 ONL01 ZON02 | 65 | Puebla | - | read_silent | 0.01 | yes | o08 | no-change | vecinos | 0.18 | - | - | -
+MIN-0419-03896 | SEC01 DIV01 POS04 INC02 PLC03 HHD08 COL02 ONL01 ZON03 | 75 | Chihuahua | - | comment_critique | 0.97 | yes | no-need | as-is | vecinos | 0.64 | - | - | -
+MIN-0419-03898 | SEC03 DIV09 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON01 | 50 | Sonora | Trabajadores de apoyo en actividades agropecuarias | read_silent | 0.00 | no | no-need | no-change | nadie | 0.22 | - | - | -
+MIN-0419-03905 | SEC05 DIV02 POS01 INC02 PLC02 HHD03 COL01 ONL01 ZON02 | 28 | Veracruz de Ignacio de la Llave | Empleados de ventas y vendedores por teléfono | comment_critique | 0.96 | yes | o09 | as-is | vecinos | 0.74 | 0 | - | -
+MIN-0419-03913 | SEC16 DIV05 POS01 INC05 PLC03 HHD07 COL01 ONL01 ZON04 | 33 | México | Auxiliares y técnicos en educación, instructores y capacitadores | read_silent | 0.99 | yes | no-need | as-is | vecinos | 0.62 | - | - | -
+MIN-0419-03931 | SEC05 DIV02 POS01 INC04 PLC04 HHD07 COL02 ONL02 ZON01 | 28 | México | Empleados de ventas y vendedores por teléfono | read_silent | 0.83 | yes | o01 | as-is | familia | 0.65 | - | - | -
+MIN-0419-04022 | SEC10 DIV06 POS05 INC01 PLC02 HHD08 COL02 ONL01 ZON02 | 68 | Durango | Artesanos y trabajadores en la elaboración de productos de cerámica, vidrio, azulejo y similares | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.34 | - | - | -
+MIN-0419-04061 | SEC01 DIV01 POS04 INC03 PLC03 HHD07 COL02 ONL01 ZON04 | 23 | Baja California | - | read_silent | 0.14 | yes | no-need | as-is | vecinos | 0.48 | - | - | -
+MIN-0419-04073 | SEC15 DIV05 POS01 INC04 PLC03 HHD06 COL02 ONL01 ZON04 | 23 | México | Investigadores y profesionistas en ciencias biológicas, químicas y del medio ambiente | comment_critique | 0.56 | yes | no-need | as-is | vecinos | 0.46 | - | - | -
+MIN-0419-04104 | SEC06 DIV09 POS01 INC02 PLC03 HHD08 COL02 ONL01 ZON02 | 66 | Guanajuato | Trabajadores de apoyo en la construcción y la plomería | read_silent | 0.31 | yes | o08 | k08 | vecinos | 0.47 | - | - | -
+MIN-0419-04123 | SEC11 DIV05 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON02 | 30 | Guanajuato | Técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos | read_silent | 0.04 | yes | no-need | as-is | familia | 0.39 | - | - | -
+MIN-0419-04136 | SEC19 DIV05 POS01 INC05 PLC03 HHD03 COL01 ONL01 ZON01 | 33 | Sinaloa | Investigadores y profesionistas en sistemas computacionales | comment_critique | 0.84 | yes | no-need | as-is | vecinos | 0.52 | - | - | -
+MIN-0419-04138 | SEC09 DIV06 POS01 INC04 PLC03 HHD06 COL01 ONL01 ZON02 | 57 | Guanajuato | Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco | comment_critique | 0.04 | yes | o02 | k01 | vecinos | 0.46 | - | - | -
+MIN-0419-04196 | SEC03 DIV08 POS05 INC01 PLC04 HHD08 COL01 ONL01 ZON02 | 69 | Chiapas | Trabajadores en actividades agrícolas | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.12 | - | - | -
+MIN-0419-04221 | SEC05 DIV09 POS05 INC01 PLC01 HHD07 COL02 ONL01 ZON03 | 63 | Ciudad de México | Vendedores ambulantes (excluyendo los de venta de alimentos) | ignore | 0.09 | yes | o01 | k01 | vecinos | 0.44 | - | - | -
+MIN-0419-04233 | SEC01 DIV01 POS04 INC02 PLC02 HHD07 COL02 ONL01 ZON02 | 63 | México | - | comment_support | 0.57 | yes | o08 | k08 | vecinos | 0.80 | - | - | -
+MIN-0419-04452 | SEC01 DIV01 POS02 INC01 PLC04 HHD09 COL01 ONL01 ZON01 | 22 | San Luis Potosí | - | read_silent | 0.00 | no | no-need | no-change | nadie | 0.32 | - | - | -
+MIN-0419-04507 | SEC05 DIV09 POS05 INC01 PLC02 HHD05 COL01 ONL01 ZON01 | 22 | Tlaxcala | Vendedores ambulantes (excluyendo los de venta de alimentos) | comment_critique | 0.06 | yes | none | k05 | vecinos | 0.47 | - | - | -
+MIN-0419-04551 | SEC01 DIV01 POS04 INC05 PLC03 HHD05 COL02 ONL01 ZON04 | 63 | Querétaro | - | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.26 | - | - | -
+MIN-0419-04579 | SEC11 DIV05 POS01 INC04 PLC04 HHD07 COL02 ONL01 ZON04 | 22 | Tabasco | Auxiliares en administración, contabilidad y finanzas | read_silent | 0.76 | yes | no-need | as-is | vecinos | 0.48 | 0 | - | -
+MIN-0419-04746 | SEC06 DIV06 POS05 INC03 PLC04 HHD08 COL01 ONL01 ZON01 | 57 | Guanajuato | Albañiles y otros trabajadores en la edificación de construcciones | read_silent | 0.01 | yes | no-need | as-is | familia | 0.38 | - | - | -
+MIN-0419-04774 | SEC15 DIV05 POS01 INC03 PLC02 HHD07 COL02 ONL01 ZON03 | 49 | Veracruz de Ignacio de la Llave | Trabajadores de apoyo en salud | read_silent | 0.83 | yes | o01 | as-is | vecinos | 0.73 | 0 | - | -
+MIN-0419-04776 | SEC06 DIV06 POS03 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 48 | Guerrero | Albañiles y otros trabajadores en la edificación de construcciones | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.51 | - | - | -
+MIN-0419-04777 | SEC01 DIV01 POS04 INC04 PLC03 HHD03 COL01 ONL01 ZON03 | 45 | Guanajuato | - | ignore | 0.01 | yes | no-need | k01 | vecinos | 0.44 | 0 | - | -
+MIN-0419-04809 | SEC01 DIV01 POS04 INC01 PLC01 HHD08 COL02 ONL01 ZON03 | 55 | Ciudad de México | - | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.38 | - | - | -
+MIN-0419-04842 | SEC13 DIV05 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON04 | 27 | Jalisco | Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru- | ignore | 0.00 | no | o01 | k01 | familia | 0.30 | - | - | -
+MIN-0419-04868 | SEC04 DIV05 POS03 INC05 PLC03 HHD09 COL02 ONL02 ZON02 | 58 | Sonora | Contadores, auditores y profesionistas en finanzas | read_silent | 0.01 | yes | no-need | as-is | trabajo | 0.28 | 0 | - | -
+MIN-0419-04873 | SEC14 DIV05 POS01 INC05 PLC03 HHD09 COL01 ONL01 ZON03 | 46 | México | Administradores y mercadólogos | read_silent | 0.00 | yes | no-need | no-change | nadie | 0.17 | - | - | -
+MIN-0419-04881 | SEC13 DIV09 POS01 INC02 PLC03 HHD07 COL01 ONL01 ZON02 | 20 | Nuevo León | Lavadores y cuidadores de vehículos | comment_critique | 0.01 | yes | o09 | k01 | vecinos | 0.31 | 0 | - | -
+MIN-0419-04902 | SEC01 DIV01 POS04 INC05 PLC03 HHD02 COL02 ONL01 ZON03 | 63 | Sonora | - | comment_critique | 0.04 | yes | o08 | as-is | vecinos | 0.33 | - | - | -
+MIN-0419-04989 | SEC10 DIV03 POS01 INC04 PLC03 HHD07 COL01 ONL01 ZON02 | 28 | Baja California | Coordinadores y jefes de área en producción agropecuaria, industrial, construcción y mantenimiento | comment_critique | 0.81 | yes | no-need | as-is | vecinos | 0.64 | - | - | -
+MIN-0419-05025 | SEC05 DIV02 POS05 INC02 PLC01 HHD05 COL02 ONL01 ZON02 | 72 | Ciudad de México | Comerciantes en establecimientos | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.57 | - | - | -
+MIN-0419-05071 | SEC01 DIV01 POS04 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 51 | Veracruz de Ignacio de la Llave | - | read_silent | 0.00 | yes | o01 | no-change | vecinos | 0.16 | 0 | - | -
+MIN-0419-05093 | SEC06 DIV06 POS05 INC04 PLC03 HHD05 COL01 ONL02 ZON02 | 61 | Sonora | Albañiles y otros trabajadores en la edificación de construcciones | read_silent | 0.00 | yes | no-need | no-change | familia | 0.38 | - | - | -
+MIN-0419-05195 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL02 ONL01 ZON03 | 20 | Querétaro | - | comment_support | 0.45 | yes | no-need | as-is | vecinos | 0.48 | 0 | - | -
+MIN-0419-05206 | SEC06 DIV05 POS01 INC03 PLC02 HHD03 COL02 ONL02 ZON02 | 35 | Yucatán | Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru- | ignore | 0.17 | yes | o01 | k01 | vecinos | 0.48 | 0 | - | -
+MIN-0419-05236 | SEC13 DIV05 POS01 INC05 PLC03 HHD08 COL02 ONL02 ZON02 | 29 | México | Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru- | ignore | 0.53 | yes | no-need | as-is | trabajo | 0.61 | 0 | - | -
+MIN-0419-05247 | SEC05 DIV02 POS01 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 40 | Veracruz de Ignacio de la Llave | Empleados de ventas y vendedores por teléfono | read_silent | 0.99 | yes | no-need | as-is | vecinos | 0.75 | 0 | - | -
+MIN-0419-05261 | SEC20 DIV04 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON03 | 28 | Jalisco | Conductores de transporte terrestre con motor | read_silent | 0.21 | yes | no-need | as-is | vecinos | 0.54 | - | - | -
+MIN-0419-05282 | SEC13 DIV10 POS05 INC03 PLC01 HHD07 COL02 ONL02 ZON03 | 62 | Ciudad de México | Peluqueros, embellecedores y similares | read_silent | 0.54 | yes | no-need | as-is | familia | 0.66 | - | - | -
+MIN-0419-05308 | SEC05 DIV02 POS01 INC05 PLC02 HHD07 COL02 ONL01 ZON02 | 41 | Jalisco | Empleados de ventas y vendedores por teléfono | comment_support | 0.06 | yes | no-need | as-is | vecinos | 0.57 | - | - | -
+MIN-0419-05330 | SEC13 DIV09 POS01 INC03 PLC01 HHD09 COL01 ONL01 ZON02 | 60 | Ciudad de México | Trabajadores domésticos | read_silent | 0.00 | yes | no-need | no-change | trabajo | 0.20 | - | - | -
+MIN-0419-05350 | SEC01 DIV01 POS04 INC01 PLC03 HHD08 COL02 ONL02 ZON02 | 27 | Jalisco | - | read_silent | 0.00 | no | no-need | as-is | familia | 0.50 | - | - | -
+MIN-0419-05383 | SEC13 DIV09 POS01 INC01 PLC04 HHD07 COL01 ONL01 ZON02 | 23 | Michoacán de Ocampo | Trabajadores domésticos | read_silent | 0.00 | no | no-need | no-change | nadie | 0.36 | - | - | -
+MIN-0419-05403 | SEC01 DIV01 POS04 INC03 PLC03 HHD07 COL01 ONL02 ZON03 | 64 | Colima | - | read_silent | 0.00 | yes | no-need | no-change | familia | 0.33 | - | - | -
+MIN-0419-05456 | SEC16 DIV05 POS01 INC04 PLC03 HHD05 COL02 ONL01 ZON02 | 36 | México | Profesores de nivel medio y superior | share | 0.00 | no | no-need | as-is | vecinos | 0.59 | - | - | -
+MIN-0419-05462 | SEC01 DIV01 POS04 INC02 PLC03 HHD02 COL02 ONL01 ZON02 | 71 | Coahuila de Zaragoza | - | comment_critique | 0.01 | yes | no-need | as-is | familia | 0.26 | - | - | -
+MIN-0419-05475 | SEC06 DIV09 POS01 INC05 PLC02 HHD03 COL02 ONL01 ZON02 | 55 | Guerrero | Trabajadores de apoyo en la construcción y la plomería | read_silent | 0.00 | yes | no-need | k01 | vecinos | 0.23 | - | - | -
+MIN-0419-05482 | SEC13 DIV09 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON02 | 38 | Jalisco | Trabajadores de apoyo en la industria | ignore | 0.02 | yes | no-need | k05 | familia | 0.41 | 0 | - | -
+MIN-0419-05498 | SEC14 DIV10 POS01 INC03 PLC03 HHD07 COL02 ONL01 ZON04 | 52 | Yucatán | Jardineros | read_silent | 1.00 | yes | none | as-is | vecinos | 0.89 | - | - | -
+MIN-0419-05516 | SEC11 DIV02 POS01 INC02 PLC02 HHD03 COL02 ONL02 ZON01 | 65 | Sonora | Empleados de ventas y vendedores por teléfono | comment_critique | 0.05 | yes | no-need | as-is | familia | 0.48 | - | - | -
+MIN-0419-05544 | SEC03 DIV08 POS05 INC01 PLC04 HHD08 COL01 ONL01 ZON01 | 39 | Guerrero | Trabajadores en actividades agrícolas | ignore | 0.01 | yes | no-need | as-is | familia | 0.28 | - | - | -
+MIN-0419-05558 | SEC08 DIV05 POS01 INC05 PLC02 HHD08 COL02 ONL01 ZON03 | 59 | Oaxaca | Auxiliares y técnicos en educación, instructores y capacitadores | read_silent | 0.06 | yes | no-need | as-is | vecinos | 0.45 | 0 | - | -
+MIN-0419-05583 | SEC19 DIV05 POS05 INC05 PLC01 HHD07 COL02 ONL01 ZON02 | 28 | Ciudad de México | Investigadores y profesionistas en ciencias sociales | ignore | 0.00 | yes | o01 | k01 | vecinos | 0.39 | - | - | -
+MIN-0419-05640 | SEC01 DIV01 POS04 INC01 PLC03 HHD02 COL02 ONL01 ZON04 | 71 | Coahuila de Zaragoza | - | comment_critique | 0.20 | yes | o08 | as-is | vecinos | 0.33 | - | - | -
+MIN-0419-05661 | SEC01 DIV01 POS04 INC02 PLC03 HHD08 COL01 ONL01 ZON01 | 75 | Quintana Roo | - | read_silent | 0.22 | yes | no-need | as-is | vecinos | 0.54 | 0 | - | -
+MIN-0419-05756 | SEC05 DIV02 POS05 INC02 PLC04 HHD07 COL02 ONL02 ZON02 | 43 | Veracruz de Ignacio de la Llave | Comerciantes en establecimientos | read_silent | 0.06 | yes | o01 | k01 | vecinos | 0.49 | 0 | - | -
+MIN-0419-05842 | SEC01 DIV01 POS04 INC02 PLC03 HHD03 COL02 ONL01 ZON03 | 47 | México | - | read_silent | 0.04 | yes | no-need | as-is | vecinos | 0.41 | 0 | - | -
+MIN-0419-05873 | SEC03 DIV09 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON01 | 27 | Guanajuato | Trabajadores de apoyo en actividades agropecuarias | read_silent | 0.03 | yes | no-need | k05 | vecinos | 0.55 | 0 | - | -
+MIN-0419-05877 | SEC01 DIV01 POS04 INC04 PLC01 HHD07 COL02 ONL01 ZON03 | 39 | Ciudad de México | - | read_silent | 0.00 | no | o01 | as-is | vecinos | 0.69 | - | - | -
+MIN-0419-05888 | SEC01 DIV01 POS04 INC03 PLC03 HHD01 COL02 ONL01 ZON01 | 24 | México | - | ignore | 0.22 | yes | no-need | as-is | vecinos | 0.58 | 0 | - | -
+MIN-0419-05912 | SEC06 DIV07 POS01 INC04 PLC03 HHD07 COL02 ONL02 ZON02 | 26 | México | Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina | comment_support | 0.89 | yes | no-need | as-is | vecinos | 0.60 | 0 | - | -
+MIN-0419-05914 | SEC01 DIV01 POS04 INC03 PLC03 HHD07 COL01 ONL01 ZON03 | 51 | Guerrero | - | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.20 | - | - | -
+MIN-0419-05921 | SEC02 DIV05 POS01 INC02 PLC02 HHD03 COL01 ONL01 ZON03 | 39 | Tlaxcala | Auxiliares en administración, contabilidad y finanzas | comment_critique | 0.17 | yes | no-need | as-is | vecinos | 0.45 | 0 | - | -
+MIN-0419-05946 | SEC20 DIV07 POS01 INC05 PLC02 HHD07 COL02 ONL02 ZON01 | 23 | Tamaulipas | Trabajadores en el control de la operación de transporte | read_silent | 0.51 | yes | no-need | as-is | familia | 0.49 | - | - | -
+MIN-0419-05987 | SEC01 DIV01 POS04 INC02 PLC03 HHD07 COL01 ONL02 ZON03 | 22 | Jalisco | - | read_silent | 0.01 | yes | o09 | k01 | escuela | 0.48 | - | - | -
+MIN-0419-06030 | SEC09 DIV09 POS01 INC01 PLC03 HHD07 COL01 ONL01 ZON02 | 25 | Sonora | Ayudantes en la preparación de alimentos | read_silent | 0.19 | yes | no-need | as-is | familia | 0.58 | 0 | - | -
+MIN-0419-06078 | SEC01 DIV01 POS04 INC05 PLC03 HHD03 COL02 ONL01 ZON03 | 61 | Tamaulipas | - | read_silent | 0.00 | yes | o08 | k08 | vecinos | 0.22 | - | - | -
+MIN-0419-06085 | SEC05 DIV02 POS01 INC03 PLC04 HHD07 COL02 ONL01 ZON02 | 37 | Querétaro | Empleados de ventas y vendedores por teléfono | comment_critique | 0.00 | no | no-need | as-is | familia | 0.62 | 0 | - | -
+MIN-0419-06123 | SEC05 DIV02 POS01 INC03 PLC04 HHD07 COL01 ONL02 ZON01 | 56 | Michoacán de Ocampo | Agentes, representantes de ventas y vendedores por catálogo | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.31 | - | - | -
+MIN-0419-06159 | SEC10 DIV07 POS01 INC05 PLC02 HHD07 COL02 ONL01 ZON03 | 51 | Coahuila de Zaragoza | Trabajadores en archivo y control de almacén y bodega | comment_critique | 0.00 | yes | no-need | k01 | vecinos | 0.33 | - | - | -
+MIN-0419-06243 | SEC01 DIV01 POS04 INC04 PLC04 HHD06 COL01 ONL02 ZON02 | 66 | México | - | ignore | 0.01 | yes | no-need | no-change | vecinos | 0.25 | - | - | -
+MIN-0419-06306 | SEC06 DIV09 POS01 INC04 PLC04 HHD02 COL02 ONL01 ZON03 | 36 | Oaxaca | Trabajadores de apoyo en la construcción y la plomería | ignore | 0.01 | yes | o01 | k01 | vecinos | 0.26 | - | - | -
+MIN-0419-06308 | SEC13 DIV10 POS01 INC03 PLC02 HHD07 COL01 ONL01 ZON02 | 41 | México | Trabajadores en otros servicios personales | read_silent | 0.01 | yes | no-need | k01 | vecinos | 0.42 | - | - | -
+MIN-0419-06354 | SEC03 DIV09 POS01 INC03 PLC02 HHD07 COL01 ONL01 ZON03 | 60 | Yucatán | Trabajadores de apoyo en actividades agropecuarias | ignore | 0.07 | yes | o09 | k08 | familia | 0.74 | - | - | -
+MIN-0419-06374 | SEC10 DIV09 POS06 INC04 PLC03 HHD07 COL01 ONL02 ZON04 | 47 | México | Trabajadores de apoyo en la industria | read_silent | 0.99 | yes | no-need | as-is | vecinos | 0.55 | 0 | - | -
+MIN-0419-06388 | SEC12 DIV09 POS01 INC02 PLC02 HHD01 COL02 ONL01 ZON04 | 21 | Puebla | Recolectores de desechos, material reciclable y de otros materiales | read_silent | 0.03 | yes | no-need | k01 | vecinos | 0.33 | 0 | - | -
+MIN-0419-06486 | SEC10 DIV06 POS01 INC02 PLC03 HHD07 COL01 ONL01 ZON03 | 59 | México | Artesanos en la elaboración de productos textiles, cuero, piel y similares | read_silent | 0.53 | yes | o01 | as-is | vecinos | 0.47 | 0 | - | -
+MIN-0419-06514 | SEC09 DIV10 POS01 INC04 PLC02 HHD07 COL02 ONL02 ZON02 | 40 | Chiapas | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | comment_critique | 0.29 | yes | no-need | as-is | vecinos | 0.78 | 0 | - | -
+MIN-0419-06517 | SEC01 DIV01 POS04 INC05 PLC01 HHD04 COL02 ONL02 ZON04 | 30 | Ciudad de México | - | read_silent | 0.06 | yes | no-need | as-is | familia | 0.25 | - | - | -
+MIN-0419-06586 | SEC05 DIV02 POS05 INC02 PLC02 HHD07 COL02 ONL02 ZON03 | 49 | Tabasco | Comerciantes en establecimientos | read_silent | 0.20 | yes | no-need | as-is | familia | 0.60 | 0 | - | -
+MIN-0419-06598 | SEC01 DIV01 POS04 INC02 PLC03 HHD08 COL02 ONL01 ZON04 | 70 | Baja California | - | read_silent | 0.12 | yes | o08 | as-is | familia | 0.36 | - | - | -
+MIN-0419-06632 | SEC01 DIV01 POS04 INC04 PLC03 HHD08 COL01 ONL01 ZON03 | 71 | Veracruz de Ignacio de la Llave | - | comment_critique | 0.07 | yes | no-need | as-is | vecinos | 0.48 | 0 | - | -
+MIN-0419-06645 | SEC03 DIV08 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 51 | Nuevo León | Trabajadores en actividades ganaderas y en la cría de animales | ignore | 0.11 | yes | o09 | k01 | familia | 0.60 | - | - | -
+MIN-0419-06755 | SEC09 DIV10 POS01 INC04 PLC03 HHD05 COL01 ONL01 ZON03 | 49 | México | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | ignore | 0.00 | no | no-need | no-change | vecinos | 0.40 | - | - | -
+MIN-0419-06761 | SEC10 DIV09 POS01 INC04 PLC03 HHD07 COL02 ONL01 ZON02 | 64 | Guanajuato | Trabajadores de apoyo en la industria | comment_critique | 0.11 | yes | o08 | k08 | familia | 0.55 | - | - | -
+MIN-0419-06785 | SEC01 DIV01 POS04 INC04 PLC01 HHD07 COL02 ONL01 ZON04 | 75 | Ciudad de México | - | comment_support | 0.00 | no | no-need | no-change | vecinos | 0.38 | - | - | -
+MIN-0419-06829 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL01 ONL01 ZON02 | 29 | México | - | comment_critique | 0.63 | yes | o09 | as-is | familia | 0.57 | - | - | -
+MIN-0419-06898 | SEC01 DIV01 POS04 INC02 PLC02 HHD08 COL02 ONL01 ZON02 | 68 | México | - | comment_support | 0.00 | no | no-need | as-is | familia | 0.34 | - | - | -
+MIN-0419-06917 | SEC04 DIV09 POS01 INC04 PLC02 HHD05 COL02 ONL01 ZON02 | 48 | Guanajuato | Trabajadores de paquetería, empacado y de apoyo para espectáculos | read_silent | 0.32 | yes | no-need | as-is | familia | 0.40 | - | - | -
+MIN-0419-06925 | SEC10 DIV03 POS01 INC05 PLC03 HHD08 COL02 ONL01 ZON03 | 49 | Coahuila de Zaragoza | Coordinadores y jefes de área en producción agropecuaria, industrial, construcción y mantenimiento | read_silent | 0.09 | yes | no-need | as-is | vecinos | 0.46 | 0 | - | -
+MIN-0419-06929 | SEC09 DIV10 POS01 INC02 PLC03 HHD07 COL02 ONL02 ZON02 | 28 | Tamaulipas | Trabajadores en la preparación y servicio de alimentos y bebidas en establecimientos | comment_critique | 0.00 | yes | o01 | k01 | nadie | 0.19 | 0 | - | -
+MIN-0419-06931 | SEC10 DIV09 POS01 INC02 PLC03 HHD02 COL02 ONL01 ZON03 | 66 | Nuevo León | Trabajadores de apoyo en la industria | ignore | 0.05 | yes | no-need | as-is | vecinos | 0.26 | - | - | -
+MIN-0419-06934 | SEC20 DIV07 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON04 | 51 | Guanajuato | Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.20 | - | - | -
+MIN-0419-06936 | SEC14 DIV10 POS01 INC02 PLC02 HHD06 COL02 ONL01 ZON03 | 33 | Durango | Trabajadores en servicios de protección y vigilancia | read_silent | 0.12 | yes | no-need | k01 | vecinos | 0.46 | 0 | - | -
+MIN-0419-06977 | SEC01 DIV01 POS02 INC01 PLC02 HHD07 COL02 ONL01 ZON02 | 31 | México | - | read_silent | 1.00 | yes | none | as-is | vecinos | 0.75 | 0 | - | -
+MIN-0419-06981 | SEC10 DIV04 POS01 INC04 PLC03 HHD09 COL01 ONL01 ZON03 | 65 | Sinaloa | Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.17 | - | - | -
+MIN-0419-07020 | SEC01 DIV01 POS04 INC02 PLC04 HHD07 COL02 ONL02 ZON02 | 43 | Guanajuato | - | ignore | 0.54 | yes | no-need | as-is | familia | 0.83 | - | - | -
+MIN-0419-07040 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL02 ONL02 ZON03 | 66 | Veracruz de Ignacio de la Llave | - | read_silent | 0.01 | yes | o08 | k08 | vecinos | 0.23 | - | - | -
+MIN-0419-07047 | SEC10 DIV07 POS01 INC03 PLC03 HHD09 COL01 ONL01 ZON02 | 34 | Jalisco | Trabajadores en archivo y control de almacén y bodega | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.34 | - | - | -
+MIN-0419-07127 | SEC09 DIV06 POS03 INC02 PLC02 HHD06 COL02 ONL01 ZON03 | 33 | Durango | Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco | comment_critique | 0.00 | no | no-need | no-change | vecinos | 0.32 | - | - | -
+MIN-0419-07149 | SEC03 DIV08 POS05 INC01 PLC02 HHD03 COL02 ONL01 ZON02 | 27 | Puebla | Trabajadores en actividades agrícolas | read_silent | 0.05 | yes | o01 | k01 | vecinos | 0.32 | - | - | -
+MIN-0419-07163 | SEC06 DIV09 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON02 | 65 | Veracruz de Ignacio de la Llave | Trabajadores de apoyo en la construcción y la plomería | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.42 | - | - | -
+MIN-0419-07174 | SEC01 DIV01 POS02 INC01 PLC02 HHD07 COL02 ONL01 ZON02 | 20 | Guerrero | - | ignore | 0.00 | no | no-need | no-change | vecinos | 0.20 | - | - | -
+MIN-0419-07206 | SEC05 DIV02 POS01 INC05 PLC03 HHD05 COL01 ONL01 ZON02 | 26 | Guanajuato | Empleados de ventas y vendedores por teléfono | read_silent | 0.00 | no | no-need | as-is | vecinos | 0.40 | 0 | - | -
+MIN-0419-07214 | SEC01 DIV01 POS04 INC03 PLC03 HHD07 COL02 ONL01 ZON02 | 20 | Yucatán | - | comment_support | 0.56 | yes | no-need | as-is | vecinos | 0.70 | 0 | - | -
+MIN-0419-07237 | SEC04 DIV05 POS01 INC05 PLC03 HHD07 COL02 ONL02 ZON04 | 53 | Chihuahua | Auxiliares en administración, contabilidad y finanzas | ignore | 0.02 | yes | no-need | k01 | trabajo | 0.37 | - | - | -
+MIN-0419-07282 | SEC04 DIV09 POS01 INC03 PLC03 HHD07 COL02 ONL02 ZON02 | 65 | Tamaulipas | Cargadores | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.20 | - | - | -
+MIN-0419-07327 | SEC02 DIV07 POS01 INC04 PLC03 HHD07 COL02 ONL01 ZON02 | 28 | Durango | Trabajadores en archivo y control de almacén y bodega | read_silent | 0.00 | yes | no-need | no-change | nadie | 0.39 | 0 | - | -
+MIN-0419-07350 | SEC10 DIV09 POS01 INC02 PLC03 HHD07 COL02 ONL01 ZON02 | 50 | Yucatán | Trabajadores de apoyo en la industria | ignore | 0.83 | yes | no-need | as-is | vecinos | 0.65 | - | - | -
+MIN-0419-07372 | SEC10 DIV04 POS01 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 31 | México | Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de | ignore | 0.00 | yes | o02 | k05 | nadie | 0.23 | - | - | -
+MIN-0419-07387 | SEC10 DIV05 POS03 INC05 PLC03 HHD07 COL02 ONL01 ZON02 | 47 | Tamaulipas | Administradores y mercadólogos | read_silent | 0.07 | yes | no-need | k01 | vecinos | 0.40 | 0 | - | -
+MIN-0419-07390 | SEC01 DIV01 POS04 INC01 PLC02 HHD08 COL02 ONL01 ZON02 | 71 | Chiapas | - | read_silent | 0.00 | yes | o08 | k05 | nadie | 0.22 | - | - | -
+MIN-0419-07495 | SEC01 DIV01 POS04 INC01 PLC03 HHD07 COL01 ONL01 ZON02 | 55 | Yucatán | - | comment_critique | 0.00 | yes | no-need | no-change | vecinos | 0.30 | 0 | - | -
+MIN-0419-07515 | SEC01 DIV01 POS04 INC01 PLC03 HHD01 COL02 ONL01 ZON02 | 23 | Colima | - | comment_critique | 0.67 | yes | no-need | as-is | escuela | 0.49 | - | - | -
+MIN-0419-07532 | SEC10 DIV04 POS01 INC03 PLC03 HHD07 COL01 ONL01 ZON04 | 57 | Hidalgo | Operadores de máquinas y equipos en la elaboración de productos químicos, plástico, tratamiento de | read_silent | 0.50 | yes | no-need | as-is | vecinos | 0.75 | - | - | -
+MIN-0419-07587 | SEC10 DIV06 POS03 INC05 PLC04 HHD08 COL02 ONL01 ZON02 | 55 | Veracruz de Ignacio de la Llave | Artesanos y trabajadores en la elaboración de productos de papel, cartón y trabajos de impresión | read_silent | 0.87 | yes | no-need | as-is | familia | 0.50 | 0 | - | -
+MIN-0419-07625 | SEC01 DIV01 POS04 INC05 PLC01 HHD09 COL01 ONL01 ZON02 | 72 | Ciudad de México | - | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.25 | - | - | -
+MIN-0419-07644 | SEC01 DIV01 POS04 INC02 PLC02 HHD07 COL01 ONL01 ZON02 | 38 | Guerrero | - | read_silent | 0.06 | yes | o01 | as-is | vecinos | 0.74 | - | - | -
+MIN-0419-07662 | SEC20 DIV04 POS01 INC02 PLC03 HHD07 COL01 ONL02 ZON03 | 43 | Baja California | Conductores de transporte terrestre con motor | ignore | 0.36 | yes | o09 | as-is | vecinos | 0.65 | - | - | -
+MIN-0419-07746 | SEC14 DIV07 POS01 INC04 PLC02 HHD09 COL01 ONL01 ZON03 | 31 | Sinaloa | Cajeros, cobradores y pagadores | comment_critique | 0.05 | yes | no-need | as-is | trabajo | 0.27 | 0 | - | -
+MIN-0419-07821 | SEC09 DIV02 POS01 INC04 PLC03 HHD07 COL02 ONL01 ZON02 | 38 | Sinaloa | Trabajadores en la promoción de ventas y modelos | comment_critique | 0.08 | yes | no-need | as-is | vecinos | 0.36 | - | - | -
+MIN-0419-07850 | SEC16 DIV05 POS01 INC05 PLC02 HHD07 COL02 ONL01 ZON02 | 38 | Chiapas | Profesores de nivel básico | comment_critique | 0.01 | yes | no-need | as-is | vecinos | 0.37 | - | - | -
+MIN-0419-07909 | SEC10 DIV04 POS01 INC03 PLC03 HHD07 COL02 ONL01 ZON02 | 43 | Jalisco | Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos | comment_critique | 0.12 | yes | no-need | as-is | vecinos | 0.46 | - | - | -
+MIN-0419-07949 | SEC03 DIV08 POS05 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 39 | Tamaulipas | Trabajadores en actividades agrícolas | comment_critique | 0.00 | no | no-need | as-is | vecinos | 0.43 | - | - | -
+MIN-0419-07978 | SEC09 DIV09 POS01 INC05 PLC02 HHD05 COL02 ONL01 ZON02 | 27 | Sinaloa | Trabajadores de apoyo en la industria | comment_support | 0.79 | yes | no-need | as-is | familia | 0.79 | 0 | - | -
+MIN-0419-07985 | SEC03 DIV08 POS03 INC01 PLC04 HHD01 COL02 ONL01 ZON02 | 23 | Jalisco | Trabajadores en actividades agrícolas | comment_support | 0.92 | yes | no-need | as-is | vecinos | 0.46 | 0 | - | -
+MIN-0419-08011 | SEC01 DIV01 POS04 INC01 PLC02 HHD03 COL01 ONL01 ZON03 | 73 | Tlaxcala | - | ignore | 0.00 | yes | o09 | no-change | vecinos | 0.58 | - | - | -
+MIN-0419-08061 | SEC05 DIV02 POS01 INC04 PLC03 HHD07 COL01 ONL02 ZON03 | 48 | México | Empleados de ventas y vendedores por teléfono | comment_critique | 0.00 | yes | no-need | no-change | nadie | 0.15 | - | - | -
+MIN-0419-08085 | SEC02 DIV10 POS01 INC03 PLC04 HHD04 COL01 ONL01 ZON01 | 31 | Chiapas | Trabajadores en servicios de protección y vigilancia | read_silent | 0.01 | yes | no-need | k01 | vecinos | 0.50 | - | - | -
+MIN-0419-08116 | SEC06 DIV06 POS03 INC01 PLC04 HHD06 COL02 ONL02 ZON02 | 57 | Yucatán | Albañiles y otros trabajadores en la edificación de construcciones | comment_critique | 0.00 | no | no-need | no-change | nadie | 0.11 | - | - | -
+MIN-0419-08215 | SEC06 DIV06 POS03 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 19 | Chiapas | Supervisores de trabajadores en la extracción, albañiles y en acabados de la construcción | read_silent | 0.02 | yes | no-need | k01 | vecinos | 0.70 | - | - | -
+MIN-0419-08235 | SEC05 DIV02 POS05 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 63 | Baja California Sur | Comerciantes en establecimientos | comment_support | 0.00 | no | no-need | no-change | vecinos | 0.22 | - | - | -
+MIN-0419-08249 | SEC13 DIV09 POS01 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 48 | Campeche | Lavanderos y planchadores | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.33 | - | - | -
+MIN-0419-08353 | SEC01 DIV01 POS04 INC04 PLC02 HHD09 COL02 ONL01 ZON02 | 69 | San Luis Potosí | - | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.47 | - | - | -
+MIN-0419-08386 | SEC05 DIV02 POS01 INC05 PLC03 HHD07 COL01 ONL01 ZON02 | 57 | Querétaro | Empleados de ventas y vendedores por teléfono | comment_support | 0.15 | yes | o01 | as-is | vecinos | 0.81 | - | - | -
+MIN-0419-08389 | SEC06 DIV09 POS01 INC04 PLC03 HHD03 COL02 ONL01 ZON02 | 64 | Guerrero | Trabajadores de apoyo en la construcción y la plomería | ignore | 0.01 | yes | no-need | k01 | vecinos | 0.48 | - | - | -
+MIN-0419-08501 | SEC14 DIV09 POS01 INC03 PLC03 HHD07 COL01 ONL01 ZON03 | 62 | Quintana Roo | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | comment_support | 0.01 | yes | no-need | as-is | familia | 0.50 | - | - | -
+MIN-0419-08524 | SEC20 DIV04 POS01 INC05 PLC03 HHD03 COL01 ONL01 ZON04 | 45 | Nuevo León | Conductores de transporte terrestre con motor | comment_critique | 0.01 | yes | no-need | k01 | vecinos | 0.47 | 0 | - | -
+MIN-0419-08529 | SEC01 DIV01 POS04 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 72 | Veracruz de Ignacio de la Llave | - | comment_critique | 0.00 | yes | no-need | no-change | vecinos | 0.17 | - | - | -
+MIN-0419-08571 | SEC10 DIV04 POS01 INC02 PLC02 HHD07 COL02 ONL01 ZON02 | 31 | Colima | Operadores de máquinas y equipos en la elaboración de productos textiles, cuero y piel | comment_critique | 0.00 | no | no-need | no-change | vecinos | 0.17 | - | - | -
+MIN-0419-08665 | SEC01 DIV01 POS04 INC04 PLC02 HHD05 COL02 ONL01 ZON02 | 52 | Veracruz de Ignacio de la Llave | - | read_silent | 0.00 | yes | no-need | no-change | familia | 0.20 | - | - | -
+MIN-0419-08678 | SEC13 DIV10 POS01 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 56 | Guerrero | Trabajadores en el cuidado de personas | comment_support | 0.00 | yes | o01 | k05 | vecinos | 0.38 | - | - | -
+MIN-0419-08696 | SEC19 DIV05 POS01 INC04 PLC02 HHD07 COL02 ONL01 ZON02 | 73 | Campeche | Auxiliares y técnicos industriales, topógrafos, mineros y dibujantes técnicos | comment_critique | 0.01 | yes | o01 | k05 | vecinos | 0.72 | - | - | -
+MIN-0419-08708 | SEC19 DIV09 POS01 INC02 PLC03 HHD08 COL01 ONL01 ZON02 | 75 | Chiapas | Trabajadores de limpieza, recamaristas, mozos de limpieza y limpiadores de calzado | read_silent | 0.01 | yes | o08 | no-change | vecinos | 0.60 | - | - | -
+MIN-0419-08717 | SEC15 DIV07 POS01 INC05 PLC03 HHD07 COL01 ONL02 ZON02 | 49 | México | Secretarias, taquígrafos, mecanógrafos, capturistas de datos y operadores de máquinas de oficina | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.27 | 0 | - | -
+MIN-0419-08745 | SEC01 DIV01 POS04 INC03 PLC02 HHD04 COL02 ONL01 ZON03 | 24 | Michoacán de Ocampo | - | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.14 | 0 | - | -
+MIN-0419-08766 | SEC01 DIV01 POS04 INC01 PLC02 HHD07 COL01 ONL02 ZON01 | 60 | México | - | ignore | 0.00 | yes | no-need | no-change | familia | 0.63 | - | - | -
+MIN-0419-08778 | SEC14 DIV10 POS01 INC03 PLC03 HHD02 COL01 ONL02 ZON02 | 64 | México | Trabajadores en servicios de protección y vigilancia | read_silent | 0.00 | yes | no-need | no-change | familia | 0.57 | - | - | -
+MIN-0419-08846 | SEC10 DIV05 POS01 INC05 PLC01 HHD07 COL02 ONL01 ZON04 | 30 | Ciudad de México | Pintores, diseñadores y dibujantes artísticos, escultores y escenógrafos | read_silent | 0.00 | yes | no-need | no-change | nadie | 0.15 | - | - | -
+MIN-0419-08881 | SEC01 DIV01 POS04 INC01 PLC04 HHD07 COL02 ONL01 ZON01 | 19 | Tabasco | - | ignore | 0.01 | yes | no-need | no-change | vecinos | 0.39 | 0 | - | -
+MIN-0419-08904 | SEC19 DIV05 POS01 INC05 PLC03 HHD05 COL02 ONL01 ZON04 | 38 | Durango | Auxiliares y técnicos en informática y en equipos de comunicaciones y grabación | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.37 | - | - | -
+MIN-0419-08923 | SEC01 DIV01 POS04 INC04 PLC04 HHD08 COL02 ONL01 ZON02 | 71 | Durango | - | ignore | 0.00 | yes | no-need | no-change | familia | 0.17 | - | - | -
+MIN-0419-08959 | SEC01 DIV01 POS04 INC05 PLC03 HHD07 COL01 ONL01 ZON03 | 38 | Campeche | - | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.17 | 0 | - | -
+MIN-0419-08961 | SEC10 DIV04 POS01 INC03 PLC02 HHD05 COL02 ONL01 ZON03 | 18 | Tamaulipas | Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos | read_silent | 0.00 | yes | no-need | no-change | vecinos | 0.21 | - | - | -
+MIN-0419-09037 | SEC01 DIV01 POS04 INC02 PLC03 HHD05 COL01 ONL02 ZON03 | 55 | México | - | ignore | 0.00 | yes | no-need | no-change | familia | 0.17 | - | - | -
+MIN-0419-09072 | SEC20 DIV03 POS01 INC05 PLC01 HHD05 COL02 ONL01 ZON04 | 36 | Ciudad de México | Coordinadores y jefes de área en informática, telecomunicaciones, transporte y en investigación y desa- | comment_support | 0.00 | yes | no-need | k01 | vecinos | 0.24 | - | - | -
+MIN-0419-09109 | SEC01 DIV01 POS04 INC01 PLC04 HHD07 COL01 ONL01 ZON02 | 62 | Morelos | - | ignore | 0.22 | yes | o09 | as-is | familia | 0.71 | - | - | -
+MIN-0419-09146 | SEC17 DIV03 POS01 INC05 PLC01 HHD05 COL02 ONL02 ZON04 | 58 | Ciudad de México | Directores y gerentes en servicios financieros y administrativos | read_silent | 0.00 | yes | o01 | k01 | vecinos | 0.41 | 0 | - | -
+MIN-0419-09167 | SEC11 DIV05 POS01 INC05 PLC03 HHD08 COL02 ONL01 ZON04 | 34 | Veracruz de Ignacio de la Llave | Administradores y mercadólogos | ignore | 0.00 | yes | no-need | k01 | vecinos | 0.23 | - | - | -
+MIN-0419-09194 | SEC01 DIV01 POS04 INC02 PLC02 HHD09 COL01 ONL01 ZON02 | 67 | Puebla | - | comment_critique | 0.00 | no | no-need | no-change | nadie | 0.10 | - | - | -
+MIN-0419-09222 | SEC03 DIV09 POS05 INC01 PLC04 HHD07 COL02 ONL01 ZON03 | 52 | Puebla | Trabajadores de apoyo en actividades agropecuarias | comment_critique | 0.00 | yes | no-need | no-change | vecinos | 0.14 | 0 | - | -
+MIN-0419-09287 | SEC17 DIV03 POS01 INC03 PLC02 HHD03 COL02 ONL01 ZON04 | 43 | México | Directores y gerentes en servicios financieros y administrativos | comment_critique | 0.00 | yes | no-need | k01 | vecinos | 0.50 | - | - | -
+MIN-0419-09294 | SEC01 DIV01 POS04 INC01 PLC03 HHD08 COL01 ONL01 ZON03 | 63 | México | - | read_silent | 0.03 | yes | o09 | as-is | familia | 0.51 | - | - | -
+MIN-0419-09328 | SEC01 DIV01 POS04 INC05 PLC02 HHD03 COL02 ONL01 ZON02 | 75 | Chiapas | - | ignore | 0.00 | yes | no-need | k08 | vecinos | 0.37 | - | - | -
+MIN-0419-09330 | SEC06 DIV06 POS01 INC02 PLC03 HHD07 COL01 ONL02 ZON02 | 55 | México | Albañiles y otros trabajadores en la edificación de construcciones | ignore | 0.00 | yes | o01 | k01 | vecinos | 0.84 | - | - | -
+MIN-0419-09339 | SEC06 DIV09 POS01 INC03 PLC02 HHD03 COL02 ONL01 ZON02 | 42 | Puebla | Trabajadores de apoyo en la construcción y la plomería | ignore | 0.00 | yes | no-need | k05 | vecinos | 0.62 | - | - | -
+MIN-0419-09437 | SEC10 DIV06 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON01 | 20 | Puebla | Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco | ignore | 0.00 | yes | o01 | k05 | trabajo | 0.24 | - | - | -
+MIN-0419-09511 | SEC05 DIV07 POS01 INC04 PLC01 HHD07 COL02 ONL01 ZON03 | 42 | Ciudad de México | Cajeros, cobradores y pagadores | read_silent | 0.01 | yes | o01 | k01 | vecinos | 0.25 | - | - | -
+MIN-0419-09535 | SEC19 DIV05 POS03 INC05 PLC04 HHD09 COL01 ONL02 ZON01 | 60 | Guerrero | Investigadores y profesionistas en ciencias sociales | ignore | 0.00 | yes | no-need | no-change | nadie | 0.07 | - | - | -
+MIN-0419-09542 | SEC13 DIV09 POS01 INC01 PLC04 HHD03 COL02 ONL01 ZON02 | 60 | Hidalgo | Trabajadores domésticos | comment_critique | 0.00 | yes | o08 | no-change | vecinos | 0.34 | - | - | -
+MIN-0419-09577 | SEC01 DIV01 POS04 INC01 PLC03 HHD03 COL01 ONL01 ZON03 | 21 | Guerrero | - | ignore | 0.00 | yes | o01 | k01 | vecinos | 0.13 | - | - | -
+MIN-0419-09585 | SEC01 DIV01 POS04 INC02 PLC04 HHD05 COL01 ONL01 ZON02 | 54 | Sonora | - | comment_support | 0.12 | yes | o09 | k01 | vecinos | 0.58 | - | - | -
+MIN-0419-09624 | SEC17 DIV05 POS03 INC05 PLC02 HHD05 COL02 ONL01 ZON02 | 61 | Morelos | Contadores, auditores y profesionistas en finanzas | read_silent | 0.01 | yes | no-need | k01 | trabajo | 0.49 | 0 | - | -
+MIN-0419-09647 | SEC10 DIV06 POS01 INC02 PLC04 HHD07 COL02 ONL01 ZON02 | 56 | Michoacán de Ocampo | Herreros, cerrajeros, joyeros y artesanos en la elaboración de productos de metal | read_silent | 0.00 | yes | no-need | k01 | vecinos | 0.44 | 0 | - | -
+MIN-0419-09651 | SEC06 DIV06 POS01 INC03 PLC02 HHD06 COL02 ONL02 ZON02 | 54 | México | Albañiles y otros trabajadores en la edificación de construcciones | ignore | 0.01 | yes | o01 | k01 | trabajo | 0.48 | - | - | -
+MIN-0419-09675 | SEC10 DIV04 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON02 | 48 | Nuevo León | Ensambladores y montadores de herramientas, maquinaria, productos metálicos y electrónicos | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.13 | 0 | - | -
+MIN-0419-09701 | SEC06 DIV06 POS01 INC05 PLC02 HHD07 COL02 ONL01 ZON04 | 58 | Michoacán de Ocampo | Albañiles y otros trabajadores en la edificación de construcciones | read_silent | 0.01 | yes | no-need | as-is | vecinos | 0.58 | - | - | -
+MIN-0419-09710 | SEC07 DIV07 POS01 INC03 PLC03 HHD07 COL01 ONL01 ZON03 | 50 | México | Trabajadores en archivo y control de almacén y bodega | ignore | 0.00 | yes | no-need | no-change | vecinos | 0.18 | - | - | -
+MIN-0419-09725 | SEC01 DIV01 POS04 INC01 PLC03 HHD07 COL01 ONL01 ZON02 | 20 | Nuevo León | - | read_silent | 0.00 | no | no-need | no-change | familia | 0.36 | 0 | - | -
+MIN-0419-09738 | SEC01 DIV01 POS04 INC03 PLC03 HHD05 COL01 ONL01 ZON02 | 34 | Veracruz de Ignacio de la Llave | - | read_silent | 0.00 | no | no-need | no-change | vecinos | 0.14 | - | - | -
+MIN-0419-09740 | SEC08 DIV07 POS01 INC05 PLC03 HHD07 COL02 ONL01 ZON02 | 57 | Jalisco | Trabajadores en agencias de viajes e información turística | read_silent | 0.00 | yes | no-need | k01 | vecinos | 0.34 | 0 | - | -
+MIN-0419-09756 | SEC01 DIV01 POS04 INC03 PLC02 HHD07 COL01 ONL02 ZON01 | 55 | Jalisco | - | comment_critique | 0.05 | yes | no-need | k01 | familia | 0.52 | - | - | -
+MIN-0419-09783 | SEC10 DIV06 POS03 INC04 PLC02 HHD07 COL02 ONL01 ZON03 | 43 | Jalisco | Trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco | comment_critique | 0.01 | yes | o01 | k01 | vecinos | 0.65 | - | - | -
+MIN-0419-09819 | SEC13 DIV05 POS01 INC04 PLC03 HHD05 COL01 ONL01 ZON02 | 42 | Guanajuato | Mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instru- | ignore | 0.00 | no | no-need | no-change | familia | 0.40 | - | - | -
+MIN-0419-09916 | SEC05 DIV02 POS01 INC03 PLC04 HHD07 COL02 ONL02 ZON02 | 49 | Chiapas | Empleados de ventas y vendedores por teléfono | share | 0.00 | no | no-need | as-is | vecinos | 0.47 | - | - | -
+MIN-0419-09990 | SEC10 DIV06 POS01 INC04 PLC03 HHD07 COL02 ONL01 ZON03 | 30 | Guanajuato | Artesanos y trabajadores en la elaboración de productos de madera | comment_critique | 0.01 | yes | no-need | k01 | vecinos | 0.33 | - | - | -
+
+## TASK (repeated)
+Write the sector reading for run tandas-quick as the JSON object described in the instructions. Ids only, no numbers.

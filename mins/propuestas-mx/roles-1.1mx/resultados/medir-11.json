@@ -1,0 +1,54 @@
+{
+ "pruebas": [
+  {
+   "nombre": "1.1 no cambia genotipo, hogares, fenotipo, grupos ni conexiones de 1.0 (sha256 iguales); oficio y posición iguales",
+   "pasa": false,
+   "detalle": "genotipos.jsonl igual, fenotipos.jsonl DISTINTO, hogares.jsonl DISTINTO, grupos.jsonl DISTINTO, conexiones.jsonl DISTINTO"
+  },
+  {
+   "nombre": "zona por lugar y decil = ENIGH 2024 (error absoluto medio < 3 puntos)",
+   "pasa": true,
+   "detalle": "error medio 2.9 puntos en 48 celdas"
+  },
+  {
+   "nombre": "decil más alto → zona más alta (ρ de Spearman > 0.3)",
+   "pasa": true,
+   "detalle": "ρ = 0.388 (hogares)"
+  },
+  {
+   "nombre": "casos raros: hogares del decil 10 en zona baja y del decil 1 en zona alta = ENIGH 2024 (dentro del IC95 binomial)",
+   "pasa": false,
+   "detalle": "rico en zona baja: 22 hogares de 5144 (ENIGH 0.3 % → esperado 13.7, IC [6.5, 21.0]); pobre en zona alta: 11 (ENIGH 0.2 % → 8.7, IC [3.0, 14.5])"
+  },
+  {
+   "nombre": "colonia insegura por lugar × zona = ENVIPE 2026 ±6 puntos (celdas con 200+ casos en la ENVIPE y 60+ Mins)",
+   "pasa": true,
+   "detalle": "13 celdas; la más lejana ciudad_chica 1_bajo a 5.9 puntos"
+  },
+  {
+   "nombre": "colonia insegura por lugar sigue = ENVIPE ±4 puntos (como en 1.0)",
+   "pasa": true,
+   "detalle": "cdmx 44.7; ciudad_grande 37.3; ciudad_chica 34.4; rural 26.1"
+  },
+  {
+   "nombre": "zona baja → alta: sube la confianza en vecinos y baja la confianza en el Ministerio Público (ENVIPE: 61.5 → 77.3 y 70.6 → 47.8)",
+   "pasa": true,
+   "detalle": "vecinos 60.1 → 80.4; Ministerio Público 74.5 → 49.4"
+  },
+  {
+   "nombre": "uso de cada canal por zona × edad = ENDUTIH 2024 ±5 puntos (celdas con 100+ Mins)",
+   "pasa": false,
+   "detalle": "error medio 1.1 puntos en 96 celdas; la más lejana 1_bajo 18-29 tv a 5.6"
+  },
+  {
+   "nombre": "más edad → menos TikTok; zona más alta → más Instagram y más internet (ENDUTIH)",
+   "pasa": true,
+   "detalle": "TikTok por edad 38.7 / 18.7 / 3.1; Instagram por zona 11 / 20.9 / 30.2 / 44.3; internet por zona 60.5 / 76.4 / 84.4 / 92.6"
+  },
+  {
+   "nombre": "la capa 1.1 es determinista (dos construcciones, mismo sha256)",
+   "pasa": true,
+   "detalle": "27eb50f375a1b1e0"
+  }
+ ]
+}

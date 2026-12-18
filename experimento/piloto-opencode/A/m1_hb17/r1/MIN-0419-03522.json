@@ -1,0 +1,83 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03522",
+ "ids": [
+  "MIN-0419-03522"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "84e7bc4dd687b5423f190eb2dff8f46d6650f70f80484702c09630faa8b567fe",
+ "bytes_prompt": 2134,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 30.004,
+   "exit": 1,
+   "fallo_cliente": null,
+   "finish": null,
+   "tokens": null,
+   "costoUSD_estimado": null,
+   "errores": [
+    "{\"type\":\"error\",\"timestamp\":1797122875977,\"sessionID\":\"ses_d93218da6ffe10Df9mbUGaJspr\",\"error\":{\"type\":\"unknown\",\"message\":\"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\"}}"
+   ],
+   "stderr": "",
+   "texto": "",
+   "llamada_valida": false,
+   "motivo": "no_json"
+  },
+  {
+   "intento": 2,
+   "segundos": 16.629,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1135,
+    "output": 92,
+    "reasoning": 260,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00029206,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-03522\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.38, \"reason\": \"Escéptico y poco abierto: lee el mensaje sin involucrarse; le interesa aprender hábitos pero desconfía de publicaciones breves sin explicación.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 22.646,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1133,
+    "output": 86,
+    "reasoning": 560,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00043886,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-03522\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.4, \"reason\": \"Le interesa aprender hábitos, pero el mensaje no explica nada y su alto escepticismo lo frena; lo lee sin interactuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 2,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.4,
+   "reason": "Le interesa aprender hábitos, pero el mensaje no explica nada y su alto escepticismo lo frena; lo lee sin interactuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

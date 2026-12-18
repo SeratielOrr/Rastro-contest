@@ -1,0 +1,220 @@
+{
+ "format": "run-bundle-population-1",
+ "country_pack": "mx-inegi-2024",
+ "mins": 10000,
+ "age_weights": {
+  "source": "mins/corridas-1.0/peso-edad.json",
+  "groups": [
+   {
+    "desde": 18,
+    "hasta": 19,
+    "censo": 0.0518,
+    "mins": 0.0333,
+    "peso": 1.556
+   },
+   {
+    "desde": 20,
+    "hasta": 24,
+    "censo": 0.1249,
+    "mins": 0.0849,
+    "peso": 1.471
+   },
+   {
+    "desde": 25,
+    "hasta": 29,
+    "censo": 0.1197,
+    "mins": 0.0811,
+    "peso": 1.4762
+   },
+   {
+    "desde": 30,
+    "hasta": 34,
+    "censo": 0.1129,
+    "mins": 0.0926,
+    "peso": 1.2188
+   },
+   {
+    "desde": 35,
+    "hasta": 39,
+    "censo": 0.1081,
+    "mins": 0.086,
+    "peso": 1.2566
+   },
+   {
+    "desde": 40,
+    "hasta": 44,
+    "censo": 0.1019,
+    "mins": 0.0829,
+    "peso": 1.2289
+   },
+   {
+    "desde": 45,
+    "hasta": 49,
+    "censo": 0.0952,
+    "mins": 0.0868,
+    "peso": 1.0963
+   },
+   {
+    "desde": 50,
+    "hasta": 54,
+    "censo": 0.0843,
+    "mins": 0.0839,
+    "peso": 1.0049
+   },
+   {
+    "desde": 55,
+    "hasta": 59,
+    "censo": 0.0682,
+    "mins": 0.0885,
+    "peso": 0.7709
+   },
+   {
+    "desde": 60,
+    "hasta": 64,
+    "censo": 0.0577,
+    "mins": 0.0892,
+    "peso": 0.6473
+   },
+   {
+    "desde": 65,
+    "hasta": 69,
+    "censo": 0.0436,
+    "mins": 0.0887,
+    "peso": 0.492
+   },
+   {
+    "desde": 70,
+    "hasta": 75,
+    "censo": 0.0317,
+    "mins": 0.1021,
+    "peso": 0.3104
+   }
+  ]
+ },
+ "income_quintile_cuts_mxn": [
+  5194,
+  9577,
+  13402,
+  21942
+ ],
+ "counts": {
+  "place": {
+   "cdmx": 828,
+   "ciudad_chica": 2995,
+   "ciudad_grande": 4217,
+   "rural": 1960
+  },
+  "position": {
+   "asalariado": 4761,
+   "desocupado": 182,
+   "empleador": 578,
+   "no_activo": 3385,
+   "por_su_cuenta": 935,
+   "sin_pago": 159
+  },
+  "sector": {
+   "(no trabaja por pago)": 3567,
+   "Actividades gubernamentales": 240,
+   "Agricultura, ganadería, forestal, pesca y caza": 794,
+   "Comercio al por mayor": 168,
+   "Comercio al por menor": 961,
+   "Construcción": 522,
+   "Corporativos": 4,
+   "Electricidad, agua y gas": 20,
+   "Esparcimiento, cultura y deporte": 58,
+   "Hospedaje y preparación de alimentos": 478,
+   "Industrias manufactureras": 1058,
+   "Información en medios masivos": 35,
+   "Minería": 15,
+   "Otros servicios (excepto gobierno)": 736,
+   "Servicios de apoyo a los negocios y desechos": 206,
+   "Servicios de salud y asistencia social": 183,
+   "Servicios educativos": 290,
+   "Servicios financieros y de seguros": 69,
+   "Servicios inmobiliarios y de alquiler": 46,
+   "Servicios profesionales, científicos y técnicos": 209,
+   "Transportes, correos y almacenamiento": 341
+  },
+  "household_type": {
+   "companeros": 235,
+   "extendido": 1578,
+   "monoparental": 1099,
+   "nuclear": 5096,
+   "pareja": 1284,
+   "unipersonal": 708
+  },
+  "colony": {
+   "insegura": 3628,
+   "segura": 6372
+  },
+  "stratum": {
+   "1": 2052,
+   "2": 2138,
+   "3": 2035,
+   "4": 1935,
+   "5": 1840
+  },
+  "income_quintile": {
+   "Q1": 2001,
+   "Q2": 2464,
+   "Q3": 1608,
+   "Q4": 1928,
+   "Q5": 1999
+  }
+ },
+ "checks_source": "mins/corridas-1.0/medir-10.json",
+ "checks": [
+  {
+   "name": "1.0 no cambia genotipo, fenotipo, hogares ni grupos de 0.9 (sha256 iguales)",
+   "pass": true
+  },
+  {
+   "name": "posición de los ocupados con pago = ENIGH 2024 (fuente de la ocupación de los Mins) ±5 puntos",
+   "pass": true
+  },
+  {
+   "name": "ningún Min gana (ingreso equivalente ENOE) más que el tope p99 de su oficio",
+   "pass": true
+  },
+  {
+   "name": "ingreso del Min más alto → mediana de su oficio más alta (ρ > 0.3)",
+   "pass": true
+  },
+  {
+   "name": "ejemplo de Alan: ningún trabajador de limpieza (SINCO 962) está en el 1 % de ingreso de los Mins",
+   "pass": true
+  },
+  {
+   "name": "reparto por sector = ENOE ±3 puntos en cada sector",
+   "pass": true
+  },
+  {
+   "name": "Mins por estado dentro de cada lugar = Censo 2020 (error absoluto medio < 1 punto)",
+   "pass": true
+  },
+  {
+   "name": "parte que siente insegura su colonia = ENVIPE 2026 por lugar ±4 puntos",
+   "pass": true
+  },
+  {
+   "name": "colonia segura → insegura → sube la parte que dejó de comprar en línea",
+   "pass": true
+  },
+  {
+   "name": "hábitos por miedo (comprar en línea, salir de noche, efectivo) = ENVIPE 2026 nacional ±3 puntos (sin peso por edad)",
+   "pass": true
+  },
+  {
+   "name": "todo asalariado está en un centro; todo hogar con menores en una escuela si hay maestros en su lugar; todo hogar tiene tienda",
+   "pass": true
+  },
+  {
+   "name": "con las capas de trabajo, escuela y comercio → suben los contactos por Min frente a 0.9",
+   "pass": true
+  },
+  {
+   "name": "la capa 1.0 es determinista (dos construcciones, mismo sha256)",
+   "pass": true
+  }
+ ]
+}

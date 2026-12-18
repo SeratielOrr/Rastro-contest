@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00917",
+ "ids": [
+  "MIN-0419-00917"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4d1d53feaafc5342fba5cd618b2fc00a96d688232b6d495340d1a1b632789f9e",
+ "bytes_prompt": 2127,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 46.432,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1133,
+    "output": 71,
+    "reasoning": 1970,
+    "cache_read": 256,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0011363599999999999,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-00917\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.68,\"reason\":\"Le atrae practicar con un presupuesto de ejemplo; comentaría pidiendo el enlace o detalles antes de probarlo.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-00917",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.68,
+   "reason": "Le atrae practicar con un presupuesto de ejemplo; comentaría pidiendo el enlace o detalles antes de probarlo."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

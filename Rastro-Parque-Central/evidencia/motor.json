@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-12",
+  "revision_motor": "06a3cda3efd0bdcf6aa830dc4d60742ec646312a",
+  "node": "24.12.0",
+  "npm": "11.6.2",
+  "vitest": "4.1.12",
+  "tipo": "CLI local de Nimbo con plantillas. El proveedor se comprueba con dobles.",
+  "comandos_aprobados": [
+    "npm run check",
+    "npm run build",
+    "npm test",
+    "npm run demo",
+    "node dist/cli.js replay",
+    "npm run aa",
+    "node src/cli.ts trace --persona p010 --mundo A"
+  ],
+  "pruebas": 128,
+  "archivos_de_prueba": 12,
+  "fallos": 0,
+  "reproduccion_fuente_y_compilado": true,
+  "red_simulador": 0,
+  "corrida": "n419-153c10783af8ec55",
+  "hash_grafo": "99a9155b35e3b4ab928f252a80dfc8a989e686661f5aaedb86d71ec4afd694f2",
+  "mundo": "80b7e6d358ae330408b432f08ba6b1104e6d511ba7647906821fed72845030a4",
+  "eventos": {
+    "A": 587,
+    "B": 599
+  },
+  "controles": [
+    "cinco A/A",
+    "cinco intercambios de variantes",
+    "cinco mundos emparejados sin puentes",
+    "exclusión de brazos interrumpidos",
+    "equivalencia de memorias y métricas",
+    "ausencia de entregas futuras",
+    "integridad de citas y abstención sin hallazgos",
+    "rechazo de reproducción adulterada"
+  ],
+  "pendiente": [
+    "Prueba real del proveedor en el producto",
+    "Cobertura semántica y comparación de contexto",
+    "Reanudación transaccional por bloque y medición de interfaz"
+  ]
+}

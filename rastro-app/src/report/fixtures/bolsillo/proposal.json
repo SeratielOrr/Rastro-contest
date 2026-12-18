@@ -1,0 +1,117 @@
+{
+ "format": "report-proposal-fixture-1",
+ "fixture": true,
+ "note": "Hand-made for Bolsillo by T08 until T09 produces proposal.json. Objection and change ids are the gap and change lists of mins/scripts/informe-sector-10.mjs. Quotes point at project/anuncio-A.txt.",
+ "card": {
+  "name": "Bolsillo",
+  "brief": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+  "price_mxn": 149,
+  "cta": "Probar un presupuesto de ejemplo",
+  "promise": "Aprende a organizar tu dinero con un plan semanal de ahorro."
+ },
+ "messages": [
+  {
+   "id": "m2_anuncioA",
+   "text": "¡Controla tus gastos ahora! Ahorro garantizado."
+  }
+ ],
+ "objections": [
+  {
+   "id": "precio",
+   "label": "Price",
+   "quote": {
+    "file": "anuncio-A.txt",
+    "line": 4,
+    "text": "Precio: 149 MXN"
+   }
+  },
+  {
+   "id": "ingreso_irregular",
+   "label": "Irregular income, nothing left to save"
+  },
+  {
+   "id": "desconfianza_fraude",
+   "label": "Fear of fraud or of giving data"
+  },
+  {
+   "id": "promesa_exagerada",
+   "label": "Exaggerated promise",
+   "quote": {
+    "file": "anuncio-A.txt",
+    "line": 1,
+    "text": "Ahorro garantizado."
+   }
+  },
+  {
+   "id": "sin_tarjeta_efectivo",
+   "label": "Lives on cash, no card or bank"
+  },
+  {
+   "id": "no_lo_necesita",
+   "label": "Does not need it"
+  },
+  {
+   "id": "sin_tiempo",
+   "label": "No time to log expenses"
+  },
+  {
+   "id": "complicado",
+   "label": "Too complicated"
+  }
+ ],
+ "changes": [
+  {
+   "id": "mas_barato",
+   "label": "Cheaper or free",
+   "addresses": [
+    "precio",
+    "ingreso_irregular"
+   ]
+  },
+  {
+   "id": "prueba_sin_tarjeta",
+   "label": "Free trial without card or data",
+   "addresses": [
+    "precio",
+    "desconfianza_fraude",
+    "sin_tarjeta_efectivo"
+   ]
+  },
+  {
+   "id": "pago_efectivo",
+   "label": "Pay in cash",
+   "addresses": [
+    "sin_tarjeta_efectivo"
+   ]
+  },
+  {
+   "id": "recomendacion",
+   "label": "Recommended by someone they trust",
+   "addresses": [
+    "desconfianza_fraude"
+   ]
+  },
+  {
+   "id": "promesa_honesta",
+   "label": "A more honest, concrete promise",
+   "addresses": [
+    "promesa_exagerada"
+   ]
+  },
+  {
+   "id": "version_negocio",
+   "label": "A version for a small business",
+   "addresses": [
+    "no_lo_necesita"
+   ]
+  },
+  {
+   "id": "mas_simple",
+   "label": "Simpler and faster",
+   "addresses": [
+    "sin_tiempo",
+    "complicado"
+   ]
+  }
+ ]
+}

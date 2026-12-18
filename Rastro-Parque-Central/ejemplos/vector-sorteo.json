@@ -1,0 +1,37 @@
+{
+  "purpose": "Prueba aritmética aislada. No corresponde al perfil p3 de la mesa.",
+  "canonical_input": [
+    419,
+    "0.1",
+    1,
+    "p3",
+    "headline",
+    "atencion",
+    "direct",
+    0
+  ],
+  "sha256": "32c053acc7d3b9dbe743c7e5ea502fa7b68ac74dce4e2f1f9e865d2ae165b4eb",
+  "u": 0.1982471749141287,
+  "signals": {
+    "F": 0.5,
+    "T": 0.5,
+    "curiosidad": 0.5,
+    "I": 0.5,
+    "S": 0,
+    "presion_social": 0.5
+  },
+  "expect": {
+    "A": {
+      "length": 44,
+      "logit": -0.0225,
+      "p_read": 0.49437523729267463,
+      "action": "read"
+    },
+    "B": {
+      "length": 46,
+      "logit": -0.03375,
+      "p_read": 0.491563300812103,
+      "action": "read"
+    }
+  }
+}

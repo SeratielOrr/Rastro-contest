@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "ebdd255fbdbb6041d63302d7cc65121f44e197c3175aba2894653b76fc97b36a",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 3,
+ "llamada": "g06",
+ "ids": [
+  "MIN-0419-03660",
+  "MIN-0419-07436",
+  "MIN-0419-05598",
+  "MIN-0419-03006",
+  "MIN-0419-05826",
+  "MIN-0419-03481",
+  "MIN-0419-01681",
+  "MIN-0419-02628",
+  "MIN-0419-03983",
+  "MIN-0419-04857"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "9300c48af50355fc05cbcfd95a473b9edd439ce3d3906ef00f7048541b969921",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:40.168Z",
+   "segundos": 26.812,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2556,
+    "completion_tokens": 2403,
+    "total_tokens": 4959,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1762
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2556,
+  "completion_tokens": 2403,
+  "total_tokens": 4959,
+  "reasoning_tokens": 1762,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03660",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.72,
+   "reason": "Alta afinidad y baja desconfianza; le atrae probar un presupuesto de ejemplo antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Interés moderado y precio medio; ve la publicación pero no comenta ni comparte."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Alta desconfianza; pide pruebas concretas y no le convence la propuesta sin más detalle."
+  },
+  {
+   "min_id": "MIN-0419-03006",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.32,
+   "reason": "Baja apertura y alta sensibilidad al precio; duda antes de pagar aunque el tema le interesa."
+  },
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.22,
+   "reason": "Apertura a aprender, pero escepticismo y precio muy altos frenan la intención de probar."
+  },
+  {
+   "min_id": "MIN-0419-03481",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "Le interesa el tema, pero quiere claridad y desconfía; pregunta antes de decidir."
+  },
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.36,
+   "reason": "Afinidad alta, aunque desconfía y su presupuesto disponible es limitado para el precio."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.44,
+   "reason": "Le atrae el ahorro, pero el precio pesa y prefiere comprobar detalles antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.7,
+   "reason": "Alta afinidad, baja desconfianza y le convencen los ejemplos concretos como el presupuesto de muestra."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.07,
+   "reason": "Escepticismo máximo y poca curiosidad; no le convence sin resultados claros."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-03660\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.72,\"reason\":\"Alta afinidad y baja desconfianza; le atrae probar un presupuesto de ejemplo antes de pagar.\"},{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Interés moderado y precio medio; ve la publicación pero no comenta ni comparte.\"},{\"min_id\":\"MIN-0419-05598\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Alta desconfianza; pide pruebas concretas y no le convence la propuesta sin más detalle.\"},{\"min_id\":\"MIN-0419-03006\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.32,\"reason\":\"Baja apertura y alta sensibilidad al precio; duda antes de pagar aunque el tema le interesa.\"},{\"min_id\":\"MIN-0419-05826\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.22,\"reason\":\"Apertura a aprender, pero escepticismo y precio muy altos frenan la intención de probar.\"},{\"min_id\":\"MIN-0419-03481\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"Le interesa el tema, pero quiere claridad y desconfía; pregunta antes de decidir.\"},{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.36,\"reason\":\"Afinidad alta, aunque desconfía y su presupuesto disponible es limitado para el precio.\"},{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.44,\"reason\":\"Le atrae el ahorro, pero el precio pesa y prefiere comprobar detalles antes de pagar.\"},{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.7,\"reason\":\"Alta afinidad, baja desconfianza y le convencen los ejemplos concretos como el presupuesto de muestra.\"},{\"min_id\":\"MIN-0419-04857\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.07,\"reason\":\"Escepticismo máximo y poca curiosidad; no le convence sin resultados claros.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5i2qv_n2e769",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2556,
+  "completion_tokens": 2403,
+  "total_tokens": 4959,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1762
+  }
+ }
+}

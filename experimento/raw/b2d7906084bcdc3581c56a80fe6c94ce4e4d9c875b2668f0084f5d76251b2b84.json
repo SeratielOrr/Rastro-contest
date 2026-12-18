@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b2d7906084bcdc3581c56a80fe6c94ce4e4d9c875b2668f0084f5d76251b2b84",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-08356",
+ "ids": [
+  "MIN-0419-08356"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "00b729f4b78c62f10315b3b894ffb7a965ca9b58a0a8605e90d207ef7c2fa13c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "cc283f01446f23d7b6d70d5a95c9aa7bd6859bd36085f2b886fafabedb4765f6",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:01.669Z",
+   "segundos": 2.506,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 142,
+    "total_tokens": 708,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 72
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 566,
+  "completion_tokens": 142,
+  "total_tokens": 708,
+  "reasoning_tokens": 72,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Lee el anuncio con cautela: su baja apertura y alta sensibilidad al precio (149 MXN frente a 732 disponibles) chocan con la promesa de «ahorro garantizado»; no comenta ni comparte.",
+ "texto": "{\"min_id\": \"MIN-0419-08356\", \"reason\": \"Lee el anuncio con cautela: su baja apertura y alta sensibilidad al precio (149 MXN frente a 732 disponibles) chocan con la promesa de «ahorro garantizado»; no comenta ni comparte.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5yqg7_we95rd",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 566,
+  "completion_tokens": 142,
+  "total_tokens": 708,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 72
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "9798749422671498ea4f3bbf77a75b19755de1bb6c59d74934ade1f47e5b1c02",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "g08",
+ "ids": [
+  "MIN-0419-05902",
+  "MIN-0419-09326",
+  "MIN-0419-02041",
+  "MIN-0419-09752",
+  "MIN-0419-04033",
+  "MIN-0419-00917",
+  "MIN-0419-01045",
+  "MIN-0419-01949",
+  "MIN-0419-00995",
+  "MIN-0419-02375"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "c68205f5bbcd1564f000383167069d50b1bb1b8e37172c9acf8b269cba1540de",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:15:28.622Z",
+   "segundos": 26.943,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2535,
+    "completion_tokens": 2052,
+    "total_tokens": 4587,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1253
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2535,
+  "completion_tokens": 2052,
+  "total_tokens": 4587,
+  "reasoning_tokens": 1253,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le atrae aprender pero duda del valor: 149 MXN es casi todo su dinero disponible y quiere ver más detalle antes."
+  },
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Sus intereses son deporte y música; el tema financiero no le engancha y apenas se abre a probar cosas nuevas."
+  },
+  {
+   "min_id": "MIN-0419-02041",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Busca practicar y aprender: le parece útil probar un presupuesto de ejemplo sin pagar, aunque quiere ver detalles."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Lo lee por curiosidad pero la educación financiera no es su tema y el precio ni le preocupa: no hace nada."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Principiante con poco escepticismo y precio holgado: le interesa el primer paso sencillo y probar el ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-00917",
+   "reaction": "comment_support",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Curioso y activo en su red: comparte lo que le ayuda a practicar hábitos, aunque pide explicación breve y claridad de precio."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Poco curiosa y muy sensible al precio: lee la publicación pero 149 MXN le frena y no comenta."
+  },
+  {
+   "min_id": "MIN-0419-01949",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.65,
+   "reason": "Muy influida por su entorno y con baja desconfianza: le gusta la idea de practicar un plan de ahorro y lo comparte."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Poca curiosidad y escepticismo medio: lee el mensaje pero no ve ejemplo concreto que la mueva a actuar."
+  },
+  {
+   "min_id": "MIN-0419-02375",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le interesan hábitos y ahorro, y probar el presupuesto de ejemplo encaja con su forma de comprobar detalles antes."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [\n{\"min_id\": \"MIN-0419-05902\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Le atrae aprender pero duda del valor: 149 MXN es casi todo su dinero disponible y quiere ver más detalle antes.\"},\n{\"min_id\": \"MIN-0419-09326\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.05, \"reason\": \"Sus intereses son deporte y música; el tema financiero no le engancha y apenas se abre a probar cosas nuevas.\"},\n{\"min_id\": \"MIN-0419-02041\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Busca practicar y aprender: le parece útil probar un presupuesto de ejemplo sin pagar, aunque quiere ver detalles.\"},\n{\"min_id\": \"MIN-0419-09752\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Lo lee por curiosidad pero la educación financiera no es su tema y el precio ni le preocupa: no hace nada.\"},\n{\"min_id\": \"MIN-0419-04033\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Principiante con poco escepticismo y precio holgado: le interesa el primer paso sencillo y probar el ejemplo.\"},\n{\"min_id\": \"MIN-0419-00917\", \"reaction\": \"comment_support\", \"would_share\": true, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Curioso y activo en su red: comparte lo que le ayuda a practicar hábitos, aunque pide explicación breve y claridad de precio.\"},\n{\"min_id\": \"MIN-0419-01045\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Poco curiosa y muy sensible al precio: lee la publicación pero 149 MXN le frena y no comenta.\"},\n{\"min_id\": \"MIN-0419-01949\", \"reaction\": \"share\", \"would_share\": true, \"sentiment\": 2, \"intent\": 0.65, \"reason\": \"Muy influida por su entorno y con baja desconfianza: le gusta la idea de practicar un plan de ahorro y lo comparte.\"},\n{\"min_id\": \"MIN-0419-00995\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.15, \"reason\": \"Poca curiosidad y escepticismo medio: lee el mensaje pero no ve ejemplo concreto que la mueva a actuar.\"},\n{\"min_id\": \"MIN-0419-02375\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.45, \"reason\": \"Le interesan hábitos y ahorro, y probar el presupuesto de ejemplo encaja con su forma de comprobar detalles antes.\"}\n]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5kej7_7jopb8",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2535,
+  "completion_tokens": 2052,
+  "total_tokens": 4587,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1253
+  }
+ }
+}

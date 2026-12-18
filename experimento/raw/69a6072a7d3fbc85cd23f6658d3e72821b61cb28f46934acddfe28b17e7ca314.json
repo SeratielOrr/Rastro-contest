@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "69a6072a7d3fbc85cd23f6658d3e72821b61cb28f46934acddfe28b17e7ca314",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "g08",
+ "ids": [
+  "MIN-0419-09465",
+  "MIN-0419-00427",
+  "MIN-0419-03007",
+  "MIN-0419-06870",
+  "MIN-0419-06099",
+  "MIN-0419-03006",
+  "MIN-0419-02002",
+  "MIN-0419-02568",
+  "MIN-0419-08883",
+  "MIN-0419-02759"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "5e7da37e76a76d0b0c572a7c8d42c48a98280ccc48cb95ff2807ae3ec49a7530",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:50.135Z",
+   "segundos": 26.027,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2525,
+    "completion_tokens": 2762,
+    "total_tokens": 5287,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2161
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2525,
+  "completion_tokens": 2762,
+  "total_tokens": 5287,
+  "reasoning_tokens": 2161,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "El mensaje no explica la app; como facilitadora, duda antes de recomendarla."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.72,
+   "reason": "Busca practicar y ve útil compartir un recurso de educación financiera."
+  },
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa el ahorro, pero el precio y la falta de detalle la frenan."
+  },
+  {
+   "min_id": "MIN-0419-06870",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Curioso pero escéptico: pide detalles antes de confiar en otra app de gastos."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "El ejemplo concreto le gusta, pero no se involucra sin más información."
+  },
+  {
+   "min_id": "MIN-0419-03006",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Muy sensible al precio: 149 MXN le parece alto para lo que muestra el mensaje."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.03,
+   "reason": "Su curiosidad es mínima y desconfía de una publicación tan vaga."
+  },
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Con ingreso bajo y poca disponibilidad, el precio le resulta poco realista."
+  },
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Como facilitadora, cuestiona el valor por 149 MXN y la falta de explicación."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.28,
+   "reason": "Le atrae la idea, pero su bajo ingreso y alta sensibilidad al precio lo detienen."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09465\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"El mensaje no explica la app; como facilitadora, duda antes de recomendarla.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.72,\"reason\":\"Busca practicar y ve útil compartir un recurso de educación financiera.\"},{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa el ahorro, pero el precio y la falta de detalle la frenan.\"},{\"min_id\":\"MIN-0419-06870\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Curioso pero escéptico: pide detalles antes de confiar en otra app de gastos.\"},{\"min_id\":\"MIN-0419-06099\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"El ejemplo concreto le gusta, pero no se involucra sin más información.\"},{\"min_id\":\"MIN-0419-03006\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Muy sensible al precio: 149 MXN le parece alto para lo que muestra el mensaje.\"},{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.03,\"reason\":\"Su curiosidad es mínima y desconfía de una publicación tan vaga.\"},{\"min_id\":\"MIN-0419-02568\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Con ingreso bajo y poca disponibilidad, el precio le resulta poco realista.\"},{\"min_id\":\"MIN-0419-08883\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Como facilitadora, cuestiona el valor por 149 MXN y la falta de explicación.\"},{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.28,\"reason\":\"Le atrae la idea, pero su bajo ingreso y alta sensibilidad al precio lo detienen.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5nf0q_kq1oej",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2525,
+  "completion_tokens": 2762,
+  "total_tokens": 5287,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2161
+  }
+ }
+}

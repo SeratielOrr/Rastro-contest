@@ -1,0 +1,523 @@
+> Synthetic document, written for a test (Rastro LC-2). Bolsillo here is a fictional project; nothing in this file describes a real product, price or policy.
+# Bolsillo · changelog
+- Version 1.0.1 (build 1001): fixed a frozen button when renaming a category with an emoji.
+- Version 1.0.2 (build 1002): fixed a frozen button when renaming a category with an emoji on the insights screen.
+- Version 1.0.3 (build 1003): fixed a frozen button when renaming a category with an emoji on the accounts screen.
+- Version 1.0.4 (build 1004): fixed a frozen button when renaming a category with an emoji on the learning path screen.
+- Version 1.0.5 (build 1005): fixed a wrong label when switching to dark theme.
+- Version 1.0.6 (build 1006): fixed a wrong label when switching to dark theme on the wallet screen.
+- Version 1.0.7 (build 1007): fixed a wrong label when switching to dark theme on the receipts screen.
+- Version 1.1.0 (build 1008): fixed a wrong label when switching to dark theme on the piggy banks screen.
+- Version 1.1.1 (build 1009): fixed a slow screen when switching to dark theme.
+- Version 1.1.2 (build 1010): fixed a slow screen when switching to dark theme on the help centre screen.
+- Version 1.1.3 (build 1011): fixed a slow screen when switching to dark theme on the export screen.
+- Version 1.1.4 (build 1012): fixed a slow screen when switching to dark theme on the recurring items screen.
+- Version 1.1.5 (build 1013): fixed a wrong label when renaming a category with an emoji.
+- Version 1.1.6 (build 1014): fixed a wrong label when renaming a category with an emoji on the profile screen.
+- Version 1.1.7 (build 1015): fixed a wrong label when renaming a category with an emoji on the tips screen.
+- Version 1.2.0 (build 1016): fixed a wrong label when renaming a category with an emoji on the transfers screen.
+- Version 1.2.1 (build 1017): fixed a flicker when deleting the last tag.
+- Version 1.2.2 (build 1018): fixed a flicker when deleting the last tag on the history screen.
+- Version 1.2.3 (build 1019): fixed a flicker when deleting the last tag on the calendar screen.
+- Version 1.2.4 (build 1020): fixed a flicker when deleting the last tag on the tags screen.
+- Version 1.2.5 (build 1021): fixed a wrong label when returning from the help centre.
+- Version 1.2.6 (build 1022): fixed a wrong label when returning from the help centre on the weekly plan screen.
+- Version 1.2.7 (build 1023): fixed a wrong label when returning from the help centre on the notifications screen.
+- Version 1.3.0 (build 1024): fixed a wrong label when returning from the help centre on the family view screen.
+- Version 1.3.1 (build 1025): fixed a flicker when opening the app after an update.
+- Version 1.3.2 (build 1026): fixed a flicker when opening the app after an update on the categories screen.
+- Version 1.3.3 (build 1027): fixed a flicker when opening the app after an update on the settings screen.
+- Version 1.3.4 (build 1028): fixed a flicker when opening the app after an update on the challenges screen.
+- Version 1.3.5 (build 1029): fixed a frozen button when searching with accents.
+- Version 1.3.6 (build 1030): fixed a frozen button when searching with accents on the home screen.
+- Version 1.3.7 (build 1031): fixed a frozen button when searching with accents on the search screen.
+- Version 1.4.0 (build 1032): fixed a frozen button when searching with accents on the insights screen.
+- Version 1.4.1 (build 1033): fixed a crash when using a very large text size.
+- Version 1.4.2 (build 1034): fixed a crash when using a very large text size on the learning path screen.
+- Version 1.4.3 (build 1035): fixed a crash when using a very large text size on the reports screen.
+- Version 1.4.4 (build 1036): fixed a crash when using a very large text size on the wallet screen.
+- Version 1.4.5 (build 1037): fixed a wrong label when closing a dialog with the back gesture.
+- Version 1.4.6 (build 1038): fixed a wrong label when closing a dialog with the back gesture on the piggy banks screen.
+- Version 1.4.7 (build 1039): fixed a wrong label when closing a dialog with the back gesture on the goals screen.
+- Version 2.0.0 (build 1040): fixed a wrong label when closing a dialog with the back gesture on the help centre screen.
+- Version 2.0.1 (build 1041): fixed a blank chart when searching with accents.
+- Version 2.0.2 (build 1042): fixed a blank chart when searching with accents on the recurring items screen.
+- Version 2.0.3 (build 1043): fixed a blank chart when searching with accents on the budget screen.
+- Version 2.0.4 (build 1044): fixed a blank chart when searching with accents on the profile screen.
+- Version 2.0.5 (build 1045): fixed a wrong label when using a very large text size.
+- Version 2.0.6 (build 1046): fixed a wrong label when using a very large text size on the transfers screen.
+- Version 2.0.7 (build 1047): fixed a wrong label when using a very large text size on the quiz screen.
+- Version 2.1.0 (build 1048): fixed a wrong label when using a very large text size on the history screen.
+- Version 2.1.1 (build 1049): fixed a cut-off title when switching to dark theme.
+- Version 2.1.2 (build 1050): fixed a cut-off title when switching to dark theme on the tags screen.
+- Version 2.1.3 (build 1051): fixed a cut-off title when switching to dark theme on the achievements screen.
+- Version 2.1.4 (build 1052): fixed a cut-off title when switching to dark theme on the weekly plan screen.
+- Version 2.1.5 (build 1053): fixed a cut-off title when opening a shared goal.
+- Version 2.1.6 (build 1054): fixed a cut-off title when opening a shared goal on the family view screen.
+- Version 2.1.7 (build 1055): fixed a cut-off title when opening a shared goal on the debts screen.
+- Version 2.2.0 (build 1056): fixed a cut-off title when opening a shared goal on the categories screen.
+- Version 2.2.1 (build 1057): fixed a flicker when sorting reports by name.
+- Version 2.2.2 (build 1058): fixed a flicker when sorting reports by name on the challenges screen.
+- Version 2.2.3 (build 1059): fixed a flicker when sorting reports by name on the split bills screen.
+- Version 2.2.4 (build 1060): fixed a flicker when sorting reports by name on the home screen.
+- Version 2.2.5 (build 1061): fixed a duplicated row when searching with accents.
+- Version 2.2.6 (build 1062): fixed a duplicated row when searching with accents on the insights screen.
+- Version 2.2.7 (build 1063): fixed a duplicated row when searching with accents on the accounts screen.
+- Version 2.3.0 (build 1064): fixed a duplicated row when searching with accents on the learning path screen.
+- Version 2.3.1 (build 1065): fixed a misaligned icon when sorting reports by name.
+- Version 2.3.2 (build 1066): fixed a misaligned icon when sorting reports by name on the wallet screen.
+- Version 2.3.3 (build 1067): fixed a misaligned icon when sorting reports by name on the receipts screen.
+- Version 2.3.4 (build 1068): fixed a misaligned icon when sorting reports by name on the piggy banks screen.
+- Version 2.3.5 (build 1069): fixed a blank chart when deleting the last tag.
+- Version 2.3.6 (build 1070): fixed a blank chart when deleting the last tag on the help centre screen.
+- Version 2.3.7 (build 1071): fixed a blank chart when deleting the last tag on the export screen.
+- Version 2.4.0 (build 1072): fixed a blank chart when deleting the last tag on the recurring items screen.
+- Version 2.4.1 (build 1073): fixed a missing translation when using a very large text size.
+- Version 2.4.2 (build 1074): fixed a missing translation when using a very large text size on the profile screen.
+- Version 2.4.3 (build 1075): fixed a missing translation when using a very large text size on the tips screen.
+- Version 2.4.4 (build 1076): fixed a missing translation when using a very large text size on the transfers screen.
+- Version 2.4.5 (build 1077): fixed a slow screen when closing a dialog with the back gesture.
+- Version 2.4.6 (build 1078): fixed a slow screen when closing a dialog with the back gesture on the history screen.
+- Version 2.4.7 (build 1079): fixed a slow screen when closing a dialog with the back gesture on the calendar screen.
+- Version 3.0.0 (build 1080): fixed a slow screen when closing a dialog with the back gesture on the tags screen.
+- Version 3.0.1 (build 1081): fixed a slow screen when renaming a category with an emoji.
+- Version 3.0.2 (build 1082): fixed a slow screen when renaming a category with an emoji on the weekly plan screen.
+- Version 3.0.3 (build 1083): fixed a slow screen when renaming a category with an emoji on the notifications screen.
+- Version 3.0.4 (build 1084): fixed a slow screen when renaming a category with an emoji on the family view screen.
+- Version 3.0.5 (build 1085): fixed a frozen button when using a very large text size.
+- Version 3.0.6 (build 1086): fixed a frozen button when using a very large text size on the categories screen.
+- Version 3.0.7 (build 1087): fixed a frozen button when using a very large text size on the settings screen.
+- Version 3.1.0 (build 1088): fixed a frozen button when using a very large text size on the challenges screen.
+- Version 3.1.1 (build 1089): fixed a slow screen when changing the week start day.
+- Version 3.1.2 (build 1090): fixed a slow screen when changing the week start day on the home screen.
+- Version 3.1.3 (build 1091): fixed a slow screen when changing the week start day on the search screen.
+- Version 3.1.4 (build 1092): fixed a slow screen when changing the week start day on the insights screen.
+- Version 3.1.5 (build 1093): fixed a missing translation when returning from the help centre.
+- Version 3.1.6 (build 1094): fixed a missing translation when returning from the help centre on the learning path screen.
+- Version 3.1.7 (build 1095): fixed a missing translation when returning from the help centre on the reports screen.
+- Version 3.2.0 (build 1096): fixed a missing translation when returning from the help centre on the wallet screen.
+- Version 3.2.1 (build 1097): fixed a cut-off title when searching with accents.
+- Version 3.2.2 (build 1098): fixed a cut-off title when searching with accents on the piggy banks screen.
+- Version 3.2.3 (build 1099): fixed a cut-off title when searching with accents on the goals screen.
+- Version 3.2.4 (build 1100): fixed a cut-off title when searching with accents on the help centre screen.
+- Version 3.2.5 (build 1101): fixed a slow screen when rotating the phone on the goals screen.
+- Version 3.2.6 (build 1102): fixed a slow screen when rotating the phone on the goals screen on the recurring items screen.
+- Version 3.2.7 (build 1103): fixed a slow screen when rotating the phone on the goals screen on the budget screen.
+- Version 3.3.0 (build 1104): fixed a slow screen when rotating the phone on the goals screen on the profile screen.
+- Version 3.3.1 (build 1105): fixed a blank chart when scrolling a long history.
+- Version 3.3.2 (build 1106): fixed a blank chart when scrolling a long history on the transfers screen.
+- Version 3.3.3 (build 1107): fixed a blank chart when scrolling a long history on the quiz screen.
+- Version 3.3.4 (build 1108): fixed a blank chart when scrolling a long history on the history screen.
+- Version 3.3.5 (build 1109): fixed a duplicated row when using a very large text size.
+- Version 3.3.6 (build 1110): fixed a duplicated row when using a very large text size on the tags screen.
+- Version 3.3.7 (build 1111): fixed a duplicated row when using a very large text size on the achievements screen.
+- Version 3.4.0 (build 1112): fixed a duplicated row when using a very large text size on the weekly plan screen.
+- Version 3.4.1 (build 1113): fixed a frozen button when scrolling a long history.
+- Version 3.4.2 (build 1114): fixed a frozen button when scrolling a long history on the family view screen.
+- Version 3.4.3 (build 1115): fixed a frozen button when scrolling a long history on the debts screen.
+- Version 3.4.4 (build 1116): fixed a frozen button when scrolling a long history on the categories screen.
+- Version 3.4.5 (build 1117): fixed a slow screen when sorting reports by name.
+- Version 3.4.6 (build 1118): fixed a slow screen when sorting reports by name on the challenges screen.
+- Version 3.4.7 (build 1119): fixed a slow screen when sorting reports by name on the split bills screen.
+- Version 4.0.0 (build 1120): fixed a slow screen when sorting reports by name on the home screen.
+- Version 4.0.1 (build 1121): fixed a missing translation when deleting the last tag.
+- Version 4.0.2 (build 1122): fixed a missing translation when deleting the last tag on the insights screen.
+- Version 4.0.3 (build 1123): fixed a missing translation when deleting the last tag on the accounts screen.
+- Version 4.0.4 (build 1124): fixed a missing translation when deleting the last tag on the learning path screen.
+- Version 4.0.5 (build 1125): fixed a blank chart when opening the app after an update.
+- Version 4.0.6 (build 1126): fixed a blank chart when opening the app after an update on the wallet screen.
+- Version 4.0.7 (build 1127): fixed a blank chart when opening the app after an update on the receipts screen.
+- Version 4.1.0 (build 1128): fixed a blank chart when opening the app after an update on the piggy banks screen.
+- Version 4.1.1 (build 1129): fixed a missing translation when switching to dark theme.
+- Version 4.1.2 (build 1130): fixed a missing translation when switching to dark theme on the help centre screen.
+- Version 4.1.3 (build 1131): fixed a missing translation when switching to dark theme on the export screen.
+- Version 4.1.4 (build 1132): fixed a missing translation when switching to dark theme on the recurring items screen.
+- Version 4.1.5 (build 1133): fixed a cut-off title when scrolling a long history.
+- Version 4.1.6 (build 1134): fixed a cut-off title when scrolling a long history on the profile screen.
+- Version 4.1.7 (build 1135): fixed a cut-off title when scrolling a long history on the tips screen.
+- Version 4.2.0 (build 1136): fixed a cut-off title when scrolling a long history on the transfers screen.
+- Version 4.2.1 (build 1137): fixed a duplicated row when switching to dark theme.
+- Version 4.2.2 (build 1138): fixed a duplicated row when switching to dark theme on the history screen.
+- Version 4.2.3 (build 1139): fixed a duplicated row when switching to dark theme on the calendar screen.
+- Version 4.2.4 (build 1140): fixed a duplicated row when switching to dark theme on the tags screen.
+- Version 4.2.5 (build 1141): fixed a blank chart when returning from the help centre.
+- Version 4.2.6 (build 1142): fixed a blank chart when returning from the help centre on the weekly plan screen.
+- Version 4.2.7 (build 1143): fixed a blank chart when returning from the help centre on the notifications screen.
+- Version 4.3.0 (build 1144): fixed a blank chart when returning from the help centre on the family view screen.
+- Version 4.3.1 (build 1145): fixed a frozen button when opening a shared goal.
+- Version 4.3.2 (build 1146): fixed a frozen button when opening a shared goal on the categories screen.
+- Version 4.3.3 (build 1147): fixed a frozen button when opening a shared goal on the settings screen.
+- Version 4.3.4 (build 1148): fixed a frozen button when opening a shared goal on the challenges screen.
+- Version 4.3.5 (build 1149): fixed a frozen button when sorting reports by name.
+- Version 4.3.6 (build 1150): fixed a frozen button when sorting reports by name on the home screen.
+- Version 4.3.7 (build 1151): fixed a frozen button when sorting reports by name on the search screen.
+- Version 4.4.0 (build 1152): fixed a frozen button when sorting reports by name on the insights screen.
+- Version 4.4.1 (build 1153): fixed a frozen button when rotating the phone on the goals screen.
+- Version 4.4.2 (build 1154): fixed a frozen button when rotating the phone on the goals screen on the learning path screen.
+- Version 4.4.3 (build 1155): fixed a frozen button when rotating the phone on the goals screen on the reports screen.
+- Version 4.4.4 (build 1156): fixed a frozen button when rotating the phone on the goals screen on the wallet screen.
+- Version 4.4.5 (build 1157): fixed a slow screen when opening the app after an update.
+- Version 4.4.6 (build 1158): fixed a slow screen when opening the app after an update on the piggy banks screen.
+- Version 4.4.7 (build 1159): fixed a slow screen when opening the app after an update on the goals screen.
+- Version 5.0.0 (build 1160): fixed a slow screen when opening the app after an update on the help centre screen.
+- Version 5.0.1 (build 1161): fixed a missing translation when renaming a category with an emoji.
+- Version 5.0.2 (build 1162): fixed a missing translation when renaming a category with an emoji on the recurring items screen.
+- Version 5.0.3 (build 1163): fixed a missing translation when renaming a category with an emoji on the budget screen.
+- Version 5.0.4 (build 1164): fixed a missing translation when renaming a category with an emoji on the profile screen.
+- Version 5.0.5 (build 1165): fixed a flicker when switching to dark theme.
+- Version 5.0.6 (build 1166): fixed a flicker when switching to dark theme on the transfers screen.
+- Version 5.0.7 (build 1167): fixed a flicker when switching to dark theme on the quiz screen.
+- Version 5.1.0 (build 1168): fixed a flicker when switching to dark theme on the history screen.
+- Version 5.1.1 (build 1169): fixed a flicker when renaming a category with an emoji.
+- Version 5.1.2 (build 1170): fixed a flicker when renaming a category with an emoji on the tags screen.
+- Version 5.1.3 (build 1171): fixed a flicker when renaming a category with an emoji on the achievements screen.
+- Version 5.1.4 (build 1172): fixed a flicker when renaming a category with an emoji on the weekly plan screen.
+- Version 5.1.5 (build 1173): fixed a flicker when closing a dialog with the back gesture.
+- Version 5.1.6 (build 1174): fixed a flicker when closing a dialog with the back gesture on the family view screen.
+- Version 5.1.7 (build 1175): fixed a flicker when closing a dialog with the back gesture on the debts screen.
+- Version 5.2.0 (build 1176): fixed a flicker when closing a dialog with the back gesture on the categories screen.
+- Version 5.2.1 (build 1177): fixed a misaligned icon when rotating the phone on the goals screen.
+- Version 5.2.2 (build 1178): fixed a misaligned icon when rotating the phone on the goals screen on the challenges screen.
+- Version 5.2.3 (build 1179): fixed a misaligned icon when rotating the phone on the goals screen on the split bills screen.
+- Version 5.2.4 (build 1180): fixed a misaligned icon when rotating the phone on the goals screen on the home screen.
+- Version 5.2.5 (build 1181): fixed a cut-off title when returning from the help centre.
+- Version 5.2.6 (build 1182): fixed a cut-off title when returning from the help centre on the insights screen.
+- Version 5.2.7 (build 1183): fixed a cut-off title when returning from the help centre on the accounts screen.
+- Version 5.3.0 (build 1184): fixed a cut-off title when returning from the help centre on the learning path screen.
+- Version 5.3.1 (build 1185): fixed a missing translation when opening a shared goal.
+- Version 5.3.2 (build 1186): fixed a missing translation when opening a shared goal on the wallet screen.
+- Version 5.3.3 (build 1187): fixed a missing translation when opening a shared goal on the receipts screen.
+- Version 5.3.4 (build 1188): fixed a missing translation when opening a shared goal on the piggy banks screen.
+- Version 5.3.5 (build 1189): fixed a duplicated row when opening a shared goal.
+- Version 5.3.6 (build 1190): fixed a duplicated row when opening a shared goal on the help centre screen.
+- Version 5.3.7 (build 1191): fixed a duplicated row when opening a shared goal on the export screen.
+- Version 5.4.0 (build 1192): fixed a duplicated row when opening a shared goal on the recurring items screen.
+- Version 5.4.1 (build 1193): fixed a misaligned icon when returning from the help centre.
+- Version 5.4.2 (build 1194): fixed a misaligned icon when returning from the help centre on the profile screen.
+- Version 5.4.3 (build 1195): fixed a misaligned icon when returning from the help centre on the tips screen.
+- Version 5.4.4 (build 1196): fixed a misaligned icon when returning from the help centre on the transfers screen.
+- Version 5.4.5 (build 1197): fixed a crash when returning from the help centre.
+- Version 5.4.6 (build 1198): fixed a crash when returning from the help centre on the history screen.
+- Version 5.4.7 (build 1199): fixed a crash when returning from the help centre on the calendar screen.
+- Version 6.0.0 (build 1200): fixed a crash when returning from the help centre on the tags screen.
+- Version 6.0.1 (build 1201): fixed a cut-off title when sorting reports by name.
+- Version 6.0.2 (build 1202): fixed a cut-off title when sorting reports by name on the weekly plan screen.
+- Version 6.0.3 (build 1203): fixed a cut-off title when sorting reports by name on the notifications screen.
+- Version 6.0.4 (build 1204): fixed a cut-off title when sorting reports by name on the family view screen.
+- Version 6.0.5 (build 1205): fixed a crash when renaming a category with an emoji.
+- Version 6.0.6 (build 1206): fixed a crash when renaming a category with an emoji on the categories screen.
+- Version 6.0.7 (build 1207): fixed a crash when renaming a category with an emoji on the settings screen.
+- Version 6.1.0 (build 1208): fixed a crash when renaming a category with an emoji on the challenges screen.
+- Version 6.1.1 (build 1209): fixed a blank chart when rotating the phone on the goals screen.
+- Version 6.1.2 (build 1210): fixed a blank chart when rotating the phone on the goals screen on the home screen.
+- Version 6.1.3 (build 1211): fixed a blank chart when rotating the phone on the goals screen on the search screen.
+- Version 6.1.4 (build 1212): fixed a blank chart when rotating the phone on the goals screen on the insights screen.
+- Version 6.1.5 (build 1213): fixed a misaligned icon when searching with accents.
+- Version 6.1.6 (build 1214): fixed a misaligned icon when searching with accents on the learning path screen.
+- Version 6.1.7 (build 1215): fixed a misaligned icon when searching with accents on the reports screen.
+- Version 6.2.0 (build 1216): fixed a misaligned icon when searching with accents on the wallet screen.
+- Version 6.2.1 (build 1217): fixed a misaligned icon when using a very large text size.
+- Version 6.2.2 (build 1218): fixed a misaligned icon when using a very large text size on the piggy banks screen.
+- Version 6.2.3 (build 1219): fixed a misaligned icon when using a very large text size on the goals screen.
+- Version 6.2.4 (build 1220): fixed a misaligned icon when using a very large text size on the help centre screen.
+- Version 6.2.5 (build 1221): fixed a duplicated row when renaming a category with an emoji.
+- Version 6.2.6 (build 1222): fixed a duplicated row when renaming a category with an emoji on the recurring items screen.
+- Version 6.2.7 (build 1223): fixed a duplicated row when renaming a category with an emoji on the budget screen.
+- Version 6.3.0 (build 1224): fixed a duplicated row when renaming a category with an emoji on the profile screen.
+- Version 6.3.1 (build 1225): fixed a blank chart when opening a shared goal.
+- Version 6.3.2 (build 1226): fixed a blank chart when opening a shared goal on the transfers screen.
+- Version 6.3.3 (build 1227): fixed a blank chart when opening a shared goal on the quiz screen.
+- Version 6.3.4 (build 1228): fixed a blank chart when opening a shared goal on the history screen.
+- Version 6.3.5 (build 1229): fixed a frozen button when switching to dark theme.
+- Version 6.3.6 (build 1230): fixed a frozen button when switching to dark theme on the tags screen.
+- Version 6.3.7 (build 1231): fixed a frozen button when switching to dark theme on the achievements screen.
+- Version 6.4.0 (build 1232): fixed a frozen button when switching to dark theme on the weekly plan screen.
+- Version 6.4.1 (build 1233): fixed a duplicated row when rotating the phone on the goals screen.
+- Version 6.4.2 (build 1234): fixed a duplicated row when rotating the phone on the goals screen on the family view screen.
+- Version 6.4.3 (build 1235): fixed a duplicated row when rotating the phone on the goals screen on the debts screen.
+- Version 6.4.4 (build 1236): fixed a duplicated row when rotating the phone on the goals screen on the categories screen.
+- Version 6.4.5 (build 1237): fixed a missing translation when opening the app after an update.
+- Version 6.4.6 (build 1238): fixed a missing translation when opening the app after an update on the challenges screen.
+- Version 6.4.7 (build 1239): fixed a missing translation when opening the app after an update on the split bills screen.
+- Version 7.0.0 (build 1240): fixed a missing translation when opening the app after an update on the home screen.
+- Version 7.0.1 (build 1241): fixed a flicker when opening a shared goal.
+- Version 7.0.2 (build 1242): fixed a flicker when opening a shared goal on the insights screen.
+- Version 7.0.3 (build 1243): fixed a flicker when opening a shared goal on the accounts screen.
+- Version 7.0.4 (build 1244): fixed a flicker when opening a shared goal on the learning path screen.
+- Version 7.0.5 (build 1245): fixed a duplicated row when sorting reports by name.
+- Version 7.0.6 (build 1246): fixed a duplicated row when sorting reports by name on the wallet screen.
+- Version 7.0.7 (build 1247): fixed a duplicated row when sorting reports by name on the receipts screen.
+- Version 7.1.0 (build 1248): fixed a duplicated row when sorting reports by name on the piggy banks screen.
+- Version 7.1.1 (build 1249): fixed a crash when scrolling a long history.
+- Version 7.1.2 (build 1250): fixed a crash when scrolling a long history on the help centre screen.
+- Version 7.1.3 (build 1251): fixed a crash when scrolling a long history on the export screen.
+- Version 7.1.4 (build 1252): fixed a crash when scrolling a long history on the recurring items screen.
+- Version 7.1.5 (build 1253): fixed a misaligned icon when changing the week start day.
+- Version 7.1.6 (build 1254): fixed a misaligned icon when changing the week start day on the profile screen.
+- Version 7.1.7 (build 1255): fixed a misaligned icon when changing the week start day on the tips screen.
+- Version 7.2.0 (build 1256): fixed a misaligned icon when changing the week start day on the transfers screen.
+- Version 7.2.1 (build 1257): fixed a flicker when using a very large text size.
+- Version 7.2.2 (build 1258): fixed a flicker when using a very large text size on the history screen.
+- Version 7.2.3 (build 1259): fixed a flicker when using a very large text size on the calendar screen.
+- Version 7.2.4 (build 1260): fixed a flicker when using a very large text size on the tags screen.
+- Version 7.2.5 (build 1261): fixed a wrong label when opening the app after an update.
+- Version 7.2.6 (build 1262): fixed a wrong label when opening the app after an update on the weekly plan screen.
+- Version 7.2.7 (build 1263): fixed a wrong label when opening the app after an update on the notifications screen.
+- Version 7.3.0 (build 1264): fixed a wrong label when opening the app after an update on the family view screen.
+- Version 7.3.1 (build 1265): fixed a misaligned icon when switching to dark theme.
+- Version 7.3.2 (build 1266): fixed a misaligned icon when switching to dark theme on the categories screen.
+- Version 7.3.3 (build 1267): fixed a misaligned icon when switching to dark theme on the settings screen.
+- Version 7.3.4 (build 1268): fixed a misaligned icon when switching to dark theme on the challenges screen.
+- Version 7.3.5 (build 1269): fixed a frozen button when opening the app after an update.
+- Version 7.3.6 (build 1270): fixed a frozen button when opening the app after an update on the home screen.
+- Version 7.3.7 (build 1271): fixed a frozen button when opening the app after an update on the search screen.
+- Version 7.4.0 (build 1272): fixed a frozen button when opening the app after an update on the insights screen.
+- Version 7.4.1 (build 1273): fixed a flicker when changing the week start day.
+- Version 7.4.2 (build 1274): fixed a flicker when changing the week start day on the learning path screen.
+- Version 7.4.3 (build 1275): fixed a flicker when changing the week start day on the reports screen.
+- Version 7.4.4 (build 1276): fixed a flicker when changing the week start day on the wallet screen.
+- Version 7.4.5 (build 1277): fixed a blank chart when changing the week start day.
+- Version 7.4.6 (build 1278): fixed a blank chart when changing the week start day on the piggy banks screen.
+- Version 7.4.7 (build 1279): fixed a blank chart when changing the week start day on the goals screen.
+- Version 8.0.0 (build 1280): fixed a blank chart when changing the week start day on the help centre screen.
+- Version 8.0.1 (build 1281): fixed a slow screen when using a very large text size.
+- Version 8.0.2 (build 1282): fixed a slow screen when using a very large text size on the recurring items screen.
+- Version 8.0.3 (build 1283): fixed a slow screen when using a very large text size on the budget screen.
+- Version 8.0.4 (build 1284): fixed a slow screen when using a very large text size on the profile screen.
+- Version 8.0.5 (build 1285): fixed a cut-off title when closing a dialog with the back gesture.
+- Version 8.0.6 (build 1286): fixed a cut-off title when closing a dialog with the back gesture on the transfers screen.
+- Version 8.0.7 (build 1287): fixed a cut-off title when closing a dialog with the back gesture on the quiz screen.
+- Version 8.1.0 (build 1288): fixed a cut-off title when closing a dialog with the back gesture on the history screen.
+- Version 8.1.1 (build 1289): fixed a cut-off title when opening the app after an update.
+- Version 8.1.2 (build 1290): fixed a cut-off title when opening the app after an update on the tags screen.
+- Version 8.1.3 (build 1291): fixed a cut-off title when opening the app after an update on the achievements screen.
+- Version 8.1.4 (build 1292): fixed a cut-off title when opening the app after an update on the weekly plan screen.
+- Version 8.1.5 (build 1293): fixed a flicker when returning from the help centre.
+- Version 8.1.6 (build 1294): fixed a flicker when returning from the help centre on the family view screen.
+- Version 8.1.7 (build 1295): fixed a flicker when returning from the help centre on the debts screen.
+- Version 8.2.0 (build 1296): fixed a flicker when returning from the help centre on the categories screen.
+- Version 8.2.1 (build 1297): fixed a wrong label when scrolling a long history.
+- Version 8.2.2 (build 1298): fixed a wrong label when scrolling a long history on the challenges screen.
+- Version 8.2.3 (build 1299): fixed a wrong label when scrolling a long history on the split bills screen.
+- Version 8.2.4 (build 1300): fixed a wrong label when scrolling a long history on the home screen.
+- Version 8.2.5 (build 1301): fixed a wrong label when sorting reports by name.
+- Version 8.2.6 (build 1302): fixed a wrong label when sorting reports by name on the insights screen.
+- Version 8.2.7 (build 1303): fixed a wrong label when sorting reports by name on the accounts screen.
+- Version 8.3.0 (build 1304): fixed a wrong label when sorting reports by name on the learning path screen.
+- Version 8.3.1 (build 1305): fixed a wrong label when deleting the last tag.
+- Version 8.3.2 (build 1306): fixed a wrong label when deleting the last tag on the wallet screen.
+- Version 8.3.3 (build 1307): fixed a wrong label when deleting the last tag on the receipts screen.
+- Version 8.3.4 (build 1308): fixed a wrong label when deleting the last tag on the piggy banks screen.
+- Version 8.3.5 (build 1309): fixed a wrong label when rotating the phone on the goals screen.
+- Version 8.3.6 (build 1310): fixed a wrong label when rotating the phone on the goals screen on the help centre screen.
+- Version 8.3.7 (build 1311): fixed a wrong label when rotating the phone on the goals screen on the export screen.
+- Version 8.4.0 (build 1312): fixed a wrong label when rotating the phone on the goals screen on the recurring items screen.
+- Version 8.4.1 (build 1313): fixed a misaligned icon when deleting the last tag.
+- Version 8.4.2 (build 1314): fixed a misaligned icon when deleting the last tag on the profile screen.
+- Version 8.4.3 (build 1315): fixed a misaligned icon when deleting the last tag on the tips screen.
+- Version 8.4.4 (build 1316): fixed a misaligned icon when deleting the last tag on the transfers screen.
+- Version 8.4.5 (build 1317): fixed a slow screen when scrolling a long history.
+- Version 8.4.6 (build 1318): fixed a slow screen when scrolling a long history on the history screen.
+- Version 8.4.7 (build 1319): fixed a slow screen when scrolling a long history on the calendar screen.
+- Version 9.0.0 (build 1320): fixed a slow screen when scrolling a long history on the tags screen.
+- Version 9.0.1 (build 1321): fixed a cut-off title when using a very large text size.
+- Version 9.0.2 (build 1322): fixed a cut-off title when using a very large text size on the weekly plan screen.
+- Version 9.0.3 (build 1323): fixed a cut-off title when using a very large text size on the notifications screen.
+- Version 9.0.4 (build 1324): fixed a cut-off title when using a very large text size on the family view screen.
+- Version 9.0.5 (build 1325): fixed a crash when switching to dark theme.
+- Version 9.0.6 (build 1326): fixed a crash when switching to dark theme on the categories screen.
+- Version 9.0.7 (build 1327): fixed a crash when switching to dark theme on the settings screen.
+- Version 9.1.0 (build 1328): fixed a crash when switching to dark theme on the challenges screen.
+- Version 9.1.1 (build 1329): fixed a wrong label when changing the week start day.
+- Version 9.1.2 (build 1330): fixed a wrong label when changing the week start day on the home screen.
+- Version 9.1.3 (build 1331): fixed a wrong label when changing the week start day on the search screen.
+- Version 9.1.4 (build 1332): fixed a wrong label when changing the week start day on the insights screen.
+- Version 9.1.5 (build 1333): fixed a crash when opening the app after an update.
+- Version 9.1.6 (build 1334): fixed a crash when opening the app after an update on the learning path screen.
+- Version 9.1.7 (build 1335): fixed a crash when opening the app after an update on the reports screen.
+- Version 9.2.0 (build 1336): fixed a crash when opening the app after an update on the wallet screen.
+- Version 9.2.1 (build 1337): fixed a misaligned icon when opening a shared goal.
+- Version 9.2.2 (build 1338): fixed a misaligned icon when opening a shared goal on the piggy banks screen.
+- Version 9.2.3 (build 1339): fixed a misaligned icon when opening a shared goal on the goals screen.
+- Version 9.2.4 (build 1340): fixed a misaligned icon when opening a shared goal on the help centre screen.
+- Version 9.2.5 (build 1341): fixed a duplicated row when changing the week start day.
+- Version 9.2.6 (build 1342): fixed a duplicated row when changing the week start day on the recurring items screen.
+- Version 9.2.7 (build 1343): fixed a duplicated row when changing the week start day on the budget screen.
+- Version 9.3.0 (build 1344): fixed a duplicated row when changing the week start day on the profile screen.
+- Version 9.3.1 (build 1345): fixed a missing translation when closing a dialog with the back gesture.
+- Version 9.3.2 (build 1346): fixed a missing translation when closing a dialog with the back gesture on the transfers screen.
+- Version 9.3.3 (build 1347): fixed a missing translation when closing a dialog with the back gesture on the quiz screen.
+- Version 9.3.4 (build 1348): fixed a missing translation when closing a dialog with the back gesture on the history screen.
+- Version 9.3.5 (build 1349): fixed a blank chart when closing a dialog with the back gesture.
+- Version 9.3.6 (build 1350): fixed a blank chart when closing a dialog with the back gesture on the tags screen.
+- Version 9.3.7 (build 1351): fixed a blank chart when closing a dialog with the back gesture on the achievements screen.
+- Version 9.4.0 (build 1352): fixed a blank chart when closing a dialog with the back gesture on the weekly plan screen.
+- Version 9.4.1 (build 1353): fixed a duplicated row when returning from the help centre.
+- Version 9.4.2 (build 1354): fixed a duplicated row when returning from the help centre on the family view screen.
+- Version 9.4.3 (build 1355): fixed a duplicated row when returning from the help centre on the debts screen.
+- Version 9.4.4 (build 1356): fixed a duplicated row when returning from the help centre on the categories screen.
+- Version 9.4.5 (build 1357): fixed a crash when deleting the last tag.
+- Version 9.4.6 (build 1358): fixed a crash when deleting the last tag on the challenges screen.
+- Version 9.4.7 (build 1359): fixed a crash when deleting the last tag on the split bills screen.
+- Version 10.0.0 (build 1360): fixed a crash when deleting the last tag on the home screen.
+- Version 10.0.1 (build 1361): fixed a cut-off title when deleting the last tag.
+- Version 10.0.2 (build 1362): fixed a cut-off title when deleting the last tag on the insights screen.
+- Version 10.0.3 (build 1363): fixed a cut-off title when deleting the last tag on the accounts screen.
+- Version 10.0.4 (build 1364): fixed a cut-off title when deleting the last tag on the learning path screen.
+- Version 10.0.5 (build 1365): fixed a missing translation when changing the week start day.
+- Version 10.0.6 (build 1366): fixed a missing translation when changing the week start day on the wallet screen.
+- Version 10.0.7 (build 1367): fixed a missing translation when changing the week start day on the receipts screen.
+- Version 10.1.0 (build 1368): fixed a missing translation when changing the week start day on the piggy banks screen.
+- Version 10.1.1 (build 1369): fixed a cut-off title when rotating the phone on the goals screen.
+- Version 10.1.2 (build 1370): fixed a cut-off title when rotating the phone on the goals screen on the help centre screen.
+- Version 10.1.3 (build 1371): fixed a cut-off title when rotating the phone on the goals screen on the export screen.
+- Version 10.1.4 (build 1372): fixed a cut-off title when rotating the phone on the goals screen on the recurring items screen.
+- Version 10.1.5 (build 1373): fixed a wrong label when opening a shared goal.
+- Version 10.1.6 (build 1374): fixed a wrong label when opening a shared goal on the profile screen.
+- Version 10.1.7 (build 1375): fixed a wrong label when opening a shared goal on the tips screen.
+- Version 10.2.0 (build 1376): fixed a wrong label when opening a shared goal on the transfers screen.
+- Version 10.2.1 (build 1377): fixed a cut-off title when changing the week start day.
+- Version 10.2.2 (build 1378): fixed a cut-off title when changing the week start day on the history screen.
+- Version 10.2.3 (build 1379): fixed a cut-off title when changing the week start day on the calendar screen.
+- Version 10.2.4 (build 1380): fixed a cut-off title when changing the week start day on the tags screen.
+- Version 10.2.5 (build 1381): fixed a crash when changing the week start day.
+- Version 10.2.6 (build 1382): fixed a crash when changing the week start day on the weekly plan screen.
+- Version 10.2.7 (build 1383): fixed a crash when changing the week start day on the notifications screen.
+- Version 10.3.0 (build 1384): fixed a crash when changing the week start day on the family view screen.
+- Version 10.3.1 (build 1385): fixed a duplicated row when opening the app after an update.
+- Version 10.3.2 (build 1386): fixed a duplicated row when opening the app after an update on the categories screen.
+- Version 10.3.3 (build 1387): fixed a duplicated row when opening the app after an update on the settings screen.
+- Version 10.3.4 (build 1388): fixed a duplicated row when opening the app after an update on the challenges screen.
+- Version 10.3.5 (build 1389): fixed a crash when sorting reports by name.
+- Version 10.3.6 (build 1390): fixed a crash when sorting reports by name on the home screen.
+- Version 10.3.7 (build 1391): fixed a crash when sorting reports by name on the search screen.
+- Version 10.4.0 (build 1392): fixed a crash when sorting reports by name on the insights screen.
+- Version 10.4.1 (build 1393): fixed a crash when closing a dialog with the back gesture.
+- Version 10.4.2 (build 1394): fixed a crash when closing a dialog with the back gesture on the learning path screen.
+- Version 10.4.3 (build 1395): fixed a crash when closing a dialog with the back gesture on the reports screen.
+- Version 10.4.4 (build 1396): fixed a crash when closing a dialog with the back gesture on the wallet screen.
+- Version 10.4.5 (build 1397): fixed a frozen button when returning from the help centre.
+- Version 10.4.6 (build 1398): fixed a frozen button when returning from the help centre on the piggy banks screen.
+- Version 10.4.7 (build 1399): fixed a frozen button when returning from the help centre on the goals screen.
+- Version 11.0.0 (build 1400): fixed a frozen button when returning from the help centre on the help centre screen.
+- Version 11.0.1 (build 1401): fixed a crash when searching with accents.
+- Version 11.0.2 (build 1402): fixed a crash when searching with accents on the recurring items screen.
+- Version 11.0.3 (build 1403): fixed a crash when searching with accents on the budget screen.
+- Version 11.0.4 (build 1404): fixed a crash when searching with accents on the profile screen.
+- Version 11.0.5 (build 1405): fixed a misaligned icon when scrolling a long history.
+- Version 11.0.6 (build 1406): fixed a misaligned icon when scrolling a long history on the transfers screen.
+- Version 11.0.7 (build 1407): fixed a misaligned icon when scrolling a long history on the quiz screen.
+- Version 11.1.0 (build 1408): fixed a misaligned icon when scrolling a long history on the history screen.
+- Version 11.1.1 (build 1409): fixed a missing translation when searching with accents.
+- Version 11.1.2 (build 1410): fixed a missing translation when searching with accents on the tags screen.
+- Version 11.1.3 (build 1411): fixed a missing translation when searching with accents on the achievements screen.
+- Version 11.1.4 (build 1412): fixed a missing translation when searching with accents on the weekly plan screen.
+- Version 11.1.5 (build 1413): fixed a flicker when searching with accents.
+- Version 11.1.6 (build 1414): fixed a flicker when searching with accents on the family view screen.
+- Version 11.1.7 (build 1415): fixed a flicker when searching with accents on the debts screen.
+- Version 11.2.0 (build 1416): fixed a flicker when searching with accents on the categories screen.
+- Version 11.2.1 (build 1417): fixed a flicker when scrolling a long history.
+- Version 11.2.2 (build 1418): fixed a flicker when scrolling a long history on the challenges screen.
+- Version 11.2.3 (build 1419): fixed a flicker when scrolling a long history on the split bills screen.
+- Version 11.2.4 (build 1420): fixed a flicker when scrolling a long history on the home screen.
+- Version 11.2.5 (build 1421): fixed a blank chart when switching to dark theme.
+- Version 11.2.6 (build 1422): fixed a blank chart when switching to dark theme on the insights screen.
+- Version 11.2.7 (build 1423): fixed a blank chart when switching to dark theme on the accounts screen.
+- Version 11.3.0 (build 1424): fixed a blank chart when switching to dark theme on the learning path screen.
+- Version 11.3.1 (build 1425): fixed a blank chart when using a very large text size.
+- Version 11.3.2 (build 1426): fixed a blank chart when using a very large text size on the wallet screen.
+Version 4.0.0: the Plus plan price is now 129 MXN per month for every user.
+- Version 11.3.3 (build 1427): fixed a blank chart when using a very large text size on the receipts screen.
+- Version 11.3.4 (build 1428): fixed a blank chart when using a very large text size on the piggy banks screen.
+- Version 11.3.5 (build 1429): fixed a missing translation when sorting reports by name.
+- Version 11.3.6 (build 1430): fixed a missing translation when sorting reports by name on the help centre screen.
+- Version 11.3.7 (build 1431): fixed a missing translation when sorting reports by name on the export screen.
+- Version 11.4.0 (build 1432): fixed a missing translation when sorting reports by name on the recurring items screen.
+- Version 11.4.1 (build 1433): fixed a misaligned icon when opening the app after an update.
+- Version 11.4.2 (build 1434): fixed a misaligned icon when opening the app after an update on the profile screen.
+- Version 11.4.3 (build 1435): fixed a misaligned icon when opening the app after an update on the tips screen.
+- Version 11.4.4 (build 1436): fixed a misaligned icon when opening the app after an update on the transfers screen.
+- Version 11.4.5 (build 1437): fixed a wrong label when searching with accents.
+- Version 11.4.6 (build 1438): fixed a wrong label when searching with accents on the history screen.
+- Version 11.4.7 (build 1439): fixed a wrong label when searching with accents on the calendar screen.
+- Version 12.0.0 (build 1440): fixed a wrong label when searching with accents on the tags screen.
+- Version 12.0.1 (build 1441): fixed a duplicated row when deleting the last tag.
+- Version 12.0.2 (build 1442): fixed a duplicated row when deleting the last tag on the weekly plan screen.
+- Version 12.0.3 (build 1443): fixed a duplicated row when deleting the last tag on the notifications screen.
+- Version 12.0.4 (build 1444): fixed a duplicated row when deleting the last tag on the family view screen.
+- Version 12.0.5 (build 1445): fixed a frozen button when deleting the last tag.
+- Version 12.0.6 (build 1446): fixed a frozen button when deleting the last tag on the categories screen.
+- Version 12.0.7 (build 1447): fixed a frozen button when deleting the last tag on the settings screen.
+- Version 12.1.0 (build 1448): fixed a frozen button when deleting the last tag on the challenges screen.
+- Version 12.1.1 (build 1449): fixed a blank chart when renaming a category with an emoji.
+- Version 12.1.2 (build 1450): fixed a blank chart when renaming a category with an emoji on the home screen.
+- Version 12.1.3 (build 1451): fixed a blank chart when renaming a category with an emoji on the search screen.
+- Version 12.1.4 (build 1452): fixed a blank chart when renaming a category with an emoji on the insights screen.
+- Version 12.1.5 (build 1453): fixed a slow screen when searching with accents.
+- Version 12.1.6 (build 1454): fixed a slow screen when searching with accents on the learning path screen.
+- Version 12.1.7 (build 1455): fixed a slow screen when searching with accents on the reports screen.
+- Version 12.2.0 (build 1456): fixed a slow screen when searching with accents on the wallet screen.
+- Version 12.2.1 (build 1457): fixed a slow screen when returning from the help centre.
+- Version 12.2.2 (build 1458): fixed a slow screen when returning from the help centre on the piggy banks screen.
+- Version 12.2.3 (build 1459): fixed a slow screen when returning from the help centre on the goals screen.
+- Version 12.2.4 (build 1460): fixed a slow screen when returning from the help centre on the help centre screen.
+- Version 12.2.5 (build 1461): fixed a crash when opening a shared goal.
+- Version 12.2.6 (build 1462): fixed a crash when opening a shared goal on the recurring items screen.
+- Version 12.2.7 (build 1463): fixed a crash when opening a shared goal on the budget screen.
+- Version 12.3.0 (build 1464): fixed a crash when opening a shared goal on the profile screen.
+- Version 12.3.1 (build 1465): fixed a missing translation when rotating the phone on the goals screen.
+- Version 12.3.2 (build 1466): fixed a missing translation when rotating the phone on the goals screen on the transfers screen.
+- Version 12.3.3 (build 1467): fixed a missing translation when rotating the phone on the goals screen on the quiz screen.
+- Version 12.3.4 (build 1468): fixed a missing translation when rotating the phone on the goals screen on the history screen.
+- Version 12.3.5 (build 1469): fixed a crash when rotating the phone on the goals screen.
+- Version 12.3.6 (build 1470): fixed a crash when rotating the phone on the goals screen on the tags screen.
+- Version 12.3.7 (build 1471): fixed a crash when rotating the phone on the goals screen on the achievements screen.
+- Version 12.4.0 (build 1472): fixed a crash when rotating the phone on the goals screen on the weekly plan screen.
+- Version 12.4.1 (build 1473): fixed a blank chart when sorting reports by name.
+- Version 12.4.2 (build 1474): fixed a blank chart when sorting reports by name on the family view screen.
+- Version 12.4.3 (build 1475): fixed a blank chart when sorting reports by name on the debts screen.
+- Version 12.4.4 (build 1476): fixed a blank chart when sorting reports by name on the categories screen.
+- Version 12.4.5 (build 1477): fixed a misaligned icon when renaming a category with an emoji.
+- Version 12.4.6 (build 1478): fixed a misaligned icon when renaming a category with an emoji on the challenges screen.
+- Version 12.4.7 (build 1479): fixed a misaligned icon when renaming a category with an emoji on the split bills screen.
+- Version 13.0.0 (build 1480): fixed a misaligned icon when renaming a category with an emoji on the home screen.
+- Version 13.0.1 (build 1481): fixed a cut-off title when renaming a category with an emoji.
+- Version 13.0.2 (build 1482): fixed a cut-off title when renaming a category with an emoji on the insights screen.
+- Version 13.0.3 (build 1483): fixed a cut-off title when renaming a category with an emoji on the accounts screen.
+- Version 13.0.4 (build 1484): fixed a cut-off title when renaming a category with an emoji on the learning path screen.
+- Version 13.0.5 (build 1485): fixed a duplicated row when closing a dialog with the back gesture.
+- Version 13.0.6 (build 1486): fixed a duplicated row when closing a dialog with the back gesture on the wallet screen.
+- Version 13.0.7 (build 1487): fixed a duplicated row when closing a dialog with the back gesture on the receipts screen.
+- Version 13.1.0 (build 1488): fixed a duplicated row when closing a dialog with the back gesture on the piggy banks screen.
+- Version 13.1.1 (build 1489): fixed a misaligned icon when closing a dialog with the back gesture.
+- Version 13.1.2 (build 1490): fixed a misaligned icon when closing a dialog with the back gesture on the help centre screen.
+- Version 13.1.3 (build 1491): fixed a misaligned icon when closing a dialog with the back gesture on the export screen.
+- Version 13.1.4 (build 1492): fixed a misaligned icon when closing a dialog with the back gesture on the recurring items screen.
+- Version 13.1.5 (build 1493): fixed a missing translation when scrolling a long history.
+- Version 13.1.6 (build 1494): fixed a missing translation when scrolling a long history on the profile screen.
+- Version 13.1.7 (build 1495): fixed a missing translation when scrolling a long history on the tips screen.
+- Version 13.2.0 (build 1496): fixed a missing translation when scrolling a long history on the transfers screen.
+- Version 13.2.1 (build 1497): fixed a frozen button when changing the week start day.
+- Version 13.2.2 (build 1498): fixed a frozen button when changing the week start day on the history screen.
+- Version 13.2.3 (build 1499): fixed a frozen button when changing the week start day on the calendar screen.
+- Version 13.2.4 (build 1500): fixed a frozen button when changing the week start day on the tags screen.
+- Version 13.2.5 (build 1501): fixed a flicker when rotating the phone on the goals screen.
+- Version 13.2.6 (build 1502): fixed a flicker when rotating the phone on the goals screen on the weekly plan screen.
+- Version 13.2.7 (build 1503): fixed a flicker when rotating the phone on the goals screen on the notifications screen.
+- Version 13.3.0 (build 1504): fixed a flicker when rotating the phone on the goals screen on the family view screen.
+- Version 13.3.1 (build 1505): fixed a frozen button when closing a dialog with the back gesture.
+- Version 13.3.2 (build 1506): fixed a frozen button when closing a dialog with the back gesture on the categories screen.
+- Version 13.3.3 (build 1507): fixed a frozen button when closing a dialog with the back gesture on the settings screen.
+- Version 13.3.4 (build 1508): fixed a frozen button when closing a dialog with the back gesture on the challenges screen.
+- Version 13.3.5 (build 1509): fixed a slow screen when opening a shared goal.
+- Version 13.3.6 (build 1510): fixed a slow screen when opening a shared goal on the home screen.
+- Version 13.3.7 (build 1511): fixed a slow screen when opening a shared goal on the search screen.
+- Version 13.4.0 (build 1512): fixed a slow screen when opening a shared goal on the insights screen.
+- Version 13.4.1 (build 1513): fixed a duplicated row when scrolling a long history.
+- Version 13.4.2 (build 1514): fixed a duplicated row when scrolling a long history on the learning path screen.
+- Version 13.4.3 (build 1515): fixed a duplicated row when scrolling a long history on the reports screen.
+- Version 13.4.4 (build 1516): fixed a duplicated row when scrolling a long history on the wallet screen.
+- Version 13.4.5 (build 1517): fixed a slow screen when deleting the last tag.
+- Version 13.4.6 (build 1518): fixed a slow screen when deleting the last tag on the piggy banks screen.
+- Version 13.4.7 (build 1519): fixed a slow screen when deleting the last tag on the goals screen.
+- Version 14.0.0 (build 1520): fixed a slow screen when deleting the last tag on the help centre screen.

@@ -1,0 +1,18 @@
+{
+ "registro": "t13-salud-2",
+ "fijado": "2026-12-14",
+ "decision": "the coordinator, T13-2: the per-Min price check stays as it is (any drop of combined intention at -10 % is a violation) and shows red honestly, with a plain-English note. An aggregate check may be added as a second, separate check.",
+ "checks": {
+  "price_never_lowers": "Unchanged. Formula intention at -10 % for every Min, and Snap re-asked with the -10 % profile for the first 100 Mins (counted in the cap). Any drop of the combined intention sigma(logit(formula) + 2 logit(Snap)) is a violation. not_run when the proposal asks for no money.",
+  "price_mean_not_lower": {
+   "new": true,
+   "what": "On the same 100 re-asked Mins, the mean change of combined intention from the full price to -10 %.",
+   "fails_when": "The paired bootstrap 95 % interval of the mean change lies entirely below 0 (the group intention falls significantly when the price falls).",
+   "bootstrap": 2000,
+   "seed_label": "t13-price-mean|<run id>",
+   "not_run": "When the proposal asks for no money, or the Snap part was not re-asked (formula mode or --no-health).",
+   "where": "health.json -> checks.price_mean_not_lower and the run summary; not in bundle.json health_checks, whose three keys are fixed by the T05 contract."
+  }
+ },
+ "set_before_results": "Written before any run was rebuilt with this check."
+}

@@ -1,0 +1,121 @@
+> **Plan B híbrido (GH):** la puerta de la fase 3 pasó con plan B híbrido. La fórmula decide cómo responde cada Min a un cambio; Snap pone su nivel de base y la reacción visible.
+
+# Tablas de la fase 4 · voz y panel
+
+Generado por `node mins/scripts/voz/voces.mjs` desde lo guardado en `mins/raw/`.
+
+## 1. Voz fiel (N7) e inválidas
+
+- Mins que publican (100 × 7 mensajes): 227
+- Voz válida al primer intento: 210; tras un reintento: 15; inválidas: 2 (0.881 %, meta ≤ 2 %)
+- N7, el tema de Snap coincide con el decidido: **0.996** (225 de 226; meta ≥ 0.85). Se cuenta la voz final (primer intento o reintento).
+
+## 2. Variedad del texto (como M3)
+
+- {"textos":225,"distintos":1,"inicios_distintos":0.822,"jaccard_medio":0.035}
+
+## 3. Panel (12 Mins por mensaje, Savant con contexto largo)
+
+| Mensaje | Respondidos | No encaja | Desacuerdo | Variables que contradicen |
+|---|---:|---:|---:|---|
+| m1_hb17 | 12/12 | 1 | 0.083 | a compartir |
+| m2_anuncioA | 12/12 | 0 | 0 |  |
+| m3_a22 | 12/12 | 1 | 0.083 | generosidad |
+| p_ahorra_tiempo | 12/12 | 0 | 0 |  |
+| p_sin_esfuerzo | 12/12 | 0 | 0 |  |
+| p_ingreso_extra | 12/12 | 0 | 0 |  |
+| p_curso_largo | 12/12 | 0 | 0 |  |
+
+Desacuerdo total del panel: **0.024**.
+
+## 4. Diez ejemplos: ficha, decisión y frase
+
+**m1_hb17 · share**
+```
+min_id: MIN-0419-01949. Edad 46, empleo, 2 a cargo. Intereses: aprendizaje, viajes.
+Recursos: tiempo 0.19, dinero 0.75, energía 0.46. Escepticismo 0.26.
+Gancho: dinero (gana 0.17). Freno: energia (le cuesta energia 0.33).
+REACCIÓN DECIDIDA: share. TEMA: a_favor (Está a favor, le interesa o lo recomienda).
+```
+> Me interesa aprender educación financiera con ejemplos prácticos; esto del presupuesto de ejemplo lo comparto con mi gente.
+
+**m1_hb17 · comment_critique**
+```
+min_id: MIN-0419-03183. Edad 49, empleo, 3 a cargo. Intereses: hábitos, ahorro.
+Recursos: tiempo 0.07, dinero 0.78, energía 0.58. Escepticismo 0.93.
+Gancho: dinero (gana 0.24). Freno: riesgo (le cuesta riesgo 0.14).
+REACCIÓN DECIDIDA: comment_critique. TEMA: desconfianza (Desconfía, le parece riesgoso o no le cree).
+```
+> Meter mis gastos en una app me parece riesgoso; un presupuesto de ejemplo no me dice qué hacen con los datos.
+
+**m1_hb17 · comment_support**
+```
+min_id: MIN-0419-00072. Edad 31, hogar, 0 a cargo. Intereses: aprendizaje, hábitos.
+Recursos: tiempo 0.43, dinero 0.41, energía 0.85. Escepticismo 0.02.
+Gancho: dinero (gana 0.45). Freno: dinero (pide 149 MXN y tiene 669 disponibles).
+REACCIÓN DECIDIDA: comment_support. TEMA: a_favor (Está a favor, le interesa o lo recomienda).
+```
+> Qué buena idea probar el presupuesto de ejemplo antes de decidir; justo ando queriendo ordenar mis gastos.
+
+**m2_anuncioA · share**
+```
+min_id: MIN-0419-01949. Edad 46, empleo, 2 a cargo. Intereses: aprendizaje, viajes.
+Recursos: tiempo 0.19, dinero 0.75, energía 0.46. Escepticismo 0.26.
+Gancho: dinero (gana 0.17). Freno: energia (le cuesta energia 0.33).
+REACCIÓN DECIDIDA: share. TEMA: a_favor (Está a favor, le interesa o lo recomienda).
+```
+> Se me hace muy útil para aprender a organizarme; lo comparto con quienes andan en las mismas.
+
+**m2_anuncioA · comment_critique**
+```
+min_id: MIN-0419-03183. Edad 49, empleo, 3 a cargo. Intereses: hábitos, ahorro.
+Recursos: tiempo 0.07, dinero 0.78, energía 0.58. Escepticismo 0.93.
+Gancho: dinero (gana 0.24). Freno: riesgo (le cuesta riesgo 0.14).
+REACCIÓN DECIDIDA: comment_critique. TEMA: desconfianza (Desconfía, le parece riesgoso o no le cree).
+```
+> Desconfío de eso de «ahorro garantizado»: antes de dar mis gastos quiero saber quién está detrás de Bolsillo.
+
+**m3_a22 · comment_critique**
+```
+min_id: MIN-0419-03183. Edad 49, empleo, 3 a cargo. Intereses: hábitos, ahorro.
+Recursos: tiempo 0.07, dinero 0.78, energía 0.58. Escepticismo 0.93.
+Gancho: dinero (gana 0.24). Freno: riesgo (le cuesta riesgo 0.14).
+REACCIÓN DECIDIDA: comment_critique. TEMA: desconfianza (Desconfía, le parece riesgoso o no le cree).
+```
+> Me da desconfianza dar mis gastos a una app; no sé si mis datos quedan seguros.
+
+**p_ahorra_tiempo · comment_critique**
+```
+min_id: MIN-0419-00383. Edad 37, empleo, 2 a cargo. Intereses: viajes, hábitos.
+Recursos: tiempo 0.23, dinero 0.25, energía 0.72. Escepticismo 0.51.
+Gancho: tiempo (gana 0.48). Freno: dinero (pide 399 MXN y tiene 382 disponibles).
+REACCIÓN DECIDIDA: comment_critique. TEMA: precio (Le parece caro o no le alcanza el dinero).
+```
+> Se me hace caro: 399 al mes y apenas me quedan 382, no me alcanza.
+
+**p_sin_esfuerzo · comment_critique**
+```
+min_id: MIN-0419-02795. Edad 57, sin_empleo, 1 a cargo. Intereses: ahorro, aprendizaje.
+Recursos: tiempo 0.68, dinero 0.10, energía 0.45. Escepticismo 0.41.
+Gancho: energia (gana 0.53). Freno: dinero (pide 249 MXN y tiene 222 disponibles).
+REACCIÓN DECIDIDA: comment_critique. TEMA: precio (Le parece caro o no le alcanza el dinero).
+```
+> Por 249 pesos al mes no me alcanza; con lo que tengo ahorita no cubro ese gasto.
+
+**p_ingreso_extra · comment_critique**
+```
+min_id: MIN-0419-00261. Edad 42, hogar, 1 a cargo. Intereses: ahorro, hábitos.
+Recursos: tiempo 0.28, dinero 0.60, energía 0.63. Escepticismo 0.92.
+Gancho: dinero (gana 0.20). Freno: tiempo (le cuesta tiempo 0.45).
+REACCIÓN DECIDIDA: comment_critique. TEMA: tiempo (No tiene tiempo o le pide demasiado tiempo).
+```
+> Con mi hijo y la casa, la verdad no tengo tiempo libre. ¿De dónde saco esas seis horas?
+
+**p_curso_largo · comment_critique**
+```
+min_id: MIN-0419-00383. Edad 37, empleo, 2 a cargo. Intereses: viajes, hábitos.
+Recursos: tiempo 0.23, dinero 0.25, energía 0.72. Escepticismo 0.51.
+Gancho: estatus (gana 0.25). Freno: dinero (pide 1500 MXN y tiene 382 disponibles).
+REACCIÓN DECIDIDA: comment_critique. TEMA: precio (Le parece caro o no le alcanza el dinero).
+```
+> Con 1,500 pesos me quedo corta; apenas tengo 382 disponibles este mes, no me alcanza.

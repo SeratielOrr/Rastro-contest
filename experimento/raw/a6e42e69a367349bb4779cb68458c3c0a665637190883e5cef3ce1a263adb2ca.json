@@ -1,0 +1,87 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "a6e42e69a367349bb4779cb68458c3c0a665637190883e5cef3ce1a263adb2ca",
+ "condicion": "A",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "MIN-0419-05826",
+ "ids": [
+  "MIN-0419-05826"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "941a1a8a0c30329712aa082d50cebd2d02e3fbe189a3e598063215a630964a5f",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:31.313Z",
+   "segundos": 4.38,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 364,
+    "total_tokens": 1056,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 258
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 692,
+  "completion_tokens": 364,
+  "total_tokens": 1056,
+  "reasoning_tokens": 258,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [],
+ "faltantes": [
+  "MIN-0419-05826"
+ ],
+ "invalidos": [
+  {
+   "min_id": "MIN-0419-05826",
+   "error": "reason"
+  }
+ ],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [{\"min_id\": \"MIN-0419-05826\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.32, \"reason\": \"Le interesa el ahorro y la curiosidad es alta, pero su fuerte escepticismo y sensibilidad al precio (149 MXN frente a 566 disponibles) lo frenan; coincide con la duda del contacto.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5helq_qyv1uw",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 692,
+  "completion_tokens": 364,
+  "total_tokens": 1056,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 258
+  }
+ }
+}

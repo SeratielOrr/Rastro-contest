@@ -1,0 +1,62 @@
+diff --git a/rastro-app/src/server/http.ts b/rastro-app/src/server/http.ts
+index b41eaddb..ce2dc018 100644
+--- a/rastro-app/src/server/http.ts
++++ b/rastro-app/src/server/http.ts
+@@ -155,6 +155,11 @@ async function handle(root: string, req: IncomingMessage, res: ServerResponse) {
+ 		path,
+ 	);
+ 	const methods = post ? ["POST"] : ["GET", "HEAD"];
++	// Las rutas del cargador (T09: /api/intake/*, /api/model*) validan su propio método.
++	if (!post && path.startsWith("/api/") && req.method === "POST") {
++		const own = await findRoute(path, "POST");
++		if (own) return own.handle({ req, res, path, query: new URLSearchParams(req.url?.split("?", 2)[1] ?? ""), root });
++	}
+ 	if (!methods.includes(req.method ?? "")) {
+ 		res.setHeader("Allow", methods.join(", "));
+ 		return json(res, { error: "Método no permitido." }, 405);
+diff --git a/rastro-app/src/server/routes/project-api.ts b/rastro-app/src/server/routes/project-api.ts
+new file mode 100644
+index 00000000..14d5b691
+--- /dev/null
++++ b/rastro-app/src/server/routes/project-api.ts
+@@ -0,0 +1,22 @@
++// T09 en el cargador de T05: /api/intake/* y /api/model* con el mismo manejador que projectRoom.
++// La página /project la sirve pages.ts (barra común); este módulo no la reclama.
++import type { IncomingMessage, ServerResponse } from "node:http";
++import { projectRoom } from "./intake.ts";
++
++let room: ReturnType<typeof projectRoom> | undefined;
++let rootOf = "";
++
++export function match(path: string, _method: string) {
++	return path.startsWith("/api/intake/") || path === "/api/model" || path.startsWith("/api/model/");
++}
++
++export async function handle({ req, res, root }: { req: IncomingMessage; res: ServerResponse; root: string }) {
++	if (!room || rootOf !== root) {
++		room = projectRoom({ root });
++		rootOf = root;
++	}
++	if (!(await room(req, res))) {
++		res.writeHead(404, { "Content-Type": "application/json; charset=utf-8" });
++		res.end(JSON.stringify({ error: "Not found." }));
++	}
++}
+\ No newline at end of file
+diff --git a/rastro-app/web/views/project.js b/rastro-app/web/views/project.js
+index d0d590af..1f337dad 100644
+--- a/rastro-app/web/views/project.js
++++ b/rastro-app/web/views/project.js
+@@ -133,6 +133,12 @@ const room =
+ 		: document.getElementById("project-room");
+ if (room) start(room);
+ 
++// Shell loader (web/shell.js): /project inside the common bar.
++export function mount(root) {
++	root.classList.add("pj");
++	start(root);
++}
++
+ function start(root) {
+ 	let load = null,
+ 		proposal = null,

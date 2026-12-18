@@ -1,0 +1,115 @@
+{
+ "archivos_cache": 107447,
+ "por_etapa": {
+  "10k-P4": {
+   "llamadas": 19607,
+   "ok": 19607,
+   "tokens_entrada_media": 891,
+   "tokens_salida_media": 0,
+   "tokens_entrada": 17468711,
+   "tokens_salida": 0,
+   "latencia_mediana_ms": 924,
+   "latencia_p90_ms": 1608,
+   "kb_por_archivo": 4,
+   "cuentas": {
+    "SubQ 2": 9875,
+    "SubQ 3": 9732
+   }
+  },
+  "10k-critica": {
+   "llamadas": 20000,
+   "ok": 20000,
+   "tokens_entrada_media": 1242,
+   "tokens_salida_media": 0,
+   "tokens_entrada": 24840110,
+   "tokens_salida": 0,
+   "latencia_mediana_ms": 929,
+   "latencia_p90_ms": 1613,
+   "kb_por_archivo": 5.8,
+   "cuentas": {
+    "SubQ 2": 9961,
+    "SubQ 3": 10039
+   }
+  },
+  "10k-P3": {
+   "llamadas": 19606,
+   "ok": 19606,
+   "tokens_entrada_media": 873,
+   "tokens_salida_media": 0,
+   "tokens_entrada": 17114946,
+   "tokens_salida": 0,
+   "latencia_mediana_ms": 922,
+   "latencia_p90_ms": 1608,
+   "kb_por_archivo": 3.9,
+   "cuentas": {
+    "SubQ 3": 9838,
+    "SubQ 2": 9768
+   }
+  },
+  "informe-C2": {
+   "llamadas": 2,
+   "ok": 2,
+   "tokens_entrada_media": 2479,
+   "tokens_salida_media": 7742,
+   "tokens_entrada": 4957,
+   "tokens_salida": 15484,
+   "latencia_mediana_ms": 245433,
+   "latencia_p90_ms": 245433,
+   "kb_por_archivo": 16.9,
+   "cuentas": {
+    "SubQ 3": 2
+   }
+  },
+  "informe-C1": {
+   "llamadas": 1,
+   "ok": 1,
+   "tokens_entrada_media": 42204,
+   "tokens_salida_media": 11678,
+   "tokens_entrada": 42204,
+   "tokens_salida": 11678,
+   "latencia_mediana_ms": 217154,
+   "latencia_p90_ms": 217154,
+   "kb_por_archivo": 120,
+   "cuentas": {
+    "SubQ 3": 1
+   }
+  },
+  "informe-L": {
+   "llamadas": 1,
+   "ok": 1,
+   "tokens_entrada_media": 1031333,
+   "tokens_salida_media": 7341,
+   "tokens_entrada": 1031333,
+   "tokens_salida": 7341,
+   "latencia_mediana_ms": 91392,
+   "latencia_p90_ms": 91392,
+   "kb_por_archivo": 2687.5,
+   "cuentas": {
+    "SubQ 3": 1
+   }
+  }
+ },
+ "ritmo": {
+  "10k-P4": {
+   "llamadas": 19607,
+   "minutos_activos": 121,
+   "por_minuto_activo": 162,
+   "mejor_minuto": 178,
+   "p50_minuto": 165
+  },
+  "10k-critica": {
+   "llamadas": 20000,
+   "minutos_activos": 121,
+   "por_minuto_activo": 165,
+   "mejor_minuto": 180,
+   "p50_minuto": 168
+  },
+  "10k-P3": {
+   "llamadas": 19606,
+   "minutos_activos": 121,
+   "por_minuto_activo": 162,
+   "mejor_minuto": 178,
+   "p50_minuto": 165
+  }
+ }
+}

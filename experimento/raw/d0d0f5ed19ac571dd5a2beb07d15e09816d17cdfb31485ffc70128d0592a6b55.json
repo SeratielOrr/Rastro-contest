@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "d0d0f5ed19ac571dd5a2beb07d15e09816d17cdfb31485ffc70128d0592a6b55",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m2_anuncioA",
+ "corrida": 3,
+ "llamada": "g01",
+ "ids": [
+  "MIN-0419-04676",
+  "MIN-0419-09209",
+  "MIN-0419-05902",
+  "MIN-0419-00995",
+  "MIN-0419-02786",
+  "MIN-0419-01331",
+  "MIN-0419-03522",
+  "MIN-0419-04627",
+  "MIN-0419-03696",
+  "MIN-0419-04740"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "2d027f468b104bdddce92e17dc24999355fc4aa7f0b05cdd3814759588fc0873",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:54.789Z",
+   "segundos": 22.958,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235300,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2508,
+    "completion_tokens": 1878,
+    "total_tokens": 4386,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1204
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2508,
+  "completion_tokens": 1878,
+  "total_tokens": 4386,
+  "reasoning_tokens": 1204,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le llama la curiosidad, pero el anuncio no da detalles ni precios; prefiere comprobar antes de moverse."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Revisa qué aporta la herramienta y el precio le pesa; «ahorro garantizado» suena a promesa vacía."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Muy escéptico ante la promesa de ahorro garantizado y con poco dinero disponible para 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "El tema le encaja, pero el mensaje es tan genérico que no lo mueve a actuar; necesita un ejemplo concreto."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Alta afinidad, poco escepticismo y ganas de mostrar a otros que controla sus gastos lo llevan a compartirlo."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curiosidad casi nula: pasa de largo el anuncio sin detenerse a leerlo."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Escéptico por naturaleza: cuestiona el «ahorro garantizado» y pide explicación breve antes de creer."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Cautelosa y con poco margen de gasto; lee el anuncio pero no da el paso sin más contexto."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Le atraen los ejemplos concretos y duda poco; probaría el presupuesto de muestra antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Curiosa pero exigente con los detalles; la promesa de ahorro garantizado le genera desconfianza."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-04676\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le llama la curiosidad, pero el anuncio no da detalles ni precios; prefiere comprobar antes de moverse.\"},{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Revisa qué aporta la herramienta y el precio le pesa; «ahorro garantizado» suena a promesa vacía.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Muy escéptico ante la promesa de ahorro garantizado y con poco dinero disponible para 149 MXN.\"},{\"min_id\":\"MIN-0419-00995\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"El tema le encaja, pero el mensaje es tan genérico que no lo mueve a actuar; necesita un ejemplo concreto.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Alta afinidad, poco escepticismo y ganas de mostrar a otros que controla sus gastos lo llevan a compartirlo.\"},{\"min_id\":\"MIN-0419-01331\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curiosidad casi nula: pasa de largo el anuncio sin detenerse a leerlo.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Escéptico por naturaleza: cuestiona el «ahorro garantizado» y pide explicación breve antes de creer.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Cautelosa y con poco margen de gasto; lee el anuncio pero no da el paso sin más contexto.\"},{\"min_id\":\"MIN-0419-03696\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.65,\"reason\":\"Le atraen los ejemplos concretos y duda poco; probaría el presupuesto de muestra antes de pagar.\"},{\"min_id\":\"MIN-0419-04740\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Curiosa pero exigente con los detalles; la promesa de ahorro garantizado le genera desconfianza.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5jlco_lo1uwx",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2508,
+  "completion_tokens": 1878,
+  "total_tokens": 4386,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1204
+  }
+ }
+}

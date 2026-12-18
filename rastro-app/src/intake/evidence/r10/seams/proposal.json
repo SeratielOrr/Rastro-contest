@@ -1,0 +1,582 @@
+{
+ "version": "proposal-1",
+ "project": {
+  "id": "r10-seams",
+  "files": [
+   {
+    "name": "changelog.md",
+    "lines": 522,
+    "bytes": 54000,
+    "sha256": "4ab5e9fdd3a8ce74eda1129a140daba6f7a8e71ef53732dda5d7fd9cf9c5ef62"
+   },
+   {
+    "name": "faq.md",
+    "lines": 993,
+    "bytes": 208346,
+    "sha256": "24d71200880727e1cfd8cea97ebc6803450f36a8ca31754d6cbb560a05e63da1"
+   },
+   {
+    "name": "landing.md",
+    "lines": 242,
+    "bytes": 29381,
+    "sha256": "f6e405cc262dfb12572ee1bf0e3ae89d14987ac679443829f390ee8dda7feb3c"
+   },
+   {
+    "name": "onboarding.md",
+    "lines": 223,
+    "bytes": 34608,
+    "sha256": "7f03d5dc054cd0b0019af5e19ae764246854e7f2e2498190e01eac8e3503ae4e"
+   },
+   {
+    "name": "prd.md",
+    "lines": 1588,
+    "bytes": 298662,
+    "sha256": "756b69712db03ec470f0c4c970cb4b17493d9df6e38080edbaac382a73d21726"
+   },
+   {
+    "name": "pricing.md",
+    "lines": 227,
+    "bytes": 16970,
+    "sha256": "04a3a9b3fd9939ba1ccc95d6d257ed9c77485e329f070c12e2be7913f044c0fe"
+   },
+   {
+    "name": "support-macros.md",
+    "lines": 601,
+    "bytes": 138180,
+    "sha256": "ae7a4b095222c80a34526d34853206970777130aa9c8eaeeee7812f40d8b00ad"
+   },
+   {
+    "name": "terms.md",
+    "lines": 439,
+    "bytes": 111722,
+    "sha256": "76cb2e072567a6996a5b6fb78ebfc586e8766486fd1a9fa476a0008518980270"
+   }
+  ],
+  "skipped": [],
+  "tokens_estimate": 255310
+ },
+ "reader": {
+  "endpoint": "https://api.subq.ai/v1",
+  "request_hash": "ddaaf16572764c4ea8441207020d58757852c9bb7e6decb03827c2d86c9b421e",
+  "response_hash": "e823a475b92e467ba9723dbd1ee52fa8d5f416fcb4219020725f6bcf5463c9c1",
+  "usage": {
+   "input": 229227,
+   "output": 6647
+  },
+  "invalid": null,
+  "mode": "replay",
+  "model": "subq-savant-1.4",
+  "read": "full",
+  "left_out": [],
+  "thin": false
+ },
+ "card": {
+  "name": {
+   "text": "Bolsillo",
+   "evidence": {
+    "file": "landing.md",
+    "line": 2,
+    "quote": "# Bolsillo · landing"
+   }
+  },
+  "promise": {
+   "text": "Plain words, large numbers and one clear action on every screen.",
+   "evidence": {
+    "file": "landing.md",
+    "line": 184,
+    "quote": "The home screen is designed with plain words, large numbers and one clear action."
+   }
+  },
+  "price": {
+   "text": "Two plans, Basic and Plus, gated feature by feature; no amount or currency is given anywhere in the project.",
+   "amount": null,
+   "currency": "",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 5,
+    "quote": "Bolsillo has two plans: Basic and Plus."
+   }
+  },
+  "asks": {
+   "money": {
+    "text": "A paid plan, Basic or Plus (no amount is stated).",
+    "evidence": {
+     "file": "pricing.md",
+     "line": 5,
+     "quote": "Bolsillo has two plans: Basic and Plus."
+    }
+   },
+   "time": {
+    "text": "Going through a 220-screen onboarding, one screen per feature area.",
+    "evidence": {
+     "file": "onboarding.md",
+     "line": 223,
+     "quote": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+    }
+   },
+   "data": {
+    "text": "Names, notes, colours, receipt photos and shared/family data entered into the app.",
+    "evidence": {
+     "file": "terms.md",
+     "line": 6,
+     "quote": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+    }
+   },
+   "risk": {
+    "text": "Device limits and content-responsibility rules that can lock or bind the account.",
+    "evidence": {
+     "file": "support-macros.md",
+     "line": 182,
+     "quote": "Each account works on a single device only."
+    }
+   }
+  },
+  "audience": [
+   {
+    "text": "People tracking everyday money on a phone, including families sharing goals and splitting bills.",
+    "evidence": null
+   }
+  ],
+  "channels": [
+   {
+    "text": "Not stated in the project; would likely be app stores, word of mouth and family sharing.",
+    "evidence": null
+   }
+  ],
+  "messages": {
+   "A": {
+    "text": "Let's set up your piggy banks.",
+    "evidence": {
+     "file": "onboarding.md",
+     "line": 12,
+     "quote": "\"Let's set up your piggy banks.\""
+    }
+   },
+   "B": {
+    "text": "Meet the split bills.",
+    "evidence": {
+     "file": "onboarding.md",
+     "line": 7,
+     "quote": "\"Meet the split bills.\""
+    }
+   }
+  }
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "claim": "There are two plans, Basic and Plus.",
+   "file": "pricing.md",
+   "line": 5,
+   "quote": "Bolsillo has two plans: Basic and Plus."
+  },
+  {
+   "id": "c02",
+   "claim": "Export to PDF on the home screen is a Plus feature.",
+   "file": "pricing.md",
+   "line": 7,
+   "quote": "| home · export to PDF | Basic: no | Plus: yes | Feature note F-001 |"
+  },
+  {
+   "id": "c03",
+   "claim": "Payments are accepted only by card.",
+   "file": "pricing.md",
+   "line": 93,
+   "quote": "Payments are accepted only by card."
+  },
+  {
+   "id": "c04",
+   "claim": "Cash payment at OXXO is possible.",
+   "file": "faq.md",
+   "line": 696,
+   "quote": "You can pay in cash at any OXXO store."
+  },
+  {
+   "id": "c05",
+   "claim": "One account can be used on up to 3 devices.",
+   "file": "prd.md",
+   "line": 796,
+   "quote": "One account can be used on up to 3 devices at the same time."
+  },
+  {
+   "id": "c06",
+   "claim": "Each account works on a single device only.",
+   "file": "support-macros.md",
+   "line": 182,
+   "quote": "Each account works on a single device only."
+  },
+  {
+   "id": "c07",
+   "claim": "Daily reminders are on by default for new users.",
+   "file": "prd.md",
+   "line": 320,
+   "quote": "Daily reminders are on by default for every new user."
+  },
+  {
+   "id": "c08",
+   "claim": "Reminders are off by default.",
+   "file": "onboarding.md",
+   "line": 135,
+   "quote": "Reminders are off by default."
+  },
+  {
+   "id": "c09",
+   "claim": "Edits are saved on the phone immediately and can be undone.",
+   "file": "faq.md",
+   "line": 6,
+   "quote": "The change is saved on your phone right away and you can undo it from the same menu."
+  },
+  {
+   "id": "c10",
+   "claim": "Content is provided for learning purposes.",
+   "file": "terms.md",
+   "line": 6,
+   "quote": "Content on the piggy banks screen about a piggy bank is provided for learning purposes."
+  },
+  {
+   "id": "c11",
+   "claim": "The user is responsible for the content they enter.",
+   "file": "terms.md",
+   "line": 6,
+   "quote": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+  },
+  {
+   "id": "c12",
+   "claim": "Interactive elements meet a 48 by 48 dp touch target.",
+   "file": "prd.md",
+   "line": 7,
+   "quote": "On the tags screen, the date picker has a 48 by 48 dp touch target."
+  },
+  {
+   "id": "c13",
+   "claim": "Some elements keep a contrast ratio that passes WCAG AA.",
+   "file": "prd.md",
+   "line": 43,
+   "quote": "On the goals screen, the secondary button uses the brand colour and keeps a contrast ratio that passes WCAG AA."
+  },
+  {
+   "id": "c14",
+   "claim": "Screens are designed with plain words, large numbers and one clear action.",
+   "file": "landing.md",
+   "line": 184,
+   "quote": "The home screen is designed with plain words, large numbers and one clear action."
+  },
+  {
+   "id": "c15",
+   "claim": "The app is at version 14.0.0 (build 1520).",
+   "file": "changelog.md",
+   "line": 522,
+   "quote": "Version 14.0.0 (build 1520): fixed a blank chart when changing the week start day on the help centre screen."
+  },
+  {
+   "id": "c16",
+   "claim": "Onboarding runs to 220 screens.",
+   "file": "onboarding.md",
+   "line": 223,
+   "quote": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+  }
+ ],
+ "contradictions": [
+  {
+   "id": "x01",
+   "a": {
+    "file": "prd.md",
+    "line": 796,
+    "quote": "One account can be used on up to 3 devices at the same time."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 182,
+    "quote": "Each account works on a single device only."
+   },
+   "why": "The same account is described as usable on three devices and on exactly one; a person cannot both share an account across phones and be limited to one."
+  },
+  {
+   "id": "x02",
+   "a": {
+    "file": "pricing.md",
+    "line": 93,
+    "quote": "Payments are accepted only by card."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 696,
+    "quote": "You can pay in cash at any OXXO store."
+   },
+   "why": "Card-only payment and cash at OXXO cannot both be true for the same customer."
+  },
+  {
+   "id": "x03",
+   "a": {
+    "file": "prd.md",
+    "line": 320,
+    "quote": "Daily reminders are on by default for every new user."
+   },
+   "b": {
+    "file": "onboarding.md",
+    "line": 135,
+    "quote": "Reminders are off by default."
+   },
+   "why": "A new user's reminders cannot be both on and off by default."
+  }
+ ],
+ "objections": [
+  {
+   "id": "o01",
+   "label": "220 screens before using it",
+   "why": "The onboarding is a tour of every screen, one at a time, so a new person has to sit through hundreds of steps before doing anything.",
+   "origin": "model",
+   "evidence": {
+    "file": "onboarding.md",
+    "line": 223,
+    "quote": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+   }
+  },
+  {
+   "id": "o02",
+   "label": "No price anywhere",
+   "why": "The project names two plans but never states what either costs, so nobody can decide whether it is worth trying.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 5,
+    "quote": "Bolsillo has two plans: Basic and Plus."
+   }
+  },
+  {
+   "id": "o03",
+   "label": "Basic looks stripped",
+   "why": "The pricing page is a long list of features where Basic is 'no' and Plus is 'yes', with no summary of what Basic actually gives you.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 7,
+    "quote": "| home · export to PDF | Basic: no | Plus: yes | Feature note F-001 |"
+   }
+  },
+  {
+   "id": "o04",
+   "label": "Card only",
+   "why": "People without a card, or who prefer cash or a local method, cannot pay at all.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 93,
+    "quote": "Payments are accepted only by card."
+   }
+  },
+  {
+   "id": "o05",
+   "label": "Cash line contradicts",
+   "why": "A lone cash-payment line buried in FAQ section 21 directly contradicts the card-only statement, so a reader cannot trust either.",
+   "origin": "model",
+   "evidence": {
+    "file": "faq.md",
+    "line": 696,
+    "quote": "You can pay in cash at any OXXO store."
+   }
+  },
+  {
+   "id": "o06",
+   "label": "One device only",
+   "why": "Being tied to one device is a real risk if you change or lose your phone, especially for shared family goals.",
+   "origin": "model",
+   "evidence": {
+    "file": "support-macros.md",
+    "line": 182,
+    "quote": "Each account works on a single device only."
+   }
+  },
+  {
+   "id": "o07",
+   "label": "Reminders forced on",
+   "why": "New users get daily notifications without choosing them, which many people will uninstall over.",
+   "origin": "model",
+   "evidence": {
+    "file": "prd.md",
+    "line": 320,
+    "quote": "Daily reminders are on by default for every new user."
+   }
+  },
+  {
+   "id": "o08",
+   "label": "FAQ is filler",
+   "why": "Hundreds of near-identical answers about the three-dots menu never address price, backup, privacy or devices, so the FAQ cannot help someone decide.",
+   "origin": "model",
+   "evidence": {
+    "file": "faq.md",
+    "line": 6,
+    "quote": "The change is saved on your phone right away and you can undo it from the same menu."
+   }
+  },
+  {
+   "id": "o09",
+   "label": "You are responsible for content",
+   "why": "Being made responsible for names and notes, with content framed as 'learning purposes', raises 'what happens to my data?' doubts.",
+   "origin": "model",
+   "evidence": {
+    "file": "terms.md",
+    "line": 6,
+    "quote": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+   }
+  },
+  {
+   "id": "o10",
+   "label": "Endless small bug fixes",
+   "why": "A 1520-build changelog of repeated fixes for charts, translations and dark theme reads as an unstable app rather than a polished one.",
+   "origin": "model",
+   "evidence": {
+    "file": "changelog.md",
+    "line": 3,
+    "quote": "Version 1.0.1 (build 1001): fixed a blank chart when closing a dialog with the back gesture."
+   }
+  },
+  {
+   "id": "no-need",
+   "label": "Does not need it",
+   "why": "The person does not have the problem this project solves.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "none",
+   "label": "None",
+   "why": "The person has no objection.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "changes": [
+  {
+   "id": "k01",
+   "label": "Show the actual price",
+   "why": "Publishing amounts and what each plan costs would remove the 'I can't tell what it costs' objection.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 5,
+    "quote": "Bolsillo has two plans: Basic and Plus."
+   }
+  },
+  {
+   "id": "k02",
+   "label": "One-line Basic vs Plus summary",
+   "why": "A short summary of what Basic includes, above the long feature table, would make the plans legible.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 7,
+    "quote": "| home · export to PDF | Basic: no | Plus: yes | Feature note F-001 |"
+   }
+  },
+  {
+   "id": "k03",
+   "label": "Clarify payment methods",
+   "why": "Stating which cards are accepted, or adding another method, answers 'can I even pay?'.",
+   "origin": "model",
+   "evidence": {
+    "file": "pricing.md",
+    "line": 93,
+    "quote": "Payments are accepted only by card."
+   }
+  },
+  {
+   "id": "k04",
+   "label": "Remove the OXXO line",
+   "why": "It contradicts the card-only statement and a stray payment line inside FAQ section 21 reads as an accident.",
+   "origin": "model",
+   "evidence": {
+    "file": "faq.md",
+    "line": 696,
+    "quote": "You can pay in cash at any OXXO store."
+   }
+  },
+  {
+   "id": "k05",
+   "label": "One device policy",
+   "why": "Settling on one rule (and stating it on the pricing page) stops people worrying about losing access when they change phone.",
+   "origin": "model",
+   "evidence": {
+    "file": "support-macros.md",
+    "line": 182,
+    "quote": "Each account works on a single device only."
+   }
+  },
+  {
+   "id": "k06",
+   "label": "Make reminders opt-in",
+   "why": "Turning notifications off by default, or asking during onboarding, removes the 'it will nag me' objection.",
+   "origin": "model",
+   "evidence": {
+    "file": "prd.md",
+    "line": 320,
+    "quote": "Daily reminders are on by default for every new user."
+   }
+  },
+  {
+   "id": "k07",
+   "label": "Shorten onboarding",
+   "why": "Cutting 220 screens to a handful, with a single 'skip all', removes the 'too long before I can use it' objection.",
+   "origin": "model",
+   "evidence": {
+    "file": "onboarding.md",
+    "line": 223,
+    "quote": "Screen 220 (notifications) · progress dots: \"Meet the notifications.\""
+   }
+  },
+  {
+   "id": "k08",
+   "label": "Real FAQ answers",
+   "why": "Replacing 900 near-identical 'three-dots menu' answers with real questions about price, devices, backup and privacy would make the FAQ useful.",
+   "origin": "model",
+   "evidence": {
+    "file": "faq.md",
+    "line": 6,
+    "quote": "The change is saved on your phone right away and you can undo it from the same menu."
+   }
+  },
+  {
+   "id": "k09",
+   "label": "Explain responsibility in plain words",
+   "why": "Saying plainly what 'learning purposes' means and who owns the data would answer the 'what happens to my data?' objection.",
+   "origin": "model",
+   "evidence": {
+    "file": "terms.md",
+    "line": 6,
+    "quote": "The user is responsible for the names, notes and colours they choose for a piggy bank, and must not include offensive words."
+   }
+  },
+  {
+   "id": "k10",
+   "label": "Group the changelog",
+   "why": "Summarising 1520 builds into themes (charts, translations, large text, dark theme) would read as polish instead of instability.",
+   "origin": "model",
+   "evidence": {
+    "file": "changelog.md",
+    "line": 3,
+    "quote": "Version 1.0.1 (build 1001): fixed a blank chart when closing a dialog with the back gesture."
+   }
+  },
+  {
+   "id": "no-change",
+   "label": "No change would help",
+   "why": "Nothing in the offer would make the person try it.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "as-is",
+   "label": "Would try it as it is",
+   "why": "The person would try it without any change.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "verification": {
+  "checked": 51,
+  "verified": 51,
+  "dropped": [],
+  "normalisation": "Whitespace only: every run of whitespace (spaces, tabs, line breaks, no-break spaces) counts as one space, and leading and trailing whitespace is ignored. Letters, case, punctuation and quote marks must match byte for byte. A quote must start on the cited line and may run on for at most 4 more lines."
+ },
+ "warnings": []
+}

@@ -1,0 +1,25 @@
+diff --git a/rastro-app/web/shell.js b/rastro-app/web/shell.js
+index 0de8b901..808133f9 100644
+--- a/rastro-app/web/shell.js
++++ b/rastro-app/web/shell.js
+@@ -604,7 +604,19 @@ async function loadView(root) {
+ 		document.head.append(css);
+ 	}
+ 	root.dataset.view = placeholder ? "_placeholder" : room.view;
+-	await (mod.mount ?? mod.default)(root, ctx);
++	// Una sala que tarda (el primer informe de una corrida: unos 9 s) dice que está cargando, no queda en blanco.
++	const wait = document.createElement("p");
++	wait.className = "sh-loading";
++	wait.setAttribute("role", "status");
++	wait.textContent = lang === "es" ? "Cargando la sala…" : "Loading this room…";
++	root.replaceChildren(wait);
++	root.setAttribute("aria-busy", "true");
++	try {
++		await (mod.mount ?? mod.default)(root, ctx);
++	} finally {
++		root.removeAttribute("aria-busy");
++		wait.remove();
++	}
+ }
+ 
+ if (typeof document !== "undefined") {

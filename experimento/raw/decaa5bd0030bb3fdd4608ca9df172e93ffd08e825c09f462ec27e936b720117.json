@@ -1,0 +1,991 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "decaa5bd0030bb3fdd4608ca9df172e93ffd08e825c09f462ec27e936b720117",
+ "condicion": "B",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 3,
+ "llamada": "todos",
+ "ids": [
+  "MIN-0419-05857",
+  "MIN-0419-02435",
+  "MIN-0419-08942",
+  "MIN-0419-09465",
+  "MIN-0419-00995",
+  "MIN-0419-06870",
+  "MIN-0419-04676",
+  "MIN-0419-01616",
+  "MIN-0419-04740",
+  "MIN-0419-06286",
+  "MIN-0419-09090",
+  "MIN-0419-04627",
+  "MIN-0419-08883",
+  "MIN-0419-07106",
+  "MIN-0419-08626",
+  "MIN-0419-07467",
+  "MIN-0419-00428",
+  "MIN-0419-03554",
+  "MIN-0419-09317",
+  "MIN-0419-09752",
+  "MIN-0419-05637",
+  "MIN-0419-02786",
+  "MIN-0419-09837",
+  "MIN-0419-07876",
+  "MIN-0419-00072",
+  "MIN-0419-02478",
+  "MIN-0419-03481",
+  "MIN-0419-03183",
+  "MIN-0419-02375",
+  "MIN-0419-00441",
+  "MIN-0419-06701",
+  "MIN-0419-07687",
+  "MIN-0419-07162",
+  "MIN-0419-08899",
+  "MIN-0419-01331",
+  "MIN-0419-01045",
+  "MIN-0419-00917",
+  "MIN-0419-02628",
+  "MIN-0419-09459",
+  "MIN-0419-07059",
+  "MIN-0419-09209",
+  "MIN-0419-09815",
+  "MIN-0419-09358",
+  "MIN-0419-03696",
+  "MIN-0419-02759",
+  "MIN-0419-06305",
+  "MIN-0419-04265",
+  "MIN-0419-07566",
+  "MIN-0419-09303",
+  "MIN-0419-00129",
+  "MIN-0419-04383",
+  "MIN-0419-00383",
+  "MIN-0419-09446",
+  "MIN-0419-03522",
+  "MIN-0419-03007",
+  "MIN-0419-04770",
+  "MIN-0419-03692",
+  "MIN-0419-03660",
+  "MIN-0419-02041",
+  "MIN-0419-05902",
+  "MIN-0419-04975",
+  "MIN-0419-04379",
+  "MIN-0419-07456",
+  "MIN-0419-04857",
+  "MIN-0419-01681",
+  "MIN-0419-06876",
+  "MIN-0419-07374",
+  "MIN-0419-06881",
+  "MIN-0419-01949",
+  "MIN-0419-07984",
+  "MIN-0419-02795",
+  "MIN-0419-02568",
+  "MIN-0419-02532",
+  "MIN-0419-05598",
+  "MIN-0419-01434",
+  "MIN-0419-03983",
+  "MIN-0419-09290",
+  "MIN-0419-03735",
+  "MIN-0419-01682",
+  "MIN-0419-02052",
+  "MIN-0419-02002",
+  "MIN-0419-05293",
+  "MIN-0419-06076",
+  "MIN-0419-08194",
+  "MIN-0419-07100",
+  "MIN-0419-04033",
+  "MIN-0419-07436",
+  "MIN-0419-09326",
+  "MIN-0419-06099",
+  "MIN-0419-00427",
+  "MIN-0419-06328",
+  "MIN-0419-00459",
+  "MIN-0419-00261",
+  "MIN-0419-05826",
+  "MIN-0419-09042",
+  "MIN-0419-07539",
+  "MIN-0419-03006",
+  "MIN-0419-04306",
+  "MIN-0419-08356",
+  "MIN-0419-07969"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "1822bb4098859bb07db418b476597c036df6ba21132918cdc12516df15ffadfb",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 53000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:43.187Z",
+   "segundos": 306.11,
+   "http_status": 0,
+   "cuenta": "SubQ 3",
+   "seed": 235300,
+   "error": "error_transporte",
+   "finish_reason": null,
+   "usage": null
+  },
+  {
+   "n": 1,
+   "inicio_iso": "2026-12-13T01:23:50.576Z",
+   "segundos": 175.313,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235301,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 21023,
+    "completion_tokens": 14223,
+    "total_tokens": 35246,
+    "prompt_tokens_details": {
+     "cached_tokens": 20992
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8421
+    }
+   }
+  }
+ ],
+ "reintentos": 1,
+ "usage_suma_intentos": {
+  "prompt_tokens": 21023,
+  "completion_tokens": 14223,
+  "total_tokens": 35246,
+  "reasoning_tokens": 8421,
+  "cached_tokens": 20992
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le parece claro, pero sin urgencia; lo lee y sigue sin más."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Busca aprender y la propuesta encaja; comenta con interés aunque el precio le pese."
+  },
+  {
+   "min_id": "MIN-0419-08942",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Poca curiosidad y afinidad baja; no le interesa el tema financiero."
+  },
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "No le atrae la oferta y desconfía; no dedica tiempo a responder."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa aprender pero duda; lo lee sin comprometerse."
+  },
+  {
+   "min_id": "MIN-0419-06870",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Muy curioso y escéptico; preguntaría qué aporta de verdad antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-04676",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Curioso pero sensible al precio; 149 MXN le parece mucho sin garantía."
+  },
+  {
+   "min_id": "MIN-0419-01616",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.35,
+   "reason": "Alta apertura pero escepticismo fuerte; duda de que una app enseñe a ahorrar."
+  },
+  {
+   "min_id": "MIN-0419-04740",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Curiosidad alta pero baja apertura; lo mira y no interactúa."
+  },
+  {
+   "min_id": "MIN-0419-06286",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Ingreso bajo y precio sensible; cuestiona pagar antes de probar resultados."
+  },
+  {
+   "min_id": "MIN-0419-09090",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Curioso pero la oferta no le atrae; lo lee sin más."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Baja apertura y poco dinero disponible; no le presta atención."
+  },
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Extremadamente sensible al precio; critica el costo frente a lo que ofrece."
+  },
+  {
+   "min_id": "MIN-0419-07106",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.05,
+   "reason": "Escepticismo y sensibilidad al precio máximos; desconfía del mensaje."
+  },
+  {
+   "min_id": "MIN-0419-08626",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Afinidad baja y poco interés; no responde."
+  },
+  {
+   "min_id": "MIN-0419-07467",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Cautelosa y escéptica; duda de la utilidad real de la app."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy curioso pero con poco dinero libre; cuestiona el precio."
+  },
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Alta afinidad pero curiosidad baja; lo lee sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-09317",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptico y cauteloso; pide pruebas antes de creer en la oferta."
+  },
+  {
+   "min_id": "MIN-0419-09752",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "La oferta no le resulta relevante; sigue sin participar."
+  },
+  {
+   "min_id": "MIN-0419-05637",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Aunque tiene dinero, el precio le parece alto; crítica antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 2,
+   "intent": 0.6,
+   "reason": "Afinidad alta y poco escepticismo; la comparte por su presión social."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Sensible al precio y escéptico; no le convence la propuesta."
+  },
+  {
+   "min_id": "MIN-0419-07876",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Curioso pero cauteloso y de baja apertura; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Casi nada escéptico y con buena afinidad; comenta a favor y probaría."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Escepticismo alto; exigiría ver resultados antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-03481",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curiosidad baja y dudas moderadas; lo lee sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-03183",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Muy curioso pero muy escéptico; cuestiona la promesa de la app."
+  },
+  {
+   "min_id": "MIN-0419-02375",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Afinidad alta y escepticismo medio; le interesa practicar un plan de ahorro."
+  },
+  {
+   "min_id": "MIN-0419-00441",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Curiosidad nula y desconfianza alta; no le presta atención."
+  },
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.3,
+   "reason": "Curiosa y poco escéptica; le gustaría ver un presupuesto de ejemplo, aunque su ingreso es bajo."
+  },
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Sin curiosidad y sin escepticismo; lo lee sin reaccionar."
+  },
+  {
+   "min_id": "MIN-0419-07162",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Poco interés y precio sensible; no se detiene en la publicación."
+  },
+  {
+   "min_id": "MIN-0419-08899",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Cauteloso y desconfiado; critica la propuesta sin ver resultados claros."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Nada escéptica pero sin curiosidad; lo ve y no comenta."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Sensible al precio; cuestiona pagar 149 MXN por educación financiera."
+  },
+  {
+   "min_id": "MIN-0419-00917",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Curioso y escéptico; pide detalles antes de confiar en la app."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Afinidad alta pero precio justo; duda si vale la pena."
+  },
+  {
+   "min_id": "MIN-0419-09459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.05,
+   "reason": "Afinidad baja y poca curiosidad; no le interesa."
+  },
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.35,
+   "reason": "Curioso y abierto; probaría el presupuesto de ejemplo si le alcanza."
+  },
+  {
+   "min_id": "MIN-0419-09209",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Le sirven ejemplos, pero el precio le parece excesivo; critica eso."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Afinidad baja, curiosidad baja y desconfianza alta; no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Su dinero disponible es mínimo; el precio le parece imposible."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.65,
+   "reason": "Afinidad alta, poco escéptico y precio no le preocupa; probaría con gusto."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Con ganas de aprender pero muy sensible al precio; no puede pagarlo."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Escéptica pese a estar abierta; cuestiona qué prueba hay detrás."
+  },
+  {
+   "min_id": "MIN-0419-04265",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Muy curiosa pero sensible al precio; pide más claridad antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-07566",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Poca curiosidad y presión social nula; lo lee sin más."
+  },
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Muy escéptica y con baja afinidad; duda de la utilidad de la app."
+  },
+  {
+   "min_id": "MIN-0419-00129",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Le sirven ejemplos, pero duda del precio; lo lee sin comprometerse."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Abierta pero sensible al precio; cuestiona el costo antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Sensibilidad máxima al precio; con ese costo no se convence."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy curioso y muy escéptico; exige pruebas sólidas de la app."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Afinidad alta pero escepticismo fuerte; duda de los resultados prometidos."
+  },
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Quiere aprender pero el precio le frena; lo cuestiona antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-04770",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Cauteloso y sensible al precio; lo lee sin responder."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.02,
+   "reason": "Escepticismo máximo y precio alto; rechaza la propuesta claramente."
+  },
+  {
+   "min_id": "MIN-0419-03660",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.7,
+   "reason": "Afinidad alta, poco escéptica y el precio no le preocupa; la probaría."
+  },
+  {
+   "min_id": "MIN-0419-02041",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Curiosa pero con dudas moderadas; lo lee sin compromiso."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptico y con poco dinero libre; crítica el precio y la promesa."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Le sirven ejemplos concretos, pero duda; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Curiosidad casi nula; la publicación no le capta."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Cauteloso y escéptico; prefiere no dedicarle atención."
+  },
+  {
+   "min_id": "MIN-0419-04857",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -2,
+   "intent": 0.02,
+   "reason": "Escepticismo máximo; desconfía de una app que promete enseñar a ahorrar."
+  },
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curiosidad baja y dudas; lo lee sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Casi sin curiosidad; aunque hay presión social, no le interesa el tema."
+  },
+  {
+   "min_id": "MIN-0419-07374",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Prefiere comprobar detalles y desconfía; pide más evidencia."
+  },
+  {
+   "min_id": "MIN-0419-06881",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Ingreso bajo y dudas moderadas; lo lee sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-01949",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Lista para aprender y muy influida por su entorno; comenta con interés, aunque el precio le frena."
+  },
+  {
+   "min_id": "MIN-0419-07984",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curiosidad baja y dudas medias; simplemente lo lee."
+  },
+  {
+   "min_id": "MIN-0419-02795",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Afinidad alta pero sensible al precio; lo ve sin decidirse."
+  },
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Le sirven ejemplos, pero desconfía y tiene poco dinero; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-02532",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Escepticismo casi total; no cree que la app le aporte algo nuevo."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Curiosa pero muy escéptica y con presión social; cuestiona la oferta."
+  },
+  {
+   "min_id": "MIN-0419-01434",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le sirven ejemplos concretos y casi no desconfía; la probaría."
+  },
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.5,
+   "reason": "Afinidad alta y poca desconfianza, pero curiosidad baja; lo lee."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curioso y abierto, pero la oferta no le resulta relevante; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-03735",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.65,
+   "reason": "Muy curiosa, poco escéptica y con ganas de aprender; comenta a favor."
+  },
+  {
+   "min_id": "MIN-0419-01682",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Curioso pero con poco dinero disponible; el precio le parece alto."
+  },
+  {
+   "min_id": "MIN-0419-02052",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Poca apertura y dudas; prefiere comprobar detalles antes de actuar."
+  },
+  {
+   "min_id": "MIN-0419-02002",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.02,
+   "reason": "Curiosidad mínima y desconfianza alta; no le presta atención."
+  },
+  {
+   "min_id": "MIN-0419-05293",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.02,
+   "reason": "Muy poca apertura y desconfianza alta; ignora la publicación."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Sensible al precio pese a su ingreso; cuestiona el costo de la app."
+  },
+  {
+   "min_id": "MIN-0419-08194",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Curiosidad máxima pero dinero limitado; critica el precio."
+  },
+  {
+   "min_id": "MIN-0419-07100",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escepticismo máximo y precio sensible; duda de la promesa."
+  },
+  {
+   "min_id": "MIN-0419-04033",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Poco escéptica y sin problema de precio; le interesa el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Baja afinidad aunque no desconfía; lo lee sin más."
+  },
+  {
+   "min_id": "MIN-0419-09326",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Curioso pero con baja afinidad; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le sirven ejemplos, pero duda y el precio le pesa; lo lee."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 2,
+   "intent": 0.6,
+   "reason": "Buena disposición, poco escepticismo y precio razonable; le interesa probar."
+  },
+  {
+   "min_id": "MIN-0419-06328",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curioso pero de baja apertura; lo lee sin interactuar."
+  },
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Curiosidad mínima, aunque no desconfía; prefiere comprobar detalles."
+  },
+  {
+   "min_id": "MIN-0419-00261",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Afinidad alta pero escepticismo fuerte; no cree en la app."
+  },
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy sensible al precio y escéptico; critica el costo."
+  },
+  {
+   "min_id": "MIN-0419-09042",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Baja afinidad, desconfianza alta y precio sensible; no le convence."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Cauteloso y escéptico; no le dedica atención."
+  },
+  {
+   "min_id": "MIN-0419-03006",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le sirven ejemplos pero el precio le parece alto; lo cuestiona."
+  },
+  {
+   "min_id": "MIN-0419-04306",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Curiosidad casi nula y precio sensible; lo lee sin reaccionar."
+  },
+  {
+   "min_id": "MIN-0419-08356",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Curioso pero con baja afinidad y precio sensible; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-07969",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptica; pide pruebas antes de confiar en la propuesta."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-05857\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Le parece claro, pero sin urgencia; lo lee y sigue sin más.\"},{\"min_id\":\"MIN-0419-02435\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Busca aprender y la propuesta encaja; comenta con interés aunque el precio le pese.\"},{\"min_id\":\"MIN-0419-08942\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Poca curiosidad y afinidad baja; no le interesa el tema financiero.\"},{\"min_id\":\"MIN-0419-09465\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"No le atrae la oferta y desconfía; no dedica tiempo a responder.\"},{\"min_id\":\"MIN-0419-00995\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa aprender pero duda; lo lee sin comprometerse.\"},{\"min_id\":\"MIN-0419-06870\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Muy curioso y escéptico; preguntaría qué aporta de verdad antes de probar.\"},{\"min_id\":\"MIN-0419-04676\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Curioso pero sensible al precio; 149 MXN le parece mucho sin garantía.\"},{\"min_id\":\"MIN-0419-01616\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.35,\"reason\":\"Alta apertura pero escepticismo fuerte; duda de que una app enseñe a ahorrar.\"},{\"min_id\":\"MIN-0419-04740\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Curiosidad alta pero baja apertura; lo mira y no interactúa.\"},{\"min_id\":\"MIN-0419-06286\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Ingreso bajo y precio sensible; cuestiona pagar antes de probar resultados.\"},{\"min_id\":\"MIN-0419-09090\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Curioso pero la oferta no le atrae; lo lee sin más.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Baja apertura y poco dinero disponible; no le presta atención.\"},{\"min_id\":\"MIN-0419-08883\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Extremadamente sensible al precio; critica el costo frente a lo que ofrece.\"},{\"min_id\":\"MIN-0419-07106\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.05,\"reason\":\"Escepticismo y sensibilidad al precio máximos; desconfía del mensaje.\"},{\"min_id\":\"MIN-0419-08626\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Afinidad baja y poco interés; no responde.\"},{\"min_id\":\"MIN-0419-07467\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Cautelosa y escéptica; duda de la utilidad real de la app.\"},{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Muy curioso pero con poco dinero libre; cuestiona el precio.\"},{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Alta afinidad pero curiosidad baja; lo lee sin interactuar.\"},{\"min_id\":\"MIN-0419-09317\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Escéptico y cauteloso; pide pruebas antes de creer en la oferta.\"},{\"min_id\":\"MIN-0419-09752\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"La oferta no le resulta relevante; sigue sin participar.\"},{\"min_id\":\"MIN-0419-05637\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Aunque tiene dinero, el precio le parece alto; crítica antes de probar.\"},{\"min_id\":\"MIN-0419-02786\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":2,\"intent\":0.6,\"reason\":\"Afinidad alta y poco escepticismo; la comparte por su presión social.\"},{\"min_id\":\"MIN-0419-09837\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Sensible al precio y escéptico; no le convence la propuesta.\"},{\"min_id\":\"MIN-0419-07876\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Curioso pero cauteloso y de baja apertura; solo lo lee.\"},{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Casi nada escéptico y con buena afinidad; comenta a favor y probaría.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Escepticismo alto; exigiría ver resultados antes de pagar.\"},{\"min_id\":\"MIN-0419-03481\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curiosidad baja y dudas moderadas; lo lee sin actuar.\"},{\"min_id\":\"MIN-0419-03183\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Muy curioso pero muy escéptico; cuestiona la promesa de la app.\"},{\"min_id\":\"MIN-0419-02375\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Afinidad alta y escepticismo medio; le interesa practicar un plan de ahorro.\"},{\"min_id\":\"MIN-0419-00441\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Curiosidad nula y desconfianza alta; no le presta atención.\"},{\"min_id\":\"MIN-0419-06701\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.3,\"reason\":\"Curiosa y poco escéptica; le gustaría ver un presupuesto de ejemplo, aunque su ingreso es bajo.\"},{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Sin curiosidad y sin escepticismo; lo lee sin reaccionar.\"},{\"min_id\":\"MIN-0419-07162\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Poco interés y precio sensible; no se detiene en la publicación.\"},{\"min_id\":\"MIN-0419-08899\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Cauteloso y desconfiado; critica la propuesta sin ver resultados claros.\"},{\"min_id\":\"MIN-0419-01331\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Nada escéptica pero sin curiosidad; lo ve y no comenta.\"},{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Sensible al precio; cuestiona pagar 149 MXN por educación financiera.\"},{\"min_id\":\"MIN-0419-00917\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Curioso y escéptico; pide detalles antes de confiar en la app.\"},{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Afinidad alta pero precio justo; duda si vale la pena.\"},{\"min_id\":\"MIN-0419-09459\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.05,\"reason\":\"Afinidad baja y poca curiosidad; no le interesa.\"},{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.35,\"reason\":\"Curioso y abierto; probaría el presupuesto de ejemplo si le alcanza.\"},{\"min_id\":\"MIN-0419-09209\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Le sirven ejemplos, pero el precio le parece excesivo; critica eso.\"},{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Afinidad baja, curiosidad baja y desconfianza alta; no reacciona.\"},{\"min_id\":\"MIN-0419-09358\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Su dinero disponible es mínimo; el precio le parece imposible.\"},{\"min_id\":\"MIN-0419-03696\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.65,\"reason\":\"Afinidad alta, poco escéptico y precio no le preocupa; probaría con gusto.\"},{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Con ganas de aprender pero muy sensible al precio; no puede pagarlo.\"},{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Escéptica pese a estar abierta; cuestiona qué prueba hay detrás.\"},{\"min_id\":\"MIN-0419-04265\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Muy curiosa pero sensible al precio; pide más claridad antes de pagar.\"},{\"min_id\":\"MIN-0419-07566\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Poca curiosidad y presión social nula; lo lee sin más.\"},{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Muy escéptica y con baja afinidad; duda de la utilidad de la app.\"},{\"min_id\":\"MIN-0419-00129\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Le sirven ejemplos, pero duda del precio; lo lee sin comprometerse.\"},{\"min_id\":\"MIN-0419-04383\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Abierta pero sensible al precio; cuestiona el costo antes de probar.\"},{\"min_id\":\"MIN-0419-00383\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Sensibilidad máxima al precio; con ese costo no se convence.\"},{\"min_id\":\"MIN-0419-09446\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy curioso y muy escéptico; exige pruebas sólidas de la app.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Afinidad alta pero escepticismo fuerte; duda de los resultados prometidos.\"},{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Quiere aprender pero el precio le frena; lo cuestiona antes de probar.\"},{\"min_id\":\"MIN-0419-04770\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Cauteloso y sensible al precio; lo lee sin responder.\"},{\"min_id\":\"MIN-0419-03692\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.02,\"reason\":\"Escepticismo máximo y precio alto; rechaza la propuesta claramente.\"},{\"min_id\":\"MIN-0419-03660\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.7,\"reason\":\"Afinidad alta, poco escéptica y el precio no le preocupa; la probaría.\"},{\"min_id\":\"MIN-0419-02041\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Curiosa pero con dudas moderadas; lo lee sin compromiso.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy escéptico y con poco dinero libre; crítica el precio y la promesa.\"},{\"min_id\":\"MIN-0419-04975\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Le sirven ejemplos concretos, pero duda; solo lo lee.\"},{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Curiosidad casi nula; la publicación no le capta.\"},{\"min_id\":\"MIN-0419-07456\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Cauteloso y escéptico; prefiere no dedicarle atención.\"},{\"min_id\":\"MIN-0419-04857\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-2,\"intent\":0.02,\"reason\":\"Escepticismo máximo; desconfía de una app que promete enseñar a ahorrar.\"},{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curiosidad baja y dudas; lo lee sin interactuar.\"},{\"min_id\":\"MIN-0419-06876\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Casi sin curiosidad; aunque hay presión social, no le interesa el tema.\"},{\"min_id\":\"MIN-0419-07374\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Prefiere comprobar detalles y desconfía; pide más evidencia.\"},{\"min_id\":\"MIN-0419-06881\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Ingreso bajo y dudas moderadas; lo lee sin actuar.\"},{\"min_id\":\"MIN-0419-01949\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Lista para aprender y muy influida por su entorno; comenta con interés, aunque el precio le frena.\"},{\"min_id\":\"MIN-0419-07984\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Curiosidad baja y dudas medias; simplemente lo lee.\"},{\"min_id\":\"MIN-0419-02795\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Afinidad alta pero sensible al precio; lo ve sin decidirse.\"},{\"min_id\":\"MIN-0419-02568\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Le sirven ejemplos, pero desconfía y tiene poco dinero; solo lo lee.\"},{\"min_id\":\"MIN-0419-02532\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Escepticismo casi total; no cree que la app le aporte algo nuevo.\"},{\"min_id\":\"MIN-0419-05598\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Curiosa pero muy escéptica y con presión social; cuestiona la oferta.\"},{\"min_id\":\"MIN-0419-01434\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le sirven ejemplos concretos y casi no desconfía; la probaría.\"},{\"min_id\":\"MIN-0419-03983\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.5,\"reason\":\"Afinidad alta y poca desconfianza, pero curiosidad baja; lo lee.\"},{\"min_id\":\"MIN-0419-09290\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curioso y abierto, pero la oferta no le resulta relevante; solo lo lee.\"},{\"min_id\":\"MIN-0419-03735\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.65,\"reason\":\"Muy curiosa, poco escéptica y con ganas de aprender; comenta a favor.\"},{\"min_id\":\"MIN-0419-01682\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Curioso pero con poco dinero disponible; el precio le parece alto.\"},{\"min_id\":\"MIN-0419-02052\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Poca apertura y dudas; prefiere comprobar detalles antes de actuar.\"},{\"min_id\":\"MIN-0419-02002\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.02,\"reason\":\"Curiosidad mínima y desconfianza alta; no le presta atención.\"},{\"min_id\":\"MIN-0419-05293\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.02,\"reason\":\"Muy poca apertura y desconfianza alta; ignora la publicación.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Sensible al precio pese a su ingreso; cuestiona el costo de la app.\"},{\"min_id\":\"MIN-0419-08194\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Curiosidad máxima pero dinero limitado; critica el precio.\"},{\"min_id\":\"MIN-0419-07100\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Escepticismo máximo y precio sensible; duda de la promesa.\"},{\"min_id\":\"MIN-0419-04033\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Poco escéptica y sin problema de precio; le interesa el presupuesto de ejemplo.\"},{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Baja afinidad aunque no desconfía; lo lee sin más.\"},{\"min_id\":\"MIN-0419-09326\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Curioso pero con baja afinidad; solo lo lee.\"},{\"min_id\":\"MIN-0419-06099\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le sirven ejemplos, pero duda y el precio le pesa; lo lee.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":2,\"intent\":0.6,\"reason\":\"Buena disposición, poco escepticismo y precio razonable; le interesa probar.\"},{\"min_id\":\"MIN-0419-06328\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Curioso pero de baja apertura; lo lee sin interactuar.\"},{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Curiosidad mínima, aunque no desconfía; prefiere comprobar detalles.\"},{\"min_id\":\"MIN-0419-00261\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Afinidad alta pero escepticismo fuerte; no cree en la app.\"},{\"min_id\":\"MIN-0419-05826\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy sensible al precio y escéptico; critica el costo.\"},{\"min_id\":\"MIN-0419-09042\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.05,\"reason\":\"Baja afinidad, desconfianza alta y precio sensible; no le convence.\"},{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Cauteloso y escéptico; no le dedica atención.\"},{\"min_id\":\"MIN-0419-03006\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Le sirven ejemplos pero el precio le parece alto; lo cuestiona.\"},{\"min_id\":\"MIN-0419-04306\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Curiosidad casi nula y precio sensible; lo lee sin reaccionar.\"},{\"min_id\":\"MIN-0419-08356\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Curioso pero con baja afinidad y precio sensible; solo lo lee.\"},{\"min_id\":\"MIN-0419-07969\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy escéptica; pide pruebas antes de confiar en la propuesta.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ycby_3rmo1q",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 21023,
+  "completion_tokens": 14223,
+  "total_tokens": 35246,
+  "prompt_tokens_details": {
+   "cached_tokens": 20992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8421
+  }
+ }
+}

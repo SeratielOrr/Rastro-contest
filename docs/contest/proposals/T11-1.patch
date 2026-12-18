@@ -1,0 +1,60 @@
+warning: in the working copy of 'a/rastro-app/scripts/bundle.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'b/rastro-app/scripts/bundle.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'a/rastro-app/spec/v1/contratos/run-bundle.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'b/rastro-app/spec/v1/contratos/run-bundle.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'a/rastro-app/src/bundle/dictionary.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'b/rastro-app/src/bundle/dictionary.json', LF will be replaced by CRLF the next time Git touches it
+diff --git a/rastro-app/scripts/bundle.mjs b/rastro-app/scripts/bundle.mjs
+index df48a90..36676da 100644
+--- a/rastro-app/scripts/bundle.mjs
++++ b/rastro-app/scripts/bundle.mjs
+@@ -96,6 +96,8 @@ export function build(minsDir, opts) {
+ 	const D = new Map(readJSONL(difPath).map((d) => [d.min_id, d]));
+ 	const Z = rules.zona && existsSync(zonaPath) ? new Map(readJSONL(zonaPath).map((z) => [z.id, z])) : null;
+ 	const peso = readJSON(pesoPath).grupos;
++	// Canal principal: la misma regla que informe-sector-10.mjs usa para «medio» en exacto.json.
++	const channel = (z) => (!z.internet ? (z.canales?.tv ? "sin internet, ve TV" : "sin internet ni TV") : z.canales?.tiktok ? "usa TikTok" : z.canales?.instagram ? "usa Instagram (sin TikTok)" : z.canales?.facebook ? "usa Facebook (sin TikTok ni Instagram)" : "internet sin esas redes");
+ 	const weight = (age) => peso.find((g) => age >= g.desde && age <= g.hasta)?.peso;
+ 	const cuts = quintileCuts(dec);
+ 	const rows = dec
+@@ -115,7 +117,7 @@ export function build(minsDir, opts) {
+ 			};
+ 			if (Z) {
+ 				const z = Z.get(d.min_id);
+-				Object.assign(row, { zone: ZONE[z.zona] ?? z.zona, rare_case: z.raro ?? null, trusts_prosecutor: !!z.confia_mp, internet: !!z.internet });
++				Object.assign(row, { zone: ZONE[z.zona] ?? z.zona, rare_case: z.raro ?? null, trusts_prosecutor: !!z.confia_mp, internet: !!z.internet, channel: channel(z) });
+ 			}
+ 			return row;
+ 		})
+diff --git a/rastro-app/spec/v1/contratos/run-bundle.schema.json b/rastro-app/spec/v1/contratos/run-bundle.schema.json
+index 1392340..4a0ac19 100644
+--- a/rastro-app/spec/v1/contratos/run-bundle.schema.json
++++ b/rastro-app/spec/v1/contratos/run-bundle.schema.json
+@@ -528,6 +528,9 @@
+         },
+         "internet": {
+           "type": "boolean"
++        },
++        "channel": {
++          "type": "string"
+         }
+       }
+     },
+diff --git a/rastro-app/src/bundle/dictionary.json b/rastro-app/src/bundle/dictionary.json
+index 0fcbb6a..78acaa3 100644
+--- a/rastro-app/src/bundle/dictionary.json
++++ b/rastro-app/src/bundle/dictionary.json
+@@ -261,6 +261,13 @@
+    "type": "boolean",
+    "description": "Uses the internet (rules 1.1+ only).",
+    "optional": true
++  },
++  {
++   "key": "channel",
++   "source": "zona.jsonl internet + canales (same rule as medio in informe-sector-10.mjs)",
++   "type": "string",
++   "description": "Main channel: TikTok, Instagram, Facebook, internet without those networks, TV without internet, or neither (rules 1.1+ only).",
++   "optional": true
+   }
+  ],
+  "diffusion": [

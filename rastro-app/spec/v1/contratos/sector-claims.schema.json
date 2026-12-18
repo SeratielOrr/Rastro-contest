@@ -1,0 +1,413 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/sector-claims.schema.json",
+  "title": "Rastro v1 / sector reading: structured claims",
+  "description": "Savant's sector reading (PLAN §4.2). Fields are ids and enums only. No numbers anywhere: the room prints every value from exact.json and stats.json. `say` is a short sentence in plain words and is linted for digits. Checked by scripts/report-check.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "run",
+    "claims"
+  ],
+  "properties": {
+    "format": {
+      "const": "sector-claims-1"
+    },
+    "run": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9.-]{0,63}$"
+    },
+    "claims": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    }
+  },
+  "$defs": {
+    "claimId": {
+      "type": "string",
+      "pattern": "^C[0-9]{1,3}$"
+    },
+    "segmentId": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}[0-9]{2}$",
+      "description": "Segment id from the run's segment catalogue (e.g. SEC03, INC01)."
+    },
+    "minId": {
+      "type": "string",
+      "pattern": "^MIN-[0-9]{4}-[0-9]{5}$"
+    },
+    "metric": {
+      "enum": [
+        "adoption",
+        "can_afford",
+        "critique",
+        "share_or_support",
+        "reached_by_network",
+        "recommend"
+      ]
+    },
+    "objectionId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,40}$",
+      "description": "Objection id from proposal.json (Bolsillo: the gap list). The format is the intake's own (o01, no-need); report-check also requires it to exist in the run's catalogue."
+    },
+    "changeId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,40}$",
+      "description": "Change id from proposal.json. The format is the intake's own (k01); report-check also requires it to exist in the run's catalogue."
+    },
+    "say": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "^[^0-9%]*$",
+      "description": "Plain words, no digits and no percent sign."
+    },
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "line",
+        "text"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "1-based line of the project file. The only integer in a claim: a pointer, not a value."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 400,
+          "description": "Copied byte for byte from that line."
+        }
+      }
+    },
+    "claim": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "segment",
+            "metric",
+            "relative",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "level"
+            },
+            "segment": {
+              "$ref": "#/$defs/segmentId"
+            },
+            "metric": {
+              "$ref": "#/$defs/metric"
+            },
+            "relative": {
+              "enum": [
+                "above",
+                "below",
+                "typical"
+              ],
+              "description": "Against the rest of the population."
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "a",
+            "b",
+            "metric",
+            "direction",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "compare"
+            },
+            "a": {
+              "$ref": "#/$defs/segmentId"
+            },
+            "b": {
+              "$ref": "#/$defs/segmentId"
+            },
+            "metric": {
+              "$ref": "#/$defs/metric"
+            },
+            "direction": {
+              "enum": [
+                "higher",
+                "lower"
+              ],
+              "description": "a is higher or lower than b."
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "segment",
+            "objection",
+            "min_ids",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "gap"
+            },
+            "segment": {
+              "$ref": "#/$defs/segmentId"
+            },
+            "objection": {
+              "$ref": "#/$defs/objectionId"
+            },
+            "min_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/minId"
+              },
+              "minItems": 0,
+              "maxItems": 5
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "segment",
+            "change",
+            "min_ids",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "change"
+            },
+            "segment": {
+              "$ref": "#/$defs/segmentId"
+            },
+            "change": {
+              "$ref": "#/$defs/changeId"
+            },
+            "min_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/minId"
+              },
+              "minItems": 0,
+              "maxItems": 5
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "segments",
+            "objection",
+            "min_ids",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "rare"
+            },
+            "segments": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/segmentId"
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Two segments of different dimensions; their cross is the rare cell."
+            },
+            "objection": {
+              "$ref": "#/$defs/objectionId"
+            },
+            "min_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/minId"
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "min_ids",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "chain"
+            },
+            "min_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/minId"
+              },
+              "minItems": 2,
+              "maxItems": 8
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "quote",
+            "objection",
+            "segments",
+            "min_ids",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "link"
+            },
+            "quote": {
+              "$ref": "#/$defs/quote"
+            },
+            "objection": {
+              "$ref": "#/$defs/objectionId"
+            },
+            "segments": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/segmentId"
+              },
+              "minItems": 1,
+              "maxItems": 5
+            },
+            "min_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/minId"
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "change",
+            "segments",
+            "because",
+            "say"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/claimId"
+            },
+            "type": {
+              "const": "advice"
+            },
+            "change": {
+              "$ref": "#/$defs/changeId"
+            },
+            "segments": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/segmentId"
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "because": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/claimId"
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "say": {
+              "$ref": "#/$defs/say"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

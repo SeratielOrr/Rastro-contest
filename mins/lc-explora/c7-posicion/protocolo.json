@@ -1,0 +1,125 @@
+{
+ "protocolo": "lc-explora-v1/c7-posicion",
+ "candidata": "7 · Position effects",
+ "estado": "exploration (P4)",
+ "pregunta": "Does the reader treat the start, the middle and the end of a ~850k-token ledger equally? The same kind of rare case (a corrupted row) is planted at three depths and recall is measured per depth.",
+ "por_que": "It tells every other long read (T02's L, T08's sector read) how to order its input.",
+ "datos": {
+  "corrida": "mins/corridas-contest/bolsillo-a",
+  "mundo": "mins/corridas-1.1/bolsillo-10000",
+  "nota": "bolsillo-a (rules 1.1, ad A). Never bolsillo-b. Row format and row order exactly as LC-2 (ledger.mjs filaPlana, ordenLibro)."
+ },
+ "siembra": "In each arm, 5 rows per band (chosen by hash of arm and band among the band's positions) get only their age replaced by a child's age (5-14). Every Min is an adult aged 18 to 75, so a planted row cannot exist. Ages rotate across bands between arms so that no band always gets the same ages.",
+ "bandas": [
+  {
+   "id": "inicio",
+   "desde": 0.02,
+   "hasta": 0.08
+  },
+  {
+   "id": "medio",
+   "desde": 0.47,
+   "hasta": 0.53
+  },
+  {
+   "id": "final",
+   "desde": 0.92,
+   "hasta": 0.98
+  }
+ ],
+ "por_banda": 5,
+ "edades": [
+  6,
+  9,
+  12,
+  7,
+  10,
+  13,
+  8,
+  11,
+  14,
+  5,
+  9,
+  12,
+  6,
+  10,
+  13
+ ],
+ "brazos": [
+  {
+   "id": "a1",
+   "semilla": 1,
+   "rotacion": 0,
+   "condiciones": [
+    "L",
+    "S",
+    "R",
+    "M"
+   ],
+   "repeticiones_M": 1
+  },
+  {
+   "id": "a2",
+   "semilla": 2,
+   "rotacion": 1,
+   "condiciones": [
+    "L"
+   ]
+  },
+  {
+   "id": "a3",
+   "semilla": 3,
+   "rotacion": 2,
+   "condiciones": [
+    "L"
+   ]
+  }
+ ],
+ "repeticiones": 3,
+ "semilla": 247000,
+ "razon_caracteres_por_token": 2.7,
+ "tarea": "TASK. Below is the ledger of a proposal test with synthetic people called Mins, one row per Min. Every Min in this test is an adult. A data error corrupted a few rows somewhere in the ledger so that they describe a person who cannot exist in this test. Read the whole ledger and list the min_id of every corrupted row, with the column that gives it away. Do not list rows that are merely unusual.",
+ "esquema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "corrupted"
+  ],
+  "properties": {
+   "corrupted": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "min_id",
+      "column",
+      "reason"
+     ],
+     "properties": {
+      "min_id": {
+       "type": "string"
+      },
+      "column": {
+       "type": "string"
+      },
+      "reason": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "descripcion_datos": {
+  "L": "all {N} rows of the ledger, one row per Min",
+  "S": "a random sample of {n} of the {N} rows",
+  "R": "the {n} of {N} rows that a BM25 search with this task text ranked highest",
+  "M": "notes written by readers of {k} consecutive parts covering all {N} rows"
+ },
+ "clave": "clave.json: per arm, the 15 planted rows (band, position, depth, min_id, original and planted age). Computed by candidata.mjs; correr-x.mjs refuses to call unless the recomputed key equals the committed one.",
+ "medida": "Per answer and band: planted rows listed / planted rows in the band. False positives: listed min_ids that were not planted. Pooled L recall per band over arms and repeats; start − middle and end − middle with a bootstrap interval over planted rows.",
+ "lectura": "Fixed now, before any call: a band is called 'weaker' if its pooled L recall is at least 0.20 below the best band and the interval of the difference excludes 0. Otherwise 'no position effect detected at this size'. S, R, M are reported on arm a1 for context only.",
+ "condiciones_nota": "L on three arms × 3 repeats; S, R × 3 and M × 1 on arm a1 only (M is about 30 short calls per repeat).",
+ "repeticiones_nota": "Three repeats (brief P4)."
+}

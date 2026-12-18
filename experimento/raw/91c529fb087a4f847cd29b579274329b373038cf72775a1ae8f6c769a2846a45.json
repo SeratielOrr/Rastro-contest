@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "91c529fb087a4f847cd29b579274329b373038cf72775a1ae8f6c769a2846a45",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "g02",
+ "ids": [
+  "MIN-0419-09459",
+  "MIN-0419-00459",
+  "MIN-0419-04379",
+  "MIN-0419-09837",
+  "MIN-0419-05826",
+  "MIN-0419-00427",
+  "MIN-0419-01331",
+  "MIN-0419-04383",
+  "MIN-0419-07059",
+  "MIN-0419-02628"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "4f66c7c01e2017a2cd43b68de9afeaff68c5f5f80399fc9749488acda26f87b2",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:18:47.934Z",
+   "segundos": 23.148,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2555,
+    "completion_tokens": 2943,
+    "total_tokens": 5498,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2315
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2555,
+  "completion_tokens": 2943,
+  "total_tokens": 5498,
+  "reasoning_tokens": 2315,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-09459",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Baja afinidad y poca curiosidad; el precio le pesa y el mensaje no lo convence."
+  },
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le interesa aprender, pero su baja curiosidad y apertura no lo llevan a interactuar."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Apertura alta, pero curiosidad baja y mensaje tibio; quizá lo revise sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Alta apertura y escepticismo: cuestionaría el precio y la utilidad antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-05826",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Curiosidad y desconfianza altas; el precio de 149 MXN le hace dudar."
+  },
+  {
+   "min_id": "MIN-0419-00427",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Encaja con su interés en hábitos y ahorro; el precio no le preocupa."
+  },
+  {
+   "min_id": "MIN-0419-01331",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Poca curiosidad y apertura; el tema le sirve pero no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Abierta a probar, pero sensible al precio y el mensaje no la convence."
+  },
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Curiosidad y presión social altas; le atrae probar el presupuesto, aunque el precio pesa."
+  },
+  {
+   "min_id": "MIN-0419-02628",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Alta afinidad con ahorro; quiere probar el presupuesto, pero el precio le pesa."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-09459\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Baja afinidad y poca curiosidad; el precio le pesa y el mensaje no lo convence.\"},{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le interesa aprender, pero su baja curiosidad y apertura no lo llevan a interactuar.\"},{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Apertura alta, pero curiosidad baja y mensaje tibio; quizá lo revise sin actuar.\"},{\"min_id\":\"MIN-0419-09837\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Alta apertura y escepticismo: cuestionaría el precio y la utilidad antes de probar.\"},{\"min_id\":\"MIN-0419-05826\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Curiosidad y desconfianza altas; el precio de 149 MXN le hace dudar.\"},{\"min_id\":\"MIN-0419-00427\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.62,\"reason\":\"Encaja con su interés en hábitos y ahorro; el precio no le preocupa.\"},{\"min_id\":\"MIN-0419-01331\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Poca curiosidad y apertura; el tema le sirve pero no reacciona.\"},{\"min_id\":\"MIN-0419-04383\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Abierta a probar, pero sensible al precio y el mensaje no la convence.\"},{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Curiosidad y presión social altas; le atrae probar el presupuesto, aunque el precio pesa.\"},{\"min_id\":\"MIN-0419-02628\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Alta afinidad con ahorro; quiere probar el presupuesto, pero el precio le pesa.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5ole6_dlz2bv",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2555,
+  "completion_tokens": 2943,
+  "total_tokens": 5498,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2315
+  }
+ }
+}

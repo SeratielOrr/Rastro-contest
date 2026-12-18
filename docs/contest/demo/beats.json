@@ -1,0 +1,128 @@
+{
+  "schema": "rastro-demo-beats/1",
+  "run": "bolsillo-a",
+  "note": "Selectors are provisional until the G4 build. demo-capture.mjs reports every selector that is missing instead of skipping it silently.",
+  "viewports": [
+    { "id": "desktop", "width": 1920, "height": 1080 },
+    { "id": "phone", "width": 390, "height": 844 }
+  ],
+  "beats": [
+    {
+      "id": "01-question",
+      "seconds": 8,
+      "caption": "Will this land - and with whom?",
+      "claims": ["not-reality"],
+      "frames": [
+        { "name": "01-question", "url": "/start", "waitFor": ".st-hero", "actions": [], "hold": 8 }
+      ]
+    },
+    {
+      "id": "02-intake",
+      "seconds": 18,
+      "caption": "Drop the project in. Savant reads all of it at once and fills the proposal - and shows a contradiction it found, with the file, the line and the quote.",
+      "claims": ["intake-whole-project", "contradiction-quoted"],
+      "frames": [
+        {
+          "name": "02a-proposal", "url": "/project", "waitFor": "#pj-examples button", "hold": 9, "still": "intake",
+          "actions": [
+            { "click": "#pj-examples button" },
+            { "waitFor": "[data-read=\"replay\"]", "timeout": 20000 },
+            { "click": "[data-read=\"replay\"]" },
+            { "waitFor": "#pj-out .pj-card", "timeout": 20000 },
+            { "wait": 400 }
+          ]
+        },
+        {
+          "name": "02b-contradiction", "url": "/project", "waitFor": "#pj-examples button", "hold": 9,
+          "actions": [
+            { "click": "#pj-examples button" },
+            { "waitFor": "[data-read=\"replay\"]", "timeout": 20000 },
+            { "click": "[data-read=\"replay\"]" },
+            { "waitFor": ".pj-contra", "timeout": 20000 },
+            { "scrollTo": ".pj-contra" },
+            { "wait": 300 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-city",
+      "seconds": 17,
+      "caption": "{{mins-count}} synthetic people, calibrated to Mexico's official statistics. The city fills up. The checks are green - and the red ones are named.",
+      "claims": ["mins-count", "city-calibrated", "checks-named"],
+      "frames": [
+        {
+          "name": "03a-checks", "url": "/data?run=bolsillo-a", "waitFor": ".cd-pair", "hold": 8,
+          "actions": [{ "scrollTo": ["[data-state=\"fail\"]", ".cd-pair"] }, { "wait": 400 }]
+        },
+        {
+          "name": "03b-city", "url": "/city?run=bolsillo-a", "waitFor": "canvas", "hold": 9, "still": "city", "freeze": true, "tolerance": "canvas-animation",
+          "actions": [{ "wait": 2500 }, { "eval": "(()=>{const b=document.querySelector('.sh-legend-close');if(b)b.click()})()" }]
+        },
+        {
+          "name": "03c-story", "url": "/story?run=bolsillo-a", "waitFor": "#panel", "hold": 0, "still": "story",
+          "actions": [{ "wait": 2500 }, { "eval": "(()=>{const b=document.querySelector('.sh-legend-close');if(b)b.click()})()" }]
+        }
+      ]
+    },
+    {
+      "id": "04-report",
+      "seconds": 22,
+      "caption": "The report says what to change, by sector. Click a citation and you meet the person. Click a chain and you see how the idea travelled.",
+      "claims": ["claims-verified", "citation-member", "chain-path"],
+      "frames": [
+        {
+          "name": "04a-report", "url": "/report?run=bolsillo-a-1.1c", "waitFor": ".rp-claim", "hold": 7, "still": "report",
+          "actions": [{ "scrollTo": ".rp-claim" }, { "wait": 300 }]
+        },
+        {
+          "name": "04b-citation", "url": "/report?run=bolsillo-a-1.1c", "waitFor": ".rp-claim .rp-city", "hold": 6, "still": "report-citation", "freeze": true, "tolerance": "canvas-animation",
+          "actions": [
+            { "click": ".rp-claim .rp-city" },
+            { "waitFor": "canvas", "timeout": 20000 },
+            { "wait": 2500 },
+            { "eval": "(()=>{const b=document.querySelector('.sh-legend-close');if(b)b.click()})()" }
+          ]
+        },
+        {
+          "name": "04c-chain", "url": "/report?run=bolsillo-a-1.1c", "waitFor": ".rp-chains .rp-min", "hold": 6, "freeze": true, "tolerance": "canvas-animation",
+          "actions": [
+            { "eval": "(()=>{const ids=[...document.querySelectorAll('.rp-chains .rp-min')].slice(0,5).map(a=>a.textContent.trim());if(ids.length<2)return 'short';location.href='/city?run=bolsillo-a-1.1c&chain='+ids.join(',');return ids.join(',')})()" },
+            { "waitFor": "canvas", "timeout": 20000 },
+            { "wait": 2500 },
+            { "eval": "(()=>{const b=document.querySelector('.sh-legend-close');if(b)b.click()})()" }
+          ]
+        },
+        {
+          "name": "04d-report-full", "url": "/report/full?run=bolsillo-a-1.1c", "waitFor": ".if-head", "hold": 0, "still": "report-full",
+          "actions": [{ "scrollTo": "#sec-audience" }, { "wait": 300 }]
+        }
+      ]
+    },
+    {
+      "id": "05-proof",
+      "seconds": 15,
+      "caption": "The proof: one request, {{ctx-one-request}} tokens against a 32k window - and the keys it was scored against.",
+      "claims": ["ctx-one-request", "proof-keys", "proof-tier"],
+      "frames": [
+        {
+          "name": "05a-proof", "url": "/proof", "waitFor": ".pr-task", "hold": 7, "still": "proof",
+          "actions": [{ "eval": "window.scrollTo(0,0)" }, { "wait": 300 }]
+        },
+        {
+          "name": "05b-keys", "url": "/proof", "waitFor": ".pr-open", "hold": 8,
+          "actions": [{ "scrollTo": ".pr-open" }, { "wait": 300 }]
+        }
+      ]
+    },
+    {
+      "id": "06-close",
+      "seconds": 8,
+      "caption": "It is not reality. It helps you see how complex it is. github.com/SeratielOrr/Rastro-contest",
+      "claims": ["not-reality"],
+      "frames": [
+        { "name": "06-close", "url": "/start", "waitFor": ".st-hero", "actions": [{ "wait": 300 }], "hold": 8 }
+      ]
+    }
+  ]
+}

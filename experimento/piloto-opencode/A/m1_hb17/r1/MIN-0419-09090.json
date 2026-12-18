@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09090",
+ "ids": [
+  "MIN-0419-09090"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "6279adc231a36e91ac06dd7da162479673a6ae1ba9b372d56d6426d86d68011d",
+ "bytes_prompt": 2126,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 13.057,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 748,
+    "output": 81,
+    "reasoning": 842,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005426999999999999,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-09090\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.3,\"reason\":\"Le picó la curiosidad, pero el mensaje es vago y su afinidad con la oferta es baja; pediría una explicación breve antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09090",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le picó la curiosidad, pero el mensaje es vago y su afinidad con la oferta es baja; pediría una explicación breve antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

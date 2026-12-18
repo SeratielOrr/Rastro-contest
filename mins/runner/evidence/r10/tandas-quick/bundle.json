@@ -1,0 +1,164 @@
+{
+ "format": "run-bundle-1",
+ "id": "tandas-quick",
+ "title": "Tandas · ad A · 300 Mins · Quick · rules 1.1c",
+ "created": "2026-12-14T01:17:28.019Z",
+ "rules": {
+  "version": "1.1c",
+  "file": "mins/runner/work/tandas-quick/fuente/reglas-1.1c.json",
+  "sha256": "eb4b378c00f51166930b255898bf549fdd901f93c59ccb59d127466514d6ff06"
+ },
+ "country_pack": {
+  "id": "mx-inegi-2024",
+  "format": "calibracion-1",
+  "file": "mins/datos-pais/mx-inegi-2024/calibracion.json",
+  "sha256": "61504d7b852edd324d7f64814978defacde0bd9210e6e70123bbc0c24c1a6b9f"
+ },
+ "seed": 419,
+ "roles_mode": "neutral",
+ "size": 300,
+ "messages": [
+  {
+   "id": "sim_91ebfcdfe8",
+   "kind": "anuncio",
+   "author": "Anuncio patrocinado de Tandas",
+   "text": "the app reminds each person when their weekly payment is due and who receives the pot that week"
+  }
+ ],
+ "mode": "quick",
+ "source": {
+  "mins_run": "mins/runner/work/tandas-quick",
+  "exact": "mins/runner/work/tandas-quick/exacto.json",
+  "readings": null
+ },
+ "files": [
+  {
+   "path": "decisions.jsonl",
+   "bytes": 488959,
+   "sha256": "c8de8a8f933fe62929e5dffd28530e049870f6e49d078cc9e75c4dfdaa851706"
+  },
+  {
+   "path": "diffusion.jsonl",
+   "bytes": 5487,
+   "sha256": "dc0bc0427134db9fd4b9d097749ee87b13563db87cf5ce61ae4965d3d441cd31"
+  },
+  {
+   "path": "exact.json",
+   "bytes": 81178,
+   "sha256": "38afd854e33ff0c89d42eda4507c41fb99c9a5ebadf19cb22765631d36335b12",
+   "source_sha256": "38afd854e33ff0c89d42eda4507c41fb99c9a5ebadf19cb22765631d36335b12"
+  },
+  {
+   "path": "health.json",
+   "bytes": 2474,
+   "sha256": "8173b81fdb20c17eadf2d6e1991e3bd8a2ee0f4cc446bba201e6b0a7f6a45972"
+  },
+  {
+   "path": "index/segments.json",
+   "bytes": 27056,
+   "sha256": "9ed87c91a5e8960003ca15f9bca68484e851e3c617038e789944970c1df5aa59"
+  },
+  {
+   "path": "population.json",
+   "bytes": 4813,
+   "sha256": "8d2af4719d5bf6e2565cd21701e0f3805c372afc342e977f0657267d22c113f7"
+  },
+  {
+   "path": "proposal.json",
+   "bytes": 4564,
+   "sha256": "0ed88ebc2d6637a42c96a2752fe6a6cb61500035b9cc251abc6de16b2a84e5e0"
+  }
+ ],
+ "health_checks": {
+  "repeatable": {
+   "status": "pass",
+   "scope": "decisions and exact report rebuilt from the cache (300 Mins)",
+   "detail": "decisions a75ad9eac84e131d / a75ad9eac84e131d; exact 38afd854e33ff0c8 / 38afd854e33ff0c8",
+   "source": "decisions.jsonl, exact.json",
+   "counts": {
+    "same_decisions": 1,
+    "same_exact": 1
+   }
+  },
+  "price_never_lowers": {
+   "status": "fail",
+   "scope": "price 29 → 26 MXN (−10 %)",
+   "detail": "formula: 0 drops in 300 Mins; 100 Mins re-asked by the model at 26 MXN: intention drops for 36 (worst 0.063); mean change +0.002",
+   "source": "salud.json",
+   "counts": {
+    "mins_formula": 300,
+    "formula_drops": 0,
+    "lock_lost_when_cheaper": 0,
+    "mins_snap": 100,
+    "combined_drops": 36,
+    "snap_answer_drops": 44,
+    "invalid_answers": 0,
+    "worst_drop_milli": 63,
+    "mean_change_milli": 2
+   }
+  },
+  "money_lock": {
+   "status": "pass",
+   "scope": "all 300 rows",
+   "detail": "A Min who cannot afford the price has intent 0.",
+   "source": "decisions.jsonl",
+   "counts": {
+    "cannot_afford": 63,
+    "broken": 0
+   }
+  }
+ },
+ "reads": [],
+ "protocol": [
+  {
+   "file": "mins/protocolo.json",
+   "sha256": "f37da0de33571cc3e1cc05ac186175a464ee59d1eec2a81c91156931fb476372",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  },
+  {
+   "file": "mins/runner/work/tandas-quick/fuente/reglas-1.1c.json",
+   "sha256": "eb4b378c00f51166930b255898bf549fdd901f93c59ccb59d127466514d6ff06",
+   "commit": null
+  },
+  {
+   "file": "mins/scripts/estado.mjs",
+   "sha256": "77cf6cc17eda0290d20d449a9d8b6ee865cef58244967357aebb2f9992e3bdc4",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  },
+  {
+   "file": "experimento/scripts/protocolo.mjs",
+   "sha256": "40849b54d09f25fb354810cf07990ea40787ea5f44209548dd60e46aae1f87a3",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  },
+  {
+   "file": "mins/scripts/diez-mil.mjs",
+   "sha256": "c392ebea943351768cc8e169f6101878c0ee6ea3ac2f47b7ff8ad40a5aa19145",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  },
+  {
+   "file": "mins/scripts/difusion-10.mjs",
+   "sha256": "213324a779bd13db0fea865525d9d78d0949dad1579a1fa664bca8658383e2de",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  },
+  {
+   "file": "mins/scripts/informe-sector-10.mjs",
+   "sha256": "873250173a73d9ae5e0922d2187866e4309fc67488588feb7b7aeb5d45e8a4f4",
+   "commit": "d45df1ae360df43374b41a9fac71e73f406656b4"
+  }
+ ],
+ "segments": [
+  "sector",
+  "division",
+  "position",
+  "income_quintile",
+  "place",
+  "household",
+  "colony",
+  "online",
+  "state",
+  "zone",
+  "gap",
+  "change",
+  "reaction"
+ ]
+}

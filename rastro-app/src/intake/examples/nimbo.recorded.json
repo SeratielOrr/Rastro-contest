@@ -1,0 +1,323 @@
+{
+	"request_hash": "26b9ce1efaff97f0949ce847e8f7b2bd043da279ba81b3128d5a5d31b8c46da6",
+	"model": "subq-savant-1.4",
+	"usage": {
+		"input": 1005,
+		"output": 11448
+	},
+	"finish": "stop",
+	"response_hash": "9c7248f682a87ac055d466d2ea5fb8cf150cbe1d0c7e926b2b5547ea1604cdf1",
+	"output": {
+		"card": {
+			"name": {
+				"text": "Nimbo",
+				"file": "landing.md",
+				"line": 1,
+				"quote": "Nimbo"
+			},
+			"promise": {
+				"text": "Un álbum compartido para tu próximo evento, con aportes de los invitados y sincronización al recuperar internet.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Un álbum compartido para tu próximo evento."
+			},
+			"price": {
+				"text": "79 MXN por álbum y evento.",
+				"file": "hechos.md",
+				"line": 9,
+				"quote": "79 MXN por álbum y evento."
+			},
+			"price_amount": 79,
+			"price_currency": "MXN",
+			"asks_money": {
+				"text": "Sí: 79 MXN por álbum y evento.",
+				"file": "hechos.md",
+				"line": 9,
+				"quote": "79 MXN por álbum y evento."
+			},
+			"asks_time": {
+				"text": "No se indica; implica organizar el evento, invitar y aportar fotos.",
+				"file": "",
+				"line": 0,
+				"quote": ""
+			},
+			"asks_data": {
+				"text": "Fotos del evento aportadas por los invitados; no se detalla nada más.",
+				"file": "landing.md",
+				"line": 7,
+				"quote": "Cada invitado puede aportar fotos al mismo álbum."
+			},
+			"asks_risk": {
+				"text": "Las fotos pueden quedar en espera en el móvil hasta que vuelva la conexión; no se detalla privacidad ni pérdida.",
+				"file": "landing.md",
+				"line": 19,
+				"quote": "Una foto queda en espera y aparece en el grupo al volver la conexión."
+			},
+			"audience": [
+				{
+					"text": "Grupos que organizan eventos y sus invitados.",
+					"file": "landing.md",
+					"line": 3,
+					"quote": "Nimbo, álbum grupal ficticio para eventos."
+				}
+			],
+			"channels": [
+				{
+					"text": "No se indica; el producto se comparte mediante enlaces de invitación.",
+					"file": "",
+					"line": 0,
+					"quote": ""
+				}
+			],
+			"message_a": {
+				"text": "Las fotos de tu grupo, incluso sin internet.",
+				"file": "landing.md",
+				"line": 23,
+				"quote": "Las fotos de tu grupo, incluso sin internet."
+			},
+			"message_b": {
+				"text": "Guarda sin internet. Comparte al reconectarte.",
+				"file": "landing.md",
+				"line": 24,
+				"quote": "Guarda sin internet. Comparte al reconectarte."
+			}
+		},
+		"claims": [
+			{
+				"id": "cl1",
+				"claim": "Nimbo se presenta como un álbum grupal ficticio para eventos.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Nimbo, álbum grupal ficticio para eventos."
+			},
+			{
+				"id": "cl2",
+				"claim": "Cada invitado puede aportar fotos al mismo álbum.",
+				"file": "landing.md",
+				"line": 7,
+				"quote": "Cada invitado puede aportar fotos al mismo álbum."
+			},
+			{
+				"id": "cl3",
+				"claim": "Al terminar un evento las fotos quedan dispersas.",
+				"file": "landing.md",
+				"line": 11,
+				"quote": "Al terminar un evento las fotos quedan dispersas."
+			},
+			{
+				"id": "cl4",
+				"claim": "Guardar fotos localmente funciona sin conexión.",
+				"file": "hechos.md",
+				"line": 3,
+				"quote": "Guardar fotos localmente funciona sin conexión."
+			},
+			{
+				"id": "cl5",
+				"claim": "El álbum se sincroniza al recuperar internet.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "El álbum se sincroniza al recuperar internet."
+			},
+			{
+				"id": "cl6",
+				"claim": "Otras personas solo reciben las fotos después de sincronizar con internet.",
+				"file": "hechos.md",
+				"line": 4,
+				"quote": "Otras personas solo reciben las fotos después de sincronizar con internet."
+			},
+			{
+				"id": "cl7",
+				"claim": "El precio de 79 MXN corresponde a un álbum por evento.",
+				"file": "hechos.md",
+				"line": 5,
+				"quote": "El precio de 79 MXN corresponde a un álbum por evento."
+			},
+			{
+				"id": "cl8",
+				"claim": "La invitación es mediante enlace y hay vista de aportaciones.",
+				"file": "landing.md",
+				"line": 17,
+				"quote": "Invitación mediante enlace y vista de aportaciones."
+			},
+			{
+				"id": "cl9",
+				"claim": "Una foto queda en espera y aparece en el grupo al volver la conexión.",
+				"file": "landing.md",
+				"line": 19,
+				"quote": "Una foto queda en espera y aparece en el grupo al volver la conexión."
+			},
+			{
+				"id": "cl10",
+				"claim": "Se ofrece probar con un álbum de muestra.",
+				"file": "landing.md",
+				"line": 26,
+				"quote": "[Probar con un álbum de muestra]"
+			}
+		],
+		"contradictions": [],
+		"objections": [
+			{
+				"id": "o1",
+				"label": "Producto ficticio",
+				"why": "Si el álbum es ficticio, el organizador no puede usarlo en un evento real ni confiar en que exista soporte.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Nimbo, álbum grupal ficticio para eventos."
+			},
+			{
+				"id": "o2",
+				"label": "Precio por evento",
+				"why": "79 MXN por cada álbum y evento puede crecer si alguien organiza varios eventos o quiere álbumes separados; no hay plan gratis.",
+				"file": "hechos.md",
+				"line": 9,
+				"quote": "79 MXN por álbum y evento."
+			},
+			{
+				"id": "o3",
+				"label": "Sin internet no se comparte",
+				"why": "Los invitados pueden creer que ya compartieron, pero los demás no reciben nada hasta que alguien sincronice.",
+				"file": "hechos.md",
+				"line": 4,
+				"quote": "Otras personas solo reciben las fotos después de sincronizar con internet."
+			},
+			{
+				"id": "o4",
+				"label": "Solo enlace de invitación",
+				"why": "No se ve QR, código ni control de acceso; un enlace perdido o reenviado puede dejar entrar a quien no debe.",
+				"file": "landing.md",
+				"line": 17,
+				"quote": "Invitación mediante enlace y vista de aportaciones."
+			},
+			{
+				"id": "o5",
+				"label": "Sin control de aportaciones",
+				"why": "Cualquier invitado puede aportar al mismo álbum y no se menciona moderación, propiedad ni borrado.",
+				"file": "landing.md",
+				"line": 7,
+				"quote": "Cada invitado puede aportar fotos al mismo álbum."
+			},
+			{
+				"id": "o6",
+				"label": "Solo desde el móvil",
+				"why": "El organizador o un fotógrafo con cámara o escritorio no tiene una vía indicada para subir fotos.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "Guarda en el móvil."
+			},
+			{
+				"id": "o7",
+				"label": "Estado de foto incierto",
+				"why": "Mientras una foto está en espera, el usuario no sabe si llegó, si se duplicó o cuándo aparecerá.",
+				"file": "landing.md",
+				"line": 19,
+				"quote": "Una foto queda en espera y aparece en el grupo al volver la conexión."
+			},
+			{
+				"id": "o8",
+				"label": "Ocupa espacio local",
+				"why": "Guardar las fotos localmente sin conexión puede llenar el teléfono antes de poder sincronizarlas; no se explica qué se borra.",
+				"file": "hechos.md",
+				"line": 3,
+				"quote": "Guardar fotos localmente funciona sin conexión."
+			},
+			{
+				"id": "o9",
+				"label": "Alcance del álbum difuso",
+				"why": "No se aclara cuántas fotos, invitados, duración o calidad incluye el álbum.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Un álbum compartido para tu próximo evento."
+			},
+			{
+				"id": "o10",
+				"label": "Solo muestra, no prueba real",
+				"why": "La única prueba es un álbum de muestra, no un evento real con invitados e internet intermitente.",
+				"file": "landing.md",
+				"line": 26,
+				"quote": "[Probar con un álbum de muestra]"
+			}
+		],
+		"changes": [
+			{
+				"id": "c1",
+				"label": "Aclarar estado de demo",
+				"why": "Explicar qué es ficticio y qué se puede probar de verdad evita que el organizador espere un servicio completo.",
+				"file": "landing.md",
+				"line": 3,
+				"quote": "Nimbo, álbum grupal ficticio para eventos."
+			},
+			{
+				"id": "c2",
+				"label": "Álbum gratis de prueba",
+				"why": "Permitir probar un evento sin pagar los 79 MXN reduce el riesgo de comprar antes de ver el resultado.",
+				"file": "hechos.md",
+				"line": 9,
+				"quote": "79 MXN por álbum y evento."
+			},
+			{
+				"id": "c3",
+				"label": "Sincronización automática",
+				"why": "Al reconectar, subir en segundo plano y avisar cuándo todos ven las fotos evita la sensación de que no se compartió.",
+				"file": "hechos.md",
+				"line": 4,
+				"quote": "Otras personas solo reciben las fotos después de sincronizar con internet."
+			},
+			{
+				"id": "c4",
+				"label": "Acceso con QR y permisos",
+				"why": "Añadir QR y control de quién puede ver o aportar reduce el miedo a enlaces reenviados.",
+				"file": "landing.md",
+				"line": 17,
+				"quote": "Invitación mediante enlace y vista de aportaciones."
+			},
+			{
+				"id": "c5",
+				"label": "Moderación y borrado",
+				"why": "Permitir al organizador aprobar, borrar o descargar aportes aclara qué pasa con las fotos del grupo.",
+				"file": "landing.md",
+				"line": 7,
+				"quote": "Cada invitado puede aportar fotos al mismo álbum."
+			},
+			{
+				"id": "c6",
+				"label": "Subida desde cámara o escritorio",
+				"why": "Habilitar una vía para fotógrafos o invitados sin móvil amplía el uso real.",
+				"file": "landing.md",
+				"line": 15,
+				"quote": "Guarda en el móvil."
+			},
+			{
+				"id": "c7",
+				"label": "Estado y reintento",
+				"why": "Mostrar pendientes, errores y reintento manual evita fotos perdidas cuando no vuelve la conexión.",
+				"file": "landing.md",
+				"line": 19,
+				"quote": "Una foto queda en espera y aparece en el grupo al volver la conexión."
+			},
+			{
+				"id": "c8",
+				"label": "Límites de almacenamiento",
+				"why": "Explicar cuánto ocupa en el teléfono y qué se borra al sincronizar evita que el invitado tema llenar su memoria.",
+				"file": "hechos.md",
+				"line": 3,
+				"quote": "Guardar fotos localmente funciona sin conexión."
+			},
+			{
+				"id": "c9",
+				"label": "Detallar el álbum",
+				"why": "Decir capacidad, duración, calidad y número de invitados permite comparar el álbum con alternativas.",
+				"file": "landing.md",
+				"line": 5,
+				"quote": "Un álbum compartido para tu próximo evento."
+			},
+			{
+				"id": "c10",
+				"label": "Muestra guiada",
+				"why": "Convertir el álbum de muestra en un recorrido con fotos, invitados y reconexión simulada demuestra el valor antes de pedir dinero.",
+				"file": "landing.md",
+				"line": 26,
+				"quote": "[Probar con un álbum de muestra]"
+			}
+		]
+	}
+}

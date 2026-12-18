@@ -1,0 +1,427 @@
+{
+ "formato": "calibracion-escolaridad-edad-1",
+ "id": "mx-inegi-2024-escolaridad-edad",
+ "pais": "MX",
+ "nota": "P(escolaridad | lugar, tramo de edad), adultos 18+, ENIGH 2024 nueva serie, microdatos poblacion + concentradohogar, factor de expansión; misma definición de nivel y de lugar que datos/mexico/scripts/enigh2024.py. Sin trabajadores domésticos ni huéspedes.",
+ "fuente": {
+  "microdatos": "https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/microdatos/",
+  "sha256_zip": {
+   "enigh2024_ns_poblacion_csv.zip": "37fbd07c29a5e9971c0d3f6bdb89af47cb89e53006924077703d48464604286d",
+   "enigh2024_ns_concentradohogar_csv.zip": "f5a36e6703ff9d0fb62f6205232c5f48253f1f263b38a47503d1fd52625513a0"
+  },
+  "script": "mins/mejoras/02-consistencia/enigh_escolaridad_edad.py",
+  "tabla": "mins/mejoras/02-consistencia/enigh2024_escolaridad_por_edad_lugar.csv",
+  "sha256_tabla_lf": "ae10027e5a47b4602dcee0848a2c72c35dcf0ff2a7e3c456a3a9f2e4e621b0d2"
+ },
+ "orden": [
+  "sin_escolaridad",
+  "primaria_incompleta",
+  "primaria",
+  "secundaria",
+  "media_superior",
+  "superior",
+  "posgrado"
+ ],
+ "escolaridad_por_edad": {
+  "cdmx": [
+   {
+    "tramo": "18-19",
+    "hasta": 19,
+    "n_muestra": 225,
+    "p": {
+     "sin_escolaridad": 0,
+     "primaria_incompleta": 0.0003,
+     "primaria": 0.0077,
+     "secundaria": 0.1383,
+     "media_superior": 0.7597,
+     "superior": 0.094,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "20-21",
+    "hasta": 21,
+    "n_muestra": 241,
+    "p": {
+     "sin_escolaridad": 0.0062,
+     "primaria_incompleta": 0.0059,
+     "primaria": 0.0316,
+     "secundaria": 0.1414,
+     "media_superior": 0.4169,
+     "superior": 0.398,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "22-24",
+    "hasta": 24,
+    "n_muestra": 384,
+    "p": {
+     "sin_escolaridad": 0,
+     "primaria_incompleta": 0,
+     "primaria": 0.0291,
+     "secundaria": 0.1264,
+     "media_superior": 0.335,
+     "superior": 0.4971,
+     "posgrado": 0.0124
+    }
+   },
+   {
+    "tramo": "25-29",
+    "hasta": 29,
+    "n_muestra": 614,
+    "p": {
+     "sin_escolaridad": 0.0001,
+     "primaria_incompleta": 0.0022,
+     "primaria": 0.019,
+     "secundaria": 0.1557,
+     "media_superior": 0.3202,
+     "superior": 0.4706,
+     "posgrado": 0.0323
+    }
+   },
+   {
+    "tramo": "30-44",
+    "hasta": 44,
+    "n_muestra": 1792,
+    "p": {
+     "sin_escolaridad": 0.005,
+     "primaria_incompleta": 0.0085,
+     "primaria": 0.0333,
+     "secundaria": 0.212,
+     "media_superior": 0.2613,
+     "superior": 0.4037,
+     "posgrado": 0.0761
+    }
+   },
+   {
+    "tramo": "45-59",
+    "hasta": 59,
+    "n_muestra": 1649,
+    "p": {
+     "sin_escolaridad": 0.0085,
+     "primaria_incompleta": 0.0255,
+     "primaria": 0.0732,
+     "secundaria": 0.299,
+     "media_superior": 0.2621,
+     "superior": 0.277,
+     "posgrado": 0.0548
+    }
+   },
+   {
+    "tramo": "60+",
+    "hasta": 200,
+    "n_muestra": 1495,
+    "p": {
+     "sin_escolaridad": 0.0393,
+     "primaria_incompleta": 0.0848,
+     "primaria": 0.1813,
+     "secundaria": 0.283,
+     "media_superior": 0.1539,
+     "superior": 0.2134,
+     "posgrado": 0.0443
+    }
+   }
+  ],
+  "ciudad_grande": [
+   {
+    "tramo": "18-19",
+    "hasta": 19,
+    "n_muestra": 3471,
+    "p": {
+     "sin_escolaridad": 0.0034,
+     "primaria_incompleta": 0.0056,
+     "primaria": 0.0224,
+     "secundaria": 0.1826,
+     "media_superior": 0.6433,
+     "superior": 0.1427,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "20-21",
+    "hasta": 21,
+    "n_muestra": 3493,
+    "p": {
+     "sin_escolaridad": 0.0058,
+     "primaria_incompleta": 0.0058,
+     "primaria": 0.0304,
+     "secundaria": 0.1734,
+     "media_superior": 0.3793,
+     "superior": 0.4046,
+     "posgrado": 0.0007
+    }
+   },
+   {
+    "tramo": "22-24",
+    "hasta": 24,
+    "n_muestra": 5385,
+    "p": {
+     "sin_escolaridad": 0.0051,
+     "primaria_incompleta": 0.0051,
+     "primaria": 0.0283,
+     "secundaria": 0.1816,
+     "media_superior": 0.2978,
+     "superior": 0.4731,
+     "posgrado": 0.0089
+    }
+   },
+   {
+    "tramo": "25-29",
+    "hasta": 29,
+    "n_muestra": 7768,
+    "p": {
+     "sin_escolaridad": 0.0047,
+     "primaria_incompleta": 0.0115,
+     "primaria": 0.0281,
+     "secundaria": 0.2082,
+     "media_superior": 0.2757,
+     "superior": 0.443,
+     "posgrado": 0.0288
+    }
+   },
+   {
+    "tramo": "30-44",
+    "hasta": 44,
+    "n_muestra": 22517,
+    "p": {
+     "sin_escolaridad": 0.0084,
+     "primaria_incompleta": 0.0162,
+     "primaria": 0.0544,
+     "secundaria": 0.2813,
+     "media_superior": 0.2721,
+     "superior": 0.3269,
+     "posgrado": 0.0407
+    }
+   },
+   {
+    "tramo": "45-59",
+    "hasta": 59,
+    "n_muestra": 19415,
+    "p": {
+     "sin_escolaridad": 0.0175,
+     "primaria_incompleta": 0.0476,
+     "primaria": 0.1175,
+     "secundaria": 0.3549,
+     "media_superior": 0.2205,
+     "superior": 0.2048,
+     "posgrado": 0.0372
+    }
+   },
+   {
+    "tramo": "60+",
+    "hasta": 200,
+    "n_muestra": 15209,
+    "p": {
+     "sin_escolaridad": 0.0767,
+     "primaria_incompleta": 0.1565,
+     "primaria": 0.2246,
+     "secundaria": 0.2471,
+     "media_superior": 0.1176,
+     "superior": 0.1504,
+     "posgrado": 0.0272
+    }
+   }
+  ],
+  "ciudad_chica": [
+   {
+    "tramo": "18-19",
+    "hasta": 19,
+    "n_muestra": 2483,
+    "p": {
+     "sin_escolaridad": 0.0074,
+     "primaria_incompleta": 0.0131,
+     "primaria": 0.0403,
+     "secundaria": 0.2277,
+     "media_superior": 0.6069,
+     "superior": 0.1046,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "20-21",
+    "hasta": 21,
+    "n_muestra": 2303,
+    "p": {
+     "sin_escolaridad": 0.0063,
+     "primaria_incompleta": 0.0162,
+     "primaria": 0.0454,
+     "secundaria": 0.2213,
+     "media_superior": 0.3827,
+     "superior": 0.3281,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "22-24",
+    "hasta": 24,
+    "n_muestra": 3441,
+    "p": {
+     "sin_escolaridad": 0.0106,
+     "primaria_incompleta": 0.0155,
+     "primaria": 0.0461,
+     "secundaria": 0.2239,
+     "media_superior": 0.3542,
+     "superior": 0.3481,
+     "posgrado": 0.0017
+    }
+   },
+   {
+    "tramo": "25-29",
+    "hasta": 29,
+    "n_muestra": 4972,
+    "p": {
+     "sin_escolaridad": 0.0101,
+     "primaria_incompleta": 0.0181,
+     "primaria": 0.0554,
+     "secundaria": 0.2588,
+     "media_superior": 0.3327,
+     "superior": 0.3167,
+     "posgrado": 0.0082
+    }
+   },
+   {
+    "tramo": "30-44",
+    "hasta": 44,
+    "n_muestra": 15411,
+    "p": {
+     "sin_escolaridad": 0.0171,
+     "primaria_incompleta": 0.0397,
+     "primaria": 0.0996,
+     "secundaria": 0.3372,
+     "media_superior": 0.2678,
+     "superior": 0.2156,
+     "posgrado": 0.0229
+    }
+   },
+   {
+    "tramo": "45-59",
+    "hasta": 59,
+    "n_muestra": 12582,
+    "p": {
+     "sin_escolaridad": 0.038,
+     "primaria_incompleta": 0.104,
+     "primaria": 0.1714,
+     "secundaria": 0.362,
+     "media_superior": 0.1909,
+     "superior": 0.118,
+     "posgrado": 0.0156
+    }
+   },
+   {
+    "tramo": "60+",
+    "hasta": 200,
+    "n_muestra": 10148,
+    "p": {
+     "sin_escolaridad": 0.1445,
+     "primaria_incompleta": 0.2358,
+     "primaria": 0.2533,
+     "secundaria": 0.1936,
+     "media_superior": 0.0794,
+     "superior": 0.0801,
+     "posgrado": 0.0133
+    }
+   }
+  ],
+  "rural": [
+   {
+    "tramo": "18-19",
+    "hasta": 19,
+    "n_muestra": 3992,
+    "p": {
+     "sin_escolaridad": 0.0136,
+     "primaria_incompleta": 0.0167,
+     "primaria": 0.0835,
+     "secundaria": 0.3031,
+     "media_superior": 0.5043,
+     "superior": 0.0788,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "20-21",
+    "hasta": 21,
+    "n_muestra": 3538,
+    "p": {
+     "sin_escolaridad": 0.0164,
+     "primaria_incompleta": 0.0211,
+     "primaria": 0.0998,
+     "secundaria": 0.2943,
+     "media_superior": 0.3851,
+     "superior": 0.1832,
+     "posgrado": 0
+    }
+   },
+   {
+    "tramo": "22-24",
+    "hasta": 24,
+    "n_muestra": 5334,
+    "p": {
+     "sin_escolaridad": 0.0204,
+     "primaria_incompleta": 0.0273,
+     "primaria": 0.0812,
+     "secundaria": 0.3161,
+     "media_superior": 0.36,
+     "superior": 0.1936,
+     "posgrado": 0.0015
+    }
+   },
+   {
+    "tramo": "25-29",
+    "hasta": 29,
+    "n_muestra": 7871,
+    "p": {
+     "sin_escolaridad": 0.0226,
+     "primaria_incompleta": 0.0404,
+     "primaria": 0.1234,
+     "secundaria": 0.3608,
+     "media_superior": 0.2971,
+     "superior": 0.1531,
+     "posgrado": 0.0026
+    }
+   },
+   {
+    "tramo": "30-44",
+    "hasta": 44,
+    "n_muestra": 23638,
+    "p": {
+     "sin_escolaridad": 0.0383,
+     "primaria_incompleta": 0.0914,
+     "primaria": 0.1835,
+     "secundaria": 0.4097,
+     "media_superior": 0.192,
+     "superior": 0.0772,
+     "posgrado": 0.0079
+    }
+   },
+   {
+    "tramo": "45-59",
+    "hasta": 59,
+    "n_muestra": 20650,
+    "p": {
+     "sin_escolaridad": 0.0917,
+     "primaria_incompleta": 0.2106,
+     "primaria": 0.2649,
+     "secundaria": 0.3132,
+     "media_superior": 0.0785,
+     "superior": 0.0358,
+     "posgrado": 0.0053
+    }
+   },
+   {
+    "tramo": "60+",
+    "hasta": 200,
+    "n_muestra": 18691,
+    "p": {
+     "sin_escolaridad": 0.2588,
+     "primaria_incompleta": 0.4012,
+     "primaria": 0.1889,
+     "secundaria": 0.1055,
+     "media_superior": 0.0227,
+     "superior": 0.0199,
+     "posgrado": 0.003
+    }
+   }
+  ]
+ }
+}

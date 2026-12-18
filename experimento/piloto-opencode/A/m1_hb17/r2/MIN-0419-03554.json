@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-03554",
+ "ids": [
+  "MIN-0419-03554"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "7e6d22422d7fb6eea2eee793114b6363313dbd248d5297dd41a47d64a249e11e",
+ "bytes_prompt": 2129,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 13.63,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 93,
+    "reasoning": 808,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005321,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-03554\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Le interesan el ahorro y la claridad, pero su baja curiosidad lo frena: lee sin interactuar y prefiere verificar detalles antes de probar nada.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Le interesan el ahorro y la claridad, pero su baja curiosidad lo frena: lee sin interactuar y prefiere verificar detalles antes de probar nada."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

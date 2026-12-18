@@ -1,0 +1,2502 @@
+{
+ "version": "0.5",
+ "nota": "Reglas 0.5 de los Mins: 0.4 + margen calibrado con el gasto por decil de la ENIGH 2022 (margen = (ingreso − gasto monetario) / ingreso, con piso) + ingresos llevados a pesos de noviembre de 2026 con el INPC (revisión de Opus, punto 5). Roles y M4 sin cambios: los decide Alan. 0.2, 0.3 y 0.4 quedan intactos.",
+ "cortes_edad": [
+  {
+   "id": "joven 18-29",
+   "desde": 18,
+   "hasta": 29
+  },
+  {
+   "id": "adulto 30-59",
+   "desde": 30,
+   "hasta": 59
+  },
+  {
+   "id": "mayor 60+",
+   "desde": 60,
+   "hasta": 999
+  }
+ ],
+ "rasgo": {
+  "min": 10,
+  "max": 100
+ },
+ "multiplicador": {
+  "base": 0.5
+ },
+ "curvas": {
+  "edad": [
+   18,
+   25,
+   35,
+   45,
+   55,
+   65,
+   75,
+   90
+  ],
+  "tiempo": [
+   0.8,
+   0.65,
+   0.3,
+   0.25,
+   0.35,
+   0.7,
+   0.85,
+   0.9
+  ],
+  "energia": [
+   0.9,
+   0.9,
+   0.75,
+   0.65,
+   0.55,
+   0.4,
+   0.28,
+   0.15
+  ],
+  "ingreso": [
+   0.45,
+   0.7,
+   1.05,
+   1.25,
+   1.3,
+   1.1,
+   0.9,
+   0.8
+  ]
+ },
+ "ocupacion": {
+  "sorteo": "vida.ocupacion",
+  "tramos": [
+   {
+    "hasta": 24,
+    "p": {
+     "estudia": 0.55,
+     "empleo": 0.3,
+     "independiente": 0.05,
+     "sin_empleo": 0.1
+    }
+   },
+   {
+    "hasta": 59,
+    "p": {
+     "empleo": 0.62,
+     "independiente": 0.18,
+     "hogar": 0.12,
+     "sin_empleo": 0.08
+    }
+   },
+   {
+    "hasta": 66,
+    "p": {
+     "empleo": 0.35,
+     "independiente": 0.15,
+     "hogar": 0.1,
+     "retiro": 0.4
+    }
+   },
+   {
+    "hasta": 999,
+    "p": {
+     "retiro": 0.8,
+     "independiente": 0.1,
+     "hogar": 0.1
+    }
+   }
+  ],
+  "tiempo": {
+   "estudia": 0.05,
+   "empleo": 0,
+   "independiente": -0.05,
+   "hogar": 0.05,
+   "sin_empleo": 0.3,
+   "retiro": 0.05
+  },
+  "ingreso": {
+   "estudia": 0.6,
+   "empleo": 1,
+   "independiente": 1.1,
+   "hogar": 0.7,
+   "sin_empleo": 0.35,
+   "retiro": 0.85
+  }
+ },
+ "a_cargo": {
+  "sorteo": "vida.a_cargo",
+  "tramos": [
+   {
+    "hasta": 24,
+    "p": [
+     0.85,
+     0.12,
+     0.03,
+     0
+    ]
+   },
+   {
+    "hasta": 34,
+    "p": [
+     0.5,
+     0.28,
+     0.17,
+     0.05
+    ]
+   },
+   {
+    "hasta": 54,
+    "p": [
+     0.25,
+     0.3,
+     0.3,
+     0.15
+    ]
+   },
+   {
+    "hasta": 64,
+    "p": [
+     0.55,
+     0.28,
+     0.12,
+     0.05
+    ]
+   },
+   {
+    "hasta": 999,
+    "p": [
+     0.8,
+     0.15,
+     0.05,
+     0
+    ]
+   }
+  ],
+  "tiempo": -0.07,
+  "energia": -0.04,
+  "margen": -0.12
+ },
+ "triangulo": {
+  "ruido": {
+   "tiempo": 0.2,
+   "energia": 0.2,
+   "ingreso_log2": 1.5
+  },
+  "energia_rasgos": {
+   "diligencia": 0.12,
+   "pereza": -0.12
+  },
+  "dinero": {
+   "centro": 0.5,
+   "escala_log2": 5,
+   "piso_mxn": 1
+  },
+  "margen_suerte_base": 0.5,
+  "suerte_centro": 0.5
+ },
+ "escasez": {
+  "piso": 0.2,
+  "pendiente": 0.8
+ },
+ "campos": [
+  {
+   "id": "duele.dinero",
+   "tipo": "escasez_por_multiplicador",
+   "recurso": "dinero",
+   "terminos": [
+    {
+     "var": "avaricia",
+     "peso": 0.6
+    },
+    {
+     "var": "sensibilidad_precio",
+     "peso": 0.4
+    }
+   ]
+  },
+  {
+   "id": "duele.tiempo",
+   "tipo": "escasez_por_multiplicador",
+   "recurso": "tiempo",
+   "terminos": [
+    {
+     "var": "paciencia",
+     "peso": 1,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "duele.energia",
+   "tipo": "escasez_por_multiplicador",
+   "recurso": "energia",
+   "terminos": [
+    {
+     "var": "pereza",
+     "peso": 1
+    }
+   ]
+  },
+  {
+   "id": "vale.dinero",
+   "tipo": "escasez_por_multiplicador",
+   "recurso": "dinero",
+   "terminos": [
+    {
+     "var": "avaricia",
+     "peso": 1
+    }
+   ]
+  },
+  {
+   "id": "vale.tiempo",
+   "tipo": "igual",
+   "campo": "duele.tiempo"
+  },
+  {
+   "id": "vale.energia",
+   "tipo": "igual",
+   "campo": "duele.energia"
+  },
+  {
+   "id": "vale.estatus",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "terminos": [
+    {
+     "var": "soberbia",
+     "peso": 0.6
+    },
+    {
+     "var": "envidia",
+     "peso": 0.4
+    }
+   ]
+  },
+  {
+   "id": "teme_riesgo",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "terminos": [
+    {
+     "var": "escepticismo",
+     "peso": 0.5
+    },
+    {
+     "var": "apertura",
+     "peso": 0.3,
+     "inverso": true
+    },
+    {
+     "var": "templanza",
+     "peso": 0.2
+    }
+   ]
+  },
+  {
+   "id": "indices.D",
+   "tipo": "lineal",
+   "base": 0,
+   "escala": 1,
+   "nota": "Ganas de discutir. Copia sin cambio de derive() en rastro-app/src/engine/rules.ts (0.1).",
+   "terminos": [
+    {
+     "var": "ira",
+     "peso": 0.4
+    },
+    {
+     "var": "soberbia",
+     "peso": 0.2
+    },
+    {
+     "var": "envidia",
+     "peso": 0.15
+    },
+    {
+     "var": "templanza",
+     "peso": 0.25,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "indices.C",
+   "tipo": "lineal",
+   "base": 0,
+   "escala": 1,
+   "nota": "Ganas de compartir. Copia sin cambio de derive() en rastro-app/src/engine/rules.ts (0.1).",
+   "terminos": [
+    {
+     "var": "generosidad",
+     "peso": 0.45
+    },
+    {
+     "var": "caridad",
+     "peso": 0.3
+    },
+    {
+     "var": "soberbia",
+     "peso": 0.25
+    }
+   ]
+  },
+  {
+   "id": "propension.criticar",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "ira",
+     "peso": 0.7
+    },
+    {
+     "var": "paciencia",
+     "peso": 0.3,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "propension.compartir",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "generosidad",
+     "peso": 0.7
+    },
+    {
+     "var": "caridad",
+     "peso": 0.3
+    }
+   ]
+  },
+  {
+   "id": "propension.apoyar",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "caridad",
+     "peso": 0.7
+    },
+    {
+     "var": "envidia",
+     "peso": 0.3,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "vale.inmediato",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "gula",
+     "peso": 0.7
+    },
+    {
+     "var": "templanza",
+     "peso": 0.3,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "vale.novedad",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "lujuria",
+     "peso": 0.7
+    },
+    {
+     "var": "castidad",
+     "peso": 0.3,
+     "inverso": true
+    }
+   ]
+  },
+  {
+   "id": "freno_impulso",
+   "tipo": "lineal",
+   "base": 0.2,
+   "escala": 0.8,
+   "nueva": true,
+   "terminos": [
+    {
+     "var": "castidad",
+     "peso": 0.7
+    },
+    {
+     "var": "templanza",
+     "peso": 0.3
+    }
+   ]
+  },
+  {
+   "id": "peso_estatus",
+   "tipo": "lineal",
+   "base": 0.5,
+   "escala": 1,
+   "nueva": true,
+   "nota": "Multiplicador 0.5–1.5 que las fases siguientes aplican a gana.estatus. No cambia vale.estatus del plan.",
+   "terminos": [
+    {
+     "var": "humildad",
+     "peso": 1,
+     "inverso": true
+    }
+   ]
+  }
+ ],
+ "lectura": {
+  "nota": "Lectura personal mínima del plan, sección 2, solo para las pruebas de sensibilidad. La fase 2 la completa.",
+  "minutos_libres_semana": 600,
+  "carga": {
+   "tiempo_min_extra": 30,
+   "dinero_extra": 1,
+   "energia_extra": 0.05
+  },
+  "credibilidad": {
+   "base": 0.35,
+   "prueba": 0.65,
+   "escepticismo": 0.35,
+   "minimo": 0.1
+  },
+  "postura": {
+   "utilidad": 1.6,
+   "afinidad": 1.2,
+   "centro_afinidad": 0.5
+  },
+  "atencion": {
+   "base": -0.3,
+   "afinidad": 1.4,
+   "gancho": 1.2,
+   "centro_gancho": 0.3,
+   "curiosidad": 0.8,
+   "tiempo": 0.8,
+   "energia": 0.5,
+   "falta_claridad": 0.6,
+   "centro": 0.5
+  },
+  "intencion": {
+   "base": -0.6,
+   "postura": 2.2,
+   "dolor_precio": 1
+  }
+ },
+ "propuestas_prueba": {
+  "bolsillo": {
+   "nombre": "Bolsillo (app de ahorro, 149 MXN)",
+   "ofrece": {
+    "dinero": 0.5,
+    "energia": 0.1
+   },
+   "pide": {
+    "dineroMXN": 149,
+    "tiempoMin": 30,
+    "energia": 0.4,
+    "riesgo": 0.2
+   },
+   "mensaje": {
+    "claridad": 0.8,
+    "prueba": 0.85
+   }
+  },
+  "ingreso_extra": {
+   "nombre": "Ingreso extra repartiendo (gratis, pide tiempo y esfuerzo)",
+   "ofrece": {
+    "dinero": 0.8
+   },
+   "pide": {
+    "dineroMXN": 0,
+    "tiempoMin": 360,
+    "energia": 0.8,
+    "riesgo": 0.3
+   },
+   "mensaje": {
+    "claridad": 0.8,
+    "prueba": 0.6
+   }
+  },
+  "ahorra_tiempo": {
+   "nombre": "Servicio que ahorra tiempo (399 MXN)",
+   "ofrece": {
+    "tiempo": 0.8,
+    "energia": 0.3
+   },
+   "pide": {
+    "dineroMXN": 399,
+    "tiempoMin": 10,
+    "energia": 0.1,
+    "riesgo": 0.2
+   },
+   "mensaje": {
+    "claridad": 0.8,
+    "prueba": 0.6
+   }
+  },
+  "sin_esfuerzo": {
+   "nombre": "Compras a domicilio sin esfuerzo (249 MXN)",
+   "ofrece": {
+    "energia": 0.8,
+    "tiempo": 0.3
+   },
+   "pide": {
+    "dineroMXN": 249,
+    "tiempoMin": 10,
+    "energia": 0.05,
+    "riesgo": 0.15
+   },
+   "mensaje": {
+    "claridad": 0.8,
+    "prueba": 0.6
+   }
+  },
+  "curso_largo": {
+   "nombre": "Curso largo con certificado (1,500 MXN)",
+   "ofrece": {
+    "dinero": 0.5,
+    "estatus": 0.7
+   },
+   "pide": {
+    "dineroMXN": 1500,
+    "tiempoMin": 300,
+    "energia": 0.7,
+    "riesgo": 0.3
+   },
+   "mensaje": {
+    "claridad": 0.8,
+    "prueba": 0.6
+   }
+  }
+ },
+ "sensibilidad": {
+  "tolerancia_sin_cambio": 1e-12
+ },
+ "variables": [
+  {
+   "id": "edad",
+   "capa": "genotipo",
+   "tipo": "entero",
+   "rango": [
+    18,
+    75
+   ],
+   "campo": "edad",
+   "fuente": "minProfile → age (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.tiempo",
+     "via": "curvas.tiempo"
+    },
+    {
+     "destino": "fenotipo.energia",
+     "via": "curvas.energia"
+    },
+    {
+     "destino": "fenotipo.ingresoMXN",
+     "via": "curvas.ingreso"
+    },
+    {
+     "destino": "genotipo.ocupacion",
+     "via": "ocupacion.tramos"
+    },
+    {
+     "destino": "genotipo.a_cargo",
+     "via": "a_cargo.tramos"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "edad 25 → 45 → sube el valor de ahorrar tiempo",
+     "cambio": {
+      "op": "fijar",
+      "desde": 25,
+      "hasta": 45
+     },
+     "mide": "lectura.ahorra_tiempo.gana.tiempo",
+     "signo": "+"
+    },
+    {
+     "nombre": "edad 45 → 70 → sube el valor de ahorrar esfuerzo",
+     "cambio": {
+      "op": "fijar",
+      "desde": 45,
+      "hasta": 70
+     },
+     "mide": "lectura.sin_esfuerzo.gana.energia",
+     "signo": "+"
+    },
+    {
+     "nombre": "edad 25 → 45 → baja el valor de ganar dinero",
+     "cambio": {
+      "op": "fijar",
+      "desde": 25,
+      "hasta": 45
+     },
+     "mide": "lectura.ingreso_extra.gana.dinero",
+     "signo": "-"
+    },
+    {
+     "nombre": "edad 45 → 70 → baja la energía",
+     "cambio": {
+      "op": "fijar",
+      "desde": 45,
+      "hasta": 70
+     },
+     "mide": "fenotipo.energia",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "soberbia",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.soberbia",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Valor del estatus (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.vale.estatus",
+     "peso": 0.6
+    },
+    {
+     "destino": "fenotipo.indices.D",
+     "peso": 0.2
+    },
+    {
+     "destino": "fenotipo.indices.C",
+     "peso": 0.25
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "soberbia +30 → sube lo que gana en estatus con el curso",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.curso_largo.gana.estatus",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "avaricia",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.avaricia",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Dolor de pagar y valor de ganar dinero (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.duele.dinero",
+     "peso": 0.6
+    },
+    {
+     "destino": "fenotipo.vale.dinero",
+     "peso": 1
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "avaricia +30 → baja la intención en el servicio de 399 MXN",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.ahorra_tiempo.p_intencion",
+     "signo": "-"
+    },
+    {
+     "nombre": "avaricia +30 → sube el dolor del precio en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.bolsillo.cuesta.dinero",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "lujuria",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.lujuria",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Atracción por lo novedoso, sensorial o la imagen (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.vale.novedad",
+     "peso": 0.7
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "lujuria +30 → sube el valor de lo novedoso y sensorial",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.vale.novedad",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "ira",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.ira",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Propensión a criticar (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.propension.criticar",
+     "peso": 0.7
+    },
+    {
+     "destino": "fenotipo.indices.D",
+     "peso": 0.4
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "ira +30 → sube la propensión a criticar",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.propension.criticar",
+     "signo": "+"
+    },
+    {
+     "nombre": "ira +30 → sube D (ganas de discutir)",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.indices.D",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "gula",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.gula",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Valor del placer inmediato (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.vale.inmediato",
+     "peso": 0.7
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "gula +30 → sube el valor de la gratificación inmediata",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.vale.inmediato",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "envidia",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.envidia",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Valor del estatus (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.vale.estatus",
+     "peso": 0.4
+    },
+    {
+     "destino": "fenotipo.indices.D",
+     "peso": 0.15
+    },
+    {
+     "destino": "fenotipo.propension.apoyar",
+     "peso": -0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "envidia +30 → sube lo que gana en estatus con el curso",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.curso_largo.gana.estatus",
+     "signo": "+"
+    },
+    {
+     "nombre": "envidia +30 → baja la propensión a apoyar",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.propension.apoyar",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "pereza",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.pereza",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Energía, dolor y valor del esfuerzo (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.energia",
+     "peso": -0.12
+    },
+    {
+     "destino": "fenotipo.duele.energia",
+     "peso": 1
+    },
+    {
+     "destino": "fenotipo.vale.energia",
+     "peso": 1
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "pereza +30 → baja el interés por el ingreso extra",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.ingreso_extra.postura",
+     "signo": "-"
+    },
+    {
+     "nombre": "pereza +30 → sube el interés por compras sin esfuerzo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.sin_esfuerzo.postura",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "humildad",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.humildad",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Le quita peso al estatus (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.peso_estatus",
+     "peso": -1
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "humildad +30 → baja el peso del estatus",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.peso_estatus",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "generosidad",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.generosidad",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Propensión a compartir y recomendar (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.propension.compartir",
+     "peso": 0.7
+    },
+    {
+     "destino": "fenotipo.indices.C",
+     "peso": 0.45
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "generosidad +30 → sube la propensión a compartir",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.propension.compartir",
+     "signo": "+"
+    },
+    {
+     "nombre": "generosidad +30 → sube C (ganas de compartir)",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.indices.C",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "castidad",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.castidad",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Freno ante lo impulsivo (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.freno_impulso",
+     "peso": 0.7
+    },
+    {
+     "destino": "fenotipo.vale.novedad",
+     "peso": -0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "castidad +30 → sube el freno ante lo impulsivo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.freno_impulso",
+     "signo": "+"
+    },
+    {
+     "nombre": "castidad +30 → baja el valor de lo novedoso",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.vale.novedad",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "paciencia",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.paciencia",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Dolor y valor del tiempo (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.duele.tiempo",
+     "peso": -1
+    },
+    {
+     "destino": "fenotipo.vale.tiempo",
+     "peso": -1
+    },
+    {
+     "destino": "fenotipo.propension.criticar",
+     "peso": -0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "paciencia +30 → baja el valor de ahorrar tiempo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.ahorra_tiempo.gana.tiempo",
+     "signo": "-"
+    },
+    {
+     "nombre": "paciencia +30 → baja la propensión a criticar",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.propension.criticar",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "templanza",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.templanza",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Temor al riesgo (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.teme_riesgo",
+     "peso": 0.2
+    },
+    {
+     "destino": "fenotipo.indices.D",
+     "peso": -0.25
+    },
+    {
+     "destino": "fenotipo.vale.inmediato",
+     "peso": -0.3
+    },
+    {
+     "destino": "fenotipo.freno_impulso",
+     "peso": 0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "templanza +30 → sube el costo del riesgo en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.bolsillo.cuesta.riesgo",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "caridad",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.caridad",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Propensión a apoyar y comentar a favor (nuevo)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.propension.apoyar",
+     "peso": 0.7
+    },
+    {
+     "destino": "fenotipo.propension.compartir",
+     "peso": 0.3
+    },
+    {
+     "destino": "fenotipo.indices.C",
+     "peso": 0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "caridad +30 → sube la propensión a apoyar a otros",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.propension.apoyar",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "diligencia",
+   "capa": "genotipo",
+   "tipo": "rasgo",
+   "rango": [
+    10,
+    100
+   ],
+   "campo": "rasgos.diligencia",
+   "fuente": "makeWorld → person.traits (sin cambio)",
+   "papel": "Energía (plan)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.energia",
+     "peso": 0.12
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "diligencia +30 → sube la energía",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "fenotipo.energia",
+     "signo": "+"
+    },
+    {
+     "nombre": "diligencia +30 → baja el costo de esfuerzo del ingreso extra",
+     "cambio": {
+      "op": "sumar",
+      "valor": 30,
+      "max": 100
+     },
+     "mide": "lectura.ingreso_extra.cuesta.energia",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "curiosidad",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "curiosidad",
+   "fuente": "makeWorld → modifiers.curiosidad (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "lectura.p_atencion",
+     "peso": 0.8
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "curiosidad +0.3 → sube la atención a Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "lectura.bolsillo.p_atencion",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "apertura",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "apertura",
+   "fuente": "makeWorld → modifiers.apertura (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.teme_riesgo",
+     "peso": -0.3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "apertura +0.3 → baja el costo del riesgo en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "lectura.bolsillo.cuesta.riesgo",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "escepticismo",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "escepticismo",
+   "fuente": "makeWorld → modifiers.escepticismo (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.teme_riesgo",
+     "peso": 0.5
+    },
+    {
+     "destino": "lectura.credibilidad",
+     "peso": -0.35
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "escepticismo +0.3 → baja el interés en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "lectura.bolsillo.postura",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "presion_social",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "presion_social",
+   "fuente": "makeWorld → modifiers.presion_social (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "rondas.interes",
+     "peso": 0.6,
+     "fase": 5
+    },
+    {
+     "destino": "rondas.duele",
+     "peso": 0.3,
+     "fase": 5
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "presión social +0.3 → con un contacto crítico baja más el interés (N8)",
+     "fase": 5,
+     "mide": "rondas.interes",
+     "signo": "-"
+    }
+   ],
+   "nota": "Su influencia es entre rondas (plan, sección 5). La prueba se corre en la fase 5; aquí queda diferida y se reporta así."
+  },
+  {
+   "id": "sensibilidad_precio",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "sensibilidad_precio",
+   "fuente": "makeWorld → context.price_sensitivity (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.duele.dinero",
+     "peso": 0.4
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "sensibilidad al precio +0.3 → baja la intención en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "lectura.bolsillo.p_intencion",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "afinidad",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "afinidad",
+   "fuente": "minProfile → match (sale de intereses, segmento y foco de edad; sin cambio)",
+   "influye_en": [
+    {
+     "destino": "lectura.postura",
+     "peso": 1.2
+    },
+    {
+     "destino": "lectura.p_atencion",
+     "peso": 1.4
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "afinidad +0.2 → sube el interés en Bolsillo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.2,
+      "max": 1
+     },
+     "mide": "lectura.bolsillo.postura",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "mediana_segmento",
+   "capa": "genotipo",
+   "tipo": "MXN",
+   "campo": "mediana_segmento",
+   "fuente": "configuración de la campaña → segment.income",
+   "influye_en": [
+    {
+     "destino": "fenotipo.ingresoMXN"
+    },
+    {
+     "destino": "fenotipo.disponibleMXN"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "mediana del segmento ×2 → sube el disponible",
+     "cambio": {
+      "op": "multiplicar",
+      "valor": 2
+     },
+     "mide": "fenotipo.disponibleMXN",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "margen_pct",
+   "capa": "genotipo",
+   "tipo": "%",
+   "campo": "margen_pct",
+   "fuente": "configuración de la campaña → segment.margin",
+   "influye_en": [
+    {
+     "destino": "fenotipo.disponibleMXN"
+    },
+    {
+     "destino": "fenotipo.dinero"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "margen +2 puntos → sube el disponible",
+     "cambio": {
+      "op": "sumar",
+      "valor": 2
+     },
+     "mide": "fenotipo.disponibleMXN",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "suerte_ingreso",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "u_ingreso",
+   "fuente": "worldDraw(semilla, persona, \"min.income\") (el mismo sorteo de 0.1)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.ingresoMXN",
+     "peso": 3
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "suerte de ingreso +1/3 (ingreso ×2) → sube la intención en el servicio de 399 MXN",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3333333333333333
+     },
+     "mide": "lectura.ahorra_tiempo.p_intencion",
+     "signo": "+"
+    },
+    {
+     "nombre": "suerte de ingreso +1/3 (ingreso ×2) → baja el interés por el ingreso extra",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3333333333333333
+     },
+     "mide": "lectura.ingreso_extra.postura",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "suerte_margen",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "u_margen",
+   "fuente": "worldDraw(semilla, persona, \"min.room\") (el mismo sorteo de 0.1)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.disponibleMXN"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "suerte de margen +0.3 → sube el dinero",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3
+     },
+     "mide": "fenotipo.dinero",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "suerte_tiempo",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "u_tiempo",
+   "fuente": "makeWorld → state.tiempo (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.tiempo",
+     "peso": 0.2
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "suerte de tiempo +0.3 → sube el tiempo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "fenotipo.tiempo",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "suerte_energia",
+   "capa": "genotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "u_energia",
+   "fuente": "makeWorld → state.energia (sin cambio)",
+   "influye_en": [
+    {
+     "destino": "fenotipo.energia",
+     "peso": 0.2
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "suerte de energía +0.3 → sube la energía",
+     "cambio": {
+      "op": "sumar",
+      "valor": 0.3,
+      "max": 1
+     },
+     "mide": "fenotipo.energia",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "ocupacion",
+   "capa": "genotipo",
+   "tipo": "categoria",
+   "rango": [
+    "estudia",
+    "empleo",
+    "independiente",
+    "hogar",
+    "sin_empleo",
+    "retiro"
+   ],
+   "campo": "ocupacion",
+   "nueva": true,
+   "sorteo": {
+    "clave": "vida.ocupacion",
+    "segun": "edad",
+    "tabla": "ocupacion.tramos"
+   },
+   "influye_en": [
+    {
+     "destino": "fenotipo.tiempo",
+     "via": "ocupacion.tiempo"
+    },
+    {
+     "destino": "fenotipo.ingresoMXN",
+     "via": "ocupacion.ingreso"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "empleo → sin empleo → sube el tiempo",
+     "cambio": {
+      "op": "fijar",
+      "desde": "empleo",
+      "hasta": "sin_empleo"
+     },
+     "mide": "fenotipo.tiempo",
+     "signo": "+"
+    },
+    {
+     "nombre": "empleo → sin empleo → baja el ingreso",
+     "cambio": {
+      "op": "fijar",
+      "desde": "empleo",
+      "hasta": "sin_empleo"
+     },
+     "mide": "fenotipo.ingresoMXN",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "a_cargo",
+   "capa": "genotipo",
+   "tipo": "entero",
+   "rango": [
+    0,
+    3
+   ],
+   "campo": "a_cargo",
+   "nueva": true,
+   "sorteo": {
+    "clave": "vida.a_cargo",
+    "segun": "edad",
+    "tabla": "a_cargo.tramos"
+   },
+   "influye_en": [
+    {
+     "destino": "fenotipo.tiempo",
+     "peso": -0.07
+    },
+    {
+     "destino": "fenotipo.energia",
+     "peso": -0.04
+    },
+    {
+     "destino": "fenotipo.disponibleMXN",
+     "peso": -0.12
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "una persona más a cargo → sube el valor de ahorrar tiempo",
+     "cambio": {
+      "op": "sumar",
+      "valor": 1,
+      "max": 3
+     },
+     "mide": "lectura.ahorra_tiempo.gana.tiempo",
+     "signo": "+"
+    },
+    {
+     "nombre": "una persona más a cargo → baja el dinero",
+     "cambio": {
+      "op": "sumar",
+      "valor": 1,
+      "max": 3
+     },
+     "mide": "fenotipo.dinero",
+     "signo": "-"
+    }
+   ],
+   "origen_0_3": "hogar: menores del hogar + hijos adultos dependientes, tope 3 (hogar.a_cargo). El sorteo vida.a_cargo se conserva como entrada del rol y de los menores."
+  },
+  {
+   "id": "sexo",
+   "capa": "genotipo",
+   "tipo": "categoria",
+   "rango": [
+    "mujer",
+    "hombre"
+   ],
+   "campo": "sexo",
+   "nueva": true,
+   "sorteo_fijo": {
+    "clave": "vida.sexo",
+    "p_mujer": "sexo.p_mujer"
+   },
+   "influye_en": [
+    {
+     "destino": "hogar.pareja",
+     "via": "emparejamiento por sexo"
+    }
+   ],
+   "nota": "Decisión F1 recomendada: no toca dinero, tiempo ni energía.",
+   "pruebas": [
+    {
+     "nombre": "sexo → las parejas son de distinto sexo salvo el 3 %",
+     "tipo": "global",
+     "mide": "hogares.parejas_mismo_sexo_pct",
+     "signo": "-",
+     "cambio": {
+      "op": "global"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rol_hogar",
+   "capa": "hogar",
+   "tipo": "categoria",
+   "campo": "rol",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "hogar.tipo"
+    },
+    {
+     "destino": "transferencias.vinculo"
+    },
+    {
+     "destino": "red.hogar"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "joven que vive con sus padres → recibe apoyo si los padres tienen holgura",
+     "tipo": "global",
+     "mide": "transferencias.jovenes_reciben",
+     "signo": "+",
+     "cambio": {
+      "op": "global"
+     }
+    }
+   ]
+  },
+  {
+   "id": "menores",
+   "capa": "hogar",
+   "tipo": "entero",
+   "rango": [
+    0,
+    3
+   ],
+   "campo": "hogar.menores",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "genotipo.a_cargo"
+    },
+    {
+     "destino": "grupos.per_capita"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "un menor más → sube a_cargo del adulto",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "sumar",
+      "valor": 1
+     },
+     "mide": "a_cargo",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "capa": "genotipo",
+   "tipo": "categoria",
+   "rango": [
+    "sano",
+    "leve",
+    "grave"
+   ],
+   "campo": "salud",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "fenotipo.energia"
+    },
+    {
+     "destino": "fenotipo.tiempo"
+    },
+    {
+     "destino": "fenotipo.disponibleMXN"
+    },
+    {
+     "destino": "hogar.cuidador"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "enfermedad grave → baja la energía del enfermo",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "hasta": "grave"
+     },
+     "mide": "fenotipo.energia",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "cobertura",
+   "capa": "hogar",
+   "tipo": "real",
+   "rango": [
+    0,
+    0.7
+   ],
+   "campo": "cobertura",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "fenotipo.disponibleMXN"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "grave sin cobertura → baja su disponible",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "hasta": 0
+     },
+     "mide": "fenotipo.disponibleMXN",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "apoyo",
+   "capa": "fenotipo",
+   "tipo": "real",
+   "campo": "apoyo",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "fenotipo.disponibleMXN"
+    },
+    {
+     "destino": "fenotipo.dinero"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "sin transferencias → baja el dinero del joven que recibe",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "sin_transferencias"
+     },
+     "mide": "fenotipo.dinero",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "respaldo",
+   "capa": "fenotipo",
+   "tipo": "real",
+   "rango": [
+    0,
+    1
+   ],
+   "campo": "respaldo",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "fenotipo.teme_riesgo",
+     "peso": -0.2
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "ingreso de los padres ×2 → baja el temor al riesgo del joven",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "factor_padres",
+      "valor": 2
+     },
+     "mide": "fenotipo.teme_riesgo",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "estrato",
+   "capa": "hogar",
+   "tipo": "entero",
+   "rango": [
+    1,
+    5
+   ],
+   "campo": "hogar.estrato",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "grupos.grupo"
+    },
+    {
+     "destino": "red.grupo"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "homofilia 0.5 → 0.8 → 1 → sube la parte de contactos del mismo estrato",
+     "tipo": "global",
+     "mide": "grupos.mismo_estrato_pct",
+     "signo": "+",
+     "cambio": {
+      "op": "global"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grupo",
+   "capa": "hogar",
+   "tipo": "categoria",
+   "campo": "hogar.grupo",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "red.grupo"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "con la capa de grupo → suben los contactos por Min",
+     "tipo": "global",
+     "mide": "red.contactos_por_min",
+     "signo": "+",
+     "cambio": {
+      "op": "global"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rol_pareja",
+   "capa": "hogar",
+   "tipo": "categoria",
+   "rango": [
+    "provee",
+    "cuida",
+    "ambos"
+   ],
+   "campo": "hogar.rol_pareja",
+   "nueva": true,
+   "sorteo_por_hogar": {
+    "clave": "vida.roles.reparto",
+    "quien": "vida.roles.quien"
+   },
+   "influye_en": [
+    {
+     "destino": "fenotipo.ingresoMXN",
+     "via": "roles.efectos.*.ingreso"
+    },
+    {
+     "destino": "fenotipo.tiempo",
+     "via": "roles.efectos.*.tiempo"
+    },
+    {
+     "destino": "fenotipo.energia",
+     "via": "roles.efectos.*.energia"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "rol cuida (frente a ambos) → sube el tiempo",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "desde": "ambos",
+      "hasta": "cuida"
+     },
+     "mide": "fenotipo.tiempo",
+     "signo": "+"
+    },
+    {
+     "nombre": "rol cuida (frente a ambos) → baja el ingreso",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "desde": "ambos",
+      "hasta": "cuida"
+     },
+     "mide": "fenotipo.ingresoMXN",
+     "signo": "-"
+    },
+    {
+     "nombre": "rol provee (frente a ambos) → baja el tiempo",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "desde": "ambos",
+      "hasta": "provee"
+     },
+     "mide": "fenotipo.tiempo",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "decide_compras",
+   "capa": "hogar",
+   "tipo": "booleano",
+   "campo": "hogar.decide",
+   "nueva": true,
+   "sorteo_por_hogar": {
+    "clave": "vida.roles.decide"
+   },
+   "influye_en": [
+    {
+     "destino": "compra_hogar",
+     "via": "la compra del hogar es la intención de quien decide"
+    },
+    {
+     "destino": "estado_snap.HOGAR",
+     "via": "línea «Decide las compras de la casa»"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "cambiar quién decide → la compra del hogar sigue la intención del nuevo decisor",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "desde": "otro",
+      "hasta": "este"
+     },
+     "mide": "compra_hogar",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "sexo_sin_efecto",
+   "capa": "genotipo",
+   "tipo": "control",
+   "campo": "sexo",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "hogar.pareja",
+     "via": "solo el emparejamiento; nada más"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "con el rol fijo, cambiar el sexo no mueve ningún número del fenotipo ni el rol",
+     "tipo": "hogar",
+     "cambio": {
+      "op": "fijar",
+      "desde": "mujer",
+      "hasta": "hombre"
+     },
+     "mide": "fenotipo.*",
+     "signo": "-"
+    }
+   ]
+  },
+  {
+   "id": "calibracion_pais",
+   "capa": "hogar",
+   "tipo": "real",
+   "campo": "hogar.factor_pais",
+   "nueva": true,
+   "influye_en": [
+    {
+     "destino": "fenotipo.ingresoMXN"
+    },
+    {
+     "destino": "fenotipo.disponibleMXN"
+    },
+    {
+     "destino": "hogar.estrato"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "promedio del ingreso por decil de hogares = el del dato oficial (±1 %)",
+     "tipo": "global",
+     "cambio": {
+      "op": "global"
+     },
+     "mide": "hogares.decil_ingreso",
+     "signo": "+"
+    },
+    {
+     "nombre": "margen medio por decil = (ingreso − gasto) / ingreso oficial (±1 %), con piso",
+     "tipo": "global",
+     "cambio": {
+      "op": "global"
+     },
+     "mide": "hogares.decil_margen",
+     "signo": "+"
+    },
+    {
+     "nombre": "ingreso medio por decil = oficial × factor INPC (±1 %)",
+     "tipo": "global",
+     "cambio": {
+      "op": "global"
+     },
+     "mide": "hogares.decil_ingreso_2026",
+     "signo": "+"
+    }
+   ]
+  },
+  {
+   "id": "exposicion",
+   "capa": "fenotipo",
+   "tipo": "real",
+   "campo": "u_ingreso",
+   "nueva": true,
+   "supuesto": "Alan, [internal message]",
+   "influye_en": [
+    {
+     "destino": "lectura.p_atencion",
+     "via": "+ exposicion.parametro.sin_dinero × (1 − dinero) en el logit"
+    },
+    {
+     "destino": "rondas.entrega",
+     "via": "probabilidad de entrega × (1 + sin_dinero × (1 − dinero) / 2) × factor de edad ENDUTIH"
+    }
+   ],
+   "pruebas": [
+    {
+     "nombre": "menos dinero (suerte de ingreso −0.3) → sube la probabilidad de ver el mensaje (Bolsillo)",
+     "cambio": {
+      "op": "sumar",
+      "valor": -0.3
+     },
+     "mide": "lectura.bolsillo.p_atencion",
+     "signo": "+"
+    },
+    {
+     "nombre": "parámetro sin_dinero 0 → 0.5 → sube la exposición en las rondas (alcanzados en la ronda 1)",
+     "tipo": "global",
+     "cambio": {
+      "op": "global"
+     },
+     "mide": "rondas.alcanzados_r1",
+     "signo": "+"
+    }
+   ],
+   "nota_prueba": "El campo que se mueve es u_ingreso (menos dinero); la prueba aísla el eje con el parámetro tal cual. Con sin_dinero = 0, el efecto de menos dinero sobre la atención es el de la fórmula base (vía tiempo y energía, nulo)."
+  }
+ ],
+ "decision_formula": {
+  "nota": "Forma F (plan §3.4): la fórmula reparte la atención entre las cinco reacciones. Sin red.",
+  "lee_base": 0.5,
+  "apoyo": 1,
+  "critica": 1,
+  "comparte": 0.6,
+  "regla": "ignore = 1 − p_atencion; entre los que atienden: critique ∝ critica·propension.criticar·max(0, −interés); support ∝ apoyo·propension.apoyar·max(0, interés); share ∝ comparte·propension.compartir·max(0, interés); read_silent ∝ lee_base. intent = p_intencion (con candado). sentiment esperado = 2·interés."
+ },
+ "rondas": {
+  "nota": "Fase 5 (plan §5). Entrega e inbox: rastro-app/src/engine/social.ts:96-125 y :154 (se importan). R: rules.ts:51-55 (copiado aquí). Revisión con α: rules.ts:137.",
+  "mensaje": "m2_anuncioA",
+  "entrega": {
+   "base": 0.25,
+   "afinidad": 0.55,
+   "nuevo": 0.2,
+   "bandeja": 3
+  },
+  "R": {
+   "apertura": 0.4,
+   "humildad": 0.35,
+   "escepticismo": 0.25
+  },
+  "alfa": {
+   "base": 0.2,
+   "R": 0.6
+  },
+  "presion_S": 0.6,
+  "tema_duele": 0.3,
+  "tema_a_recurso": {
+   "precio": "dinero",
+   "tiempo": "tiempo",
+   "esfuerzo": "energia",
+   "desconfianza": "riesgo"
+  },
+  "paradas": {
+   "rondas_max": 5,
+   "cambio_medio_min": 0.01,
+   "decisiones_max_por_min": 3
+  },
+  "publican": [
+   "share",
+   "comment_support",
+   "comment_critique"
+  ],
+  "prueba_tema": {
+   "peso": 0.8,
+   "stance": -0.6,
+   "tema": "precio"
+  }
+ },
+ "sexo": {
+  "sorteo": "vida.sexo",
+  "p_mujer": 0.51
+ },
+ "hogar": {
+  "tamano_max": 4,
+  "rol": {
+   "sorteo": "vida.hogar.rol",
+   "tramos": [
+    {
+     "hasta": 24,
+     "p": {
+      "hijo": 0.6,
+      "pareja": 0.15,
+      "solo": 0.1,
+      "companeros": 0.15
+     }
+    },
+    {
+     "hasta": 34,
+     "p": {
+      "hijo": 0.25,
+      "pareja": 0.5,
+      "solo": 0.15,
+      "companeros": 0.1
+     }
+    },
+    {
+     "hasta": 59,
+     "p": {
+      "pareja": 0.75,
+      "solo": 0.25
+     }
+    },
+    {
+     "hasta": 999,
+     "p": {
+      "pareja": 0.55,
+      "solo": 0.25,
+      "con_hijos": 0.2
+     }
+    }
+   ]
+  },
+  "pareja": {
+   "sorteo": "vida.hogar.pareja",
+   "dif_edad_max": 8,
+   "p_mismo_sexo": 0.03,
+   "homogamia": 1,
+   "ruido": 0.5,
+   "candidatos": 40,
+   "sorteo_mismo_sexo": "vida.hogar.mismo_sexo"
+  },
+  "hijo": {
+   "sorteo": "vida.hogar.padres",
+   "dif_edad": [
+    18,
+    45
+   ],
+   "homogamia": 0.5,
+   "ruido": 0.5,
+   "candidatos": 40
+  },
+  "companeros": {
+   "dif_edad_max": 8,
+   "tamano": 3
+  },
+  "a_cargo": {
+   "nota": "En 0.3 a_cargo deja de ser un sorteo suelto: menores del hogar + hijos adultos dependientes.",
+   "dependientes": [
+    "estudia",
+    "sin_empleo"
+   ],
+   "tope": 3
+  },
+  "orden": {
+   "sorteo": "vida.hogar.orden"
+  },
+  "con_hijos": {
+   "sorteo": "vida.hogar.con_hijos"
+  },
+  "vivienda": {
+   "comparte_casa": true,
+   "nota": "Decisión de Alan del 12-dic: el hogar comparte casa en el mapa (cambia la regla de una vivienda por Min solo en 0.3)."
+  }
+ },
+ "salud": {
+  "sorteo": "vida.salud",
+  "prevalencia": [
+   {
+    "hasta": 29,
+    "leve": 0.06,
+    "grave": 0.01
+   },
+   {
+    "hasta": 44,
+    "leve": 0.12,
+    "grave": 0.02
+   },
+   {
+    "hasta": 59,
+    "leve": 0.25,
+    "grave": 0.04
+   },
+   {
+    "hasta": 69,
+    "leve": 0.4,
+    "grave": 0.07
+   },
+   {
+    "hasta": 999,
+    "leve": 0.5,
+    "grave": 0.1
+   }
+  ],
+  "costo_ref": {
+   "leve": 0.2,
+   "grave": 1.2
+  },
+  "cobertura": {
+   "empleo": 0.7,
+   "retiro": 0.7,
+   "otra": 0.1,
+   "familiar": 0.6
+  },
+  "energia": {
+   "leve": -0.08,
+   "grave": -0.25,
+   "sin_atencion": -0.1
+  },
+  "tiempo": {
+   "leve": -0.03,
+   "grave_atendido": 0.15,
+   "grave_sin_atencion": -0.1,
+   "solo_sin_cuidador": -0.05
+  },
+  "cuidador": {
+   "tiempo": -0.15,
+   "energia": -0.05
+  }
+ },
+ "transferencias": {
+  "reserva_ref": 0.6,
+  "objetivo_ref": 1,
+  "tasa": 0.5,
+  "dar": {
+   "base": 0.2,
+   "escala": 0.8,
+   "terminos": [
+    {
+     "var": "generosidad",
+     "peso": 0.5
+    },
+    {
+     "var": "caridad",
+     "peso": 0.2
+    },
+    {
+     "var": "avaricia",
+     "peso": 0.3,
+     "inverso": true
+    }
+   ]
+  },
+  "vinculo": {
+   "padre_hijo": 1,
+   "conyuge": 0.8,
+   "hijo_padre": 0.6,
+   "companeros": 0
+  },
+  "respaldo_riesgo": 0.2,
+  "etiquetas": {
+   "con_apoyo": 0.25
+  }
+ },
+ "grupos": {
+  "estratos": 5,
+  "per_capita_menor": 0.5,
+  "hogares_por_grupo": 8,
+  "homofilia": 0.8,
+  "sorteo": "grupo",
+  "contactos_por_min": 4,
+  "cercania": {
+   "hogar": 1,
+   "grupo": 0.6
+  }
+ },
+ "red": {
+  "capas": [
+   "mundo",
+   "hogar",
+   "grupo"
+  ],
+  "cercania": {
+   "hogar": 1,
+   "grupo": 0.6
+  }
+ },
+ "ciudad": {
+  "columnas": [
+   "hogar",
+   "estrato",
+   "grupo",
+   "vivienda"
+  ]
+ },
+ "roles": {
+  "nota": "El rol se sortea por hogar con claves propias (vida.roles.*); ninguna lee el sexo. Valores por decidir con Alan (parámetros de arranque, no calibrados).",
+  "sorteo_reparto": "vida.roles.reparto",
+  "sorteo_quien": "vida.roles.quien",
+  "sorteo_decide": "vida.roles.decide",
+  "reparto": {
+   "dos_proveen": 0.55,
+   "provee_y_cuida": 0.45
+  },
+  "p_decide_cuida": 0.6,
+  "efectos": {
+   "cuida": {
+    "ingreso": 0.4,
+    "tiempo": 0.15,
+    "energia": 0.05
+   },
+   "provee": {
+    "ingreso": 1,
+    "tiempo": -0.05,
+    "energia": 0
+   },
+   "ambos": {
+    "ingreso": 1,
+    "tiempo": 0,
+    "energia": 0
+   }
+  },
+  "supuesto_alan": {
+   "fecha": "2026-12-13",
+   "decision": "[internal message]",
+   "texto": "Supuesto declarado de Alan: quien cuida la casa tiene más tiempo libre (+0.15 de tiempo) y un poco más de energía mental (+0.05; antes −0.05).",
+   "advertencia_revisor": "Revisión de Opus, punto 4: según la ENUT, quien cuida tiene más carga de trabajo no pagado; el tiempo libre podría ir en el sentido contrario. No está calibrado con datos.",
+   "parametros": [
+    "roles.efectos.cuida.tiempo",
+    "roles.efectos.cuida.energia"
+   ],
+   "energia": "energía MENTAL (disposición para atender y decidir), no física"
+  }
+ },
+ "datos_pais": {
+  "archivo": "mins/datos-pais/mx-inegi-enigh-2022/datos-pais-v2.json",
+  "metodo": "por decil: los hogares se ordenan por su ingreso total (suma de sus Mins, ya con el rol); en cada decil el ingreso se escala para que su promedio mensual sea el del decil oficial (promedio del periodo / meses_por_periodo). Conserva el orden dentro de cada decil.",
+  "nota": "Para otro país o fuente: otro archivo con el mismo formato (datos-pais-1) y cambiar esta ruta. Sin el bloque, no se calibra.",
+  "margen": {
+   "metodo": "por decil de hogares (el mismo de la calibración del ingreso): el disponible de cada integrante se escala para que el disponible medio del decil, dividido entre su ingreso medio, sea max(piso, (ingreso − gasto) / ingreso) del dato oficial. Conserva las diferencias dentro del decil.",
+   "piso": 0.02,
+   "nota": "El piso (2 %) es de arranque y lo decide Alan: en el decil I el gasto supera al ingreso."
+  },
+  "inflacion": true
+ },
+ "exposicion": {
+  "supuesto_alan": {
+   "fecha": "2026-12-13",
+   "decision": "[internal message]",
+   "texto": "Supuesto declarado de Alan: los Mins a los que no les alcanza tienen más tiempo para redes sociales y noticias, así que ven más mensajes."
+  },
+  "anclaje": "mins/datos-pais/mx-inegi-endutih-2023/datos-exposicion.json (solo la edad; el boletín no trae datos por ingreso)",
+  "parametro": {
+   "sin_dinero": 0.5,
+   "nota": "suma al logit de la atención: + sin_dinero × (1 − dinero). Con 0 se apaga. Lo fija o cambia el usuario."
+  },
+  "edad": {
+   "nota": "Desde la ENDUTIH 2023: horas de internet 18-24 5.9, 25-34 5.6; se usa el cociente contra 5.6 en la entrega social de las rondas, solo como anclaje de edad.",
+   "18-24": 1.05,
+   "25-34": 1,
+   "otros": 1
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02628",
+ "ids": [
+  "MIN-0419-02628"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "41219191b8c5c4df7390d8de3208584e158ec220a4dbcfa823aececf6effac96",
+ "bytes_prompt": 2141,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 52.821,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 759,
+    "output": 86,
+    "reasoning": 922,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005863,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02628\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.68, \"reason\": \"Le interesa aprender y ahorrar; probaría el presupuesto de ejemplo antes de pagar, aunque prefiere revisar detalles y no compartir.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 80.659,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 753,
+    "output": 90,
+    "reasoning": 746,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004997,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02628\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.66, \"reason\": \"Le interesa aprender a ahorrar y la app es simple y privada; el precio cabe en su presupuesto, aunque prefiere revisar detalles antes de probar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 124.45,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 84,
+    "reasoning": 611,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004294,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02628\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.65, \"reason\": \"Le interesa aprender a ahorrar y puede probar gratis; desconfía del pago, así que comenta con interés pero sin compartir.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  }
+ ],
+ "reintentos": 2,
+ "fallo": true,
+ "items": [],
+ "faltantes": [
+  "MIN-0419-02628"
+ ],
+ "invalidos": [],
+ "extras": []
+}

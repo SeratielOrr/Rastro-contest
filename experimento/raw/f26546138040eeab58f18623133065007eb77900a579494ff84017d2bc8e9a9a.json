@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "f26546138040eeab58f18623133065007eb77900a579494ff84017d2bc8e9a9a",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-04740",
+ "ids": [
+  "MIN-0419-04740"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "d96ebd6ee25c08cb7aa78c4f77f010c7f578b274ceeaa8b787b019bdeb74b416",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "9a87a7138bc8963b8b65fb00aba4d41c91797ae23d8c20a4c6ea297f550e391b",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:06.231Z",
+   "segundos": 1.371,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 120,
+    "total_tokens": 688,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 48
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 568,
+  "completion_tokens": 120,
+  "total_tokens": 688,
+  "reasoning_tokens": 48,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Vale, 47, prefiere comprobar detalles antes de actuar. El mensaje vago («ahorro garantizado») no le da información concreta; lo lee con escepticismo pero no comenta ni comparte.",
+ "texto": "{\"min_id\": \"MIN-0419-04740\", \"reason\": \"Vale, 47, prefiere comprobar detalles antes de actuar. El mensaje vago («ahorro garantizado») no le da información concreta; lo lee con escepticismo pero no comenta ni comparte.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl603e2_tkk7xm",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 568,
+  "completion_tokens": 120,
+  "total_tokens": 688,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 48
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "11527371de92f7dbdbc9a5e4a78e3de34b66dde92bb1bfdc3b6fdf9983898a6f",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 1,
+ "llamada": "g03",
+ "ids": [
+  "MIN-0419-07687",
+  "MIN-0419-02435",
+  "MIN-0419-09446",
+  "MIN-0419-01434",
+  "MIN-0419-06076",
+  "MIN-0419-07456",
+  "MIN-0419-04383",
+  "MIN-0419-04265",
+  "MIN-0419-03007",
+  "MIN-0419-07566"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "e1659d30b6084deb104cd4ca84a0f316f17d841a50c23d0a69808fa41189365c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:51.667Z",
+   "segundos": 24.076,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2550,
+    "completion_tokens": 2820,
+    "total_tokens": 5370,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2203
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2550,
+  "completion_tokens": 2820,
+  "total_tokens": 5370,
+  "reasoning_tokens": 2203,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Curiosidad baja; prefiere revisar detalles y privacidad sin comentar la publicación."
+  },
+  {
+   "min_id": "MIN-0419-02435",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Le falta claridad y el precio le pesa; con alta presión social, comenta su duda."
+  },
+  {
+   "min_id": "MIN-0419-09446",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Muy escéptico y curioso: exige detalles, privacidad y precio antes de confiar."
+  },
+  {
+   "min_id": "MIN-0419-01434",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Baja desconfianza y alta afinidad; ve útil practicar un presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-06076",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Sensible al precio y con escepticismo; duda que 149 MXN valga la pena."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Cauto y muy escéptico; probablemente cuestione la promesa sin explicación breve."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Abierta pero sensible al precio; prefiere comprobar detalles antes de opinar."
+  },
+  {
+   "min_id": "MIN-0419-04265",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.45,
+   "reason": "Curiosa y clara: pregunta por el ejemplo concreto y el costo antes de decidir."
+  },
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "La idea le atrae, pero el precio y la falta de detalle la frenan."
+  },
+  {
+   "min_id": "MIN-0419-07566",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Curiosidad muy baja; no interactúa sin un ejemplo concreto que pueda revisar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Curiosidad baja; prefiere revisar detalles y privacidad sin comentar la publicación.\"},{\"min_id\":\"MIN-0419-02435\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Le falta claridad y el precio le pesa; con alta presión social, comenta su duda.\"},{\"min_id\":\"MIN-0419-09446\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Muy escéptico y curioso: exige detalles, privacidad y precio antes de confiar.\"},{\"min_id\":\"MIN-0419-01434\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.65,\"reason\":\"Baja desconfianza y alta afinidad; ve útil practicar un presupuesto de ejemplo.\"},{\"min_id\":\"MIN-0419-06076\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Sensible al precio y con escepticismo; duda que 149 MXN valga la pena.\"},{\"min_id\":\"MIN-0419-07456\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.15,\"reason\":\"Cauto y muy escéptico; probablemente cuestione la promesa sin explicación breve.\"},{\"min_id\":\"MIN-0419-04383\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Abierta pero sensible al precio; prefiere comprobar detalles antes de opinar.\"},{\"min_id\":\"MIN-0419-04265\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.45,\"reason\":\"Curiosa y clara: pregunta por el ejemplo concreto y el costo antes de decidir.\"},{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"La idea le atrae, pero el precio y la falta de detalle la frenan.\"},{\"min_id\":\"MIN-0419-07566\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Curiosidad muy baja; no interactúa sin un ejemplo concreto que pueda revisar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5i9ib_0x1d7t",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2550,
+  "completion_tokens": 2820,
+  "total_tokens": 5370,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2203
+  }
+ }
+}

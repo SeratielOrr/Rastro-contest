@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "82d7200392c8a0548f7c77285d1339704ce685ea70d97d67aa44ddc5aa72f6bf",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g03",
+ "ids": [
+  "MIN-0419-08883",
+  "MIN-0419-03735",
+  "MIN-0419-01681",
+  "MIN-0419-04627",
+  "MIN-0419-06305",
+  "MIN-0419-00072",
+  "MIN-0419-02041",
+  "MIN-0419-01434",
+  "MIN-0419-04379",
+  "MIN-0419-03007"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "ec9e7c1583b2a3d5f83aea50e3e9fd7f4a6c2660e9a0f588ab84a40210df4f13",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:13.145Z",
+   "segundos": 60.193,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2522,
+    "completion_tokens": 3934,
+    "total_tokens": 6456,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3200
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2522,
+  "completion_tokens": 3934,
+  "total_tokens": 6456,
+  "reasoning_tokens": 3200,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Le interesa aprender, pero la afinidad baja y la alta sensibilidad al precio la hacen dudar de pagar 149 MXN; pediría detalles."
+  },
+  {
+   "min_id": "MIN-0419-03735",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.62,
+   "reason": "Busca aprender y su curiosidad es alta; con bajo escepticismo, compartiría el ejemplo con contactos para practicar un presupuesto."
+  },
+  {
+   "min_id": "MIN-0419-01681",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "La oferta encaja en su interés, pero la curiosidad baja y el escepticismo alto la dejan esperando detalles antes de actuar."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.12,
+   "reason": "Está en cautela y su apertura es mínima; el mensaje vago no le da un primer paso claro, así que no reacciona."
+  },
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.22,
+   "reason": "Le interesa aprender y es abierta, pero su escepticismo alto y la falta de detalles la hacen desconfiar de pagar 149 MXN."
+  },
+  {
+   "min_id": "MIN-0419-00072",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.66,
+   "reason": "La oferta encaja con su interés por hábitos y aprendizaje; su escepticismo casi nulo lo inclina a probar el presupuesto de ejemplo."
+  },
+  {
+   "min_id": "MIN-0419-02041",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Le interesa el ahorro y el precio no le pesa, pero pide claridad; el ejemplo de presupuesto le parece un buen primer paso."
+  },
+  {
+   "min_id": "MIN-0419-01434",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.38,
+   "reason": "La afinidad es alta y desconfía poco, pero necesita ejemplos concretos; el mensaje no los muestra, así que solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Su curiosidad es muy baja y el mensaje no explica nada concreto; aunque hay presión social, no le ve un primer paso sencillo."
+  },
+  {
+   "min_id": "MIN-0419-03007",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Le atrae aprender ahorro, pero con alta sensibilidad al precio y escepticismo cuestionaría si 149 MXN se justifican antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-08883\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.18,\"reason\":\"Le interesa aprender, pero la afinidad baja y la alta sensibilidad al precio la hacen dudar de pagar 149 MXN; pediría detalles.\"},{\"min_id\":\"MIN-0419-03735\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.62,\"reason\":\"Busca aprender y su curiosidad es alta; con bajo escepticismo, compartiría el ejemplo con contactos para practicar un presupuesto.\"},{\"min_id\":\"MIN-0419-01681\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"La oferta encaja en su interés, pero la curiosidad baja y el escepticismo alto la dejan esperando detalles antes de actuar.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.12,\"reason\":\"Está en cautela y su apertura es mínima; el mensaje vago no le da un primer paso claro, así que no reacciona.\"},{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.22,\"reason\":\"Le interesa aprender y es abierta, pero su escepticismo alto y la falta de detalles la hacen desconfiar de pagar 149 MXN.\"},{\"min_id\":\"MIN-0419-00072\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.66,\"reason\":\"La oferta encaja con su interés por hábitos y aprendizaje; su escepticismo casi nulo lo inclina a probar el presupuesto de ejemplo.\"},{\"min_id\":\"MIN-0419-02041\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Le interesa el ahorro y el precio no le pesa, pero pide claridad; el ejemplo de presupuesto le parece un buen primer paso.\"},{\"min_id\":\"MIN-0419-01434\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.38,\"reason\":\"La afinidad es alta y desconfía poco, pero necesita ejemplos concretos; el mensaje no los muestra, así que solo lo lee.\"},{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Su curiosidad es muy baja y el mensaje no explica nada concreto; aunque hay presión social, no le ve un primer paso sencillo.\"},{\"min_id\":\"MIN-0419-03007\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Le atrae aprender ahorro, pero con alta sensibilidad al precio y escepticismo cuestionaría si 149 MXN se justifican antes de probar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5m2jl_p3w7dw",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2522,
+  "completion_tokens": 3934,
+  "total_tokens": 6456,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3200
+  }
+ }
+}

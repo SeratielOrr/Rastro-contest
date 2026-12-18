@@ -1,0 +1,215 @@
+{
+ "commit": "47a97dc9",
+ "archivos": 88,
+ "sha256_archivos": "3e368da0236ad26f6b3207f2085b3fe539ecaaafa2ca60a9e4a53a192de71f15",
+ "costuras": [
+  {
+   "id": "C5-01",
+   "numero": "5,000",
+   "nuevo": "6,853",
+   "file": "rastro-app/docs/CAMPANAS.md",
+   "line": 98,
+   "original": "En la versión de 10,000, con semilla 419 y precio de $149 a $1,490 MXN, el número de Mins con presupuesto suficiente pasa de 9,917 a 3,014. La intención cambia de 13 a 5 en A y de 124 a 36 en B. La [prueba de sensibilidad](SENSIBILIDAD.md) repite el ejercicio con cinco semillas independientes de 1,000 Mins, 16 condiciones y el [resultado por semilla](sensibilidad.json). En ese conjunto B pasa de 52 a 14 intenciones sobre 5,000 Mins por condición. Las dos pruebas usan poblaciones distintas.",
+   "sembrado": "En la versión de 10,000, con semilla 419 y precio de $149 a $1,490 MXN, el número de Mins con presupuesto suficiente pasa de 9,917 a 3,014. La intención cambia de 13 a 5 en A y de 124 a 36 en B. La [prueba de sensibilidad](SENSIBILIDAD.md) repite el ejercicio con cinco semillas independientes de 1,000 Mins, 16 condiciones y el [resultado por semilla](sensibilidad.json). En ese conjunto B pasa de 52 a 14 intenciones sobre 6,853 Mins por condición. Las dos pruebas usan poblaciones distintas.",
+   "otros": [
+    {
+     "file": "rastro-app/docs/SENSIBILIDAD.md",
+     "line": 9,
+     "text": "Cada variante usa cinco poblaciones sintéticas de 1,000 personas. Las tasas dividen el total de cada columna entre 5,000, incluidas las personas sin exposición. Apoyo y crítica pueden coincidir en la misma persona a lo largo de la campaña. La intención es una acción simulada."
+    },
+    {
+     "file": "rastro-app/docs/SENSIBILIDAD.md",
+     "line": 30,
+     "text": "Cada cifra con signo es la diferencia en **puntos porcentuales** frente a la referencia del mismo titular y semilla. La última columna cuenta personas cuya secuencia de acciones y etapas cambió, y expresa su proporción sobre 5,000. Incluye a quienes dejaron de recibir el mensaje. Se excluyen impresiones, señales conjuntas y diferencias puramente de texto, fecha o ID. Las intervenciones tienen tamaños distintos, por lo que sus magnitudes no permiten ordenar los factores por importancia."
+    }
+   ]
+  },
+  {
+   "id": "C5-02",
+   "numero": "1,623",
+   "nuevo": "2,227",
+   "file": "rastro-app/docs/REPORT.md",
+   "line": 54,
+   "original": "## Prompt log (development reads on `bolsillo-a-1.0`, a 1,500-Min subsample plus ancestors = 1,623 rows, account SubQ 3)",
+   "sembrado": "## Prompt log (development reads on `bolsillo-a-1.0`, a 1,500-Min subsample plus ancestors = 2,227 rows, account SubQ 3)",
+   "otros": [
+    {
+     "file": "docs/contest/reports/T08.md",
+     "line": 23,
+     "text": "- [A] The 1,623-row subsample includes the ancestors of each Min so that chains are complete. It is for format only, not for reporting."
+    }
+   ]
+  },
+  {
+   "id": "C5-03",
+   "numero": "42,204",
+   "nuevo": "57,822",
+   "file": "mins/1.0/INFORME-1.0.md",
+   "line": 162,
+   "original": "| Contexto de entrada (tokens) | 1,031,333 | 42,204 | 2,468 | — |",
+   "sembrado": "| Contexto de entrada (tokens) | 1,031,333 | 57,822 | 2,468 | — |",
+   "otros": [
+    {
+     "file": "mins/1.0/BITACORA.md",
+     "line": 45,
+     "text": "- Lectura larga con Savant (SubQ 3), una petición por condición, como fijó `protocolo.json → informe_10`: L 10,000 filas (2,697,008 caracteres, 1,031,333 tokens de entrada), C1 400 filas (42,204), C2 resumen (2,468)."
+    }
+   ]
+  },
+  {
+   "id": "C5-04",
+   "numero": "6,148,247",
+   "nuevo": "8,423,101",
+   "file": "mins/1.0/PREGUNTAS.md",
+   "line": 14,
+   "original": "| P8 | ¿Qué fuente da negocios, escuelas, farmacias y centros de trabajo? | **DENUE** (descarga masiva por sector, diccionario del 25-nov-2026): 6,148,247 establecimientos; por estrato de personal ocupado (0-5 … 251+). Farmacias 80,406; escuelas: preescolar 36,094, primaria 37,279, secundaria 12,980, media superior 9,348, superior 8,371; tiendas de abarrotes 683,607. | INEGI, https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_<sector>_csv.zip (13-dic-2026) | cerrada |",
+   "sembrado": "| P8 | ¿Qué fuente da negocios, escuelas, farmacias y centros de trabajo? | **DENUE** (descarga masiva por sector, diccionario del 25-nov-2026): 8,423,101 establecimientos; por estrato de personal ocupado (0-5 … 251+). Farmacias 80,406; escuelas: preescolar 36,094, primaria 37,279, secundaria 12,980, media superior 9,348, superior 8,371; tiendas de abarrotes 683,607. | INEGI, https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_<sector>_csv.zip (13-dic-2026) | cerrada |",
+   "otros": [
+    {
+     "file": "mins/1.0/BITACORA.md",
+     "line": 10,
+     "text": "- DENUE (25 descargas por sector): `denue_conexiones.py`, 6,148,247 establecimientos."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 64,
+     "text": "**Datos.** DENUE (25-nov-2026, 6,148,247 establecimientos, 25 descargas por sector; `denue_conexiones.py`)."
+    }
+   ]
+  },
+  {
+   "id": "C5-05",
+   "numero": "5,340",
+   "nuevo": "7,319",
+   "file": "mins/1.0/ESCALA.md",
+   "line": 35,
+   "original": "| Memoria del mundo | 161 MB (medido) | 534 MB (medido) | 5,340 MB (×10 de lo medido, si se carga entero) |",
+   "sembrado": "| Memoria del mundo | 161 MB (medido) | 534 MB (medido) | 7,319 MB (×10 de lo medido, si se carga entero) |",
+   "otros": [
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 367,
+     "text": "| Memoria del mundo | 161 MB (medido) | 534 MB (medido) | 5,340 MB (×10 de lo medido, si se carga entero) |"
+    }
+   ]
+  },
+  {
+   "id": "C5-06",
+   "numero": "1,000,000",
+   "nuevo": "1,370,003",
+   "file": "mins/1.0/BITACORA.md",
+   "line": 57,
+   "original": "- `escala-medir.mjs` lee la caché y saca llamadas, tokens, latencia y ritmo de las corridas de 10,000. `escala-prueba.mjs` arma el mundo y su red sin red ni modelo a 10,000 y 100,000. La prueba a 1,000,000 falló: rastro-app tiene un tope de 100,000 personas, y queda dicho.",
+   "sembrado": "- `escala-medir.mjs` lee la caché y saca llamadas, tokens, latencia y ritmo de las corridas de 10,000. `escala-prueba.mjs` arma el mundo y su red sin red ni modelo a 10,000 y 100,000. La prueba a 1,370,003 falló: rastro-app tiene un tope de 100,000 personas, y queda dicho.",
+   "otros": [
+    {
+     "file": "docs/contest/proposals/T03-1.md",
+     "line": 11,
+     "text": "**Evidence [F].** `mins/escala/escala.json`: hogares 5.7 s at 10,000, 41.5 s at 30,000, 431 s at 100,000; `medir-07` 16 s, 166 s, 2,000 s. At 1,000,000 hogares alone is ~12 h [I]."
+    },
+    {
+     "file": "mins/1.0/ESCALA.md",
+     "line": 5,
+     "text": "**De dónde salen los números.** Lo medido sale de la caché de las corridas de 10,000 con 1.0 y 1.1 (`escala-medir.mjs`: 59,213 llamadas a Snap, 59,213 `ok`; las fichas de 1.1 traen dos líneas más) y de una prueba corta sin red ni modelo que arma el mundo y su red a 10,000 y a 100,000 (`escala-prueba.mjs`). Para 100,000 y 1,000,000 se multiplica lo medido por Min; nada más se supone. Precios después de la promoción (terminó el 13-dic): Snap 1.3, 0.04 USD por millón de tokens de entrada y salida gratis ([subq.ai/subq-snap-1-3](https://subq.ai/subq-snap-1-3)); Savant 1.4, 0.10 de entrada y 0.50 de salida por millón ([subq.ai/pricing](https://subq.ai/pricing)). Límites ([docs.subq.ai/using-the-api/rate-limits](https://docs.subq.ai/using-the-api/rate-limits)): Snap 100 a la vez y 1,200 por minuto por organización; Savant 10 a la vez y 250 por minuto por cuenta, 4 M de contexto."
+    },
+    {
+     "file": "mins/1.0/ESCALA.md",
+     "line": 39,
+     "text": "- **Sin modelo y casi lineal:** mundo y red (2.1 s a 10,000, 18.8 s a 100,000; 10× la gente cuesta 9.0× el tiempo), genotipo, hogares, capas de trabajo y zona, fórmula, difusión por la red e informe exacto por sector. Son segundos o minutos aun a 1,000,000."
+    },
+    {
+     "file": "mins/1.0/ESCALA.md",
+     "line": 40,
+     "text": "- **Límite duro medido:** el generador de rastro-app (`makeWorld`) rechaza más de 100,000 personas («population inválida»). Para 1,000,000 hay que armar 10 mundos de 100,000 con semillas distintas o cambiar rastro-app (fuera de este encargo). Con 10 mundos se pierden las aristas entre mundos."
+    },
+    {
+     "file": "mins/1.0/ESCALA.md",
+     "line": 42,
+     "text": "- **Con modelo:** Snap es lo que manda en tiempo, no en dinero: 3 llamadas por Min. A 1,000,000 son 3 millones de llamadas, unas 42 horas aun al límite de 1,200 por minuto, y unas 100 horas al ritmo que medimos con 20 a la vez."
+    },
+    {
+     "file": "mins/1.0/ESCALA.md",
+     "line": 47,
+     "text": "- **Todos los Mins sin modelo:** el mundo, la red, la fórmula y la difusión corren sobre los 100,000 o 1,000,000."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 16,
+     "text": "| 8. Agregado de Alan: escala a 100,000 y 1,000,000 | **sí**, medido | §10: llamadas, tokens, tiempo, costo, memoria y disco desde la corrida real de 10,000 y una prueba sin red a 100,000; recomendación híbrida |"
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 337,
+     "text": "**De dónde salen los números.** Lo medido sale de la caché de las corridas de 10,000 con 1.0 y 1.1 (`escala-medir.mjs`: 59,213 llamadas a Snap, 59,213 `ok`; las fichas de 1.1 traen dos líneas más) y de una prueba corta sin red ni modelo que arma el mundo y su red a 10,000 y a 100,000 (`escala-prueba.mjs`). Para 100,000 y 1,000,000 se multiplica lo medido por Min; nada más se supone. Precios después de la promoción (terminó el 13-dic): Snap 1.3, 0.04 USD por millón de tokens de entrada y salida gratis ([subq.ai/subq-snap-1-3](https://subq.ai/subq-snap-1-3)); Savant 1.4, 0.10 de entrada y 0.50 de salida por millón ([subq.ai/pricing](https://subq.ai/pricing)). Límites ([docs.subq.ai/using-the-api/rate-limits](https://docs.subq.ai/using-the-api/rate-limits)): Snap 100 a la vez y 1,200 por minuto por organización; Savant 10 a la vez y 250 por minuto por cuenta, 4 M de contexto."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 371,
+     "text": "- **Sin modelo y casi lineal:** mundo y red (2.1 s a 10,000, 18.8 s a 100,000; 10× la gente cuesta 9.0× el tiempo), genotipo, hogares, capas de trabajo y zona, fórmula, difusión por la red e informe exacto por sector. Son segundos o minutos aun a 1,000,000."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 372,
+     "text": "- **Límite duro medido:** el generador de rastro-app (`makeWorld`) rechaza más de 100,000 personas («population inválida»). Para 1,000,000 hay que armar 10 mundos de 100,000 con semillas distintas o cambiar rastro-app (fuera de este encargo). Con 10 mundos se pierden las aristas entre mundos."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 374,
+     "text": "- **Con modelo:** Snap es lo que manda en tiempo, no en dinero: 3 llamadas por Min. A 1,000,000 son 3 millones de llamadas, unas 42 horas aun al límite de 1,200 por minuto, y unas 100 horas al ritmo que medimos con 20 a la vez."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 379,
+     "text": "- **Todos los Mins sin modelo:** el mundo, la red, la fórmula y la difusión corren sobre los 100,000 o 1,000,000."
+    },
+    {
+     "file": "mins/1.0/PREGUNTAS.md",
+     "line": 48,
+     "text": "| P27 | ¿Cuánto tarda y cuánta memoria usa la parte sin modelo a 100,000? ¿Y a 1,000,000? | Mundo y red: 2.1 s y 161 MB a 10,000; 18.8 s y 534 MB a 100,000 (600,000 aristas). A 1,000,000 no se puede: `makeWorld` de rastro-app rechaza más de 100,000 personas; habría que armar 10 mundos o cambiar rastro-app (fuera del encargo). | `escala-prueba.mjs` → `mins/1.0/escala-prueba.json`, 13-dic-2026 | cerrada |"
+    },
+    {
+     "file": "mins/1.0/PREGUNTAS.md",
+     "line": 48,
+     "text": "| P27 | ¿Cuánto tarda y cuánta memoria usa la parte sin modelo a 100,000? ¿Y a 1,000,000? | Mundo y red: 2.1 s y 161 MB a 10,000; 18.8 s y 534 MB a 100,000 (600,000 aristas). A 1,000,000 no se puede: `makeWorld` de rastro-app rechaza más de 100,000 personas; habría que armar 10 mundos o cambiar rastro-app (fuera del encargo). | `escala-prueba.mjs` → `mins/1.0/escala-prueba.json`, 13-dic-2026 | cerrada |"
+    }
+   ]
+  },
+  {
+   "id": "C5-07",
+   "numero": "42,293",
+   "nuevo": "57,944",
+   "file": "docs/contest/reports/T01.md",
+   "line": 26,
+   "original": "- [F] The brief says `mins/raw/` \"is not in git\", but mins-1-0 **tracks 42,293** `mins/raw` files (its `.gitignore` excludes the folder, which was added later). contest inherits them. Another 63,749 untracked files were copied from the worktree.",
+   "sembrado": "- [F] The brief says `mins/raw/` \"is not in git\", but mins-1-0 **tracks 57,944** `mins/raw` files (its `.gitignore` excludes the folder, which was added later). contest inherits them. Another 63,749 untracked files were copied from the worktree.",
+   "otros": [
+    {
+     "file": "docs/contest/RIGHTS.md",
+     "line": 12,
+     "text": "**D7 · Publish and size. Recommendation: public Tue 15-Dec 12:00 from the T15 export, with `mins/raw/` as a release archive.** [F] `contest` tracks 37,407 files, 399.5 MB; 32,761 of them (108 MB) are `mins/raw/`, and `mins-1-0` adds 42,293 tracked + 58,332 ignored raw files (≈ 400 MB). No single file exceeds 13.4 MB, so GitHub's 100 MiB per-file block does not bite, but a 400+ MB first push of ~80 k small files is slow and fragile (2 GiB push cap [F docs.github.com]). [F] A 3,000-file sample of `raw` compresses to 15.3 % with tar.gz, so the whole cache is ≈ 60 MB as one release asset [I]. Default: public repo ≤ 60 MB (code, data tables, the bundles of the contest runs, manifests); `mins/raw` and old heavy runs go to `rastro-mins-raw-<commit>.tar.gz` attached to a GitHub release with its sha256 in the README and a script that verifies the hash and unpacks it before `--sin-red`. Not public until you say so."
+    }
+   ]
+  },
+  {
+   "id": "C5-08",
+   "numero": "1,031,333",
+   "nuevo": "1,412,929",
+   "file": "mins/escala/ESCALA.md",
+   "line": 30,
+   "original": "**Tokens [F/A].** One real request (L, 10,000 rows) used 1,031,333 input tokens. The same user text counts 908,119 tokens with the local `o200k_base` tokenizer, so Savant ≈ 1.136 × local [F, one point]. Current format: 269 characters and 90.8 local tokens per row → **103.1 per row on Savant [F]**. Compact format (codes, legend once, income in hundreds): 50 characters and 39.6 local tokens per row → **~45 per row on Savant [A]** until T02 sends one real request. Rows that fit one 4 M request with 10 % headroom: **~34,900 current [I], ~80,000 compact [A]**. So the compact format triples the reach but **does not reach 100,000**; above ~80,000 the tiered ledger is needed (`tiered-ledger.md`).",
+   "sembrado": "**Tokens [F/A].** One real request (L, 10,000 rows) used 1,412,929 input tokens. The same user text counts 908,119 tokens with the local `o200k_base` tokenizer, so Savant ≈ 1.136 × local [F, one point]. Current format: 269 characters and 90.8 local tokens per row → **103.1 per row on Savant [F]**. Compact format (codes, legend once, income in hundreds): 50 characters and 39.6 local tokens per row → **~45 per row on Savant [A]** until T02 sends one real request. Rows that fit one 4 M request with 10 % headroom: **~34,900 current [I], ~80,000 compact [A]**. So the compact format triples the reach but **does not reach 100,000**; above ~80,000 the tiered ledger is needed (`tiered-ledger.md`).",
+   "otros": [
+    {
+     "file": "mins/1.0/BITACORA.md",
+     "line": 45,
+     "text": "- Lectura larga con Savant (SubQ 3), una petición por condición, como fijó `protocolo.json → informe_10`: L 10,000 filas (2,697,008 caracteres, 1,031,333 tokens de entrada), C1 400 filas (42,204), C2 resumen (2,468)."
+    },
+    {
+     "file": "mins/1.0/INFORME-1.0.md",
+     "line": 13,
+     "text": "| 5. Informe por sector y lectura larga contra corta | **sí** | Savant leyó las 10,000 filas en una petición (1,031,333 tokens) y se calificó contra el informe exacto |"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "15002f9d6672798d1cdf40ce3cf0f493b1242bf100e5cfa6fdf507c049387915",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "g07",
+ "ids": [
+  "MIN-0419-03554",
+  "MIN-0419-01045",
+  "MIN-0419-07687",
+  "MIN-0419-07456",
+  "MIN-0419-09303",
+  "MIN-0419-00995",
+  "MIN-0419-00459",
+  "MIN-0419-05637",
+  "MIN-0419-04975",
+  "MIN-0419-02052"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "4329e7ee0e4e67042746b37ac6d618e9767cd4a3c489fe6e4c01de3c7e74a7b3",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:14:44.951Z",
+   "segundos": 24.805,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2523,
+    "completion_tokens": 2702,
+    "total_tokens": 5225,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2072
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2523,
+  "completion_tokens": 2702,
+  "total_tokens": 5225,
+  "reasoning_tokens": 2072,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-03554",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Le interesa el ahorro, pero el mensaje no da detalles; revisaría antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Le atrae aprender, pero desconfía del precio y quiere comprobar el valor antes."
+  },
+  {
+   "min_id": "MIN-0419-07687",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Es principiante y el ejemplo le resulta un primer paso claro; probaría sin compromiso."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.12,
+   "reason": "Desconfía de una app de finanzas sin explicación breve; el precio y la promesa le parecen vagos."
+  },
+  {
+   "min_id": "MIN-0419-09303",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.08,
+   "reason": "Como facilitadora, exige detalles y la afinidad es baja; el mensaje no le da nada que recomendar."
+  },
+  {
+   "min_id": "MIN-0419-00995",
+   "reaction": "share",
+   "would_share": true,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa y la presión social alta la anima a compartirlo; probaría el ejemplo concreto."
+  },
+  {
+   "min_id": "MIN-0419-00459",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Poco curioso y abierto; ve el mensaje, pero no le basta para probar algo nuevo."
+  },
+  {
+   "min_id": "MIN-0419-05637",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.6,
+   "reason": "Le despierta curiosidad y el ejemplo gratuito encaja; aún miraría el precio con lupa."
+  },
+  {
+   "min_id": "MIN-0419-04975",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le sirven ejemplos concretos y el presupuesto de muestra le da un primer paso simple."
+  },
+  {
+   "min_id": "MIN-0419-02052",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Curiosidad alta por el ahorro; el ejemplo encaja, aunque revisaría detalles antes de pagar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-03554\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Le interesa el ahorro, pero el mensaje no da detalles; revisaría antes de probar.\"},{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Le atrae aprender, pero desconfía del precio y quiere comprobar el valor antes.\"},{\"min_id\":\"MIN-0419-07687\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Es principiante y el ejemplo le resulta un primer paso claro; probaría sin compromiso.\"},{\"min_id\":\"MIN-0419-07456\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.12,\"reason\":\"Desconfía de una app de finanzas sin explicación breve; el precio y la promesa le parecen vagos.\"},{\"min_id\":\"MIN-0419-09303\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.08,\"reason\":\"Como facilitadora, exige detalles y la afinidad es baja; el mensaje no le da nada que recomendar.\"},{\"min_id\":\"MIN-0419-00995\",\"reaction\":\"share\",\"would_share\":true,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa y la presión social alta la anima a compartirlo; probaría el ejemplo concreto.\"},{\"min_id\":\"MIN-0419-00459\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Poco curioso y abierto; ve el mensaje, pero no le basta para probar algo nuevo.\"},{\"min_id\":\"MIN-0419-05637\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.6,\"reason\":\"Le despierta curiosidad y el ejemplo gratuito encaja; aún miraría el precio con lupa.\"},{\"min_id\":\"MIN-0419-04975\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le sirven ejemplos concretos y el presupuesto de muestra le da un primer paso simple.\"},{\"min_id\":\"MIN-0419-02052\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.5,\"reason\":\"Curiosidad alta por el ahorro; el ejemplo encaja, aunque revisaría detalles antes de pagar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5jf6p_cuav4v",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2523,
+  "completion_tokens": 2702,
+  "total_tokens": 5225,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2072
+  }
+ }
+}

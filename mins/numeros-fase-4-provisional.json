@@ -1,0 +1,100 @@
+{
+ "stats": {
+  "publican": 181,
+  "ok_primero": 141,
+  "ok_reintento": 25,
+  "invalidas": 15,
+  "tema_coincide": 166,
+  "con_tema": 178
+ },
+ "N7": 0.933,
+ "invalidas_pct": 0.083,
+ "variedad": {
+  "textos": 166,
+  "distintos": 1,
+  "inicios_distintos": 0.916,
+  "jaccard_medio": 0.033
+ },
+ "panel": {
+  "m1_hb17": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  },
+  "m2_anuncioA": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 1,
+   "desacuerdo": 0.083,
+   "variables": [
+    "a compartir"
+   ]
+  },
+  "m3_a22": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  },
+  "p_ahorra_tiempo": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  },
+  "p_sin_esfuerzo": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  },
+  "p_ingreso_extra": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  },
+  "p_curso_largo": {
+   "n": 12,
+   "respondidos": 12,
+   "no_encaja": 0,
+   "desacuerdo": 0,
+   "variables": []
+  }
+ },
+ "panel_ids": [
+  "MIN-0419-00428",
+  "MIN-0419-05598",
+  "MIN-0419-09090",
+  "MIN-0419-02478",
+  "MIN-0419-06328",
+  "MIN-0419-09358",
+  "MIN-0419-01681",
+  "MIN-0419-03183",
+  "MIN-0419-02568",
+  "MIN-0419-07162",
+  "MIN-0419-09752",
+  "MIN-0419-03006"
+ ],
+ "desacuerdo_panel": 0.012,
+ "sha256_decisiones": {
+  "m1_hb17": "a1b6a39cd35576ce573bdfdc26ebd424c039387ade6f8544fffbe26b5f4e309d",
+  "m2_anuncioA": "c4423800ec6991a9c658d8ecb3b5e8ac800b70e2035c5cfb97c8b58080b650c1",
+  "m3_a22": "29455e3a39d2027289042d27b70ab7fa066ad110ada1acc06c2cb3afb49d17d3",
+  "p_ahorra_tiempo": "35423682650c30be98ea9026a5aa7576f5015f3bbe058db197d0d364f8d856e3",
+  "p_sin_esfuerzo": "88154a532c4521dfb58bb14ce7c3cfd8c621cc2eccb03417339e59de1beff504",
+  "p_ingreso_extra": "64d562ccbc6a2b9600af5d95be246e901adde1ef01e3ac4b802a2505d93e8252",
+  "p_curso_largo": "689587bf53606a4d4933fcc1e1e9620328c4af88e9ec954cf0b3aac735012d93"
+ },
+ "llamadas": {
+  "savant_voz": 28,
+  "snap_tema": 203,
+  "savant_panel": 7
+ }
+}

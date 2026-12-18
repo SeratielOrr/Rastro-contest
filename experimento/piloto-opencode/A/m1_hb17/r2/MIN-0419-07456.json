@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-07456",
+ "ids": [
+  "MIN-0419-07456"
+ ],
+ "huella": "7ecc2874c0886e1b8a88e450ba68ace7402ac36919af3800075e3b264e9b1421",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4bdb2b8f76cf8065e660805294ea6d6c3205c1bc43b5a86dbd106c8a9b70c2ff",
+ "bytes_prompt": 2143,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 9.653,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 754,
+    "output": 72,
+    "reasoning": 351,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002933,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-07456\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.18,\"reason\":\"Le atrae aprender, pero su alta desconfianza y cautela lo frenan; probablemente solo lea la publicación sin actuar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.18,
+   "reason": "Le atrae aprender, pero su alta desconfianza y cautela lo frenan; probablemente solo lea la publicación sin actuar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

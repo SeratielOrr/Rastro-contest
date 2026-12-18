@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "d2d11878edba6531e765fb3aa6216432e9acd6d4c49ab2458072143ef45b0fec",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-02568",
+ "ids": [
+  "MIN-0419-02568"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "4c9525c186f1496e2f8530406027bb4a85b03e6911f226fbf1f5ac855a54e76c",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "6df1006e9cb63066a993b564ba8d4af8e0fd379a990eb9725741abc1601ca8e2",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:13.742Z",
+   "segundos": 1.458,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 74,
+    "total_tokens": 639,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 565,
+  "completion_tokens": 74,
+  "total_tokens": 639,
+  "reasoning_tokens": 0,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "A sus 70 años, con escepticismo alto y poca paciencia, el anuncio genérico de «ahorro garantizado» no le aporta ejemplos concretos; prefiere ignorarlo antes que fiarse de una promesa.",
+ "texto": "{\"min_id\": \"MIN-0419-02568\", \"reason\": \"A sus 70 años, con escepticismo alto y poca paciencia, el anuncio genérico de «ahorro garantizado» no le aporta ejemplos concretos; prefiere ignorarlo antes que fiarse de una promesa.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl60995_l2fxqc",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 565,
+  "completion_tokens": 74,
+  "total_tokens": 639,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

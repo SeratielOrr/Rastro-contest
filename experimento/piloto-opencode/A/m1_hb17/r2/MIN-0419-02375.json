@@ -1,0 +1,86 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02375",
+ "ids": [
+  "MIN-0419-02375"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "dde4b18e7f61efdbb3a593aebf4b7fc6cc3c621d62d8711bd67514f5767c3f32",
+ "bytes_prompt": 2134,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 80.851,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 754,
+    "output": 83,
+    "reasoning": 143,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00019480000000000002,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02375\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Le interesa practicar el ahorro y alta afinidad, pero prefiere revisar los detalles del presupuesto antes de decidir.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 11.815,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 756,
+    "output": 92,
+    "reasoning": 296,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000276,
+   "errores": [],
+   "texto": "{\"min_id\": \"MIN-0419-02375\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.62, \"reason\": \"Le interesan los hábitos y el ahorro; prefiere comprobar detalles antes de actuar, así que preguntaría por el presupuesto de ejemplo sin compartirlo aún.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 3,
+   "segundos": 112.169,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 760,
+    "output": 73,
+    "reasoning": 485,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0003614,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-02375\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.64,\"reason\":\"Le interesa practicar el ahorro y el presupuesto de ejemplo encaja; prefiere revisar detalles antes de compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 2,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02375",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.64,
+   "reason": "Le interesa practicar el ahorro y el presupuesto de ejemplo encaja; prefiere revisar detalles antes de compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

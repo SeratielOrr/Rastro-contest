@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/experimento.schema.json",
+  "title": "Rastro v1 / experimento",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "replay",
+        "live"
+      ]
+    },
+    "product": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 15,
+      "uniqueItems": true
+    },
+    "seeds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 2147483647
+      },
+      "minItems": 1,
+      "maxItems": 100,
+      "uniqueItems": true
+    },
+    "population": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 100000
+    },
+    "exposed": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "rounds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "budget": {
+      "type": "integer",
+      "minimum": 140,
+      "maximum": 1400
+    },
+    "communities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,39}$"
+            },
+            "minItems": 1,
+            "maxItems": 8,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "count",
+          "topics"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 50,
+      "uniqueItems": true
+    },
+    "shared": {
+      "type": "object",
+      "properties": {
+        "ad": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "visual": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "problem": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "solution": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "features": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "demo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "price": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "cta": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        }
+      },
+      "required": [
+        "ad",
+        "visual",
+        "value",
+        "problem",
+        "solution",
+        "features",
+        "demo",
+        "price",
+        "cta"
+      ],
+      "additionalProperties": false
+    },
+    "headlines": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "B": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        }
+      },
+      "required": [
+        "A",
+        "B"
+      ],
+      "additionalProperties": false
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "max_calls": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20000
+        },
+        "max_usd": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "max_input_per_call": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3900000
+        },
+        "max_output_per_call": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        }
+      },
+      "required": [
+        "max_calls",
+        "max_usd",
+        "max_input_per_call",
+        "max_output_per_call"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "mode",
+    "product",
+    "facts",
+    "seeds",
+    "population",
+    "exposed",
+    "rounds",
+    "budget",
+    "communities",
+    "shared",
+    "headlines",
+    "limits"
+  ],
+  "additionalProperties": false
+}

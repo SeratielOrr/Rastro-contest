@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="148" viewBox="-8 -20 144 148" role="img" aria-label="Min, synthetic person">
+<!-- Prototype T04: original character drawn by code. Shapes only: circle head, rounded body, colour = trait.
+     Same viewBox as the sprites, so it can drop into /sprites/<family>/<pose>.svg. Proposal, not wired in. -->
+<title>Min (prototype)</title>
+<ellipse cx="64" cy="114" rx="30" ry="5" fill="#2B2D42" opacity=".12"/>
+<!-- body: hue from the 'curiosity' trait (here 0.7 -> teal) -->
+<path d="M34 112 C34 82 44 70 64 70 C84 70 94 82 94 112 Z" fill="#cfe9e4" stroke="#09695e" stroke-width="5" stroke-linejoin="round"/>
+<!-- head -->
+<circle cx="64" cy="46" r="26" fill="#fbf1d8" stroke="#09695e" stroke-width="5"/>
+<!-- eyes: two dots; mood would move them -->
+<circle cx="55" cy="46" r="3.6" fill="#2E2A33"/>
+<circle cx="73" cy="46" r="3.6" fill="#2E2A33"/>
+<path d="M57 56 q7 6 14 0" fill="none" stroke="#2E2A33" stroke-width="2.6" stroke-linecap="round"/>
+<!-- trait badge: income band (here 'medio alto' -> amber ring) -->
+<circle cx="88" cy="90" r="9" fill="#e39529" stroke="#fff" stroke-width="3"/>
+</svg>

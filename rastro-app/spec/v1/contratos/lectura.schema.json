@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rastro.invalid/v1/lectura.schema.json",
+  "title": "Rastro v1 / lectura",
+  "type": "object",
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "evidence",
+        "insufficient"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "drift",
+              "correction",
+              "objection",
+              "opportunity"
+            ]
+          },
+          "fact_id": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string"
+          },
+          "path": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "counterevidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "alternative": {
+            "type": "string"
+          },
+          "next_test": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm",
+          "kind",
+          "fact_id",
+          "claim",
+          "path",
+          "counterevidence",
+          "alternative",
+          "next_test"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "verdict",
+    "findings",
+    "limits"
+  ],
+  "additionalProperties": false
+}

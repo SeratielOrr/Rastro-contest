@@ -1,0 +1,2737 @@
+{
+ "format": "full-report-1",
+ "run": {
+  "id": "tandas-quick",
+  "title": "Tandas · ad A · 300 Mins · Quick · rules 1.1c",
+  "size": 300,
+  "mode": "quick",
+  "seed": 419,
+  "rules": "1.1c"
+ },
+ "project_source": "none",
+ "proposal": {
+  "format": "run-bundle-proposal-1",
+  "source": "rastro-app/src/intake/evidence/r10/idea/proposal.json",
+  "card": {
+   "name": "Tandas",
+   "brief": "The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week.",
+   "price_mxn": 29,
+   "cta": "Probarlo",
+   "promise": "The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week."
+  },
+  "price": {
+   "amount": 29,
+   "currency": "MXN",
+   "mxn": 29,
+   "rate": 1,
+   "asks_money": true,
+   "text": "Free for circles of up to 10 people; 29 MXN a month for larger circles."
+  },
+  "messages": [
+   {
+    "id": "sim_91ebfcdfe8",
+    "kind": "anuncio",
+    "author": "Anuncio patrocinado de Tandas",
+    "text": "the app reminds each person when their weekly payment is due and who receives the pot that week"
+   }
+  ],
+  "quotes": [],
+  "objections": [
+   {
+    "id": "o01",
+    "label": "Only a reminder, no money",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+    }
+   },
+   {
+    "id": "o02",
+    "label": "Fee above ten members",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "larger circles pay 29 MXN a month."
+    }
+   },
+   {
+    "id": "o03",
+    "label": "Cash stays manual",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "people keep paying each other in cash or by bank transfer"
+    }
+   },
+   {
+    "id": "o04",
+    "label": "Organiser does setup",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "The organiser adds members"
+    }
+   },
+   {
+    "id": "o05",
+    "label": "Who owns the record",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "the app only keeps the record."
+    }
+   },
+   {
+    "id": "o06",
+    "label": "Ten-person free cap",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "It is free for circles of up to 10 people"
+    }
+   },
+   {
+    "id": "o07",
+    "label": "Assumes weekly payments",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "when their weekly payment is due"
+    }
+   },
+   {
+    "id": "o08",
+    "label": "Older members need phones",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "Tandas is a phone app"
+    }
+   },
+   {
+    "id": "o09",
+    "label": "Pot handover stays offline",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "who receives the pot that week"
+    }
+   },
+   {
+    "id": "no-need",
+    "label": "Does not need it"
+   },
+   {
+    "id": "none",
+    "label": "None"
+   }
+  ],
+  "changes": [
+   {
+    "id": "k01",
+    "label": "Track, don't just remind",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+    }
+   },
+   {
+    "id": "k02",
+    "label": "Free month for big circles",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "larger circles pay 29 MXN a month."
+    }
+   },
+   {
+    "id": "k03",
+    "label": "One-tap payment log",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "people keep paying each other in cash or by bank transfer"
+    }
+   },
+   {
+    "id": "k04",
+    "label": "Join by invite link",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "The organiser adds members"
+    }
+   },
+   {
+    "id": "k05",
+    "label": "Shared, visible ledger",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "the app only keeps the record."
+    }
+   },
+   {
+    "id": "k06",
+    "label": "Raise the free limit",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "It is free for circles of up to 10 people"
+    }
+   },
+   {
+    "id": "k07",
+    "label": "Any cycle length",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "when their weekly payment is due"
+    }
+   },
+   {
+    "id": "k08",
+    "label": "SMS and call reminders",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "Tandas is a phone app"
+    }
+   },
+   {
+    "id": "k09",
+    "label": "Payout confirmation",
+    "quote": {
+     "file": "idea.md",
+     "line": 1,
+     "text": "who receives the pot that week"
+    }
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help"
+   },
+   {
+    "id": "as-is",
+    "label": "Would try it as it is"
+   }
+  ],
+  "warnings": [
+   "The formula axes (what the offer gives and asks: time, effort, risk, clarity, proof) are Bolsillo's hand-written values with this proposal's price."
+  ]
+ },
+ "read": {
+  "tokens_in": 34596,
+  "model": "subq-savant-1.4",
+  "finish": "stop",
+  "receipt": "receipts/sector-read.json",
+  "rows": 300,
+  "events": 93,
+  "project_files": [],
+  "claims": 35,
+  "verified": 27,
+  "withheld": 8,
+  "rate": 0.771
+ },
+ "audience": {
+  "totals": [
+   {
+    "id": "adoption",
+    "label": "Would adopt (intent ≥ half)",
+    "n": 300,
+    "share": 0.264
+   },
+   {
+    "id": "can_afford",
+    "label": "Can afford it",
+    "n": 300,
+    "share": 0.781
+   },
+   {
+    "id": "recommend",
+    "label": "Would recommend it",
+    "n": 300,
+    "share": 0.463
+   },
+   {
+    "id": "critique",
+    "label": "Criticises in public",
+    "n": 300,
+    "share": 0.239
+   },
+   {
+    "id": "share",
+    "label": "Shares or supports",
+    "n": 300,
+    "share": 0.099
+   },
+   {
+    "id": "reached",
+    "label": "Reached through a contact",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "reactions": [
+   {
+    "id": "read_silent",
+    "label": "read silent",
+    "n": 142,
+    "share": 0.4733
+   },
+   {
+    "id": "comment_critique",
+    "label": "comment critique",
+    "n": 72,
+    "share": 0.24
+   },
+   {
+    "id": "ignore",
+    "label": "ignore",
+    "n": 58,
+    "share": 0.1933
+   },
+   {
+    "id": "comment_support",
+    "label": "comment support",
+    "n": 24,
+    "share": 0.08
+   },
+   {
+    "id": "share",
+    "label": "share",
+    "n": 4,
+    "share": 0.0133
+   }
+  ],
+  "intent": [
+   {
+    "label": "0–20%",
+    "n": 202,
+    "share": 0.6733
+   },
+   {
+    "label": "20–40%",
+    "n": 17,
+    "share": 0.0567
+   },
+   {
+    "label": "40–60%",
+    "n": 16,
+    "share": 0.0533
+   },
+   {
+    "label": "60–80%",
+    "n": 12,
+    "share": 0.04
+   },
+   {
+    "label": "80–100%",
+    "n": 53,
+    "share": 0.1767
+   }
+  ],
+  "gaps": [
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.693
+   },
+   {
+    "id": "o01",
+    "label": "Only a reminder, no money",
+    "n": 300,
+    "share": 0.121
+   },
+   {
+    "id": "o09",
+    "label": "Pot handover stays offline",
+    "n": 300,
+    "share": 0.081
+   },
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.073
+   },
+   {
+    "id": "o08",
+    "label": "Older members need phones",
+    "n": 300,
+    "share": 0.025
+   },
+   {
+    "id": "o02",
+    "label": "Fee above ten members",
+    "n": 300,
+    "share": 0.007
+   },
+   {
+    "id": "o03",
+    "label": "Cash stays manual",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o04",
+    "label": "Organiser does setup",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o05",
+    "label": "Who owns the record",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "Ten-person free cap",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Assumes weekly payments",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.525
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.229
+   },
+   {
+    "id": "k01",
+    "label": "Track, don't just remind",
+    "n": 300,
+    "share": 0.165
+   },
+   {
+    "id": "k05",
+    "label": "Shared, visible ledger",
+    "n": 300,
+    "share": 0.065
+   },
+   {
+    "id": "k08",
+    "label": "SMS and call reminders",
+    "n": 300,
+    "share": 0.017
+   },
+   {
+    "id": "k02",
+    "label": "Free month for big circles",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k03",
+    "label": "One-tap payment log",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Join by invite link",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Raise the free limit",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k07",
+    "label": "Any cycle length",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Payout confirmation",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "segments": {
+  "dims": [
+   {
+    "dim": "sector",
+    "label": "Economic sector",
+    "official": "SCIAN",
+    "rows": [
+     {
+      "id": "SEC01",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "(no trabaja por pago)",
+      "en": "Not in paid work",
+      "n": 105,
+      "small": false,
+      "adoption": 0.278,
+      "afford": 0.748,
+      "recommend": 0.457,
+      "ci": [
+       0.202,
+       0.36
+      ],
+      "diff": 0.0213,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC10",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Industrias manufactureras",
+      "en": "Manufacturing",
+      "n": 36,
+      "small": false,
+      "adoption": 0.294,
+      "afford": 0.803,
+      "recommend": 0.439,
+      "ci": [
+       0.1662,
+       0.4484
+      ],
+      "diff": 0.0343,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC05",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por menor",
+      "en": "Retail trade",
+      "n": 26,
+      "small": true,
+      "adoption": 0.321,
+      "afford": 0.781,
+      "recommend": 0.51,
+      "ci": [
+       0.1585,
+       0.488
+      ],
+      "diff": 0.063,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC06",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Construcción",
+      "en": "Construction",
+      "n": 21,
+      "small": true,
+      "adoption": 0.123,
+      "afford": 0.882,
+      "recommend": 0.456,
+      "ci": [
+       0.0293,
+       0.2692
+      ],
+      "diff": -0.1508,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC03",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Agricultura, ganadería, forestal, pesca y caza",
+      "en": "Agriculture, livestock, forestry, fishing and hunting",
+      "n": 19,
+      "small": true,
+      "adoption": 0.23,
+      "afford": 0.596,
+      "recommend": 0.446,
+      "ci": [
+       0.0735,
+       0.4037
+      ],
+      "diff": -0.0365,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC13",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Otros servicios (excepto gobierno)",
+      "en": "Other services (except government)",
+      "n": 19,
+      "small": true,
+      "adoption": 0.218,
+      "afford": 0.694,
+      "recommend": 0.449,
+      "ci": [
+       0.056,
+       0.3995
+      ],
+      "diff": -0.0495,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC09",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Hospedaje y preparación de alimentos",
+      "en": "Lodging and food service",
+      "n": 13,
+      "small": true,
+      "adoption": 0.341,
+      "afford": 0.846,
+      "recommend": 0.502,
+      "ci": [
+       0.1395,
+       0.5793
+      ],
+      "diff": 0.0812,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC14",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de apoyo a los negocios y desechos",
+      "en": "Business support and waste services",
+      "n": 9,
+      "small": true,
+      "adoption": 0.224,
+      "afford": 0.907,
+      "recommend": 0.491,
+      "ci": [
+       0.0041,
+       0.5501
+      ],
+      "diff": -0.041,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC20",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Transportes, correos y almacenamiento",
+      "en": "Transport, mail and storage",
+      "n": 9,
+      "small": true,
+      "adoption": 0.211,
+      "afford": 0.76,
+      "recommend": 0.465,
+      "ci": [
+       0.041,
+       0.3958
+      ],
+      "diff": -0.0544,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC04",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Comercio al por mayor",
+      "en": "Wholesale trade",
+      "n": 7,
+      "small": true,
+      "adoption": 0.379,
+      "afford": 0.748,
+      "recommend": 0.494,
+      "ci": [
+       0.0074,
+       0.7983
+      ],
+      "diff": 0.1178,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC19",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios profesionales, científicos y técnicos",
+      "en": "Professional, scientific and technical services",
+      "n": 7,
+      "small": true,
+      "adoption": 0.169,
+      "afford": 0.805,
+      "recommend": 0.398,
+      "ci": [
+       0.0018,
+       0.5625
+      ],
+      "diff": -0.0963,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shared, visible ledger"
+     },
+     {
+      "id": "SEC02",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Actividades gubernamentales",
+      "en": "Government",
+      "n": 6,
+      "small": true,
+      "adoption": 0.402,
+      "afford": 1,
+      "recommend": 0.557,
+      "ci": [
+       0.0043,
+       0.8464
+      ],
+      "diff": 0.1423,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC15",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios de salud y asistencia social",
+      "en": "Health and social assistance",
+      "n": 6,
+      "small": true,
+      "adoption": 0.47,
+      "afford": 1,
+      "recommend": 0.512,
+      "ci": [
+       0.0774,
+       0.7965
+      ],
+      "diff": 0.211,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC11",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Información en medios masivos",
+      "en": "Media and information",
+      "n": 4,
+      "small": true,
+      "adoption": 0.273,
+      "afford": 1,
+      "recommend": 0.384,
+      "ci": [
+       0.016,
+       0.7634
+      ],
+      "diff": 0.0099,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC16",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios educativos",
+      "en": "Education",
+      "n": 4,
+      "small": true,
+      "adoption": 0.259,
+      "afford": 0.735,
+      "recommend": 0.487,
+      "ci": [
+       0,
+       0.9895
+      ],
+      "diff": -0.0041,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC17",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios financieros y de seguros",
+      "en": "Finance and insurance",
+      "n": 4,
+      "small": true,
+      "adoption": 0.002,
+      "afford": 0.63,
+      "recommend": 0.529,
+      "ci": [
+       0,
+       0.0059
+      ],
+      "diff": -0.2653,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC08",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Esparcimiento, cultura y deporte",
+      "en": "Leisure, culture and sport",
+      "n": 2,
+      "small": true,
+      "adoption": 0.034,
+      "afford": 1,
+      "recommend": 0.392,
+      "ci": [
+       0.0045,
+       0.0636
+      ],
+      "diff": -0.2307,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC07",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Electricidad, agua y gas",
+      "en": "Electricity, water and gas",
+      "n": 1,
+      "small": true,
+      "adoption": 0.001,
+      "afford": 1,
+      "recommend": 0.181,
+      "ci": [
+       0.001,
+       0.001
+      ],
+      "diff": -0.2634,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC12",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Minería",
+      "en": "Mining",
+      "n": 1,
+      "small": true,
+      "adoption": 0.033,
+      "afford": 1,
+      "recommend": 0.329,
+      "ci": [
+       0.033,
+       0.033
+      ],
+      "diff": -0.2317,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "SEC18",
+      "dim": "sector",
+      "dimLabel": "Economic sector",
+      "value": "Servicios inmobiliarios y de alquiler",
+      "en": "Real estate and rental",
+      "n": 1,
+      "small": true,
+      "adoption": 0.013,
+      "afford": 1,
+      "recommend": 0.254,
+      "ci": [
+       0.0127,
+       0.0127
+      ],
+      "diff": -0.2518,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "division",
+    "label": "Occupation division",
+    "official": "SINCO 2019",
+    "rows": [
+     {
+      "id": "DIV01",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "(sin oficio)",
+      "en": "No occupation",
+      "n": 105,
+      "small": false,
+      "adoption": 0.278,
+      "afford": 0.748,
+      "recommend": 0.457,
+      "ci": [
+       0.202,
+       0.36
+      ],
+      "diff": 0.0213,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV09",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades elementales y de apoyo",
+      "en": "Elementary and support workers",
+      "n": 45,
+      "small": false,
+      "adoption": 0.234,
+      "afford": 0.793,
+      "recommend": 0.465,
+      "ci": [
+       0.117,
+       0.3611
+      ],
+      "diff": -0.035,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV05",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Profesionistas y técnicos",
+      "en": "Professionals and technicians",
+      "n": 32,
+      "small": false,
+      "adoption": 0.279,
+      "afford": 0.858,
+      "recommend": 0.427,
+      "ci": [
+       0.1431,
+       0.4333
+      ],
+      "diff": 0.0178,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV06",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores artesanales, en la construcción y otros oficios",
+      "en": "Craft, construction and trade workers",
+      "n": 26,
+      "small": true,
+      "adoption": 0.114,
+      "afford": 0.757,
+      "recommend": 0.471,
+      "ci": [
+       0.0519,
+       0.2032
+      ],
+      "diff": -0.1633,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV02",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Comerciantes, empleados en ventas y agentes de ventas",
+      "en": "Traders, sales staff and sales agents",
+      "n": 19,
+      "small": true,
+      "adoption": 0.335,
+      "afford": 0.752,
+      "recommend": 0.543,
+      "ci": [
+       0.1149,
+       0.5354
+      ],
+      "diff": 0.0768,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV04",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Operadores de maquinaria industrial, ensambladores, choferes y conductores de transporte",
+      "en": "Machine operators, assemblers and drivers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.286,
+      "afford": 0.7,
+      "recommend": 0.467,
+      "ci": [
+       0.1208,
+       0.4768
+      ],
+      "diff": 0.0241,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shared, visible ledger"
+     },
+     {
+      "id": "DIV07",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores auxiliares en actividades administrativas",
+      "en": "Clerical support workers",
+      "n": 19,
+      "small": true,
+      "adoption": 0.307,
+      "afford": 0.825,
+      "recommend": 0.454,
+      "ci": [
+       0.1186,
+       0.5102
+      ],
+      "diff": 0.047,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV10",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en servicios personales y de vigilancia",
+      "en": "Personal service and security workers",
+      "n": 16,
+      "small": true,
+      "adoption": 0.307,
+      "afford": 0.902,
+      "recommend": 0.514,
+      "ci": [
+       0.1177,
+       0.5394
+      ],
+      "diff": 0.0465,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV08",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Trabajadores en actividades agrícolas, ganaderas, forestales, caza y pesca",
+      "en": "Farming, livestock, forestry, hunting and fishing workers",
+      "n": 12,
+      "small": true,
+      "adoption": 0.278,
+      "afford": 0.625,
+      "recommend": 0.437,
+      "ci": [
+       0.0631,
+       0.531
+      ],
+      "diff": 0.0152,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "DIV03",
+      "dim": "division",
+      "dimLabel": "Occupation division",
+      "value": "Funcionarios, directores y jefes",
+      "en": "Officials, directors and managers",
+      "n": 7,
+      "small": true,
+      "adoption": 0.172,
+      "afford": 1,
+      "recommend": 0.412,
+      "ci": [
+       0.0018,
+       0.4771
+      ],
+      "diff": -0.0938,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "position",
+    "label": "Work position",
+    "official": "ENOE",
+    "rows": [
+     {
+      "id": "POS01",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "asalariado",
+      "en": "Employee",
+      "n": 153,
+      "small": false,
+      "adoption": 0.283,
+      "afford": 0.829,
+      "recommend": 0.473,
+      "ci": [
+       0.2155,
+       0.3506
+      ],
+      "diff": 0.0437,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "POS04",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "no trabaja por pago",
+      "en": "Not in paid work",
+      "n": 100,
+      "small": false,
+      "adoption": 0.263,
+      "afford": 0.763,
+      "recommend": 0.457,
+      "ci": [
+       0.1896,
+       0.3439
+      ],
+      "diff": -0.0009,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "POS05",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "por su cuenta",
+      "en": "Self-employed",
+      "n": 22,
+      "small": true,
+      "adoption": 0.066,
+      "afford": 0.658,
+      "recommend": 0.434,
+      "ci": [
+       0.0221,
+       0.1187
+      ],
+      "diff": -0.2123,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "POS03",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "empleador (dueño)",
+      "en": "Employer (owner)",
+      "n": 17,
+      "small": true,
+      "adoption": 0.227,
+      "afford": 0.741,
+      "recommend": 0.428,
+      "ci": [
+       0.057,
+       0.4227
+      ],
+      "diff": -0.039,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "POS02",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "desocupado",
+      "en": "Unemployed",
+      "n": 5,
+      "small": true,
+      "adoption": 0.472,
+      "afford": 0.562,
+      "recommend": 0.459,
+      "ci": [
+       0,
+       0.9009
+      ],
+      "diff": 0.2128,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shared, visible ledger"
+     },
+     {
+      "id": "POS06",
+      "dim": "position",
+      "dimLabel": "Work position",
+      "value": "sin pago",
+      "en": "Unpaid",
+      "n": 3,
+      "small": true,
+      "adoption": 0.286,
+      "afford": 0.289,
+      "recommend": 0.453,
+      "ci": [
+       0,
+       0.9878
+      ],
+      "diff": 0.0224,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "income_quintile",
+    "label": "Income quintile",
+    "official": null,
+    "rows": [
+     {
+      "id": "INC02",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q2",
+      "en": "Second fifth",
+      "n": 75,
+      "small": false,
+      "adoption": 0.301,
+      "afford": 0.785,
+      "recommend": 0.496,
+      "ci": [
+       0.2057,
+       0.4006
+      ],
+      "diff": 0.0493,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "INC01",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q1",
+      "en": "Lowest fifth",
+      "n": 61,
+      "small": false,
+      "adoption": 0.213,
+      "afford": 0.569,
+      "recommend": 0.449,
+      "ci": [
+       0.1191,
+       0.3077
+      ],
+      "diff": -0.0631,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "INC04",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q4",
+      "en": "Fourth fifth",
+      "n": 60,
+      "small": false,
+      "adoption": 0.299,
+      "afford": 0.818,
+      "recommend": 0.46,
+      "ci": [
+       0.193,
+       0.4096
+      ],
+      "diff": 0.0452,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "INC05",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q5",
+      "en": "Highest fifth",
+      "n": 59,
+      "small": false,
+      "adoption": 0.26,
+      "afford": 0.928,
+      "recommend": 0.426,
+      "ci": [
+       0.1634,
+       0.3714
+      ],
+      "diff": -0.0042,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "INC03",
+      "dim": "income_quintile",
+      "dimLabel": "Income quintile",
+      "value": "Q3",
+      "en": "Middle fifth",
+      "n": 45,
+      "small": false,
+      "adoption": 0.227,
+      "afford": 0.811,
+      "recommend": 0.481,
+      "ci": [
+       0.1397,
+       0.3349
+      ],
+      "diff": -0.0431,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "place",
+    "label": "Type of place",
+    "official": null,
+    "rows": [
+     {
+      "id": "PLC03",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_grande",
+      "en": "Large city",
+      "n": 126,
+      "small": false,
+      "adoption": 0.287,
+      "afford": 0.776,
+      "recommend": 0.462,
+      "ci": [
+       0.2124,
+       0.3573
+      ],
+      "diff": 0.0406,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "PLC02",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "ciudad_chica",
+      "en": "Small city",
+      "n": 90,
+      "small": false,
+      "adoption": 0.234,
+      "afford": 0.861,
+      "recommend": 0.47,
+      "ci": [
+       0.1617,
+       0.3188
+      ],
+      "diff": -0.0414,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "PLC04",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "rural",
+      "en": "Rural",
+      "n": 59,
+      "small": false,
+      "adoption": 0.277,
+      "afford": 0.69,
+      "recommend": 0.469,
+      "ci": [
+       0.1742,
+       0.3876
+      ],
+      "diff": 0.0175,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "PLC01",
+      "dim": "place",
+      "dimLabel": "Type of place",
+      "value": "cdmx",
+      "en": "Mexico City",
+      "n": 25,
+      "small": true,
+      "adoption": 0.208,
+      "afford": 0.746,
+      "recommend": 0.422,
+      "ci": [
+       0.0748,
+       0.3871
+      ],
+      "diff": -0.0597,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "household",
+    "label": "Household",
+    "official": null,
+    "rows": [
+     {
+      "id": "HHD07",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear con menores",
+      "en": "Couple with children",
+      "n": 155,
+      "small": false,
+      "adoption": 0.302,
+      "afford": 0.804,
+      "recommend": 0.494,
+      "ci": [
+       0.2388,
+       0.3697
+      ],
+      "diff": 0.0902,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD08",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "pareja",
+      "en": "Couple",
+      "n": 41,
+      "small": false,
+      "adoption": 0.268,
+      "afford": 0.722,
+      "recommend": 0.45,
+      "ci": [
+       0.1546,
+       0.3952
+      ],
+      "diff": 0.0047,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "SMS and call reminders"
+     },
+     {
+      "id": "HHD03",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido con menores",
+      "en": "Extended, with children",
+      "n": 32,
+      "small": false,
+      "adoption": 0.285,
+      "afford": 0.928,
+      "recommend": 0.472,
+      "ci": [
+       0.14,
+       0.4421
+      ],
+      "diff": 0.0238,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD05",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental con menores",
+      "en": "Single parent with children",
+      "n": 30,
+      "small": false,
+      "adoption": 0.142,
+      "afford": 0.594,
+      "recommend": 0.426,
+      "ci": [
+       0.0459,
+       0.2608
+      ],
+      "diff": -0.137,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD09",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "unipersonal",
+      "en": "Lives alone",
+      "n": 16,
+      "small": true,
+      "adoption": 0.07,
+      "afford": 0.523,
+      "recommend": 0.296,
+      "ci": [
+       0.0011,
+       0.202
+      ],
+      "diff": -0.2028,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD06",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "nuclear",
+      "en": "Couple with adult children",
+      "n": 9,
+      "small": true,
+      "adoption": 0.19,
+      "afford": 0.687,
+      "recommend": 0.406,
+      "ci": [
+       0.0067,
+       0.4084
+      ],
+      "diff": -0.0755,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD02",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "extendido",
+      "en": "Extended",
+      "n": 8,
+      "small": true,
+      "adoption": 0.029,
+      "afford": 1,
+      "recommend": 0.309,
+      "ci": [
+       0.0083,
+       0.0685
+      ],
+      "diff": -0.239,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD01",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "companeros",
+      "en": "Housemates",
+      "n": 5,
+      "small": true,
+      "adoption": 0.552,
+      "afford": 1,
+      "recommend": 0.507,
+      "ci": [
+       0.1399,
+       0.9085
+      ],
+      "diff": 0.296,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "HHD04",
+      "dim": "household",
+      "dimLabel": "Household",
+      "value": "monoparental",
+      "en": "Single parent, adult children",
+      "n": 4,
+      "small": true,
+      "adoption": 0.02,
+      "afford": 1,
+      "recommend": 0.273,
+      "ci": [
+       0.0002,
+       0.0505
+      ],
+      "diff": -0.2476,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "colony",
+    "label": "Neighbourhood safety",
+    "official": null,
+    "rows": [
+     {
+      "id": "COL02",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "segura",
+      "en": "Feels safe",
+      "n": 196,
+      "small": false,
+      "adoption": 0.269,
+      "afford": 0.785,
+      "recommend": 0.464,
+      "ci": [
+       0.2166,
+       0.3272
+      ],
+      "diff": 0.0171,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "COL01",
+      "dim": "colony",
+      "dimLabel": "Neighbourhood safety",
+      "value": "insegura",
+      "en": "Feels unsafe",
+      "n": 104,
+      "small": false,
+      "adoption": 0.252,
+      "afford": 0.774,
+      "recommend": 0.46,
+      "ci": [
+       0.1796,
+       0.3323
+      ],
+      "diff": -0.0171,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "online",
+    "label": "Buying online",
+    "official": null,
+    "rows": [
+     {
+      "id": "ONL01",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "compra en línea sin miedo",
+      "en": "Buys online without fear",
+      "n": 234,
+      "small": false,
+      "adoption": 0.27,
+      "afford": 0.784,
+      "recommend": 0.46,
+      "ci": [
+       0.217,
+       0.3232
+      ],
+      "diff": 0.0301,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "ONL02",
+      "dim": "online",
+      "dimLabel": "Buying online",
+      "value": "dejó de comprar en línea",
+      "en": "Stopped buying online out of fear",
+      "n": 66,
+      "small": false,
+      "adoption": 0.24,
+      "afford": 0.77,
+      "recommend": 0.473,
+      "ci": [
+       0.1614,
+       0.3271
+      ],
+      "diff": -0.0301,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   },
+   {
+    "dim": "zone",
+    "label": "Zone",
+    "official": null,
+    "rows": [
+     {
+      "id": "ZON02",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "2 media baja",
+      "en": "2 lower-middle",
+      "n": 144,
+      "small": false,
+      "adoption": 0.23,
+      "afford": 0.722,
+      "recommend": 0.468,
+      "ci": [
+       0.1695,
+       0.2937
+      ],
+      "diff": -0.0647,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "ZON03",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "3 media alta",
+      "en": "3 upper-middle",
+      "n": 74,
+      "small": false,
+      "adoption": 0.245,
+      "afford": 0.872,
+      "recommend": 0.446,
+      "ci": [
+       0.1576,
+       0.3413
+      ],
+      "diff": -0.0244,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     },
+     {
+      "id": "ZON01",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "1 baja (marginada)",
+      "en": "1 low (marginalised)",
+      "n": 41,
+      "small": false,
+      "adoption": 0.304,
+      "afford": 0.736,
+      "recommend": 0.467,
+      "ci": [
+       0.1798,
+       0.4414
+      ],
+      "diff": 0.0478,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Shared, visible ledger"
+     },
+     {
+      "id": "ZON04",
+      "dim": "zone",
+      "dimLabel": "Zone",
+      "value": "4 alta",
+      "en": "4 high",
+      "n": 41,
+      "small": false,
+      "adoption": 0.372,
+      "afford": 0.877,
+      "recommend": 0.471,
+      "ci": [
+       0.2349,
+       0.519
+      ],
+      "diff": 0.1248,
+      "noise": false,
+      "main_gap": "Does not need it",
+      "main_change": "Track, don't just remind"
+     }
+    ]
+   }
+  ],
+  "first": [
+   {
+    "id": "ZON04",
+    "dim": "zone",
+    "dimLabel": "Zone",
+    "value": "4 alta",
+    "en": "4 high",
+    "n": 41,
+    "small": false,
+    "adoption": 0.372,
+    "afford": 0.877,
+    "recommend": 0.471,
+    "ci": [
+     0.2349,
+     0.519
+    ],
+    "diff": 0.1248,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "ZON01",
+    "dim": "zone",
+    "dimLabel": "Zone",
+    "value": "1 baja (marginada)",
+    "en": "1 low (marginalised)",
+    "n": 41,
+    "small": false,
+    "adoption": 0.304,
+    "afford": 0.736,
+    "recommend": 0.467,
+    "ci": [
+     0.1798,
+     0.4414
+    ],
+    "diff": 0.0478,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Shared, visible ledger"
+   },
+   {
+    "id": "HHD07",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "nuclear con menores",
+    "en": "Couple with children",
+    "n": 155,
+    "small": false,
+    "adoption": 0.302,
+    "afford": 0.804,
+    "recommend": 0.494,
+    "ci": [
+     0.2388,
+     0.3697
+    ],
+    "diff": 0.0902,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "INC02",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q2",
+    "en": "Second fifth",
+    "n": 75,
+    "small": false,
+    "adoption": 0.301,
+    "afford": 0.785,
+    "recommend": 0.496,
+    "ci": [
+     0.2057,
+     0.4006
+    ],
+    "diff": 0.0493,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "INC04",
+    "dim": "income_quintile",
+    "dimLabel": "Income quintile",
+    "value": "Q4",
+    "en": "Fourth fifth",
+    "n": 60,
+    "small": false,
+    "adoption": 0.299,
+    "afford": 0.818,
+    "recommend": 0.46,
+    "ci": [
+     0.193,
+     0.4096
+    ],
+    "diff": 0.0452,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "SEC10",
+    "dim": "sector",
+    "dimLabel": "Economic sector",
+    "value": "Industrias manufactureras",
+    "en": "Manufacturing",
+    "n": 36,
+    "small": false,
+    "adoption": 0.294,
+    "afford": 0.803,
+    "recommend": 0.439,
+    "ci": [
+     0.1662,
+     0.4484
+    ],
+    "diff": 0.0343,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "PLC03",
+    "dim": "place",
+    "dimLabel": "Type of place",
+    "value": "ciudad_grande",
+    "en": "Large city",
+    "n": 126,
+    "small": false,
+    "adoption": 0.287,
+    "afford": 0.776,
+    "recommend": 0.462,
+    "ci": [
+     0.2124,
+     0.3573
+    ],
+    "diff": 0.0406,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   },
+   {
+    "id": "HHD03",
+    "dim": "household",
+    "dimLabel": "Household",
+    "value": "extendido con menores",
+    "en": "Extended, with children",
+    "n": 32,
+    "small": false,
+    "adoption": 0.285,
+    "afford": 0.928,
+    "recommend": 0.472,
+    "ci": [
+     0.14,
+     0.4421
+    ],
+    "diff": 0.0238,
+    "noise": false,
+    "main_gap": "Does not need it",
+    "main_change": "Track, don't just remind"
+   }
+  ]
+ },
+ "triggers": {
+  "levers": [
+   {
+    "id": "mas_barato",
+    "label": "Cheaper",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "prueba_sin_tarjeta",
+    "label": "Trial without a card",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "pago_efectivo",
+    "label": "Cash payment",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "recomendacion",
+    "label": "A recommendation",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "promesa_honesta",
+    "label": "An honest promise",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "version_negocio",
+    "label": "Business version",
+    "share": 0,
+    "top": []
+   },
+   {
+    "id": "mas_simple",
+    "label": "Simpler",
+    "share": 0,
+    "top": []
+   }
+  ],
+  "objections": [
+   {
+    "id": "precio",
+    "label": "Price",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "ingreso_irregular",
+    "label": "Irregular income",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "desconfianza_fraude",
+    "label": "Distrust, fear of fraud",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "promesa_exagerada",
+    "label": "Exaggerated promise",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tarjeta_efectivo",
+    "label": "No card, pays cash",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "no_lo_necesita",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "sin_tiempo",
+    "label": "No time",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "complicado",
+    "label": "Too complicated",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "segments_for": {
+   "mas_barato": [],
+   "prueba_sin_tarjeta": [],
+   "pago_efectivo": [],
+   "recomendacion": [],
+   "promesa_honesta": [],
+   "version_negocio": [],
+   "mas_simple": []
+  }
+ },
+ "reach": {
+  "seeds": 93,
+  "events": 93,
+  "rounds": [
+   {
+    "id": "0",
+    "label": "Round 0 (saw the ad)",
+    "n": 93,
+    "share": 1
+   }
+  ],
+  "layers": [],
+  "adopters": 77,
+  "adopters_network": 0,
+  "adopters_direct": 77,
+  "chain_min": 0,
+  "chain_median": 0,
+  "chain_max": 0,
+  "top_cascades": [
+   {
+    "min": "MIN-0419-00041",
+    "steps": 0,
+    "end_intent": 0.8936910078542628
+   },
+   {
+    "min": "MIN-0419-00101",
+    "steps": 0,
+    "end_intent": 0.9407464065475841
+   },
+   {
+    "min": "MIN-0419-00116",
+    "steps": 0,
+    "end_intent": 0.7827500198050291
+   },
+   {
+    "min": "MIN-0419-00129",
+    "steps": 0,
+    "end_intent": 0.8723045224301771
+   },
+   {
+    "min": "MIN-0419-00151",
+    "steps": 0,
+    "end_intent": 0.8554632341815678
+   }
+  ],
+  "recommend_share": 0.463,
+  "share_share": 0.099
+ },
+ "opportunities": {
+  "advice": [
+   {
+    "id": "C34",
+    "type": "advice",
+    "say": "Go beyond reminders for manufacturing Mins.",
+    "facts": "17.9% ask for it in Industrias manufactureras (Economic sector)",
+    "section": "opportunities",
+    "segments": [
+     "Industrias manufactureras (Economic sector)"
+    ],
+    "minIds": [],
+    "change": "Track, don't just remind"
+   },
+   {
+    "id": "C35",
+    "type": "advice",
+    "say": "Offer a shared, visible ledger for professional services Mins.",
+    "facts": "23.8% ask for it in Servicios profesionales, científicos y técnicos (Economic sector)",
+    "section": "opportunities",
+    "segments": [
+     "Servicios profesionales, científicos y técnicos (Economic sector)"
+    ],
+    "minIds": [],
+    "change": "Shared, visible ledger"
+   }
+  ],
+  "changes": [
+   {
+    "id": "as-is",
+    "label": "Would try it as it is",
+    "n": 300,
+    "share": 0.525
+   },
+   {
+    "id": "no-change",
+    "label": "No change would help",
+    "n": 300,
+    "share": 0.229
+   },
+   {
+    "id": "k01",
+    "label": "Track, don't just remind",
+    "n": 300,
+    "share": 0.165
+   },
+   {
+    "id": "k05",
+    "label": "Shared, visible ledger",
+    "n": 300,
+    "share": 0.065
+   },
+   {
+    "id": "k08",
+    "label": "SMS and call reminders",
+    "n": 300,
+    "share": 0.017
+   },
+   {
+    "id": "k02",
+    "label": "Free month for big circles",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k03",
+    "label": "One-tap payment log",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k04",
+    "label": "Join by invite link",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k06",
+    "label": "Raise the free limit",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k07",
+    "label": "Any cycle length",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "k09",
+    "label": "Payout confirmation",
+    "n": 300,
+    "share": 0
+   }
+  ],
+  "gaps": [
+   {
+    "id": "no-need",
+    "label": "Does not need it",
+    "n": 300,
+    "share": 0.693
+   },
+   {
+    "id": "o01",
+    "label": "Only a reminder, no money",
+    "n": 300,
+    "share": 0.121
+   },
+   {
+    "id": "o09",
+    "label": "Pot handover stays offline",
+    "n": 300,
+    "share": 0.081
+   },
+   {
+    "id": "none",
+    "label": "No objection",
+    "n": 300,
+    "share": 0.073
+   },
+   {
+    "id": "o08",
+    "label": "Older members need phones",
+    "n": 300,
+    "share": 0.025
+   },
+   {
+    "id": "o02",
+    "label": "Fee above ten members",
+    "n": 300,
+    "share": 0.007
+   },
+   {
+    "id": "o03",
+    "label": "Cash stays manual",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o04",
+    "label": "Organiser does setup",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o05",
+    "label": "Who owns the record",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o06",
+    "label": "Ten-person free cap",
+    "n": 300,
+    "share": 0
+   },
+   {
+    "id": "o07",
+    "label": "Assumes weekly payments",
+    "n": 300,
+    "share": 0
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "type": "level",
+   "say": "The lowest fifth is below the rest on being able to afford it.",
+   "facts": "Can afford it 56.9% (95% CI 43.0–70.5), −26.6 pts vs the rest; n = 61",
+   "section": "audience",
+   "segments": [
+    "Q1 (Income quintile)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C2",
+   "type": "level",
+   "say": "People who live alone are below the rest on recommending it.",
+   "facts": "Would recommend 29.6% (95% CI 23.6–35.7), −17.4 pts vs the rest; n = 16",
+   "section": "audience",
+   "segments": [
+    "unipersonal (Household)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C3",
+   "type": "level",
+   "say": "Not in paid work Mins adopt it about as much as everyone else.",
+   "facts": "Adoption 27.8% (95% CI 20.2–36.0), +2.1 pts vs the rest; n = 105",
+   "section": "audience",
+   "segments": [
+    "(no trabaja por pago) (Economic sector)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C4",
+   "type": "level",
+   "say": "Employee Mins adopt it about as much as everyone else.",
+   "facts": "Adoption 28.3% (95% CI 21.6–35.1), +4.4 pts vs the rest; n = 153",
+   "section": "audience",
+   "segments": [
+    "asalariado (Work position)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C5",
+   "type": "level",
+   "say": "Mins in couple-with-children households adopt it about as much as everyone else.",
+   "facts": "Adoption 30.2% (95% CI 23.9–37.0), +9.0 pts vs the rest; n = 155",
+   "section": "audience",
+   "segments": [
+    "nuclear con menores (Household)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C6",
+   "type": "compare",
+   "say": "Self-employed Mins adopt it less than employees.",
+   "facts": "Adoption: 6.6% vs 28.3%, difference −21.7 pts, Holm p 0.039",
+   "section": "audience",
+   "segments": [
+    "por su cuenta (Work position)",
+    "asalariado (Work position)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C8",
+   "type": "compare",
+   "say": "The lowest fifth can afford it less than the highest fifth.",
+   "facts": "Can afford it: 56.9% vs 92.8%, difference −36.0 pts, Holm p 0.0025",
+   "section": "audience",
+   "segments": [
+    "Q1 (Income quintile)",
+    "Q5 (Income quintile)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C10",
+   "type": "compare",
+   "say": "Mins who live alone would recommend it less than Mins with children.",
+   "facts": "Would recommend: 29.6% vs 49.4%, difference −19.7 pts, Holm p 0.004",
+   "section": "audience",
+   "segments": [
+    "unipersonal (Household)",
+    "nuclear con menores (Household)"
+   ],
+   "minIds": []
+  },
+  {
+   "id": "C11",
+   "type": "gap",
+   "say": "Not in paid work Mins often object that the pot handover stays offline.",
+   "facts": "15.6% of 105 Mins name “Pot handover stays offline”",
+   "section": "triggers",
+   "segments": [
+    "(no trabaja por pago) (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-00116",
+    "MIN-0419-00129",
+    "MIN-0419-01284",
+    "MIN-0419-03509",
+    "MIN-0419-06829"
+   ]
+  },
+  {
+   "id": "C12",
+   "type": "gap",
+   "say": "Not in paid work Mins often say they do not need it.",
+   "facts": "63.7% of 105 Mins name “Does not need it”",
+   "section": "triggers",
+   "segments": [
+    "(no trabaja por pago) (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-00316",
+    "MIN-0419-01002",
+    "MIN-0419-01316",
+    "MIN-0419-04061",
+    "MIN-0419-05842"
+   ]
+  },
+  {
+   "id": "C13",
+   "type": "gap",
+   "say": "Mins in couple-with-children households often object that it is only a reminder with no money.",
+   "facts": "14.6% of 155 Mins name “Only a reminder, no money”",
+   "section": "triggers",
+   "segments": [
+    "nuclear con menores (Household)"
+   ],
+   "minIds": [
+    "MIN-0419-01035",
+    "MIN-0419-05071",
+    "MIN-0419-06929",
+    "MIN-0419-09330",
+    "MIN-0419-09511"
+   ]
+  },
+  {
+   "id": "C14",
+   "type": "gap",
+   "say": "Construction Mins often object that it is only a reminder with no money.",
+   "facts": "21.5% of 21 Mins name “Only a reminder, no money”",
+   "section": "triggers",
+   "segments": [
+    "Construcción (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-05206",
+    "MIN-0419-06306",
+    "MIN-0419-09330",
+    "MIN-0419-09651"
+   ]
+  },
+  {
+   "id": "C16",
+   "type": "gap",
+   "say": "Professional services Mins often object that it is only a reminder with no money.",
+   "facts": "46.7% of 7 Mins name “Only a reminder, no money”",
+   "section": "triggers",
+   "segments": [
+    "Servicios profesionales, científicos y técnicos (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-01986",
+    "MIN-0419-05583",
+    "MIN-0419-08696"
+   ]
+  },
+  {
+   "id": "C18",
+   "type": "gap",
+   "say": "Mins who live alone often say they do not need it.",
+   "facts": "100.0% of 16 Mins name “Does not need it”",
+   "section": "triggers",
+   "segments": [
+    "unipersonal (Household)"
+   ],
+   "minIds": [
+    "MIN-0419-01002",
+    "MIN-0419-05330",
+    "MIN-0419-07625",
+    "MIN-0419-08353",
+    "MIN-0419-09535"
+   ]
+  },
+  {
+   "id": "C19",
+   "type": "change",
+   "say": "Not in paid work Mins most often say they would try it as it is.",
+   "facts": "47.8% of 105 Mins ask for “Would try it as it is”",
+   "section": "triggers",
+   "segments": [
+    "(no trabaja por pago) (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-00316",
+    "MIN-0419-03371",
+    "MIN-0419-04061",
+    "MIN-0419-05195",
+    "MIN-0419-07214"
+   ],
+   "change": "Would try it as it is"
+  },
+  {
+   "id": "C20",
+   "type": "change",
+   "say": "Not in paid work Mins often ask for no change at all.",
+   "facts": "36.8% of 105 Mins ask for “No change would help”",
+   "section": "triggers",
+   "segments": [
+    "(no trabaja por pago) (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-00455",
+    "MIN-0419-00650",
+    "MIN-0419-00944",
+    "MIN-0419-01106",
+    "MIN-0419-02887"
+   ],
+   "change": "No change would help"
+  },
+  {
+   "id": "C21",
+   "type": "change",
+   "say": "Construction Mins often ask for tracking instead of just reminders.",
+   "facts": "36.5% of 21 Mins ask for “Track, don't just remind”",
+   "section": "triggers",
+   "segments": [
+    "Construcción (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-05206",
+    "MIN-0419-05475",
+    "MIN-0419-08215",
+    "MIN-0419-09330",
+    "MIN-0419-09651"
+   ],
+   "change": "Track, don't just remind"
+  },
+  {
+   "id": "C23",
+   "type": "change",
+   "say": "Manufacturing Mins often ask for tracking instead of just reminders.",
+   "facts": "17.9% of 36 Mins ask for “Track, don't just remind”",
+   "section": "triggers",
+   "segments": [
+    "Industrias manufactureras (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-03157",
+    "MIN-0419-06159",
+    "MIN-0419-07387",
+    "MIN-0419-09647"
+   ],
+   "change": "Track, don't just remind"
+  },
+  {
+   "id": "C24",
+   "type": "change",
+   "say": "Mins who live alone often ask for no change at all.",
+   "facts": "66.8% of 16 Mins ask for “No change would help”",
+   "section": "triggers",
+   "segments": [
+    "unipersonal (Household)"
+   ],
+   "minIds": [
+    "MIN-0419-04452",
+    "MIN-0419-05330",
+    "MIN-0419-07625",
+    "MIN-0419-09535"
+   ],
+   "change": "No change would help"
+  },
+  {
+   "id": "C25",
+   "type": "change",
+   "say": "Retail Mins often ask for tracking instead of just reminders.",
+   "facts": "11.3% of 26 Mins ask for “Track, don't just remind”",
+   "section": "triggers",
+   "segments": [
+    "Comercio al por menor (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-04221",
+    "MIN-0419-05756",
+    "MIN-0419-09511"
+   ],
+   "change": "Track, don't just remind"
+  },
+  {
+   "id": "C26",
+   "type": "change",
+   "say": "Agriculture Mins often ask for tracking instead of just reminders.",
+   "facts": "18.4% of 19 Mins ask for “Track, don't just remind”",
+   "section": "triggers",
+   "segments": [
+    "Agricultura, ganadería, forestal, pesca y caza (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-00589",
+    "MIN-0419-06645",
+    "MIN-0419-07149"
+   ],
+   "change": "Track, don't just remind"
+  },
+  {
+   "id": "C27",
+   "type": "change",
+   "say": "Professional services Mins often ask for a shared, visible ledger.",
+   "facts": "23.8% of 7 Mins ask for “Shared, visible ledger”",
+   "section": "triggers",
+   "segments": [
+    "Servicios profesionales, científicos y técnicos (Economic sector)"
+   ],
+   "minIds": [
+    "MIN-0419-01986",
+    "MIN-0419-08696"
+   ],
+   "change": "Shared, visible ledger"
+  },
+  {
+   "id": "C28",
+   "type": "rare",
+   "say": "Self-employed Mins in couple-with-children households most often say they do not need it.",
+   "facts": "12 Mins in this cell; 60.2% name “Does not need it”",
+   "section": "segments",
+   "segments": [
+    "por su cuenta (Work position)",
+    "nuclear con menores (Household)"
+   ],
+   "minIds": [
+    "MIN-0419-01892",
+    "MIN-0419-03401",
+    "MIN-0419-05282",
+    "MIN-0419-06586",
+    "MIN-0419-07949"
+   ]
+  },
+  {
+   "id": "C29",
+   "type": "rare",
+   "say": "Mins who live alone and feel unsafe most often say they do not need it.",
+   "facts": "9 Mins in this cell; 100.0% name “Does not need it”",
+   "section": "segments",
+   "segments": [
+    "unipersonal (Household)",
+    "insegura (Neighbourhood safety)"
+   ],
+   "minIds": [
+    "MIN-0419-04452",
+    "MIN-0419-04873",
+    "MIN-0419-05330",
+    "MIN-0419-07625",
+    "MIN-0419-09535"
+   ]
+  },
+  {
+   "id": "C30",
+   "type": "rare",
+   "say": "Retail Mins in couple-with-children households most often say they do not need it.",
+   "facts": "18 Mins in this cell; 65.9% name “Does not need it”",
+   "section": "segments",
+   "segments": [
+    "Comercio al por menor (Economic sector)",
+    "nuclear con menores (Household)"
+   ],
+   "minIds": [
+    "MIN-0419-00797",
+    "MIN-0419-01959",
+    "MIN-0419-01995",
+    "MIN-0419-03144",
+    "MIN-0419-05247"
+   ]
+  },
+  {
+   "id": "C34",
+   "type": "advice",
+   "say": "Go beyond reminders for manufacturing Mins.",
+   "facts": "17.9% ask for it in Industrias manufactureras (Economic sector)",
+   "section": "opportunities",
+   "segments": [
+    "Industrias manufactureras (Economic sector)"
+   ],
+   "minIds": [],
+   "change": "Track, don't just remind"
+  },
+  {
+   "id": "C35",
+   "type": "advice",
+   "say": "Offer a shared, visible ledger for professional services Mins.",
+   "facts": "23.8% ask for it in Servicios profesionales, científicos y técnicos (Economic sector)",
+   "section": "opportunities",
+   "segments": [
+    "Servicios profesionales, científicos y técnicos (Economic sector)"
+   ],
+   "minIds": [],
+   "change": "Shared, visible ledger"
+  }
+ ],
+ "withheld": [
+  {
+   "id": "C7",
+   "type": "compare",
+   "reasons": [
+    "the difference does not pass the noise test (bootstrap interval and Holm-corrected permutation p)"
+   ]
+  },
+  {
+   "id": "C9",
+   "type": "compare",
+   "reasons": [
+    "the difference does not pass the noise test (bootstrap interval and Holm-corrected permutation p)"
+   ]
+  },
+  {
+   "id": "C15",
+   "type": "gap",
+   "reasons": [
+    "o09 is not among the 2 most common gaps of INC01 (no-need, none)"
+   ]
+  },
+  {
+   "id": "C17",
+   "type": "gap",
+   "reasons": [
+    "min MIN-0419-04507 has gap none, not o01"
+   ]
+  },
+  {
+   "id": "C22",
+   "type": "change",
+   "reasons": [
+    "min MIN-0419-08215 is not in POS01"
+   ]
+  },
+  {
+   "id": "C31",
+   "type": "link",
+   "reasons": [
+    "no project file idea.md"
+   ]
+  },
+  {
+   "id": "C32",
+   "type": "link",
+   "reasons": [
+    "no project file idea.md"
+   ]
+  },
+  {
+   "id": "C33",
+   "type": "advice",
+   "reasons": [
+    "because cites withheld claim C22"
+   ]
+  }
+ ],
+ "missing": [
+  "Real-world network data: the simulation records who told whom, but there is no real social graph to compare it with, so group names or accounts are never invented here.",
+  "One world seed only: a second seed has not been run for the contest bundles.",
+  "Price response: the price is fixed per proposal; the report shows who cannot afford it, not what would happen at another price.",
+  "Spending and reach on real channels (ads, media, budgets) are not measured by the simulation.",
+  "A small run: with fewer than 1,000 Mins, segments under 30 are marked small n."
+ ],
+ "not_proven": [
+  "The Mins are synthetic people. Nothing here is validated against real people.",
+  "Agreement is measured against another model, not against what people did.",
+  "Network closeness and who sees the ad are assumptions of the simulation.",
+  "The gate that admits the rules was measured on Bolsillo only.",
+  "One seed: a second world with another seed has not been compared yet.",
+  "The reading is a model's interpretation. Only claims that pass the script are shown, and the numbers next to them come from the exact tables."
+ ]
+}

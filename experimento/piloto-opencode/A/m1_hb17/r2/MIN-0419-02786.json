@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02786",
+ "ids": [
+  "MIN-0419-02786"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "4a04546ee7d200ca7ed0ea79b16d4118b6d0ce38e2ec0dd550f1427c4bfea051",
+ "bytes_prompt": 2133,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 9.059,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 752,
+    "output": 97,
+    "reasoning": 208,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002341,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-02786\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.68, \"reason\": \"Le interesa aprender y ahorrar; el ejemplo concreto le atrae y 149 MXN cabe en su presupuesto, aunque su baja apertura y privacidad lo frenan para compartir.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02786",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.68,
+   "reason": "Le interesa aprender y ahorrar; el ejemplo concreto le atrae y 149 MXN cabe en su presupuesto, aunque su baja apertura y privacidad lo frenan para compartir."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

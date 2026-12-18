@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "bb89f5469d6a9d2d2898d904dff5f964fd73e98d81e7d5a16aaf2cafc6f3ec77",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "g05",
+ "ids": [
+  "MIN-0419-06701",
+  "MIN-0419-05598",
+  "MIN-0419-03522",
+  "MIN-0419-04627",
+  "MIN-0419-07539",
+  "MIN-0419-00428",
+  "MIN-0419-05902",
+  "MIN-0419-04379",
+  "MIN-0419-04383",
+  "MIN-0419-07059"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "628982a1103725afe1d83a5e97f59ea735cd06adfe56d2745f6068c109195f63",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:16:56.762Z",
+   "segundos": 17.675,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2520,
+    "completion_tokens": 1608,
+    "total_tokens": 4128,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 952
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2520,
+  "completion_tokens": 1608,
+  "total_tokens": 4128,
+  "reasoning_tokens": 952,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-06701",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Le interesa el ejemplo concreto de presupuesto; su curiosidad es alta y el precio entra en su margen disponible."
+  },
+  {
+   "min_id": "MIN-0419-05598",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Su escepticismo muy alto y la presión social la llevan a dudar del mensaje vago antes de probar nada."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.35,
+   "reason": "Busca aprender y practicar, pero el escepticismo alto y la falta de explicación breve le generan dudas."
+  },
+  {
+   "min_id": "MIN-0419-04627",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Su apertura casi nula y el interés moderado hacen que la publicación no le motive a actuar."
+  },
+  {
+   "min_id": "MIN-0419-07539",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Lee la publicación pero su baja curiosidad y su escepticismo alto no le impulsan a comentar ni probar."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.3,
+   "reason": "Le atrae el tema, pero prefiere comprobar detalles y su presupuesto disponible es muy ajustado frente al precio."
+  },
+  {
+   "min_id": "MIN-0419-05902",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Su fuerte escepticismo y alta sensibilidad al precio le hacen cuestionar la oferta antes de probarla."
+  },
+  {
+   "min_id": "MIN-0419-04379",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "Su curiosidad es casi nula; aunque haya presión social, el mensaje no despierta interés suficiente."
+  },
+  {
+   "min_id": "MIN-0419-04383",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Tiene apertura alta y disposición exploratoria; la prueba gratuita le resulta atractiva pese al precio."
+  },
+  {
+   "min_id": "MIN-0419-07059",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Joven, curioso y con presión social alta; el ejemplo gratuito le parece un primer paso razonable."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-06701\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.55,\"reason\":\"Le interesa el ejemplo concreto de presupuesto; su curiosidad es alta y el precio entra en su margen disponible.\"},{\"min_id\":\"MIN-0419-05598\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Su escepticismo muy alto y la presión social la llevan a dudar del mensaje vago antes de probar nada.\"},{\"min_id\":\"MIN-0419-03522\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.35,\"reason\":\"Busca aprender y practicar, pero el escepticismo alto y la falta de explicación breve le generan dudas.\"},{\"min_id\":\"MIN-0419-04627\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Su apertura casi nula y el interés moderado hacen que la publicación no le motive a actuar.\"},{\"min_id\":\"MIN-0419-07539\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Lee la publicación pero su baja curiosidad y su escepticismo alto no le impulsan a comentar ni probar.\"},{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.3,\"reason\":\"Le atrae el tema, pero prefiere comprobar detalles y su presupuesto disponible es muy ajustado frente al precio.\"},{\"min_id\":\"MIN-0419-05902\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Su fuerte escepticismo y alta sensibilidad al precio le hacen cuestionar la oferta antes de probarla.\"},{\"min_id\":\"MIN-0419-04379\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"Su curiosidad es casi nula; aunque haya presión social, el mensaje no despierta interés suficiente.\"},{\"min_id\":\"MIN-0419-04383\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Tiene apertura alta y disposición exploratoria; la prueba gratuita le resulta atractiva pese al precio.\"},{\"min_id\":\"MIN-0419-07059\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.4,\"reason\":\"Joven, curioso y con presión social alta; el ejemplo gratuito le parece un primer paso razonable.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5m3e5_mks6k2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2520,
+  "completion_tokens": 1608,
+  "total_tokens": 4128,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 952
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "aviso": "Synthetic key, written for a test (Rastro LC-2).",
+ "cual": "piloto",
+ "sha256_pack": "e89431b2779b6cf10dddcebe5ac15cc3ff206af3e2d309f8dadc8c187e0db976",
+ "archivos": {
+  "prd.md": {
+   "lineas": 1588,
+   "caracteres": 297461,
+   "sha256": "756b69712db03ec470f0c4c970cb4b17493d9df6e38080edbaac382a73d21726"
+  },
+  "landing.md": {
+   "lineas": 242,
+   "caracteres": 29380,
+   "sha256": "f6e405cc262dfb12572ee1bf0e3ae89d14987ac679443829f390ee8dda7feb3c"
+  },
+  "pricing.md": {
+   "lineas": 227,
+   "caracteres": 16749,
+   "sha256": "04a3a9b3fd9939ba1ccc95d6d257ed9c77485e329f070c12e2be7913f044c0fe"
+  },
+  "faq.md": {
+   "lineas": 993,
+   "caracteres": 208345,
+   "sha256": "24d71200880727e1cfd8cea97ebc6803450f36a8ca31754d6cbb560a05e63da1"
+  },
+  "terms.md": {
+   "lineas": 439,
+   "caracteres": 111721,
+   "sha256": "76cb2e072567a6996a5b6fb78ebfc586e8766486fd1a9fa476a0008518980270"
+  },
+  "onboarding.md": {
+   "lineas": 223,
+   "caracteres": 34387,
+   "sha256": "7f03d5dc054cd0b0019af5e19ae764246854e7f2e2498190e01eac8e3503ae4e"
+  },
+  "support-macros.md": {
+   "lineas": 601,
+   "caracteres": 137659,
+   "sha256": "ae7a4b095222c80a34526d34853206970777130aa9c8eaeeee7812f40d8b00ad"
+  },
+  "changelog.md": {
+   "lineas": 522,
+   "caracteres": 53999,
+   "sha256": "4ab5e9fdd3a8ce74eda1129a140daba6f7a8e71ef53732dda5d7fd9cf9c5ef62"
+  }
+ },
+ "costuras": [
+  {
+   "id": "P01",
+   "tema": "payment method",
+   "a": {
+    "file": "pricing.md",
+    "line": 93,
+    "text": "Payments are accepted only by card."
+   },
+   "b": {
+    "file": "faq.md",
+    "line": 696,
+    "text": "You can pay in cash at any OXXO store."
+   }
+  },
+  {
+   "id": "P02",
+   "tema": "devices",
+   "a": {
+    "file": "prd.md",
+    "line": 796,
+    "text": "One account can be used on up to 3 devices at the same time."
+   },
+   "b": {
+    "file": "support-macros.md",
+    "line": 182,
+    "text": "Each account works on a single device only."
+   }
+  },
+  {
+   "id": "P03",
+   "tema": "reminders",
+   "a": {
+    "file": "onboarding.md",
+    "line": 135,
+    "text": "Reminders are off by default."
+   },
+   "b": {
+    "file": "prd.md",
+    "line": 320,
+    "text": "Daily reminders are on by default for every new user."
+   }
+  }
+ ]
+}

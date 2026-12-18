@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "6c9f0ffcfc84a361183ad6f51d3bedd373ef7bcb38fe023d12ca969a78526500",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-07059",
+ "ids": [
+  "MIN-0419-07059"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "217a4a4622737378c16af22aa44d8ff3ad8d725dcf94a951b306b1430f8eacd6",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "9f98f2e3e17e0c2b001ff913f8c95f3059afd7a4393e1246712e64c5d9e6f6f8",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:06.921Z",
+   "segundos": 2.285,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 143,
+    "total_tokens": 708,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 81
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 565,
+  "completion_tokens": 143,
+  "total_tokens": 708,
+  "reasoning_tokens": 81,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le interesa aprender finanzas, pero el anuncio genérico y la promesa de «ahorro garantizado» le generan desconfianza; prefiere leer sin interactuar ni exponerse públicamente.",
+ "texto": "{\"min_id\":\"MIN-0419-07059\",\"reason\":\"Le interesa aprender finanzas, pero el anuncio genérico y la promesa de «ahorro garantizado» le generan desconfianza; prefiere leer sin interactuar ni exponerse públicamente.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl604mm_1txtxq",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 565,
+  "completion_tokens": 143,
+  "total_tokens": 708,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 81
+  }
+ }
+}

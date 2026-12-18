@@ -1,0 +1,184 @@
+{
+ "id": "c4-hogar",
+ "protocolo": "lc-explora-v1/c4-hogar",
+ "registro": {
+  "protocolo": "3d7a3fbfd7c12cf528f207cf55cc0dad320f6600 2026-12-13T18:45:01-06:00",
+  "clave": "3d7a3fbfd7c12cf528f207cf55cc0dad320f6600 2026-12-13T18:45:01-06:00",
+  "primera_llamada": "2026-12-14T00:45:02.672Z"
+ },
+ "exploracion": "EXPLORATION ONLY: not a confirmed result",
+ "trabajos": 39,
+ "sin_ok": 29,
+ "condiciones": {
+  "L": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0.10752688172043011,
+     "precision": 0.8333333333333334,
+     "dados": 12,
+     "tokens_entrada": 323516,
+     "tokens_salida": 27818,
+     "segundos": 274.173
+    },
+    {
+     "rep": 2,
+     "estado": "truncado",
+     "tokens_entrada": 323516,
+     "tokens_salida": 32000,
+     "segundos": 297.464
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.08602150537634409,
+     "precision": 0.8888888888888888,
+     "dados": 9,
+     "tokens_entrada": 323516,
+     "tokens_salida": 21051,
+     "segundos": 244.849
+    }
+   ],
+   "validas": 2,
+   "de": 3,
+   "recall": 0.097,
+   "precision": 0.861,
+   "listados": 10.5
+  },
+  "R": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "precision": 0,
+     "dados": 5,
+     "tokens_entrada": 40371,
+     "tokens_salida": 15210,
+     "segundos": 284.302
+    },
+    {
+     "rep": 2,
+     "estado": "fallo_llamada",
+     "tokens_entrada": null,
+     "tokens_salida": null,
+     "segundos": 0.126
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.010752688172043012,
+     "precision": 0.16666666666666666,
+     "dados": 6,
+     "tokens_entrada": 40371,
+     "tokens_salida": 11559,
+     "segundos": 221.112
+    }
+   ],
+   "validas": 2,
+   "de": 3,
+   "recall": 0.005,
+   "precision": 0.083,
+   "listados": 5.5
+  },
+  "S": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "precision": 0,
+     "dados": 1,
+     "tokens_entrada": 39443,
+     "tokens_salida": 12357,
+     "segundos": 233.901
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.03225806451612903,
+     "precision": 1,
+     "dados": 3,
+     "tokens_entrada": 39379,
+     "tokens_salida": 17663,
+     "segundos": 116.469
+    },
+    {
+     "rep": 2,
+     "estado": "sin_respuesta",
+     "tokens_entrada": null,
+     "tokens_salida": null,
+     "segundos": null
+    }
+   ],
+   "validas": 2,
+   "de": 3,
+   "recall": 0.016,
+   "precision": 0.5,
+   "listados": 2
+  },
+  "M": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "precision": null,
+     "dados": 0,
+     "tokens_entrada": 374,
+     "tokens_salida": 97,
+     "segundos": 3.266
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0,
+     "precision": null,
+     "dados": 0,
+     "tokens_entrada": 374,
+     "tokens_salida": 94,
+     "segundos": 1.632
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "precision": 0,
+     "dados": 1,
+     "tokens_entrada": 3363,
+     "tokens_salida": 136,
+     "segundos": 3.94
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0,
+   "precision": 0,
+   "listados": 0.333
+  }
+ },
+ "resumen": {
+  "L": {
+   "validas": "2/3",
+   "recall": 0.097,
+   "precision": 0.861
+  },
+  "R": {
+   "validas": "2/3",
+   "recall": 0.005,
+   "precision": 0.083
+  },
+  "S": {
+   "validas": "2/3",
+   "recall": 0.016,
+   "precision": 0.5
+  },
+  "M": {
+   "validas": "3/3",
+   "recall": 0,
+   "precision": 0
+  }
+ },
+ "clave_n": 93
+}

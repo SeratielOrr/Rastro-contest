@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-08883",
+ "ids": [
+  "MIN-0419-08883"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "748fce66c8e0778ad0622d9706e74e95ccbd57ea42dae7891e3aaee5ea7e7fd2",
+ "bytes_prompt": 2140,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 9.265,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 755,
+    "output": 91,
+    "reasoning": 189,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0002219,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-08883\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.18, \"reason\": \"Prefiere comprobar detalles y es escéptica con alta sensibilidad al precio; el mensaje solo repite el CTA sin explicar qué aporta la app.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-08883",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.18,
+   "reason": "Prefiere comprobar detalles y es escéptica con alta sensibilidad al precio; el mensaje solo repite el CTA sin explicar qué aporta la app."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

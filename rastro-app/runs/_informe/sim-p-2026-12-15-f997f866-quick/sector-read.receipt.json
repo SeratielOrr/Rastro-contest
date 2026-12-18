@@ -1,0 +1,48 @@
+{
+ "name": "sector-read",
+ "prompt_version": "sector-read-v4",
+ "run": "sim-p-2026-12-15-f997f866-quick",
+ "model": "subq-savant-1.4",
+ "model_returned": "subq-savant-1.4",
+ "account_label": "SubQ 3",
+ "fingerprint": "bc1909b6b2e40444efabad878c967bb6232be229f821c6a287463089f5546d8a",
+ "sha256_request": "67c28e3b7185723cefd5b5908733b9e163c0a56becd7123967599511e8c8c7c8",
+ "sha256_input": "372b58f62380f93539dd0a3ec9cab17ec3b61e8acb2a961bef3172c516c53138",
+ "sha256_response": "34f3775a5023aab55632bc43a1f48e1e11ea185c3929277cbaaab1a789432ef9",
+ "input_chars": 81285,
+ "rows": 300,
+ "usage": {
+  "prompt_tokens": 33857,
+  "completion_tokens": 13330,
+  "total_tokens": 47187,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12181
+  }
+ },
+ "reasoning_effort": "medium",
+ "finish_reason": "stop",
+ "status": "ok",
+ "attempts": [
+  {
+   "n": 0,
+   "started": "2026-12-15T09:07:03.239Z",
+   "seconds": 147.322,
+   "http": 200,
+   "error": null,
+   "usage": {
+    "prompt_tokens": 33857,
+    "completion_tokens": 13330,
+    "total_tokens": 47187,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12181
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02478",
+ "ids": [
+  "MIN-0419-02478"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "3bff196a5f25cbd440fa0775c1b47776152f0bad56e45868d2018b43e12b75e0",
+ "bytes_prompt": 2136,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 123.814,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 757,
+    "output": 72,
+    "reasoning": 394,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00031509999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.42,\"reason\":\"Le interesa practicar, pero desconfía de la publicación vaga y prefiere comprobar detalles antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.42,
+   "reason": "Le interesa practicar, pero desconfía de la publicación vaga y prefiere comprobar detalles antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

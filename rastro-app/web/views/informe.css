@@ -1,0 +1,102 @@
+/* T20 · Informe completo: pantalla y papel (A4). Estructura fija R·A·S·T·R·O. */
+.if { max-width: 900px; margin: 0 auto; padding: 0 20px 60px; color: #1d1d1b; font: 15px/1.55 Georgia, "Times New Roman", serif; }
+.if h1 { font-size: 30px; margin: 6px 0 4px; }
+.if h2 { font-size: 22px; margin: 0 0 2px; }
+.if h3 { font-size: 15px; margin: 18px 0 6px; }
+.if a { color: #2f6f4e; }
+.if-head { border-bottom: 2px solid #1d1d1b; padding: 28px 0 18px; margin-bottom: 22px; }
+.if-eyebrow { margin: 0; text-transform: uppercase; letter-spacing: .14em; font-size: 11px; color: #6b6b63; }
+.if-run { margin: 0 0 8px; color: #4a4a44; font-style: italic; }
+.if-meta { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 10px 0; font-size: 13px; }
+.if-meta dt { color: #6b6b63; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+.if-meta dd { margin: 0; font-weight: bold; }
+.if-synth { background: #f1efe4; border-left: 4px solid #b4582a; padding: 8px 12px; font-size: 13px; }
+.if-note { font-size: 13px; color: #55554e; }
+.if-exec { margin: 16px 0 4px; padding: 12px 14px; border: 1px solid #d8d5c6; border-radius: 4px; background: #fbfaf4; }
+.if-exec h2 { font-size: 19px; margin: 0 0 6px; }
+.if-exec h3 { margin: 10px 0 4px; }
+.if-exec-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px 16px; margin: 8px 0; }
+.if-exec-kv dt { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #55554e; }
+.if-exec-kv dd { margin: 0; font-size: 20px; font-weight: bold; font-variant-numeric: tabular-nums; }
+.if-exec-advice { margin: 4px 0; padding-left: 20px; font-size: 13px; }
+.if-exec-advice li { margin: 4px 0; }
+.if-exec-advice small { color: #55554e; }
+.if-noreading { margin: 12px 0; padding: 10px 12px; border-left: 4px solid #8a6d3b; background: #fbf6ea; font-size: 14px; }
+.if-noreading p { margin: 0 0 8px; }
+.if-gen { font: inherit; font-size: 13px; padding: 5px 12px; background: #2f6f4e; color: #fff; border: 0; border-radius: 3px; cursor: pointer; }
+.if-gen:disabled { opacity: .6; cursor: progress; }
+.if-gen-msg { font-size: 12px; color: #55554e; margin-left: 8px; }
+.if-machine { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; color: #55554e; margin-left: 8px; }
+.if-acrostic { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: baseline; font-size: 14px; margin: 14px 0 4px; }
+.if-acrostic a { text-decoration: none; }
+.if-acrostic b { display: inline-block; width: 1.3em; text-align: center; background: #1d1d1b; color: #fff; border-radius: 3px; font-size: 13px; }
+.if-acrostic span { color: #b3b0a4; }
+.if-reading { font-size: 13px; color: #55554e; }
+.if-sec { padding-top: 18px; margin-top: 26px; border-top: 1px solid #d8d5c6; }
+.if-sechead { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 6px; }
+.if-letter { flex: none; display: grid; place-items: center; width: 44px; height: 44px; background: #1d1d1b; color: #fff; font-size: 26px; font-weight: bold; border-radius: 4px; }
+.if-sechead p { margin: 2px 0 0; color: #55554e; font-size: 13px; }
+.if-block { margin: 14px 0; }
+.if-text { font-size: 15px; }
+.if-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 4px 22px; margin: 10px 0; }
+.if-kv div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dotted #cfccbd; padding: 3px 0; }
+.if-kv dt { color: #55554e; }
+.if-kv dd { margin: 0; font-weight: bold; text-align: right; }
+.if-bar-list { list-style: none; margin: 0; padding: 0; }
+.if-bar-list li { display: grid; grid-template-columns: minmax(140px, 2fr) 3fr auto; gap: 8px; align-items: center; padding: 2px 0; font-size: 13px; }
+.if-blabel { overflow-wrap: anywhere; }
+.if-btrack { background: #eceae0; height: 12px; border-radius: 2px; overflow: hidden; }
+.if-bfill { display: block; height: 100%; background: #2f6f4e; }
+.if-bar-list b { font-variant-numeric: tabular-nums; }
+.if-bar-list small { color: #6b6b63; grid-column: 1 / -1; margin-top: -3px; }
+.if-fig { display: flex; gap: 16px; align-items: center; margin: 10px 0; }
+.if-fig svg { width: 160px; height: 160px; flex: none; }
+.if-legend { list-style: none; padding: 0; margin: 0; font-size: 13px; }
+.if-legend li { display: flex; gap: 6px; align-items: center; }
+.if-legend i { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.if-legend b { margin-left: auto; padding-left: 10px; }
+.if-scroll { overflow-x: auto; }
+.if table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.if th, .if td { border-bottom: 1px solid #e3e0d3; padding: 3px 6px; text-align: left; vertical-align: top; }
+.if thead th { position: sticky; top: 0; background: #f6f4ea; }
+.if-claim { border-left: 3px solid #2f6f4e; background: #fbfaf4; padding: 8px 12px; margin: 8px 0; break-inside: avoid; }
+.if-claim header { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #6b6b63; display: flex; gap: 8px; }
+.if-ctype { background: #1d1d1b; color: #fff; padding: 0 5px; border-radius: 2px; }
+.if-ok { color: #2f6f4e; }
+.if-say { font-size: 15px; margin: 4px 0; }
+.if-facts { font-size: 12px; color: #4a4a44; margin: 2px 0; font-variant-numeric: tabular-nums; }
+.if-segs, .if-mins { font-size: 11px; color: #6b6b63; margin: 2px 0; }
+.if-missing ul, .if-missingbox ul { margin: 4px 0; padding-left: 20px; }
+.if-missing li, .if-missingbox li { font-size: 13px; }
+.if-missingbox { background: #fdf3ea; border-left: 4px solid #b4582a; padding: 8px 12px; margin: 14px 0; }
+.if-missingbox h3 { margin-top: 0; }
+.if-withheld { margin: 10px 0; font-size: 13px; }
+.if-foot { margin-top: 30px; border-top: 2px solid #1d1d1b; padding-top: 10px; font-size: 13px; }
+.if-muted, .if-loading { color: #6b6b63; }
+.if-error { color: #a4453b; }
+.if-toolbar { display: flex; gap: 14px; align-items: center; padding: 14px 0; font-size: 14px; }
+.if-toolbar button { font: inherit; padding: 6px 14px; background: #1d1d1b; color: #fff; border: 0; border-radius: 3px; cursor: pointer; }
+.if-toolbar a { color: #2f6f4e; }
+
+/* Pantalla angosta: la etiqueta y su cifra arriba y la barra a todo el ancho (antes la barra quedaba en ~120 px). */
+@media screen and (max-width: 520px) {
+	.if-fig { flex-wrap: wrap; }
+	.if-bar-list li { grid-template-columns: 1fr auto; }
+	.if-blabel { grid-column: 1; grid-row: 1; }
+	.if-bar-list b { grid-column: 2; grid-row: 1; }
+	.if-btrack { grid-column: 1 / -1; grid-row: 2; }
+	.if-bar-list small { grid-column: 1 / -1; }
+}
+@page { size: A4; margin: 14mm 13mm 16mm; }
+@media print {
+	.sh-bar, .sh-skip, .if-toolbar, .if-lenses, .sh-tools { display: none !important; }
+	body { background: #fff; }
+	.if { max-width: none; padding: 0; font-size: 11pt; }
+	.if a { color: inherit; text-decoration: none; }
+	.if-head { break-after: page; }
+	.if-sec { break-before: page; border-top: 0; margin-top: 0; }
+	.if-sec h2 { break-after: avoid; }
+	.if-block, .if-claim, .if-fig, .if-bar-list li, .if-kv div, tr { break-inside: avoid; }
+	.if table { font-size: 8.5pt; }
+	.if-foot { break-before: page; }
+}

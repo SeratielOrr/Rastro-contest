@@ -1,0 +1,49 @@
+/* T08 · Sala del informe (/report). Usa los tokens del shell si existen (--rastro-*), con valores propios de respaldo. */
+.rp { --rp-ink: var(--rastro-ink, #1d2330); --rp-mute: var(--rastro-mute, #5b6474); --rp-line: var(--rastro-line, #d9dde5); --rp-bg: var(--rastro-surface, #ffffff); --rp-accent: var(--rastro-accent, #1f5fbf); --rp-ok: #1d7a46; --rp-warn: #9a5b00;
+	font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--rp-ink); max-width: 1180px; margin: 0 auto; padding: 16px 20px 96px; }
+.rp h1 { font-size: 1.6rem; margin: 0 0 4px; }
+.rp h2 { font-size: 1.2rem; margin: 28px 0 10px; border-bottom: 1px solid var(--rp-line); padding-bottom: 4px; }
+.rp h3 { font-size: 1rem; margin: 18px 0 6px; }
+.rp a { color: var(--rp-accent); }
+.rp a:focus-visible, .rp summary:focus-visible, .rp-export-btn:focus-visible { outline: 3px solid var(--rp-accent); outline-offset: 2px; }
+.rp-msg q { font-style: italic; }
+.rp-fixture, .rp-smalln, .rp-official, .rp-type { font-size: .75rem; padding: 1px 6px; border-radius: 9px; background: #eef1f6; color: var(--rp-mute); white-space: nowrap; }
+.rp-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0; }
+.rp-meta div { min-width: 120px; }
+.rp-meta dt { font-size: .75rem; color: var(--rp-mute); text-transform: uppercase; letter-spacing: .03em; }
+.rp-meta dd { margin: 0; font-weight: 600; }
+.rp-verified { color: var(--rp-ok); }
+.rp-health { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; font-size: .8rem; }
+.rp-health li { padding: 2px 8px; border-radius: 9px; background: #eef1f6; }
+.rp-health .rp-h-pass { background: #e3f3ea; color: var(--rp-ok); }
+.rp-health .rp-h-fail { background: #fdeaea; color: #a12a2a; }
+.rp-claim { border: 1px solid var(--rp-line); border-radius: 8px; padding: 10px 14px; margin: 10px 0; background: var(--rp-bg); }
+.rp-advice .rp-claim { border-left: 4px solid var(--rp-ok); }
+.rp-claim header { font-size: .8rem; color: var(--rp-mute); display: flex; gap: 8px; align-items: center; }
+.rp-ok { color: var(--rp-ok); font-weight: 600; }
+.rp-say { margin: 6px 0 2px; font-size: 1.02rem; }
+.rp-facts { margin: 2px 0; font-variant-numeric: tabular-nums; color: var(--rp-ink); font-weight: 600; font-size: .9rem; }
+.rp-segs, .rp-cites, .rp-because { margin: 4px 0; font-size: .88rem; }
+.rp-seg-en { color: var(--rp-mute); }
+.rp-at { font-size: .75rem; color: var(--rp-mute); }
+.rp-city { text-decoration: none; }
+.rp-why summary { cursor: pointer; font-size: .85rem; color: var(--rp-accent); }
+.rp-scroll { overflow-x: auto; }
+.rp table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.rp th, .rp td { border-bottom: 1px solid var(--rp-line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.rp td[data-metric] { white-space: nowrap; }
+.rp-ci { display: block; font-size: .72rem; color: var(--rp-mute); }
+.rp-sig { color: var(--rp-accent); font-size: .8rem; }
+.rp-small th, .rp-small td { color: var(--rp-mute); }
+.rp-legend { font-size: .82rem; color: var(--rp-mute); }
+.rp-noreading { padding: 12px 14px; border: 1px dashed var(--rp-line); border-radius: 8px; font-weight: 600; }
+.rp-withheld { margin: 12px 0; font-size: .85rem; color: var(--rp-warn); }
+.rp-foot { position: sticky; bottom: 0; background: var(--rp-bg); border-top: 1px solid var(--rp-line); padding: 6px 0; margin-top: 32px; font-size: .85rem; }
+.rp-foot p { margin: 0; }
+.rp-foot #not-proven { font-size: .85rem; }
+.rp-foot #not-proven:not(:target) { display: none; }
+.rp-export { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.rp-full-btn { font: inherit; padding: 7px 14px; border: 1px solid currentColor; border-radius: 999px; color: var(--rp-accent); text-decoration: none; }
+.rp-full-btn:focus-visible { outline: 3px solid var(--rp-accent); outline-offset: 2px; }
+@media (max-width: 600px) { .rp { padding: 12px 10px 96px; } .rp-meta div { min-width: 45%; } }
+@media print { .rp-foot { position: static; } .rp-foot #not-proven { display: block; } }

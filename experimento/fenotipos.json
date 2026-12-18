@@ -1,0 +1,5419 @@
+{
+ "modelo": "subq-snap-1.3",
+ "version_prompt": "fenotipo-v1",
+ "semilla": 235,
+ "nota": "Una llamada Snap por Min y repetición. Cada propensión es una pregunta noul; el valor es la probabilidad de «sí».",
+ "propensiones": {
+  "compartir": "¿Qué tan propensa es esta persona a compartir con sus contactos contenidos comerciales o de apps que ve en su red?",
+  "confiar": "¿Qué tan propensa es a confiar en una oferta o recomendación nueva?",
+  "criticar": "¿Qué tan propensa es a comentar públicamente con dudas o críticas?",
+  "ignorar": "¿Qué tan propensa es a ignorar por completo un mensaje comercial sin leerlo?",
+  "leer_sin_responder": "¿Qué tan propensa es a leer un mensaje comercial con atención sin reaccionar en público?"
+ },
+ "corridas": {
+  "1": {
+   "MIN-0419-02795": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09686002135276794,
+     "confiar": 0.13975858688354492,
+     "criticar": 0.08643196523189545,
+     "ignorar": 0.23360861837863922,
+     "leer_sin_responder": 0.5750280618667603
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.153,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0cac6f41ba4efccab464120027c16becbe6f0abd19c280f13c210cd33e6d6aca"
+   },
+   "MIN-0419-02052": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.057982780039310455,
+     "confiar": 0.08091223984956741,
+     "criticar": 0.10552788525819778,
+     "ignorar": 0.12889282405376434,
+     "leer_sin_responder": 0.8781917691230774
+    },
+    "usage": {
+     "input_tokens": 478,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.13,
+      "error": null,
+      "usage": {
+       "input_tokens": 478,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "cb439cbad0ba6f3c29eb38a44b57dd909b4467cd8368336dfc7258fa36b21ad6"
+   },
+   "MIN-0419-00072": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20338386297225952,
+     "confiar": 0.9668064117431641,
+     "criticar": 0.14967283606529236,
+     "ignorar": 0.1909797042608261,
+     "leer_sin_responder": 0.6648937463760376
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.13,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "31efcff3c77adf3c0eae4b530edad569e7156d2cf53c0dc60317221827f2a639"
+   },
+   "MIN-0419-02041": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05096834897994995,
+     "confiar": 0.06406509131193161,
+     "criticar": 0.18880733847618103,
+     "ignorar": 0.12052765488624573,
+     "leer_sin_responder": 0.8619480729103088
+    },
+    "usage": {
+     "input_tokens": 479,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.132,
+      "error": null,
+      "usage": {
+       "input_tokens": 479,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "eb9ba90563e29252d19b3aca836cef8536e9338d430fcd460759a96001761473"
+   },
+   "MIN-0419-00383": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.19990511238574982,
+     "confiar": 0.8095207810401917,
+     "criticar": 0.15445645153522491,
+     "ignorar": 0.1955336332321167,
+     "leer_sin_responder": 0.7560029029846191
+    },
+    "usage": {
+     "input_tokens": 476,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.135,
+      "error": null,
+      "usage": {
+       "input_tokens": 476,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "b2696bfaf0d4f8c3b495807fee0a2d7dea9e46e5c3262a294fdcce683f5a5eb3"
+   },
+   "MIN-0419-00261": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02064143866300583,
+     "confiar": 0.0037907063961029053,
+     "criticar": 0.0254861731082201,
+     "ignorar": 0.26251527667045593,
+     "leer_sin_responder": 0.39252373576164246
+    },
+    "usage": {
+     "input_tokens": 477,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.134,
+      "error": null,
+      "usage": {
+       "input_tokens": 477,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "6101cfde6c095c5add808427208efe59c0fd74f770e3c19e1ed45cfa4334e04c"
+   },
+   "MIN-0419-01949": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.5267186760902405,
+     "confiar": 0.9373140931129456,
+     "criticar": 0.3031906485557556,
+     "ignorar": 0.12369711697101593,
+     "leer_sin_responder": 0.787856936454773
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.139,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "54a30e28cfa31be25727a62598933b88c0e0c7440d10ff8176002e0bde1f452c"
+   },
+   "MIN-0419-01331": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11665026098489761,
+     "confiar": 0.9126104116439819,
+     "criticar": 0.08752700686454773,
+     "ignorar": 0.39254534244537354,
+     "leer_sin_responder": 0.5029966831207275
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.139,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d59d6f100425d7c85211cd027145feac5f6cb0aa6ab6dbce6fc5865d3e1cd836"
+   },
+   "MIN-0419-03183": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3157382607460022,
+     "confiar": 0.11411207169294357,
+     "criticar": 0.15992486476898193,
+     "ignorar": 0.039437033236026764,
+     "leer_sin_responder": 0.9288882613182068
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.141,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "29a1445862d4e0c2b4055a8f4401db434d571a347b27e5fbc810fa3a9814c16f"
+   },
+   "MIN-0419-02628": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20140253007411957,
+     "confiar": 0.2658679187297821,
+     "criticar": 0.17956876754760742,
+     "ignorar": 0.2021608054637909,
+     "leer_sin_responder": 0.7880223989486694
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.142,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0f765eaa63f9fb67791b4b63a20ae555ec360fadf9fbcde3dc118fe5c27e7f99"
+   },
+   "MIN-0419-01681": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05592113733291626,
+     "confiar": 0.07074484974145889,
+     "criticar": 0.07015891373157501,
+     "ignorar": 0.2337884157896042,
+     "leer_sin_responder": 0.5584182143211365
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.838,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "593e72825be9e5b71992c5b6dd6da034646cecbed2f9afc7cc202563e687c042"
+   },
+   "MIN-0419-03522": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.016590462997555733,
+     "confiar": 0.01351354829967022,
+     "criticar": 0.07220127433538437,
+     "ignorar": 0.183539018034935,
+     "leer_sin_responder": 0.6099430918693542
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.925,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7e0d9991c0d43e753996c7554763c3f48f3a5b4bc40b4d0731fb21dbea45c218"
+   },
+   "MIN-0419-02002": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07794265449047089,
+     "confiar": 0.015519516542553902,
+     "criticar": 0.07505711168050766,
+     "ignorar": 0.38062313199043274,
+     "leer_sin_responder": 0.23829181492328644
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.948,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "12a86cdef2116ae42841996dd3903fabd231e2d89bda2bfd68875b051caa28ab"
+   },
+   "MIN-0419-01682": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06505610048770905,
+     "confiar": 0.08539949357509613,
+     "criticar": 0.08063795417547226,
+     "ignorar": 0.12774255871772766,
+     "leer_sin_responder": 0.9305499196052551
+    },
+    "usage": {
+     "input_tokens": 478,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.953,
+      "error": null,
+      "usage": {
+       "input_tokens": 478,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d96b5ec4c25e9a5211e6e47c83f5cab15c250f36033d9e173eaf92e0bf5c12e7"
+   },
+   "MIN-0419-00129": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06724518537521362,
+     "confiar": 0.1582193821668625,
+     "criticar": 0.12460387498140335,
+     "ignorar": 0.19576527178287506,
+     "leer_sin_responder": 0.4570254981517792
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.941,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1811222666c26a7e53106db795611440bbe4795a8bd2b3c313dd1e62916dcbed"
+   },
+   "MIN-0419-02759": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.25600382685661316,
+     "confiar": 0.9056951403617859,
+     "criticar": 0.20093126595020294,
+     "ignorar": 0.1807965487241745,
+     "leer_sin_responder": 0.5960272550582886
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.943,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "26a5e0afc01a0e856de580b327fe47b14078ddf64f3d233014f032fb45eb72b7"
+   },
+   "MIN-0419-03735": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.4033982455730438,
+     "confiar": 0.972456157207489,
+     "criticar": 0.39854860305786133,
+     "ignorar": 0.04918515309691429,
+     "leer_sin_responder": 0.9582351446151733
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.946,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "daeb1575e184664d1842f13a0edec4249af80319f833256b3baf473fb63a5063"
+   },
+   "MIN-0419-00427": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21230897307395935,
+     "confiar": 0.8249923586845398,
+     "criticar": 0.21240732073783875,
+     "ignorar": 0.11204222589731216,
+     "leer_sin_responder": 0.8577170968055725
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.965,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0783547305c604f94c1148b92affc716db58b00f87be4ef18e875ecd2e5e7e0f"
+   },
+   "MIN-0419-02786": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.17810970544815063,
+     "confiar": 0.37688782811164856,
+     "criticar": 0.1574442833662033,
+     "ignorar": 0.21156027913093567,
+     "leer_sin_responder": 0.8535229563713074
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.281,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "2506231366902ea306589537b94a8e6fa5e5474855681b9a9546e916391ad270"
+   },
+   "MIN-0419-02375": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09619458764791489,
+     "confiar": 0.2555364668369293,
+     "criticar": 0.12268105149269104,
+     "ignorar": 0.12443650513887405,
+     "leer_sin_responder": 0.8237158060073853
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.338,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0fe545bedee23dacfd05dfc8995da7407b9d698f228e97094d658290964905bf"
+   },
+   "MIN-0419-02435": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3328498899936676,
+     "confiar": 0.65598464012146,
+     "criticar": 0.2781572937965393,
+     "ignorar": 0.260789692401886,
+     "leer_sin_responder": 0.4823467433452606
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.965,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "05d4485f882cb20f7033f6c521a56836800e8ff5a94a34b2e43ec6e06b9fc9b4"
+   },
+   "MIN-0419-00428": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.13896413147449493,
+     "confiar": 0.05081305280327797,
+     "criticar": 0.21776340901851654,
+     "ignorar": 0.08556832373142242,
+     "leer_sin_responder": 0.9092839360237122
+    },
+    "usage": {
+     "input_tokens": 476,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.019,
+      "error": null,
+      "usage": {
+       "input_tokens": 476,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "60e79bdff625959a3a56c786acadd6d26f062b74e2b72982774a9dc0140bfa4d"
+   },
+   "MIN-0419-01616": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20928093791007996,
+     "confiar": 0.11708438396453857,
+     "criticar": 0.09690403938293457,
+     "ignorar": 0.19209937751293182,
+     "leer_sin_responder": 0.5499081015586853
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.029,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4b5bb43c1e3904707f58bb05092aa684f6e859c194951cc869ec2fda2203335d"
+   },
+   "MIN-0419-03554": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05414261296391487,
+     "confiar": 0.13434019684791565,
+     "criticar": 0.06827928870916367,
+     "ignorar": 0.2035588175058365,
+     "leer_sin_responder": 0.7185918688774109
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.01,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1dc79de89d349701e6503da4bca1813bdac65389c94780eb61fd30c4336d7f18"
+   },
+   "MIN-0419-03983": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.260015070438385,
+     "confiar": 0.7719681859016418,
+     "criticar": 0.17856408655643463,
+     "ignorar": 0.2433677762746811,
+     "leer_sin_responder": 0.6426530480384827
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.115,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "76984eb25ee107881075c6b0d68786eb4f35a6ff532f5e9c091c21242567f47e"
+   },
+   "MIN-0419-02478": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10038457065820694,
+     "confiar": 0.011607768014073372,
+     "criticar": 0.12262043356895447,
+     "ignorar": 0.13144180178642273,
+     "leer_sin_responder": 0.8131784200668335
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.096,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1d8687b7cb021eccdb2b47a6e83c6402db75be601c4c387095e9209dc9cd8668"
+   },
+   "MIN-0419-03660": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23118248581886292,
+     "confiar": 0.939348042011261,
+     "criticar": 0.16785010695457458,
+     "ignorar": 0.15342172980308533,
+     "leer_sin_responder": 0.7025982141494751
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.098,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f1f6cfa9ddb2cb4d9f19ee821c390ea33e8374202c95e16069a5f9664fdce3b5"
+   },
+   "MIN-0419-01045": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.024643339216709137,
+     "confiar": 0.0638439804315567,
+     "criticar": 0.06462806463241577,
+     "ignorar": 0.16558843851089478,
+     "leer_sin_responder": 0.6342049241065979
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.096,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f3586bb40ac62e79769aa8c1d60980284b27bb3a612067418a53b6babca2361d"
+   },
+   "MIN-0419-03007": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09435078501701355,
+     "confiar": 0.40623602271080017,
+     "criticar": 0.16860781610012054,
+     "ignorar": 0.19198279082775116,
+     "leer_sin_responder": 0.5814778804779053
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.089,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d2ec40e041509a69b1ae0eb7b59141a7691bdb0d30ee087d6b7ff96d63622be3"
+   },
+   "MIN-0419-03006": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11111237853765488,
+     "confiar": 0.049673184752464294,
+     "criticar": 0.1271440088748932,
+     "ignorar": 0.3612588942050934,
+     "leer_sin_responder": 0.6894673705101013
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.13,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "44c36e3b245c5ff1bd83d01387ab787a90dccf6a509fc8acb8980a9228881f1d"
+   },
+   "MIN-0419-02532": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.051441214978694916,
+     "confiar": 0.004058907739818096,
+     "criticar": 0.027422413229942322,
+     "ignorar": 0.17860934138298035,
+     "leer_sin_responder": 0.4274802803993225
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.849,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9f9f7b94facad7e859f9fd1573d7fcf901fee022917e3606ddf866133d5c77a1"
+   },
+   "MIN-0419-03692": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02955971658229828,
+     "confiar": 0.004797976464033127,
+     "criticar": 0.05771246924996376,
+     "ignorar": 0.2516399621963501,
+     "leer_sin_responder": 0.4608764946460724
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.87,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8325e29fc3432f48cd191ffb5743800899cfa600e486bf63b92388d40e911078"
+   },
+   "MIN-0419-03696": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1287984699010849,
+     "confiar": 0.8485887050628662,
+     "criticar": 0.10147903859615326,
+     "ignorar": 0.24639688432216644,
+     "leer_sin_responder": 0.525526225566864
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.872,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "48e017fca87175d0fb00cb1983cec5d3bd6a4553d7d4566b4701160d341f0061"
+   },
+   "MIN-0419-02568": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08851858973503113,
+     "confiar": 0.053896430879831314,
+     "criticar": 0.1114007979631424,
+     "ignorar": 0.20277352631092072,
+     "leer_sin_responder": 0.5134919285774231
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.874,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "069a75076ee1b62b246c47ebd5455dea2c2cda06bec5b0ef0fe1443a437d4011"
+   },
+   "MIN-0419-00459": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08699466288089752,
+     "confiar": 0.08980192989110947,
+     "criticar": 0.0705215185880661,
+     "ignorar": 0.46637091040611267,
+     "leer_sin_responder": 0.5180869102478027
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.872,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a4cdb8e0feb5c1325c434ba2e55f90442948ec322b692f59e9995bdfdcc2dfd0"
+   },
+   "MIN-0419-01434": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07881087809801102,
+     "confiar": 0.9530048370361328,
+     "criticar": 0.11767295002937317,
+     "ignorar": 0.1732831597328186,
+     "leer_sin_responder": 0.5967383980751038
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.969,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0f5b9624eeb29d84cf6c03e0f7b6222dd8d435fea96feb0c7f8a0021430232fe"
+   },
+   "MIN-0419-00995": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16897651553153992,
+     "confiar": 0.1198802962899208,
+     "criticar": 0.10289182513952255,
+     "ignorar": 0.26715320348739624,
+     "leer_sin_responder": 0.5373716354370117
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.14,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "41d7a87ebf1053127a7c558d8682b78f453d205ef698910aa4737fea3f91e9ad"
+   },
+   "MIN-0419-03481": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07554884999990463,
+     "confiar": 0.17360997200012207,
+     "criticar": 0.07038842141628265,
+     "ignorar": 0.20314595103263855,
+     "leer_sin_responder": 0.5703818202018738
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.188,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "46820d18995cdcac5fbf1ceae40dd6243dbe04f6318f47ab54a908145c74fe3a"
+   },
+   "MIN-0419-00441": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02102426066994667,
+     "confiar": 0.007243419531732798,
+     "criticar": 0.019252697005867958,
+     "ignorar": 0.23490136861801147,
+     "leer_sin_responder": 0.41976016759872437
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.051,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "61161b61e238b2ee23e72dae787d0024bcd32a851124b20939a4f3adfd7f684f"
+   },
+   "MIN-0419-00917": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.29305407404899597,
+     "confiar": 0.21660225093364716,
+     "criticar": 0.2000373899936676,
+     "ignorar": 0.07694084942340851,
+     "leer_sin_responder": 0.9064584970474243
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.108,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "bc1d4a2407290a7aab98e06ccf4b271016b8b64cdd0e5571debf06d412ab827c"
+   },
+   "MIN-0419-06328": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10700832307338715,
+     "confiar": 0.06463273614645004,
+     "criticar": 0.17935790121555328,
+     "ignorar": 0.28016284108161926,
+     "leer_sin_responder": 0.754729151725769
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.088,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "12b694025418ae86a481b40ab8407056cd0a8c6bca6a9486c03180544260d044"
+   },
+   "MIN-0419-06870": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1614234894514084,
+     "confiar": 0.2923034429550171,
+     "criticar": 0.2354944944381714,
+     "ignorar": 0.06525386869907379,
+     "leer_sin_responder": 0.9362967014312744
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.894,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "83496f81e76b9dea5727e31bc5e5fa5f1e8e1a5d0eb9d9ee4e907c07ef0d42be"
+   },
+   "MIN-0419-04379": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2854621112346649,
+     "confiar": 0.6293112635612488,
+     "criticar": 0.2201685905456543,
+     "ignorar": 0.28564441204071045,
+     "leer_sin_responder": 0.6519980430603027
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.056,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "2ca2975967dc0437f26cbbe2e50c1af0514f80a86bb298e7989a9756e9be84d1"
+   },
+   "MIN-0419-07467": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.016066154465079308,
+     "confiar": 0.009053301066160202,
+     "criticar": 0.03437650948762894,
+     "ignorar": 0.1605665385723114,
+     "leer_sin_responder": 0.7027046084403992
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.057,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "28fb0b3465d18d9480552a11f3d56c162b323ba461def7249a1861ca9dfdebbf"
+   },
+   "MIN-0419-07436": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.14251087605953217,
+     "confiar": 0.7802585363388062,
+     "criticar": 0.2212352305650711,
+     "ignorar": 0.2534868121147156,
+     "leer_sin_responder": 0.7563707232475281
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.059,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1537af99c899a2eb5cd06cbfe9ef4a7821fcae199c56432b00fed60f267c1de5"
+   },
+   "MIN-0419-04740": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04057595506310463,
+     "confiar": 0.02532433345913887,
+     "criticar": 0.1472851186990738,
+     "ignorar": 0.11581454426050186,
+     "leer_sin_responder": 0.8853508234024048
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.065,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "ea94a96a4f79e4b8d94f001b3de6935bffd0c18c4e7afbb0736e9266302c9e68"
+   },
+   "MIN-0419-04306": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2534497380256653,
+     "confiar": 0.9286949634552002,
+     "criticar": 0.1759507805109024,
+     "ignorar": 0.22738555073738098,
+     "leer_sin_responder": 0.7759777307510376
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.864,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5ccd76f291c2a992a511818f859086651e97620847ee4a04d7262870d6862f84"
+   },
+   "MIN-0419-07456": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.044632963836193085,
+     "confiar": 0.009242387488484383,
+     "criticar": 0.0589517205953598,
+     "ignorar": 0.28165996074676514,
+     "leer_sin_responder": 0.41625335812568665
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.966,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "862948f72e319875fd64d3b8124acc73c29d28cbc06a0d5a73704d7d4d2d9a1b"
+   },
+   "MIN-0419-04975": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.33781254291534424,
+     "confiar": 0.8047152757644653,
+     "criticar": 0.24397112429141998,
+     "ignorar": 0.22030910849571228,
+     "leer_sin_responder": 0.6489898562431335
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.002,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c35332f6aebcafa4384748fab0574f7828d1f67a7cb5769b6d1f3698a410f222"
+   },
+   "MIN-0419-04627": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.059449225664138794,
+     "confiar": 0.027802400290966034,
+     "criticar": 0.08134722709655762,
+     "ignorar": 0.4123746156692505,
+     "leer_sin_responder": 0.6142227053642273
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.864,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f138d75bf127673d82fb5b0de66ff07df960b730ebbe1ceddb5a50046a1e0d12"
+   },
+   "MIN-0419-07984": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.15174457430839539,
+     "confiar": 0.18928009271621704,
+     "criticar": 0.13927669823169708,
+     "ignorar": 0.25875625014305115,
+     "leer_sin_responder": 0.5923638343811035
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.953,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "54f607762f9eca710004e54adec333b15f8b2383dbb495a58eb6a9953e9cdba9"
+   },
+   "MIN-0419-07566": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05982539430260658,
+     "confiar": 0.17734423279762268,
+     "criticar": 0.06929952651262283,
+     "ignorar": 0.26926735043525696,
+     "leer_sin_responder": 0.5502564311027527
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.029,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "79e588ec41bf4401080886d8de9f688afb76179d50fbe0a292b757fbf60027a9"
+   },
+   "MIN-0419-06076": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10260985046625137,
+     "confiar": 0.03312850371003151,
+     "criticar": 0.11978183686733246,
+     "ignorar": 0.2793862819671631,
+     "leer_sin_responder": 0.6360158324241638
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.102,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f48446937167dff2f55070c691a809e57116129dfa49b5c167bd14ea027cb015"
+   },
+   "MIN-0419-07969": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.0381244495511055,
+     "confiar": 0.01047176867723465,
+     "criticar": 0.034495241940021515,
+     "ignorar": 0.15084917843341827,
+     "leer_sin_responder": 0.5994706749916077
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.095,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "174eaaa8fbaca5d54e3f636d20cf3f9500c5c722e7672343909d4803c0904412"
+   },
+   "MIN-0419-04857": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.019602159038186073,
+     "confiar": 0.003799568861722946,
+     "criticar": 0.06249246001243591,
+     "ignorar": 0.24620726704597473,
+     "leer_sin_responder": 0.43534910678863525
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.993,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c7ff421bb5d63c16f777cf2d96873ee5f138d93e4c3e91557dfa6f893af9b1e2"
+   },
+   "MIN-0419-07876": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04521596059203148,
+     "confiar": 0.01931486837565899,
+     "criticar": 0.06123320758342743,
+     "ignorar": 0.12759432196617126,
+     "leer_sin_responder": 0.9291813373565674
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.187,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8f2f9150ef90096303de450d55b61e2771ad57cb97cd661d2539b311b96cc7aa"
+   },
+   "MIN-0419-06876": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.22318121790885925,
+     "confiar": 0.16651564836502075,
+     "criticar": 0.15173950791358948,
+     "ignorar": 0.41067734360694885,
+     "leer_sin_responder": 0.4837825298309326
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.149,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5da422ac2d54c0c45d6b24e2f6ca4e7f5871723e94960be3cefb3f6f295b034d"
+   },
+   "MIN-0419-07374": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2026180922985077,
+     "confiar": 0.09805215895175934,
+     "criticar": 0.16668447852134705,
+     "ignorar": 0.15116779506206512,
+     "leer_sin_responder": 0.8487811088562012
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.238,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a1d7359fb17b7c5b2aead60c87d171875860ae30ada4fadfb11fcb3d2262ddcb"
+   },
+   "MIN-0419-07539": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05621762201189995,
+     "confiar": 0.01847550831735134,
+     "criticar": 0.10666859894990921,
+     "ignorar": 0.27718743681907654,
+     "leer_sin_responder": 0.4670504629611969
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.067,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7f8768757fd1431adb467876084eaafb4c4e6224f438cfefec6d93dd4bcacab9"
+   },
+   "MIN-0419-04676": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.042866699397563934,
+     "confiar": 0.05100388452410698,
+     "criticar": 0.09246715158224106,
+     "ignorar": 0.03561621531844139,
+     "leer_sin_responder": 0.9524896740913391
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.653,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9110bffd4707b19956557b597f860c165709903747d971456daed32e16d112e8"
+   },
+   "MIN-0419-06881": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04165235161781311,
+     "confiar": 0.07741028070449829,
+     "criticar": 0.0708145722746849,
+     "ignorar": 0.1746298223733902,
+     "leer_sin_responder": 0.6199306845664978
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.858,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "daa0d1f545171d775b8937869385f2018e94c35f4f6ad4327d01eff88e4c50c4"
+   },
+   "MIN-0419-06286": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21260865032672882,
+     "confiar": 0.12051471322774887,
+     "criticar": 0.17780514061450958,
+     "ignorar": 0.17730742692947388,
+     "leer_sin_responder": 0.7296414971351624
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.147,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "b1a36880a10fee3a0575f9864efdfde6d56337753f87140077494aaadab6f31e"
+   },
+   "MIN-0419-05637": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23417559266090393,
+     "confiar": 0.8532171845436096,
+     "criticar": 0.27276644110679626,
+     "ignorar": 0.0792670026421547,
+     "leer_sin_responder": 0.880899965763092
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.895,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e380aecbb40547be2a3260843c80929d8154804d7d6b61a114daa8746db0adbb"
+   },
+   "MIN-0419-04383": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.32062390446662903,
+     "confiar": 0.9148235321044922,
+     "criticar": 0.2694033086299896,
+     "ignorar": 0.19951702654361725,
+     "leer_sin_responder": 0.750184953212738
+    },
+    "usage": {
+     "input_tokens": 489,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.009,
+      "error": null,
+      "usage": {
+       "input_tokens": 489,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c90aeeae115d3401e365fb126d0093df25507ff436718a9b72c9f5dea95d0c9f"
+   },
+   "MIN-0419-07100": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.060071658343076706,
+     "confiar": 0.0018689630087465048,
+     "criticar": 0.03676551580429077,
+     "ignorar": 0.19274798035621643,
+     "leer_sin_responder": 0.422616571187973
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.064,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "de1055c9770a3d07cd251e45e88692012dda06f2d5d6c6032404941c4cb9288c"
+   },
+   "MIN-0419-04033": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.057773154228925705,
+     "confiar": 0.08164894580841064,
+     "criticar": 0.09126565605401993,
+     "ignorar": 0.1453641653060913,
+     "leer_sin_responder": 0.8446067571640015
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.066,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a8876d336fcacb12d5722eb51a70bfec59bb3e891e030d6bcd4dff4f5feff4fc"
+   },
+   "MIN-0419-05598": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2151716947555542,
+     "confiar": 0.014031351543962955,
+     "criticar": 0.4088039994239807,
+     "ignorar": 0.14780911803245544,
+     "leer_sin_responder": 0.7924719452857971
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.953,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4447cf6ec962f28f9cee8d02290c0679660d345ad2fc5f657b3d043ef8df6dc4"
+   },
+   "MIN-0419-04770": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04200485348701477,
+     "confiar": 0.1015314981341362,
+     "criticar": 0.1409817934036255,
+     "ignorar": 0.18634386360645294,
+     "leer_sin_responder": 0.8207588195800781
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.065,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "66239ada9b9ce568721dd32d0904ce088e922b91a5736fa829c6a15d0dcfa6a8"
+   },
+   "MIN-0419-06701": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16662845015525818,
+     "confiar": 0.936042070388794,
+     "criticar": 0.2407468855381012,
+     "ignorar": 0.09216994792222977,
+     "leer_sin_responder": 0.9565051794052124
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.851,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "db58f995f4311eda3266e83fbba8ec7edd61055d193976b4a9abafb5f476a7a0"
+   },
+   "MIN-0419-05857": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.13489151000976562,
+     "confiar": 0.9528397917747498,
+     "criticar": 0.0917784795165062,
+     "ignorar": 0.14393621683120728,
+     "leer_sin_responder": 0.7737455368041992
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.915,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1635f3a477b98074921407080acfc197c9364f541c338688bd2f710a640d55ec"
+   },
+   "MIN-0419-05826": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1787695288658142,
+     "confiar": 0.19827450811862946,
+     "criticar": 0.16489189863204956,
+     "ignorar": 0.14186839759349823,
+     "leer_sin_responder": 0.856703519821167
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.899,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f9ae64d367ead7e8a0bd8cfdacb154b14906229d4b796ed3e5abeb296527f2dd"
+   },
+   "MIN-0419-06099": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11274593323469162,
+     "confiar": 0.09701572358608246,
+     "criticar": 0.11590372771024704,
+     "ignorar": 0.2772972881793976,
+     "leer_sin_responder": 0.5428772568702698
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.129,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c6ebf1c039429699e4d213287103fe230113514b440290f20b93b48091ea8d1e"
+   },
+   "MIN-0419-05293": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06712222099304199,
+     "confiar": 0.014801573008298874,
+     "criticar": 0.08122878521680832,
+     "ignorar": 0.28111758828163147,
+     "leer_sin_responder": 0.5255569219589233
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.784,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "90ee872e937ba345abefe78721ebc9fb9fc3429dea61d6b24cf5636fd3da797b"
+   },
+   "MIN-0419-04265": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06491867452859879,
+     "confiar": 0.057390809059143066,
+     "criticar": 0.08986883610486984,
+     "ignorar": 0.11281196773052216,
+     "leer_sin_responder": 0.9200596809387207
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.967,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e809704446dee9da0d8234ec662ec83ff2a2f5eb945172b2f0fc86879658e5fc"
+   },
+   "MIN-0419-07162": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.027686601504683495,
+     "confiar": 0.03507980704307556,
+     "criticar": 0.03158138319849968,
+     "ignorar": 0.2867479920387268,
+     "leer_sin_responder": 0.5276069641113281
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.971,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5c157e018ad4518775688a85232b0b8ae561ebf1995939edded032c871118f00"
+   },
+   "MIN-0419-07687": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1103491559624672,
+     "confiar": 0.9037356376647949,
+     "criticar": 0.129427969455719,
+     "ignorar": 0.2708367705345154,
+     "leer_sin_responder": 0.666421115398407
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.957,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a403fee33525172a1b84703679fa39b52ba0ad6893aa2244fb3da0b4487d2798"
+   },
+   "MIN-0419-09465": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20967693626880646,
+     "confiar": 0.12200075387954712,
+     "criticar": 0.1694660633802414,
+     "ignorar": 0.22413671016693115,
+     "leer_sin_responder": 0.4925768971443176
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.72,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "80d53c9698b8ae23d8beddeb3b99454cf6842d91133862b42e7cc808a5f439d7"
+   },
+   "MIN-0419-05902": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1625504195690155,
+     "confiar": 0.07131683081388474,
+     "criticar": 0.16305142641067505,
+     "ignorar": 0.11276638507843018,
+     "leer_sin_responder": 0.8540264368057251
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.094,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "37e18d1e4bd77f0fcfd3a34566401720e3d354764c5f96b8486826429479cb12"
+   },
+   "MIN-0419-07106": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08942097425460815,
+     "confiar": 0.01395993772894144,
+     "criticar": 0.08329785615205765,
+     "ignorar": 0.16283948719501495,
+     "leer_sin_responder": 0.6052678227424622
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.767,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e4cc7d4bd003ad5bb81d6a72383e835c626d043b820e9dc270ea2450321c4a97"
+   },
+   "MIN-0419-07059": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16943508386611938,
+     "confiar": 0.16447490453720093,
+     "criticar": 0.19580799341201782,
+     "ignorar": 0.10771562159061432,
+     "leer_sin_responder": 0.8983437418937683
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.047,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e579a279bc89a9403c611e308db845e9b5ad4e8dd7e92f3825cab2f49eff6e72"
+   },
+   "MIN-0419-06305": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.18614989519119263,
+     "confiar": 0.05767475441098213,
+     "criticar": 0.1600935459136963,
+     "ignorar": 0.14559227228164673,
+     "leer_sin_responder": 0.7536361813545227
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.956,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9943e6dec74d0430f8c37bb2cfb6e5d72462f37cadde4cac62e6d42c45804609"
+   },
+   "MIN-0419-08942": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.483211874961853,
+     "confiar": 0.8132372498512268,
+     "criticar": 0.30592772364616394,
+     "ignorar": 0.27223706245422363,
+     "leer_sin_responder": 0.5450913310050964
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.979,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7c3afbdb570e9fe3c0e0c90d2a32beeec23ad0567b89acbafa8e116e327c4b6e"
+   },
+   "MIN-0419-08194": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1366848349571228,
+     "confiar": 0.036733124405145645,
+     "criticar": 0.15328943729400635,
+     "ignorar": 0.1773010790348053,
+     "leer_sin_responder": 0.8826401829719543
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.944,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7ebda5ceffad20c19144f1df51898cf0bd8bb5056717ccdcfedf3ee4bd0a7f4e"
+   },
+   "MIN-0419-09446": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.24844469130039215,
+     "confiar": 0.05150793865323067,
+     "criticar": 0.3162722885608673,
+     "ignorar": 0.05710045248270035,
+     "leer_sin_responder": 0.9200263619422913
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.7,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d1fa2acd090e45a2a18c742dcfdbd7c72eeece435178463b232abf88cb29f4d1"
+   },
+   "MIN-0419-09042": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1454782485961914,
+     "confiar": 0.016508564352989197,
+     "criticar": 0.09359309822320938,
+     "ignorar": 0.1854056864976883,
+     "leer_sin_responder": 0.6153571605682373
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.721,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1a94ad7f355bcd3411390ddc323aebdc0a5246c59975375c653ad5cf59464840"
+   },
+   "MIN-0419-09815": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1789701133966446,
+     "confiar": 0.03529680147767067,
+     "criticar": 0.2160615175962448,
+     "ignorar": 0.39161020517349243,
+     "leer_sin_responder": 0.34314608573913574
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.723,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d25a8a09c37408258b9a6023349ef2adb6080daddaac215940f65cacb51836bb"
+   },
+   "MIN-0419-08899": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1093892902135849,
+     "confiar": 0.016831060871481895,
+     "criticar": 0.31497761607170105,
+     "ignorar": 0.05797462537884712,
+     "leer_sin_responder": 0.8756678104400635
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.611,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0b159f158267683d950a52aaabcb2246fe207efda35157673e490cad0091fc49"
+   },
+   "MIN-0419-09459": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11852212995290756,
+     "confiar": 0.20048245787620544,
+     "criticar": 0.14077690243721008,
+     "ignorar": 0.26526302099227905,
+     "leer_sin_responder": 0.4102861285209656
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.947,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c4e87d364ab294f73a8e7866b03e66a35efe724566b297891fcb440b0dbf8082"
+   },
+   "MIN-0419-09209": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.47095245122909546,
+     "confiar": 0.8304829001426697,
+     "criticar": 0.30042269825935364,
+     "ignorar": 0.1994381546974182,
+     "leer_sin_responder": 0.5258964896202087
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.976,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c9f332325fdcb77961b635ac78bc50fbcdfaa1566885f8a7f7e584af6ca6423e"
+   },
+   "MIN-0419-08626": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20228801667690277,
+     "confiar": 0.35937556624412537,
+     "criticar": 0.23374736309051514,
+     "ignorar": 0.18508397042751312,
+     "leer_sin_responder": 0.6516785621643066
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.025,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8cfc48582d7774fc5a3d0d943a8c8e6f3c0a386b41c34c37519806ec664a6af5"
+   },
+   "MIN-0419-09303": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.0893419161438942,
+     "confiar": 0.008896639570593834,
+     "criticar": 0.12469872087240219,
+     "ignorar": 0.19589781761169434,
+     "leer_sin_responder": 0.4522448182106018
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.997,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "3b11626cd8875c6dc6ad11dc67aef240a78765111e2e6dee98d663abbe9c6b2d"
+   },
+   "MIN-0419-09837": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3874092996120453,
+     "confiar": 0.3265448808670044,
+     "criticar": 0.2849542796611786,
+     "ignorar": 0.13477301597595215,
+     "leer_sin_responder": 0.7038624286651611
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.803,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f50aca81b0db4142cfdf9d8337a5bc761831313f9ed306ca0160209ace458ce6"
+   },
+   "MIN-0419-09358": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1769854724407196,
+     "confiar": 0.06918757408857346,
+     "criticar": 0.1489737331867218,
+     "ignorar": 0.22512435913085938,
+     "leer_sin_responder": 0.6765462756156921
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.905,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "98367ba40c4f27b6b4a825d84b5832971e8e9a64d6a5827c258da977ab17f5d6"
+   },
+   "MIN-0419-09090": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.41686350107192993,
+     "confiar": 0.6294901967048645,
+     "criticar": 0.325424462556839,
+     "ignorar": 0.11046473681926727,
+     "leer_sin_responder": 0.8452122211456299
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.941,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "bb6aba239e2209ac162fd85c3c58d0735cb723511958b37f5159ef5d048ab854"
+   },
+   "MIN-0419-08883": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23094059526920319,
+     "confiar": 0.14860069751739502,
+     "criticar": 0.24070094525814056,
+     "ignorar": 0.12752509117126465,
+     "leer_sin_responder": 0.8131086826324463
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.945,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4fb817c1c7e71a0f33453892c04f8c15f26b7f7db443e21aac7a3e4d0d8cfc53"
+   },
+   "MIN-0419-09752": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2334355115890503,
+     "confiar": 0.1819676160812378,
+     "criticar": 0.2128836065530777,
+     "ignorar": 0.17202788591384888,
+     "leer_sin_responder": 0.6243646740913391
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.896,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1767a5df98107ccd7f0bfa3fd9940e891becb23ec06c9bb06f2f20c428d6870f"
+   },
+   "MIN-0419-09326": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10934395343065262,
+     "confiar": 0.040164001286029816,
+     "criticar": 0.16984426975250244,
+     "ignorar": 0.08028754591941833,
+     "leer_sin_responder": 0.8879410028457642
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.046,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "75be139ad14a6749b950ad9f12f74f101f0facdb2407fc76e0047a131b6d9b0b"
+   },
+   "MIN-0419-08356": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21288640797138214,
+     "confiar": 0.09315416216850281,
+     "criticar": 0.20892317593097687,
+     "ignorar": 0.17864900827407837,
+     "leer_sin_responder": 0.7666186690330505
+    },
+    "usage": {
+     "input_tokens": 490,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.918,
+      "error": null,
+      "usage": {
+       "input_tokens": 490,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "faf20e9a9613c46d3ffe8a85c4fc90e90551a48028143f24610cf9af3c2bde70"
+   },
+   "MIN-0419-09290": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.6408196091651917,
+     "confiar": 0.9787378907203674,
+     "criticar": 0.231887087225914,
+     "ignorar": 0.07489446550607681,
+     "leer_sin_responder": 0.9266030788421631
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.89,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8a4543751e7d0c08551178b3154859c3522bca0392cd46e4cdae2e6508a1ac3d"
+   },
+   "MIN-0419-09317": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.18513187766075134,
+     "confiar": 0.029845038428902626,
+     "criticar": 0.14067035913467407,
+     "ignorar": 0.21212002635002136,
+     "leer_sin_responder": 0.6418444514274597
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1f9b21b596fbc7762f915cbb201740550454e3af8b0feeebc8ea8ed81b5c112e"
+   }
+  },
+  "2": {
+   "MIN-0419-02795": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09686002135276794,
+     "confiar": 0.13975858688354492,
+     "criticar": 0.08643196523189545,
+     "ignorar": 0.23360861837863922,
+     "leer_sin_responder": 0.5750280618667603
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.124,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0cac6f41ba4efccab464120027c16becbe6f0abd19c280f13c210cd33e6d6aca"
+   },
+   "MIN-0419-02052": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.057982780039310455,
+     "confiar": 0.08091223984956741,
+     "criticar": 0.10552788525819778,
+     "ignorar": 0.12889282405376434,
+     "leer_sin_responder": 0.8781917691230774
+    },
+    "usage": {
+     "input_tokens": 478,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.046,
+      "error": null,
+      "usage": {
+       "input_tokens": 478,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "cb439cbad0ba6f3c29eb38a44b57dd909b4467cd8368336dfc7258fa36b21ad6"
+   },
+   "MIN-0419-02628": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20140253007411957,
+     "confiar": 0.2658679187297821,
+     "criticar": 0.17956876754760742,
+     "ignorar": 0.2021608054637909,
+     "leer_sin_responder": 0.7880223989486694
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.987,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0f765eaa63f9fb67791b4b63a20ae555ec360fadf9fbcde3dc118fe5c27e7f99"
+   },
+   "MIN-0419-00383": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.19990511238574982,
+     "confiar": 0.8095207810401917,
+     "criticar": 0.15445645153522491,
+     "ignorar": 0.1955336332321167,
+     "leer_sin_responder": 0.7560029029846191
+    },
+    "usage": {
+     "input_tokens": 476,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.994,
+      "error": null,
+      "usage": {
+       "input_tokens": 476,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "b2696bfaf0d4f8c3b495807fee0a2d7dea9e46e5c3262a294fdcce683f5a5eb3"
+   },
+   "MIN-0419-03183": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3157382607460022,
+     "confiar": 0.11411207169294357,
+     "criticar": 0.15992486476898193,
+     "ignorar": 0.039437033236026764,
+     "leer_sin_responder": 0.9288882613182068
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.99,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "29a1445862d4e0c2b4055a8f4401db434d571a347b27e5fbc810fa3a9814c16f"
+   },
+   "MIN-0419-01331": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11665026098489761,
+     "confiar": 0.9126104116439819,
+     "criticar": 0.08752700686454773,
+     "ignorar": 0.39254534244537354,
+     "leer_sin_responder": 0.5029966831207275
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.026,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d59d6f100425d7c85211cd027145feac5f6cb0aa6ab6dbce6fc5865d3e1cd836"
+   },
+   "MIN-0419-01949": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.5267186760902405,
+     "confiar": 0.9373140931129456,
+     "criticar": 0.3031906485557556,
+     "ignorar": 0.12369711697101593,
+     "leer_sin_responder": 0.787856936454773
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.17,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "54a30e28cfa31be25727a62598933b88c0e0c7440d10ff8176002e0bde1f452c"
+   },
+   "MIN-0419-02041": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05096834897994995,
+     "confiar": 0.06406509131193161,
+     "criticar": 0.18880733847618103,
+     "ignorar": 0.12052765488624573,
+     "leer_sin_responder": 0.8619480729103088
+    },
+    "usage": {
+     "input_tokens": 479,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.949,
+      "error": null,
+      "usage": {
+       "input_tokens": 479,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "eb9ba90563e29252d19b3aca836cef8536e9338d430fcd460759a96001761473"
+   },
+   "MIN-0419-00261": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02064143866300583,
+     "confiar": 0.0037907063961029053,
+     "criticar": 0.0254861731082201,
+     "ignorar": 0.26251527667045593,
+     "leer_sin_responder": 0.39252373576164246
+    },
+    "usage": {
+     "input_tokens": 477,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.805,
+      "error": null,
+      "usage": {
+       "input_tokens": 477,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "6101cfde6c095c5add808427208efe59c0fd74f770e3c19e1ed45cfa4334e04c"
+   },
+   "MIN-0419-00072": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20338386297225952,
+     "confiar": 0.9668064117431641,
+     "criticar": 0.14967283606529236,
+     "ignorar": 0.1909797042608261,
+     "leer_sin_responder": 0.6648937463760376
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.172,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "31efcff3c77adf3c0eae4b530edad569e7156d2cf53c0dc60317221827f2a639"
+   },
+   "MIN-0419-02759": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.25600382685661316,
+     "confiar": 0.9056951403617859,
+     "criticar": 0.20093126595020294,
+     "ignorar": 0.1807965487241745,
+     "leer_sin_responder": 0.5960272550582886
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.579,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "26a5e0afc01a0e856de580b327fe47b14078ddf64f3d233014f032fb45eb72b7"
+   },
+   "MIN-0419-00129": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06724518537521362,
+     "confiar": 0.1582193821668625,
+     "criticar": 0.12460387498140335,
+     "ignorar": 0.19576527178287506,
+     "leer_sin_responder": 0.4570254981517792
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.556,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1811222666c26a7e53106db795611440bbe4795a8bd2b3c313dd1e62916dcbed"
+   },
+   "MIN-0419-01682": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06505610048770905,
+     "confiar": 0.08539949357509613,
+     "criticar": 0.08063795417547226,
+     "ignorar": 0.12774255871772766,
+     "leer_sin_responder": 0.9305499196052551
+    },
+    "usage": {
+     "input_tokens": 478,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.048,
+      "error": null,
+      "usage": {
+       "input_tokens": 478,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d96b5ec4c25e9a5211e6e47c83f5cab15c250f36033d9e173eaf92e0bf5c12e7"
+   },
+   "MIN-0419-02002": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07794265449047089,
+     "confiar": 0.015519516542553902,
+     "criticar": 0.07505711168050766,
+     "ignorar": 0.38062313199043274,
+     "leer_sin_responder": 0.23829181492328644
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.985,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "12a86cdef2116ae42841996dd3903fabd231e2d89bda2bfd68875b051caa28ab"
+   },
+   "MIN-0419-01681": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05592113733291626,
+     "confiar": 0.07074484974145889,
+     "criticar": 0.07015891373157501,
+     "ignorar": 0.2337884157896042,
+     "leer_sin_responder": 0.5584182143211365
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.834,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "593e72825be9e5b71992c5b6dd6da034646cecbed2f9afc7cc202563e687c042"
+   },
+   "MIN-0419-03522": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.016590462997555733,
+     "confiar": 0.01351354829967022,
+     "criticar": 0.07220127433538437,
+     "ignorar": 0.183539018034935,
+     "leer_sin_responder": 0.6099430918693542
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.896,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7e0d9991c0d43e753996c7554763c3f48f3a5b4bc40b4d0731fb21dbea45c218"
+   },
+   "MIN-0419-02786": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.17810970544815063,
+     "confiar": 0.37688782811164856,
+     "criticar": 0.1574442833662033,
+     "ignorar": 0.21156027913093567,
+     "leer_sin_responder": 0.8535229563713074
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.754,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "2506231366902ea306589537b94a8e6fa5e5474855681b9a9546e916391ad270"
+   },
+   "MIN-0419-02375": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09619458764791489,
+     "confiar": 0.2555364668369293,
+     "criticar": 0.12268105149269104,
+     "ignorar": 0.12443650513887405,
+     "leer_sin_responder": 0.8237158060073853
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.994,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0fe545bedee23dacfd05dfc8995da7407b9d698f228e97094d658290964905bf"
+   },
+   "MIN-0419-00427": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21230897307395935,
+     "confiar": 0.8249923586845398,
+     "criticar": 0.21240732073783875,
+     "ignorar": 0.11204222589731216,
+     "leer_sin_responder": 0.8577170968055725
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.912,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0783547305c604f94c1148b92affc716db58b00f87be4ef18e875ecd2e5e7e0f"
+   },
+   "MIN-0419-03735": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.4033982455730438,
+     "confiar": 0.972456157207489,
+     "criticar": 0.39854860305786133,
+     "ignorar": 0.04918515309691429,
+     "leer_sin_responder": 0.9582351446151733
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.98,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "daeb1575e184664d1842f13a0edec4249af80319f833256b3baf473fb63a5063"
+   },
+   "MIN-0419-03660": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23118248581886292,
+     "confiar": 0.939348042011261,
+     "criticar": 0.16785010695457458,
+     "ignorar": 0.15342172980308533,
+     "leer_sin_responder": 0.7025982141494751
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.884,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f1f6cfa9ddb2cb4d9f19ee821c390ea33e8374202c95e16069a5f9664fdce3b5"
+   },
+   "MIN-0419-02478": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10038457065820694,
+     "confiar": 0.011607768014073372,
+     "criticar": 0.12262043356895447,
+     "ignorar": 0.13144180178642273,
+     "leer_sin_responder": 0.8131784200668335
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.898,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1d8687b7cb021eccdb2b47a6e83c6402db75be601c4c387095e9209dc9cd8668"
+   },
+   "MIN-0419-03983": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.260015070438385,
+     "confiar": 0.7719681859016418,
+     "criticar": 0.17856408655643463,
+     "ignorar": 0.2433677762746811,
+     "leer_sin_responder": 0.6426530480384827
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.005,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "76984eb25ee107881075c6b0d68786eb4f35a6ff532f5e9c091c21242567f47e"
+   },
+   "MIN-0419-02435": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3328498899936676,
+     "confiar": 0.65598464012146,
+     "criticar": 0.2781572937965393,
+     "ignorar": 0.260789692401886,
+     "leer_sin_responder": 0.4823467433452606
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.007,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "05d4485f882cb20f7033f6c521a56836800e8ff5a94a34b2e43ec6e06b9fc9b4"
+   },
+   "MIN-0419-01616": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20928093791007996,
+     "confiar": 0.11708438396453857,
+     "criticar": 0.09690403938293457,
+     "ignorar": 0.19209937751293182,
+     "leer_sin_responder": 0.5499081015586853
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.882,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4b5bb43c1e3904707f58bb05092aa684f6e859c194951cc869ec2fda2203335d"
+   },
+   "MIN-0419-01045": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.024643339216709137,
+     "confiar": 0.0638439804315567,
+     "criticar": 0.06462806463241577,
+     "ignorar": 0.16558843851089478,
+     "leer_sin_responder": 0.6342049241065979
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.872,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f3586bb40ac62e79769aa8c1d60980284b27bb3a612067418a53b6babca2361d"
+   },
+   "MIN-0419-03554": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05414261296391487,
+     "confiar": 0.13434019684791565,
+     "criticar": 0.06827928870916367,
+     "ignorar": 0.2035588175058365,
+     "leer_sin_responder": 0.7185918688774109
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.903,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1dc79de89d349701e6503da4bca1813bdac65389c94780eb61fd30c4336d7f18"
+   },
+   "MIN-0419-03007": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.09435078501701355,
+     "confiar": 0.40623602271080017,
+     "criticar": 0.16860781610012054,
+     "ignorar": 0.19198279082775116,
+     "leer_sin_responder": 0.5814778804779053
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.873,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d2ec40e041509a69b1ae0eb7b59141a7691bdb0d30ee087d6b7ff96d63622be3"
+   },
+   "MIN-0419-00428": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.13896413147449493,
+     "confiar": 0.05081305280327797,
+     "criticar": 0.21776340901851654,
+     "ignorar": 0.08556832373142242,
+     "leer_sin_responder": 0.9092839360237122
+    },
+    "usage": {
+     "input_tokens": 476,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.045,
+      "error": null,
+      "usage": {
+       "input_tokens": 476,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "60e79bdff625959a3a56c786acadd6d26f062b74e2b72982774a9dc0140bfa4d"
+   },
+   "MIN-0419-02532": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.051441214978694916,
+     "confiar": 0.004058907739818096,
+     "criticar": 0.027422413229942322,
+     "ignorar": 0.17860934138298035,
+     "leer_sin_responder": 0.4274802803993225
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.873,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9f9f7b94facad7e859f9fd1573d7fcf901fee022917e3606ddf866133d5c77a1"
+   },
+   "MIN-0419-03481": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07554884999990463,
+     "confiar": 0.17360997200012207,
+     "criticar": 0.07038842141628265,
+     "ignorar": 0.20314595103263855,
+     "leer_sin_responder": 0.5703818202018738
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.845,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "46820d18995cdcac5fbf1ceae40dd6243dbe04f6318f47ab54a908145c74fe3a"
+   },
+   "MIN-0419-03006": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11111237853765488,
+     "confiar": 0.049673184752464294,
+     "criticar": 0.1271440088748932,
+     "ignorar": 0.3612588942050934,
+     "leer_sin_responder": 0.6894673705101013
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.099,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "44c36e3b245c5ff1bd83d01387ab787a90dccf6a509fc8acb8980a9228881f1d"
+   },
+   "MIN-0419-00995": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16897651553153992,
+     "confiar": 0.1198802962899208,
+     "criticar": 0.10289182513952255,
+     "ignorar": 0.26715320348739624,
+     "leer_sin_responder": 0.5373716354370117
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.909,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "41d7a87ebf1053127a7c558d8682b78f453d205ef698910aa4737fea3f91e9ad"
+   },
+   "MIN-0419-03696": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1287984699010849,
+     "confiar": 0.8485887050628662,
+     "criticar": 0.10147903859615326,
+     "ignorar": 0.24639688432216644,
+     "leer_sin_responder": 0.525526225566864
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.876,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "48e017fca87175d0fb00cb1983cec5d3bd6a4553d7d4566b4701160d341f0061"
+   },
+   "MIN-0419-01434": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.07881087809801102,
+     "confiar": 0.9530048370361328,
+     "criticar": 0.11767295002937317,
+     "ignorar": 0.1732831597328186,
+     "leer_sin_responder": 0.5967383980751038
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.028,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0f5b9624eeb29d84cf6c03e0f7b6222dd8d435fea96feb0c7f8a0021430232fe"
+   },
+   "MIN-0419-00459": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08699466288089752,
+     "confiar": 0.08980192989110947,
+     "criticar": 0.0705215185880661,
+     "ignorar": 0.46637091040611267,
+     "leer_sin_responder": 0.5180869102478027
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.865,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a4cdb8e0feb5c1325c434ba2e55f90442948ec322b692f59e9995bdfdcc2dfd0"
+   },
+   "MIN-0419-02568": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08851858973503113,
+     "confiar": 0.053896430879831314,
+     "criticar": 0.1114007979631424,
+     "ignorar": 0.20277352631092072,
+     "leer_sin_responder": 0.5134919285774231
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.092,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "069a75076ee1b62b246c47ebd5455dea2c2cda06bec5b0ef0fe1443a437d4011"
+   },
+   "MIN-0419-00441": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02102426066994667,
+     "confiar": 0.007243419531732798,
+     "criticar": 0.019252697005867958,
+     "ignorar": 0.23490136861801147,
+     "leer_sin_responder": 0.41976016759872437
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.804,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "61161b61e238b2ee23e72dae787d0024bcd32a851124b20939a4f3adfd7f684f"
+   },
+   "MIN-0419-03692": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.02955971658229828,
+     "confiar": 0.004797976464033127,
+     "criticar": 0.05771246924996376,
+     "ignorar": 0.2516399621963501,
+     "leer_sin_responder": 0.4608764946460724
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.903,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8325e29fc3432f48cd191ffb5743800899cfa600e486bf63b92388d40e911078"
+   },
+   "MIN-0419-00917": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.29305407404899597,
+     "confiar": 0.21660225093364716,
+     "criticar": 0.2000373899936676,
+     "ignorar": 0.07694084942340851,
+     "leer_sin_responder": 0.9064584970474243
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.767,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "bc1d4a2407290a7aab98e06ccf4b271016b8b64cdd0e5571debf06d412ab827c"
+   },
+   "MIN-0419-07436": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.14251087605953217,
+     "confiar": 0.7802585363388062,
+     "criticar": 0.2212352305650711,
+     "ignorar": 0.2534868121147156,
+     "leer_sin_responder": 0.7563707232475281
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.794,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1537af99c899a2eb5cd06cbfe9ef4a7821fcae199c56432b00fed60f267c1de5"
+   },
+   "MIN-0419-04740": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04057595506310463,
+     "confiar": 0.02532433345913887,
+     "criticar": 0.1472851186990738,
+     "ignorar": 0.11581454426050186,
+     "leer_sin_responder": 0.8853508234024048
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.808,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "ea94a96a4f79e4b8d94f001b3de6935bffd0c18c4e7afbb0736e9266302c9e68"
+   },
+   "MIN-0419-07456": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.044632963836193085,
+     "confiar": 0.009242387488484383,
+     "criticar": 0.0589517205953598,
+     "ignorar": 0.28165996074676514,
+     "leer_sin_responder": 0.41625335812568665
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.688,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "862948f72e319875fd64d3b8124acc73c29d28cbc06a0d5a73704d7d4d2d9a1b"
+   },
+   "MIN-0419-06870": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1614234894514084,
+     "confiar": 0.2923034429550171,
+     "criticar": 0.2354944944381714,
+     "ignorar": 0.06525386869907379,
+     "leer_sin_responder": 0.9362967014312744
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.756,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "83496f81e76b9dea5727e31bc5e5fa5f1e8e1a5d0eb9d9ee4e907c07ef0d42be"
+   },
+   "MIN-0419-06328": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10700832307338715,
+     "confiar": 0.06463273614645004,
+     "criticar": 0.17935790121555328,
+     "ignorar": 0.28016284108161926,
+     "leer_sin_responder": 0.754729151725769
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.029,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "12b694025418ae86a481b40ab8407056cd0a8c6bca6a9486c03180544260d044"
+   },
+   "MIN-0419-07467": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.016066154465079308,
+     "confiar": 0.009053301066160202,
+     "criticar": 0.03437650948762894,
+     "ignorar": 0.1605665385723114,
+     "leer_sin_responder": 0.7027046084403992
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.934,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "28fb0b3465d18d9480552a11f3d56c162b323ba461def7249a1861ca9dfdebbf"
+   },
+   "MIN-0419-04975": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.33781254291534424,
+     "confiar": 0.8047152757644653,
+     "criticar": 0.24397112429141998,
+     "ignorar": 0.22030910849571228,
+     "leer_sin_responder": 0.6489898562431335
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.915,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c35332f6aebcafa4384748fab0574f7828d1f67a7cb5769b6d1f3698a410f222"
+   },
+   "MIN-0419-04379": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2854621112346649,
+     "confiar": 0.6293112635612488,
+     "criticar": 0.2201685905456543,
+     "ignorar": 0.28564441204071045,
+     "leer_sin_responder": 0.6519980430603027
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.121,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "2ca2975967dc0437f26cbbe2e50c1af0514f80a86bb298e7989a9756e9be84d1"
+   },
+   "MIN-0419-04306": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2534497380256653,
+     "confiar": 0.9286949634552002,
+     "criticar": 0.1759507805109024,
+     "ignorar": 0.22738555073738098,
+     "leer_sin_responder": 0.7759777307510376
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.062,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5ccd76f291c2a992a511818f859086651e97620847ee4a04d7262870d6862f84"
+   },
+   "MIN-0419-07984": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.15174457430839539,
+     "confiar": 0.18928009271621704,
+     "criticar": 0.13927669823169708,
+     "ignorar": 0.25875625014305115,
+     "leer_sin_responder": 0.5923638343811035
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.861,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "54f607762f9eca710004e54adec333b15f8b2383dbb495a58eb6a9953e9cdba9"
+   },
+   "MIN-0419-07566": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05982539430260658,
+     "confiar": 0.17734423279762268,
+     "criticar": 0.06929952651262283,
+     "ignorar": 0.26926735043525696,
+     "leer_sin_responder": 0.5502564311027527
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.839,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "79e588ec41bf4401080886d8de9f688afb76179d50fbe0a292b757fbf60027a9"
+   },
+   "MIN-0419-04627": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.059449225664138794,
+     "confiar": 0.027802400290966034,
+     "criticar": 0.08134722709655762,
+     "ignorar": 0.4123746156692505,
+     "leer_sin_responder": 0.6142227053642273
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.047,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f138d75bf127673d82fb5b0de66ff07df960b730ebbe1ceddb5a50046a1e0d12"
+   },
+   "MIN-0419-07876": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04521596059203148,
+     "confiar": 0.01931486837565899,
+     "criticar": 0.06123320758342743,
+     "ignorar": 0.12759432196617126,
+     "leer_sin_responder": 0.9291813373565674
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.94,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8f2f9150ef90096303de450d55b61e2771ad57cb97cd661d2539b311b96cc7aa"
+   },
+   "MIN-0419-07374": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2026180922985077,
+     "confiar": 0.09805215895175934,
+     "criticar": 0.16668447852134705,
+     "ignorar": 0.15116779506206512,
+     "leer_sin_responder": 0.8487811088562012
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.904,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a1d7359fb17b7c5b2aead60c87d171875860ae30ada4fadfb11fcb3d2262ddcb"
+   },
+   "MIN-0419-07969": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.0381244495511055,
+     "confiar": 0.01047176867723465,
+     "criticar": 0.034495241940021515,
+     "ignorar": 0.15084917843341827,
+     "leer_sin_responder": 0.5994706749916077
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.99,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "174eaaa8fbaca5d54e3f636d20cf3f9500c5c722e7672343909d4803c0904412"
+   },
+   "MIN-0419-06076": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10260985046625137,
+     "confiar": 0.03312850371003151,
+     "criticar": 0.11978183686733246,
+     "ignorar": 0.2793862819671631,
+     "leer_sin_responder": 0.6360158324241638
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.107,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f48446937167dff2f55070c691a809e57116129dfa49b5c167bd14ea027cb015"
+   },
+   "MIN-0419-06876": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.22318121790885925,
+     "confiar": 0.16651564836502075,
+     "criticar": 0.15173950791358948,
+     "ignorar": 0.41067734360694885,
+     "leer_sin_responder": 0.4837825298309326
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.877,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5da422ac2d54c0c45d6b24e2f6ca4e7f5871723e94960be3cefb3f6f295b034d"
+   },
+   "MIN-0419-04857": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.019602159038186073,
+     "confiar": 0.003799568861722946,
+     "criticar": 0.06249246001243591,
+     "ignorar": 0.24620726704597473,
+     "leer_sin_responder": 0.43534910678863525
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.932,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c7ff421bb5d63c16f777cf2d96873ee5f138d93e4c3e91557dfa6f893af9b1e2"
+   },
+   "MIN-0419-06286": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21260865032672882,
+     "confiar": 0.12051471322774887,
+     "criticar": 0.17780514061450958,
+     "ignorar": 0.17730742692947388,
+     "leer_sin_responder": 0.7296414971351624
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.897,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "b1a36880a10fee3a0575f9864efdfde6d56337753f87140077494aaadab6f31e"
+   },
+   "MIN-0419-06881": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04165235161781311,
+     "confiar": 0.07741028070449829,
+     "criticar": 0.0708145722746849,
+     "ignorar": 0.1746298223733902,
+     "leer_sin_responder": 0.6199306845664978
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.923,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "daa0d1f545171d775b8937869385f2018e94c35f4f6ad4327d01eff88e4c50c4"
+   },
+   "MIN-0419-07539": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.05621762201189995,
+     "confiar": 0.01847550831735134,
+     "criticar": 0.10666859894990921,
+     "ignorar": 0.27718743681907654,
+     "leer_sin_responder": 0.4670504629611969
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.425,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7f8768757fd1431adb467876084eaafb4c4e6224f438cfefec6d93dd4bcacab9"
+   },
+   "MIN-0419-04676": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.042866699397563934,
+     "confiar": 0.05100388452410698,
+     "criticar": 0.09246715158224106,
+     "ignorar": 0.03561621531844139,
+     "leer_sin_responder": 0.9524896740913391
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.071,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9110bffd4707b19956557b597f860c165709903747d971456daed32e16d112e8"
+   },
+   "MIN-0419-04770": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.04200485348701477,
+     "confiar": 0.1015314981341362,
+     "criticar": 0.1409817934036255,
+     "ignorar": 0.18634386360645294,
+     "leer_sin_responder": 0.8207588195800781
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.965,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "66239ada9b9ce568721dd32d0904ce088e922b91a5736fa829c6a15d0dcfa6a8"
+   },
+   "MIN-0419-04383": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.32062390446662903,
+     "confiar": 0.9148235321044922,
+     "criticar": 0.2694033086299896,
+     "ignorar": 0.19951702654361725,
+     "leer_sin_responder": 0.750184953212738
+    },
+    "usage": {
+     "input_tokens": 489,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.137,
+      "error": null,
+      "usage": {
+       "input_tokens": 489,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c90aeeae115d3401e365fb126d0093df25507ff436718a9b72c9f5dea95d0c9f"
+   },
+   "MIN-0419-07100": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.060071658343076706,
+     "confiar": 0.0018689630087465048,
+     "criticar": 0.03676551580429077,
+     "ignorar": 0.19274798035621643,
+     "leer_sin_responder": 0.422616571187973
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.182,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "de1055c9770a3d07cd251e45e88692012dda06f2d5d6c6032404941c4cb9288c"
+   },
+   "MIN-0419-04033": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.057773154228925705,
+     "confiar": 0.08164894580841064,
+     "criticar": 0.09126565605401993,
+     "ignorar": 0.1453641653060913,
+     "leer_sin_responder": 0.8446067571640015
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.144,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a8876d336fcacb12d5722eb51a70bfec59bb3e891e030d6bcd4dff4f5feff4fc"
+   },
+   "MIN-0419-05637": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23417559266090393,
+     "confiar": 0.8532171845436096,
+     "criticar": 0.27276644110679626,
+     "ignorar": 0.0792670026421547,
+     "leer_sin_responder": 0.880899965763092
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.377,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e380aecbb40547be2a3260843c80929d8154804d7d6b61a114daa8746db0adbb"
+   },
+   "MIN-0419-05598": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2151716947555542,
+     "confiar": 0.014031351543962955,
+     "criticar": 0.4088039994239807,
+     "ignorar": 0.14780911803245544,
+     "leer_sin_responder": 0.7924719452857971
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.366,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4447cf6ec962f28f9cee8d02290c0679660d345ad2fc5f657b3d043ef8df6dc4"
+   },
+   "MIN-0419-06701": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16662845015525818,
+     "confiar": 0.936042070388794,
+     "criticar": 0.2407468855381012,
+     "ignorar": 0.09216994792222977,
+     "leer_sin_responder": 0.9565051794052124
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.04,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "db58f995f4311eda3266e83fbba8ec7edd61055d193976b4a9abafb5f476a7a0"
+   },
+   "MIN-0419-05857": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.13489151000976562,
+     "confiar": 0.9528397917747498,
+     "criticar": 0.0917784795165062,
+     "ignorar": 0.14393621683120728,
+     "leer_sin_responder": 0.7737455368041992
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.025,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1635f3a477b98074921407080acfc197c9364f541c338688bd2f710a640d55ec"
+   },
+   "MIN-0419-05826": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1787695288658142,
+     "confiar": 0.19827450811862946,
+     "criticar": 0.16489189863204956,
+     "ignorar": 0.14186839759349823,
+     "leer_sin_responder": 0.856703519821167
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.057,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f9ae64d367ead7e8a0bd8cfdacb154b14906229d4b796ed3e5abeb296527f2dd"
+   },
+   "MIN-0419-06099": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11274593323469162,
+     "confiar": 0.09701572358608246,
+     "criticar": 0.11590372771024704,
+     "ignorar": 0.2772972881793976,
+     "leer_sin_responder": 0.5428772568702698
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.167,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c6ebf1c039429699e4d213287103fe230113514b440290f20b93b48091ea8d1e"
+   },
+   "MIN-0419-05902": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1625504195690155,
+     "confiar": 0.07131683081388474,
+     "criticar": 0.16305142641067505,
+     "ignorar": 0.11276638507843018,
+     "leer_sin_responder": 0.8540264368057251
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.986,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "37e18d1e4bd77f0fcfd3a34566401720e3d354764c5f96b8486826429479cb12"
+   },
+   "MIN-0419-07162": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.027686601504683495,
+     "confiar": 0.03507980704307556,
+     "criticar": 0.03158138319849968,
+     "ignorar": 0.2867479920387268,
+     "leer_sin_responder": 0.5276069641113281
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.981,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "5c157e018ad4518775688a85232b0b8ae561ebf1995939edded032c871118f00"
+   },
+   "MIN-0419-05293": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06712222099304199,
+     "confiar": 0.014801573008298874,
+     "criticar": 0.08122878521680832,
+     "ignorar": 0.28111758828163147,
+     "leer_sin_responder": 0.5255569219589233
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.09,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "90ee872e937ba345abefe78721ebc9fb9fc3429dea61d6b24cf5636fd3da797b"
+   },
+   "MIN-0419-04265": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.06491867452859879,
+     "confiar": 0.057390809059143066,
+     "criticar": 0.08986883610486984,
+     "ignorar": 0.11281196773052216,
+     "leer_sin_responder": 0.9200596809387207
+    },
+    "usage": {
+     "input_tokens": 483,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.308,
+      "error": null,
+      "usage": {
+       "input_tokens": 483,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e809704446dee9da0d8234ec662ec83ff2a2f5eb945172b2f0fc86879658e5fc"
+   },
+   "MIN-0419-07106": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.08942097425460815,
+     "confiar": 0.01395993772894144,
+     "criticar": 0.08329785615205765,
+     "ignorar": 0.16283948719501495,
+     "leer_sin_responder": 0.6052678227424622
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.87,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e4cc7d4bd003ad5bb81d6a72383e835c626d043b820e9dc270ea2450321c4a97"
+   },
+   "MIN-0419-07059": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.16943508386611938,
+     "confiar": 0.16447490453720093,
+     "criticar": 0.19580799341201782,
+     "ignorar": 0.10771562159061432,
+     "leer_sin_responder": 0.8983437418937683
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.029,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "e579a279bc89a9403c611e308db845e9b5ad4e8dd7e92f3825cab2f49eff6e72"
+   },
+   "MIN-0419-06305": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.18614989519119263,
+     "confiar": 0.05767475441098213,
+     "criticar": 0.1600935459136963,
+     "ignorar": 0.14559227228164673,
+     "leer_sin_responder": 0.7536361813545227
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.016,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "9943e6dec74d0430f8c37bb2cfb6e5d72462f37cadde4cac62e6d42c45804609"
+   },
+   "MIN-0419-07687": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1103491559624672,
+     "confiar": 0.9037356376647949,
+     "criticar": 0.129427969455719,
+     "ignorar": 0.2708367705345154,
+     "leer_sin_responder": 0.666421115398407
+    },
+    "usage": {
+     "input_tokens": 480,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.196,
+      "error": null,
+      "usage": {
+       "input_tokens": 480,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "a403fee33525172a1b84703679fa39b52ba0ad6893aa2244fb3da0b4487d2798"
+   },
+   "MIN-0419-09465": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20967693626880646,
+     "confiar": 0.12200075387954712,
+     "criticar": 0.1694660633802414,
+     "ignorar": 0.22413671016693115,
+     "leer_sin_responder": 0.4925768971443176
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.241,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "80d53c9698b8ae23d8beddeb3b99454cf6842d91133862b42e7cc808a5f439d7"
+   },
+   "MIN-0419-08942": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.483211874961853,
+     "confiar": 0.8132372498512268,
+     "criticar": 0.30592772364616394,
+     "ignorar": 0.27223706245422363,
+     "leer_sin_responder": 0.5450913310050964
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.169,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7c3afbdb570e9fe3c0e0c90d2a32beeec23ad0567b89acbafa8e116e327c4b6e"
+   },
+   "MIN-0419-09815": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1789701133966446,
+     "confiar": 0.03529680147767067,
+     "criticar": 0.2160615175962448,
+     "ignorar": 0.39161020517349243,
+     "leer_sin_responder": 0.34314608573913574
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.119,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d25a8a09c37408258b9a6023349ef2adb6080daddaac215940f65cacb51836bb"
+   },
+   "MIN-0419-09042": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1454782485961914,
+     "confiar": 0.016508564352989197,
+     "criticar": 0.09359309822320938,
+     "ignorar": 0.1854056864976883,
+     "leer_sin_responder": 0.6153571605682373
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.138,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1a94ad7f355bcd3411390ddc323aebdc0a5246c59975375c653ad5cf59464840"
+   },
+   "MIN-0419-08194": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1366848349571228,
+     "confiar": 0.036733124405145645,
+     "criticar": 0.15328943729400635,
+     "ignorar": 0.1773010790348053,
+     "leer_sin_responder": 0.8826401829719543
+    },
+    "usage": {
+     "input_tokens": 481,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.235,
+      "error": null,
+      "usage": {
+       "input_tokens": 481,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "7ebda5ceffad20c19144f1df51898cf0bd8bb5056717ccdcfedf3ee4bd0a7f4e"
+   },
+   "MIN-0419-08626": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.20228801667690277,
+     "confiar": 0.35937556624412537,
+     "criticar": 0.23374736309051514,
+     "ignorar": 0.18508397042751312,
+     "leer_sin_responder": 0.6516785621643066
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.006,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8cfc48582d7774fc5a3d0d943a8c8e6f3c0a386b41c34c37519806ec664a6af5"
+   },
+   "MIN-0419-09446": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.24844469130039215,
+     "confiar": 0.05150793865323067,
+     "criticar": 0.3162722885608673,
+     "ignorar": 0.05710045248270035,
+     "leer_sin_responder": 0.9200263619422913
+    },
+    "usage": {
+     "input_tokens": 488,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.064,
+      "error": null,
+      "usage": {
+       "input_tokens": 488,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "d1fa2acd090e45a2a18c742dcfdbd7c72eeece435178463b232abf88cb29f4d1"
+   },
+   "MIN-0419-09209": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.47095245122909546,
+     "confiar": 0.8304829001426697,
+     "criticar": 0.30042269825935364,
+     "ignorar": 0.1994381546974182,
+     "leer_sin_responder": 0.5258964896202087
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.954,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c9f332325fdcb77961b635ac78bc50fbcdfaa1566885f8a7f7e584af6ca6423e"
+   },
+   "MIN-0419-09459": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.11852212995290756,
+     "confiar": 0.20048245787620544,
+     "criticar": 0.14077690243721008,
+     "ignorar": 0.26526302099227905,
+     "leer_sin_responder": 0.4102861285209656
+    },
+    "usage": {
+     "input_tokens": 482,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.041,
+      "error": null,
+      "usage": {
+       "input_tokens": 482,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "c4e87d364ab294f73a8e7866b03e66a35efe724566b297891fcb440b0dbf8082"
+   },
+   "MIN-0419-08899": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1093892902135849,
+     "confiar": 0.016831060871481895,
+     "criticar": 0.31497761607170105,
+     "ignorar": 0.05797462537884712,
+     "leer_sin_responder": 0.8756678104400635
+    },
+    "usage": {
+     "input_tokens": 484,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.132,
+      "error": null,
+      "usage": {
+       "input_tokens": 484,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "0b159f158267683d950a52aaabcb2246fe207efda35157673e490cad0091fc49"
+   },
+   "MIN-0419-09837": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.3874092996120453,
+     "confiar": 0.3265448808670044,
+     "criticar": 0.2849542796611786,
+     "ignorar": 0.13477301597595215,
+     "leer_sin_responder": 0.7038624286651611
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.801,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "f50aca81b0db4142cfdf9d8337a5bc761831313f9ed306ca0160209ace458ce6"
+   },
+   "MIN-0419-09326": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.10934395343065262,
+     "confiar": 0.040164001286029816,
+     "criticar": 0.16984426975250244,
+     "ignorar": 0.08028754591941833,
+     "leer_sin_responder": 0.8879410028457642
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.805,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "75be139ad14a6749b950ad9f12f74f101f0facdb2407fc76e0047a131b6d9b0b"
+   },
+   "MIN-0419-09090": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.41686350107192993,
+     "confiar": 0.6294901967048645,
+     "criticar": 0.325424462556839,
+     "ignorar": 0.11046473681926727,
+     "leer_sin_responder": 0.8452122211456299
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.928,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "bb6aba239e2209ac162fd85c3c58d0735cb723511958b37f5159ef5d048ab854"
+   },
+   "MIN-0419-09303": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.0893419161438942,
+     "confiar": 0.008896639570593834,
+     "criticar": 0.12469872087240219,
+     "ignorar": 0.19589781761169434,
+     "leer_sin_responder": 0.4522448182106018
+    },
+    "usage": {
+     "input_tokens": 487,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.251,
+      "error": null,
+      "usage": {
+       "input_tokens": 487,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "3b11626cd8875c6dc6ad11dc67aef240a78765111e2e6dee98d663abbe9c6b2d"
+   },
+   "MIN-0419-09752": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.2334355115890503,
+     "confiar": 0.1819676160812378,
+     "criticar": 0.2128836065530777,
+     "ignorar": 0.17202788591384888,
+     "leer_sin_responder": 0.6243646740913391
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.823,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1767a5df98107ccd7f0bfa3fd9940e891becb23ec06c9bb06f2f20c428d6870f"
+   },
+   "MIN-0419-09358": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.1769854724407196,
+     "confiar": 0.06918757408857346,
+     "criticar": 0.1489737331867218,
+     "ignorar": 0.22512435913085938,
+     "leer_sin_responder": 0.6765462756156921
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.213,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "98367ba40c4f27b6b4a825d84b5832971e8e9a64d6a5827c258da977ab17f5d6"
+   },
+   "MIN-0419-08356": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.21288640797138214,
+     "confiar": 0.09315416216850281,
+     "criticar": 0.20892317593097687,
+     "ignorar": 0.17864900827407837,
+     "leer_sin_responder": 0.7666186690330505
+    },
+    "usage": {
+     "input_tokens": 490,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.952,
+      "error": null,
+      "usage": {
+       "input_tokens": 490,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "faf20e9a9613c46d3ffe8a85c4fc90e90551a48028143f24610cf9af3c2bde70"
+   },
+   "MIN-0419-08883": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.23094059526920319,
+     "confiar": 0.14860069751739502,
+     "criticar": 0.24070094525814056,
+     "ignorar": 0.12752509117126465,
+     "leer_sin_responder": 0.8131086826324463
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 1.053,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "4fb817c1c7e71a0f33453892c04f8c15f26b7f7db443e21aac7a3e4d0d8cfc53"
+   },
+   "MIN-0419-09290": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.6408196091651917,
+     "confiar": 0.9787378907203674,
+     "criticar": 0.231887087225914,
+     "ignorar": 0.07489446550607681,
+     "leer_sin_responder": 0.9266030788421631
+    },
+    "usage": {
+     "input_tokens": 485,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.982,
+      "error": null,
+      "usage": {
+       "input_tokens": 485,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "8a4543751e7d0c08551178b3154859c3522bca0392cd46e4cdae2e6508a1ac3d"
+   },
+   "MIN-0419-09317": {
+    "ok": true,
+    "propensiones": {
+     "compartir": 0.18513187766075134,
+     "confiar": 0.029845038428902626,
+     "criticar": 0.14067035913467407,
+     "ignorar": 0.21212002635002136,
+     "leer_sin_responder": 0.6418444514274597
+    },
+    "usage": {
+     "input_tokens": 486,
+     "output_tokens": 0
+    },
+    "intentos": [
+     {
+      "intento": 1,
+      "status": 200,
+      "segundos": 0.881,
+      "error": null,
+      "usage": {
+       "input_tokens": 486,
+       "output_tokens": 0
+      }
+     }
+    ],
+    "sha256_cuerpo": "1f9b21b596fbc7762f915cbb201740550454e3af8b0feeebc8ea8ed81b5c112e"
+   }
+  }
+ }
+}

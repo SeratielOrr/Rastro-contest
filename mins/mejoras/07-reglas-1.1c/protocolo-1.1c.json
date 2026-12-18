@@ -1,0 +1,99 @@
+{
+ "protocolo": "P1-1.1c",
+ "fijado": "2026-12-13T23:50:28.282Z",
+ "encargo": "task_01fefdfb1910 (P1). the coordinator, [internal message]: «Yes, as a proposal only: fix 1.1c = 1.1b + mezcla_miedo 0.5, register it before any call, and gate it in both samples (SubQ 2 and SubQ 3 only; Snap has no cap now). Do not adopt it or touch contest; 1.1b stays the contest rules.»",
+ "base": "reglas 1.1b (mins/mejoras/05-reglas-1.1b, puerta pasada en las dos muestras). Hereda de mins/protocolo.json y de protocolo-1.1b.json todo lo que no cambia.",
+ "reglas": {
+  "archivo": "mins/mejoras/07-reglas-1.1c/reglas-1.1c.json",
+  "cambio": "trabajo.seguridad.mezcla_miedo 0.6 → 0.5 (P1-6)",
+  "igual": "todo lo demás de reglas-1.1b.json, incluidos la zona exacta y la escolaridad por edad; parches de mins/mejoras/05-reglas-1.1b/aplicar.mjs en el laboratorio"
+ },
+ "consecuencias_esperadas": "Cambian los hábitos por miedo de los Mins (línea SEGURIDAD) y por lo tanto las fichas; genotipo, hogares, ingreso, oficio y zona = 1.1b (se comprueba por sha256).",
+ "puerta": "La misma de reglas_10, sin bajar umbrales ni quitar pruebas: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, y CA ≥ índice + 0.05 con IC > 0, en la muestra original y en la réplica, con GH-P34 (b = 2).",
+ "puerta_detalle": "Igual que protocolo-1.1b.json: N1 12 de 12, N4 ≥ 1.7902, N5 100 %, N6 0, M4c ≥ umbral con K = 1 y |A| ≥ 60, CA ≥ índice + 0.05 con IC95 de (CA − índice) > 0, original y réplica, GH-P34 b = 2, MINS_JOV = 0.",
+ "medida_propia": "Correlación media φ entre los seis hábitos de mins/mejoras/06-miedos/run.mjs en los 10,000 de 1.1c frente a la ENVIPE 2026 (0.326); se informa, no es umbral de la puerta.",
+ "cuentas": {
+  "snap": [
+   {
+    "etiqueta": "SubQ 2",
+    "simultaneas": 10
+   },
+   {
+    "etiqueta": "SubQ 3",
+    "simultaneas": 10
+   }
+  ],
+  "prohibida": "SubQ"
+ },
+ "tope": "Sin tope (the coordinator: «Snap has no cap now»); se registran llamadas, tokens y costo.",
+ "llamadas_estimadas": "hasta ~3,000 a Snap; las fichas sin cambio en SEGURIDAD salen de la caché",
+ "sin_ajuste": "No se ajusta nada mirando la puerta. Si no pasa, se informa tal cual; 1.1b sigue siendo la propuesta del concurso.",
+ "resultado": {
+  "fecha": "2026-12-13T23:55:42.064Z",
+  "fijado_en_commit": "1bd2ff68 (17:50 CST, antes de la primera llamada a las 17:51)",
+  "pasa": true,
+  "original": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.969,
+   "N6": 0,
+   "M4c": 0.774,
+   "umbral": 0.705,
+   "K": 1,
+   "A": 76,
+   "CA": 0.775,
+   "indice": 0.633,
+   "CA_menos_indice_ic95": [
+    0.096,
+    0.191
+   ],
+   "pasa": true
+  },
+  "replica": {
+   "N1_S": "12 de 12",
+   "F1": false,
+   "N4": 1.888,
+   "N6": 0,
+   "M4c": 0.66,
+   "umbral": 0.614,
+   "K": 1,
+   "A": 73,
+   "CA": 0.797,
+   "indice": 0.604,
+   "CA_menos_indice_ic95": [
+    0.124,
+    0.27
+   ],
+   "pasa": true
+  },
+  "N5": "43 de 43 archivos de mins/corridas-1.1c iguales entre el laboratorio con red y una reconstrucción sin red (laboratorio.ps1 -Lab lab-11c-n5); sha256 en resultados/sha256-corridas-1.1c.txt",
+  "igual_a_11b": "genotipos, fenotipos, hogares, grupos, conexiones, zona, sensibilidad y trabajo-resumen con el mismo sha256 que 1.1b; cambia solo trabajo.jsonl (hábitos por miedo)",
+  "medir_11": "8 de 10, las mismas dos que en 1.1b (igual a 1.0, por diseño; TV 1_bajo 18-29 a 8.1)",
+  "medida_propia": {
+   "envipe_phi": 0.326,
+   "1.1b": {
+    "phi": 0.424,
+    "mae": 0.117
+   },
+   "1.1c": {
+    "phi": 0.298,
+    "mae": 0.065
+   },
+   "prevalencia_max_cambio_pts": 0.6
+  },
+  "llamadas": {
+   "snap": 700,
+   "ok": 700,
+   "malas": 0,
+   "por_cuenta": {
+    "SubQ 2": 352,
+    "SubQ 3": 348
+   },
+   "modelo": "subq-snap-1.3",
+   "tokens_entrada": 673204,
+   "costo_usd": 0.027,
+   "savant": 0
+  },
+  "estado": "propuesta; 1.1b sigue siendo la propuesta del concurso"
+ }
+}

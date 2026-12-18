@@ -1,0 +1,2357 @@
+{
+ "formato": "calibracion-zona-1",
+ "id": "mx-inegi-zona-1.1",
+ "pais": "México",
+ "es_ejemplo": true,
+ "nota": "Capa 1.1: zona (estrato socioeconómico de la manzana o UPM del INEGI) por hogar, servicios y oportunidades de la zona, seguridad y confianza por zona, resolución de delitos por zona y canales por lugar × zona × edad. ENIGH 2024, ENVIPE 2026, ENDUTIH 2024. Script de datos: datos/mexico/scripts/zonas_canales.py.",
+ "zonas": [
+  "1_bajo",
+  "2_medio_bajo",
+  "3_medio_alto",
+  "4_alto"
+ ],
+ "nombres_zona": {
+  "1_bajo": "bajo (marginada)",
+  "2_medio_bajo": "medio bajo",
+  "3_medio_alto": "medio alto",
+  "4_alto": "alto"
+ },
+ "zona_por_decil": {
+  "cdmx": {
+   "1": {
+    "1_bajo": 0.0155,
+    "2_medio_bajo": 0.45299999999999996,
+    "3_medio_alto": 0.46090000000000003,
+    "4_alto": 0.0706
+   },
+   "2": {
+    "1_bajo": 0.0341,
+    "2_medio_bajo": 0.38170000000000004,
+    "3_medio_alto": 0.442,
+    "4_alto": 0.1422
+   },
+   "3": {
+    "1_bajo": 0.0187,
+    "2_medio_bajo": 0.3594,
+    "3_medio_alto": 0.4777,
+    "4_alto": 0.1441
+   },
+   "4": {
+    "1_bajo": 0.009300000000000001,
+    "2_medio_bajo": 0.2779,
+    "3_medio_alto": 0.4562,
+    "4_alto": 0.2566
+   },
+   "5": {
+    "1_bajo": 0.0037,
+    "2_medio_bajo": 0.2206,
+    "3_medio_alto": 0.4361,
+    "4_alto": 0.3396
+   },
+   "6": {
+    "1_bajo": 0.011399999999999999,
+    "2_medio_bajo": 0.2011,
+    "3_medio_alto": 0.44409999999999994,
+    "4_alto": 0.3433
+   },
+   "7": {
+    "1_bajo": 0.0072,
+    "2_medio_bajo": 0.2133,
+    "3_medio_alto": 0.40979999999999994,
+    "4_alto": 0.3696
+   },
+   "8": {
+    "1_bajo": 0.0007000000000000001,
+    "2_medio_bajo": 0.128,
+    "3_medio_alto": 0.366,
+    "4_alto": 0.5054
+   },
+   "9": {
+    "1_bajo": 0.0004,
+    "2_medio_bajo": 0.09570000000000001,
+    "3_medio_alto": 0.3603,
+    "4_alto": 0.5436
+   },
+   "10": {
+    "1_bajo": 0,
+    "2_medio_bajo": 0.0463,
+    "3_medio_alto": 0.1157,
+    "4_alto": 0.838
+   }
+  },
+  "ciudad_grande": {
+   "1": {
+    "1_bajo": 0.0748,
+    "2_medio_bajo": 0.5376,
+    "3_medio_alto": 0.3166,
+    "4_alto": 0.0711
+   },
+   "2": {
+    "1_bajo": 0.0582,
+    "2_medio_bajo": 0.5071,
+    "3_medio_alto": 0.335,
+    "4_alto": 0.09970000000000001
+   },
+   "3": {
+    "1_bajo": 0.049,
+    "2_medio_bajo": 0.486,
+    "3_medio_alto": 0.34850000000000003,
+    "4_alto": 0.1165
+   },
+   "4": {
+    "1_bajo": 0.0378,
+    "2_medio_bajo": 0.4482,
+    "3_medio_alto": 0.37450000000000006,
+    "4_alto": 0.13949999999999999
+   },
+   "5": {
+    "1_bajo": 0.0342,
+    "2_medio_bajo": 0.4146,
+    "3_medio_alto": 0.3907,
+    "4_alto": 0.1604
+   },
+   "6": {
+    "1_bajo": 0.034,
+    "2_medio_bajo": 0.40270000000000006,
+    "3_medio_alto": 0.37079999999999996,
+    "4_alto": 0.1925
+   },
+   "7": {
+    "1_bajo": 0.023399999999999997,
+    "2_medio_bajo": 0.36450000000000005,
+    "3_medio_alto": 0.3861,
+    "4_alto": 0.2261
+   },
+   "8": {
+    "1_bajo": 0.018000000000000002,
+    "2_medio_bajo": 0.3209,
+    "3_medio_alto": 0.36219999999999997,
+    "4_alto": 0.2988
+   },
+   "9": {
+    "1_bajo": 0.0139,
+    "2_medio_bajo": 0.2631,
+    "3_medio_alto": 0.3442,
+    "4_alto": 0.3788
+   },
+   "10": {
+    "1_bajo": 0.0091,
+    "2_medio_bajo": 0.1532,
+    "3_medio_alto": 0.2597,
+    "4_alto": 0.578
+   }
+  },
+  "ciudad_chica": {
+   "1": {
+    "1_bajo": 0.29460000000000003,
+    "2_medio_bajo": 0.5971,
+    "3_medio_alto": 0.0986,
+    "4_alto": 0.0098
+   },
+   "2": {
+    "1_bajo": 0.2134,
+    "2_medio_bajo": 0.6388,
+    "3_medio_alto": 0.138,
+    "4_alto": 0.0098
+   },
+   "3": {
+    "1_bajo": 0.19440000000000002,
+    "2_medio_bajo": 0.6301,
+    "3_medio_alto": 0.1668,
+    "4_alto": 0.0088
+   },
+   "4": {
+    "1_bajo": 0.1613,
+    "2_medio_bajo": 0.6664,
+    "3_medio_alto": 0.1518,
+    "4_alto": 0.0206
+   },
+   "5": {
+    "1_bajo": 0.1377,
+    "2_medio_bajo": 0.6345000000000001,
+    "3_medio_alto": 0.21280000000000002,
+    "4_alto": 0.015
+   },
+   "6": {
+    "1_bajo": 0.1301,
+    "2_medio_bajo": 0.6293,
+    "3_medio_alto": 0.21710000000000002,
+    "4_alto": 0.0235
+   },
+   "7": {
+    "1_bajo": 0.1072,
+    "2_medio_bajo": 0.6168,
+    "3_medio_alto": 0.2296,
+    "4_alto": 0.04650000000000001
+   },
+   "8": {
+    "1_bajo": 0.0956,
+    "2_medio_bajo": 0.6034,
+    "3_medio_alto": 0.25239999999999996,
+    "4_alto": 0.048600000000000004
+   },
+   "9": {
+    "1_bajo": 0.0824,
+    "2_medio_bajo": 0.5364,
+    "3_medio_alto": 0.2874,
+    "4_alto": 0.09380000000000001
+   },
+   "10": {
+    "1_bajo": 0.0496,
+    "2_medio_bajo": 0.4675,
+    "3_medio_alto": 0.3107,
+    "4_alto": 0.1722
+   }
+  },
+  "rural": {
+   "1": {
+    "1_bajo": 0.6943,
+    "2_medio_bajo": 0.3017,
+    "3_medio_alto": 0.0039000000000000003,
+    "4_alto": 0
+   },
+   "2": {
+    "1_bajo": 0.6306,
+    "2_medio_bajo": 0.36460000000000004,
+    "3_medio_alto": 0.004699999999999999,
+    "4_alto": 0
+   },
+   "3": {
+    "1_bajo": 0.5889,
+    "2_medio_bajo": 0.4045,
+    "3_medio_alto": 0.0066,
+    "4_alto": 0
+   },
+   "4": {
+    "1_bajo": 0.5596,
+    "2_medio_bajo": 0.4322,
+    "3_medio_alto": 0.0074,
+    "4_alto": 0.0009
+   },
+   "5": {
+    "1_bajo": 0.4926,
+    "2_medio_bajo": 0.4982,
+    "3_medio_alto": 0.0076,
+    "4_alto": 0.0016
+   },
+   "6": {
+    "1_bajo": 0.4325,
+    "2_medio_bajo": 0.5506,
+    "3_medio_alto": 0.014499999999999999,
+    "4_alto": 0.0023
+   },
+   "7": {
+    "1_bajo": 0.39770000000000005,
+    "2_medio_bajo": 0.5727,
+    "3_medio_alto": 0.0274,
+    "4_alto": 0.0022
+   },
+   "8": {
+    "1_bajo": 0.345,
+    "2_medio_bajo": 0.6343,
+    "3_medio_alto": 0.017,
+    "4_alto": 0.0037
+   },
+   "9": {
+    "1_bajo": 0.33299999999999996,
+    "2_medio_bajo": 0.633,
+    "3_medio_alto": 0.0297,
+    "4_alto": 0.0044
+   },
+   "10": {
+    "1_bajo": 0.2595,
+    "2_medio_bajo": 0.627,
+    "3_medio_alto": 0.0669,
+    "4_alto": 0.0466
+   }
+  },
+  "nacional": {
+   "1": {
+    "1_bajo": 0.4328,
+    "2_medio_bajo": 0.4592,
+    "3_medio_alto": 0.091,
+    "4_alto": 0.017
+   },
+   "2": {
+    "1_bajo": 0.289,
+    "2_medio_bajo": 0.5313,
+    "3_medio_alto": 0.1552,
+    "4_alto": 0.0245
+   },
+   "3": {
+    "1_bajo": 0.2144,
+    "2_medio_bajo": 0.5386,
+    "3_medio_alto": 0.20370000000000002,
+    "4_alto": 0.0433
+   },
+   "4": {
+    "1_bajo": 0.1649,
+    "2_medio_bajo": 0.5671,
+    "3_medio_alto": 0.2089,
+    "4_alto": 0.0591
+   },
+   "5": {
+    "1_bajo": 0.12619999999999998,
+    "2_medio_bajo": 0.5295000000000001,
+    "3_medio_alto": 0.26539999999999997,
+    "4_alto": 0.079
+   },
+   "6": {
+    "1_bajo": 0.1069,
+    "2_medio_bajo": 0.4979,
+    "3_medio_alto": 0.2953,
+    "4_alto": 0.0999
+   },
+   "7": {
+    "1_bajo": 0.0851,
+    "2_medio_bajo": 0.48479999999999995,
+    "3_medio_alto": 0.2948,
+    "4_alto": 0.1354
+   },
+   "8": {
+    "1_bajo": 0.06559999999999999,
+    "2_medio_bajo": 0.4365,
+    "3_medio_alto": 0.3175,
+    "4_alto": 0.1804
+   },
+   "9": {
+    "1_bajo": 0.046,
+    "2_medio_bajo": 0.3643,
+    "3_medio_alto": 0.3295,
+    "4_alto": 0.2601
+   },
+   "10": {
+    "1_bajo": 0.026699999999999998,
+    "2_medio_bajo": 0.2261,
+    "3_medio_alto": 0.2686,
+    "4_alto": 0.47850000000000004
+   }
+  }
+ },
+ "servicios": {
+  "cdmx": {
+   "1_bajo": {
+    "n_muestra": 358,
+    "pct_hogares": 1.01,
+    "drenaje_red": 70.8,
+    "agua_dentro": 52.2,
+    "piso_tierra": 2.4,
+    "internet_hogar": 48.4,
+    "jefe_prepa_o_mas": 19.8,
+    "mediana_ing_hogar": 15741,
+    "mediana_ing_por_ocupado": 6754,
+    "mediana_ing_por_ocupado_deciles_4a7": 8299
+   },
+   "2_medio_bajo": {
+    "n_muestra": 666,
+    "pct_hogares": 23.76,
+    "drenaje_red": 87.7,
+    "agua_dentro": 80,
+    "piso_tierra": 0.4,
+    "internet_hogar": 76.6,
+    "jefe_prepa_o_mas": 35.7,
+    "mediana_ing_hogar": 18734,
+    "mediana_ing_por_ocupado": 8155,
+    "mediana_ing_por_ocupado_deciles_4a7": 8852
+   },
+   "3_medio_alto": {
+    "n_muestra": 806,
+    "pct_hogares": 39.68,
+    "drenaje_red": 95.2,
+    "agua_dentro": 91.4,
+    "piso_tierra": 0.2,
+    "internet_hogar": 83.6,
+    "jefe_prepa_o_mas": 51.2,
+    "mediana_ing_hogar": 24648,
+    "mediana_ing_por_ocupado": 9587,
+    "mediana_ing_por_ocupado_deciles_4a7": 9791
+   },
+   "4_alto": {
+    "n_muestra": 746,
+    "pct_hogares": 35.55,
+    "drenaje_red": 99.6,
+    "agua_dentro": 99,
+    "piso_tierra": 0,
+    "internet_hogar": 95.5,
+    "jefe_prepa_o_mas": 83.4,
+    "mediana_ing_hogar": 42775,
+    "mediana_ing_por_ocupado": 19138,
+    "mediana_ing_por_ocupado_deciles_4a7": 13174
+   }
+  },
+  "ciudad_grande": {
+   "1_bajo": {
+    "n_muestra": 1420,
+    "pct_hogares": 3.52,
+    "drenaje_red": 65.2,
+    "agua_dentro": 65.5,
+    "piso_tierra": 6.5,
+    "internet_hogar": 57.4,
+    "jefe_prepa_o_mas": 26,
+    "mediana_ing_hogar": 16775,
+    "mediana_ing_por_ocupado": 8262,
+    "mediana_ing_por_ocupado_deciles_4a7": 9950
+   },
+   "2_medio_bajo": {
+    "n_muestra": 12452,
+    "pct_hogares": 38.98,
+    "drenaje_red": 93.4,
+    "agua_dentro": 89.6,
+    "piso_tierra": 1,
+    "internet_hogar": 74.3,
+    "jefe_prepa_o_mas": 32.8,
+    "mediana_ing_hogar": 20310,
+    "mediana_ing_por_ocupado": 9803,
+    "mediana_ing_por_ocupado_deciles_4a7": 10221
+   },
+   "3_medio_alto": {
+    "n_muestra": 11722,
+    "pct_hogares": 34.88,
+    "drenaje_red": 95.9,
+    "agua_dentro": 97.4,
+    "piso_tierra": 0.2,
+    "internet_hogar": 84.6,
+    "jefe_prepa_o_mas": 52.1,
+    "mediana_ing_hogar": 23869,
+    "mediana_ing_por_ocupado": 10933,
+    "mediana_ing_por_ocupado_deciles_4a7": 10717
+   },
+   "4_alto": {
+    "n_muestra": 6741,
+    "pct_hogares": 22.62,
+    "drenaje_red": 97,
+    "agua_dentro": 99.6,
+    "piso_tierra": 0.1,
+    "internet_hogar": 93.8,
+    "jefe_prepa_o_mas": 78.2,
+    "mediana_ing_hogar": 37056,
+    "mediana_ing_por_ocupado": 15689,
+    "mediana_ing_por_ocupado_deciles_4a7": 12529
+   }
+  },
+  "ciudad_chica": {
+   "1_bajo": {
+    "n_muestra": 3361,
+    "pct_hogares": 14.66,
+    "drenaje_red": 61,
+    "agua_dentro": 52.3,
+    "piso_tierra": 7.5,
+    "internet_hogar": 45.1,
+    "jefe_prepa_o_mas": 16.9,
+    "mediana_ing_hogar": 13354,
+    "mediana_ing_por_ocupado": 5810,
+    "mediana_ing_por_ocupado_deciles_4a7": 6853
+   },
+   "2_medio_bajo": {
+    "n_muestra": 12783,
+    "pct_hogares": 60.2,
+    "drenaje_red": 85.1,
+    "agua_dentro": 82.1,
+    "piso_tierra": 1.4,
+    "internet_hogar": 67,
+    "jefe_prepa_o_mas": 31.9,
+    "mediana_ing_hogar": 17424,
+    "mediana_ing_por_ocupado": 7999,
+    "mediana_ing_por_ocupado_deciles_4a7": 8094
+   },
+   "3_medio_alto": {
+    "n_muestra": 4483,
+    "pct_hogares": 20.65,
+    "drenaje_red": 95.4,
+    "agua_dentro": 94.8,
+    "piso_tierra": 0.7,
+    "internet_hogar": 79.9,
+    "jefe_prepa_o_mas": 51.4,
+    "mediana_ing_hogar": 21812,
+    "mediana_ing_por_ocupado": 9755,
+    "mediana_ing_por_ocupado_deciles_4a7": 8467
+   },
+   "4_alto": {
+    "n_muestra": 609,
+    "pct_hogares": 4.49,
+    "drenaje_red": 99.2,
+    "agua_dentro": 99,
+    "piso_tierra": 0,
+    "internet_hogar": 92.6,
+    "jefe_prepa_o_mas": 82.4,
+    "mediana_ing_hogar": 35148,
+    "mediana_ing_por_ocupado": 15947,
+    "mediana_ing_por_ocupado_deciles_4a7": 9938
+   }
+  },
+  "rural": {
+   "1_bajo": {
+    "n_muestra": 13795,
+    "pct_hogares": 47.33,
+    "drenaje_red": 18.6,
+    "agua_dentro": 29.6,
+    "piso_tierra": 13,
+    "internet_hogar": 35.4,
+    "jefe_prepa_o_mas": 11.5,
+    "mediana_ing_hogar": 9997,
+    "mediana_ing_por_ocupado": 3769,
+    "mediana_ing_por_ocupado_deciles_4a7": 4402
+   },
+   "2_medio_bajo": {
+    "n_muestra": 20483,
+    "pct_hogares": 50.19,
+    "drenaje_red": 46.2,
+    "agua_dentro": 65,
+    "piso_tierra": 2.3,
+    "internet_hogar": 53.2,
+    "jefe_prepa_o_mas": 17.7,
+    "mediana_ing_hogar": 14384,
+    "mediana_ing_por_ocupado": 6330,
+    "mediana_ing_por_ocupado_deciles_4a7": 5821
+   },
+   "3_medio_alto": {
+    "n_muestra": 905,
+    "pct_hogares": 1.86,
+    "drenaje_red": 79,
+    "agua_dentro": 91.6,
+    "piso_tierra": 0.4,
+    "internet_hogar": 78,
+    "jefe_prepa_o_mas": 53.6,
+    "mediana_ing_hogar": 22557,
+    "mediana_ing_por_ocupado": 8128,
+    "mediana_ing_por_ocupado_deciles_4a7": 6970
+   },
+   "4_alto": {
+    "n_muestra": 84,
+    "pct_hogares": 0.62,
+    "drenaje_red": 96.6,
+    "agua_dentro": 99.2,
+    "piso_tierra": 0,
+    "internet_hogar": 96.3,
+    "jefe_prepa_o_mas": 84.2,
+    "mediana_ing_hogar": 46976,
+    "mediana_ing_por_ocupado": 17974,
+    "mediana_ing_por_ocupado_deciles_4a7": null
+   }
+  },
+  "nacional": {
+   "1_bajo": {
+    "n_muestra": 18934,
+    "pct_hogares": 15.58,
+    "drenaje_red": 35.1,
+    "agua_dentro": 39.5,
+    "piso_tierra": 10.8,
+    "internet_hogar": 40.3,
+    "jefe_prepa_o_mas": 14.4,
+    "mediana_ing_hogar": 11543,
+    "mediana_ing_por_ocupado": 4724,
+    "mediana_ing_por_ocupado_deciles_4a7": 5456
+   },
+   "2_medio_bajo": {
+    "n_muestra": 46384,
+    "pct_hogares": 46.35,
+    "drenaje_red": 79.5,
+    "agua_dentro": 80.9,
+    "piso_tierra": 1.4,
+    "internet_hogar": 66.9,
+    "jefe_prepa_o_mas": 29.2,
+    "mediana_ing_hogar": 17832,
+    "mediana_ing_por_ocupado": 8283,
+    "mediana_ing_por_ocupado_deciles_4a7": 8478
+   },
+   "3_medio_alto": {
+    "n_muestra": 17916,
+    "pct_hogares": 24.3,
+    "drenaje_red": 95.5,
+    "agua_dentro": 95.9,
+    "piso_tierra": 0.3,
+    "internet_hogar": 83.2,
+    "jefe_prepa_o_mas": 51.8,
+    "mediana_ing_hogar": 23422,
+    "mediana_ing_por_ocupado": 10385,
+    "mediana_ing_por_ocupado_deciles_4a7": 10080
+   },
+   "4_alto": {
+    "n_muestra": 8180,
+    "pct_hogares": 13.77,
+    "drenaje_red": 97.7,
+    "agua_dentro": 99.4,
+    "piso_tierra": 0.1,
+    "internet_hogar": 94.1,
+    "jefe_prepa_o_mas": 79.7,
+    "mediana_ing_hogar": 37884,
+    "mediana_ing_por_ocupado": 16304,
+    "mediana_ing_por_ocupado_deciles_4a7": 12466
+   }
+  }
+ },
+ "casos_raros": {
+  "cdmx": {
+   "pct_decil10_en_zona_baja": 0.03,
+   "pct_decil1_en_zona_alta": 6.72,
+   "pct_hogares_decil10_y_zona_baja": 0.006,
+   "pct_hogares_decil1_y_zona_alta": 0.266,
+   "n_muestra": 2576
+  },
+  "ciudad_grande": {
+   "pct_decil10_en_zona_baja": 0.93,
+   "pct_decil1_en_zona_alta": 7.16,
+   "pct_hogares_decil10_y_zona_baja": 0.13,
+   "pct_hogares_decil1_y_zona_alta": 0.288,
+   "n_muestra": 32335
+  },
+  "ciudad_chica": {
+   "pct_decil10_en_zona_baja": 4.41,
+   "pct_decil1_en_zona_alta": 0.99,
+   "pct_hogares_decil10_y_zona_baja": 0.281,
+   "pct_hogares_decil1_y_zona_alta": 0.095,
+   "n_muestra": 21236
+  },
+  "rural": {
+   "pct_decil10_en_zona_baja": 23.6,
+   "pct_decil1_en_zona_alta": 0,
+   "pct_hogares_decil10_y_zona_baja": 0.633,
+   "pct_hogares_decil1_y_zona_alta": 0,
+   "n_muestra": 35267
+  },
+  "nacional": {
+   "pct_decil10_en_zona_baja": 2.67,
+   "pct_decil1_en_zona_alta": 1.7,
+   "pct_hogares_decil10_y_zona_baja": 0.267,
+   "pct_hogares_decil1_y_zona_alta": 0.17,
+   "n_muestra": 91414
+  }
+ },
+ "seguridad_zona": {
+  "cdmx": {
+   "1_bajo": {
+    "n_muestra": 43,
+    "fuente": "zona nacional × razón del lugar",
+    "ins_colonia": 0.3863650514064981,
+    "victima": 0.16692012751376437,
+    "dejo_comprar_en_linea": 0.24028364745005873,
+    "dejo_salir_noche": 0.34602674155596286,
+    "dejo_tarjeta": 0.26184744046872843,
+    "confia_vecinos": 0.5926865695161896,
+    "confia_policia_municipal": 0.632,
+    "confia_ministerio_publico": 0.706
+   },
+   "2_medio_bajo": {
+    "n_muestra": 1303,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.531,
+    "victima": 0.22699999999999998,
+    "dejo_comprar_en_linea": 0.28800000000000003,
+    "dejo_salir_noche": 0.376,
+    "dejo_tarjeta": 0.28300000000000003,
+    "confia_vecinos": 0.562,
+    "confia_policia_municipal": 0.569,
+    "confia_ministerio_publico": 0.498
+   },
+   "3_medio_alto": {
+    "n_muestra": 2289,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.513,
+    "victima": 0.272,
+    "dejo_comprar_en_linea": 0.259,
+    "dejo_salir_noche": 0.419,
+    "dejo_tarjeta": 0.281,
+    "confia_vecinos": 0.625,
+    "confia_policia_municipal": 0.556,
+    "confia_ministerio_publico": 0.425
+   },
+   "4_alto": {
+    "n_muestra": 2188,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.292,
+    "victima": 0.29100000000000004,
+    "dejo_comprar_en_linea": 0.27,
+    "dejo_salir_noche": 0.431,
+    "dejo_tarjeta": 0.23600000000000002,
+    "confia_vecinos": 0.748,
+    "confia_policia_municipal": 0.557,
+    "confia_ministerio_publico": 0.33799999999999997
+   }
+  },
+  "ciudad_grande": {
+   "1_bajo": {
+    "n_muestra": 2287,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.46799999999999997,
+    "victima": 0.188,
+    "dejo_comprar_en_linea": 0.21,
+    "dejo_salir_noche": 0.49,
+    "dejo_tarjeta": 0.261,
+    "confia_vecinos": 0.565,
+    "confia_policia_municipal": 0.5329999999999999,
+    "confia_ministerio_publico": 0.62
+   },
+   "2_medio_bajo": {
+    "n_muestra": 18230,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.466,
+    "victima": 0.20800000000000002,
+    "dejo_comprar_en_linea": 0.25,
+    "dejo_salir_noche": 0.5,
+    "dejo_tarjeta": 0.27899999999999997,
+    "confia_vecinos": 0.61,
+    "confia_policia_municipal": 0.527,
+    "confia_ministerio_publico": 0.595
+   },
+   "3_medio_alto": {
+    "n_muestra": 15847,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.376,
+    "victima": 0.209,
+    "dejo_comprar_en_linea": 0.24600000000000002,
+    "dejo_salir_noche": 0.48200000000000004,
+    "dejo_tarjeta": 0.243,
+    "confia_vecinos": 0.691,
+    "confia_policia_municipal": 0.546,
+    "confia_ministerio_publico": 0.5670000000000001
+   },
+   "4_alto": {
+    "n_muestra": 9488,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.235,
+    "victima": 0.247,
+    "dejo_comprar_en_linea": 0.285,
+    "dejo_salir_noche": 0.49200000000000005,
+    "dejo_tarjeta": 0.213,
+    "confia_vecinos": 0.778,
+    "confia_policia_municipal": 0.5539999999999999,
+    "confia_ministerio_publico": 0.518
+   }
+  },
+  "ciudad_chica": {
+   "1_bajo": {
+    "n_muestra": 4246,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.34,
+    "victima": 0.132,
+    "dejo_comprar_en_linea": 0.245,
+    "dejo_salir_noche": 0.405,
+    "dejo_tarjeta": 0.266,
+    "confia_vecinos": 0.632,
+    "confia_policia_municipal": 0.633,
+    "confia_ministerio_publico": 0.718
+   },
+   "2_medio_bajo": {
+    "n_muestra": 13020,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.36700000000000005,
+    "victima": 0.166,
+    "dejo_comprar_en_linea": 0.23800000000000002,
+    "dejo_salir_noche": 0.439,
+    "dejo_tarjeta": 0.239,
+    "confia_vecinos": 0.664,
+    "confia_policia_municipal": 0.595,
+    "confia_ministerio_publico": 0.6679999999999999
+   },
+   "3_medio_alto": {
+    "n_muestra": 3895,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.272,
+    "victima": 0.157,
+    "dejo_comprar_en_linea": 0.217,
+    "dejo_salir_noche": 0.445,
+    "dejo_tarjeta": 0.207,
+    "confia_vecinos": 0.73,
+    "confia_policia_municipal": 0.597,
+    "confia_ministerio_publico": 0.657
+   },
+   "4_alto": {
+    "n_muestra": 304,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.17800000000000002,
+    "victima": 0.159,
+    "dejo_comprar_en_linea": 0.212,
+    "dejo_salir_noche": 0.401,
+    "dejo_tarjeta": 0.139,
+    "confia_vecinos": 0.785,
+    "confia_policia_municipal": 0.6459999999999999,
+    "confia_ministerio_publico": 0.6679999999999999
+   }
+  },
+  "rural": {
+   "1_bajo": {
+    "n_muestra": 8781,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.252,
+    "victima": 0.08900000000000001,
+    "dejo_comprar_en_linea": 0.2,
+    "dejo_salir_noche": 0.335,
+    "dejo_tarjeta": 0.214,
+    "confia_vecinos": 0.62,
+    "confia_policia_municipal": 0.6579999999999999,
+    "confia_ministerio_publico": 0.737
+   },
+   "2_medio_bajo": {
+    "n_muestra": 9642,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.276,
+    "victima": 0.113,
+    "dejo_comprar_en_linea": 0.222,
+    "dejo_salir_noche": 0.38299999999999995,
+    "dejo_tarjeta": 0.21100000000000002,
+    "confia_vecinos": 0.708,
+    "confia_policia_municipal": 0.626,
+    "confia_ministerio_publico": 0.6940000000000001
+   },
+   "3_medio_alto": {
+    "n_muestra": 279,
+    "fuente": "lugar×zona",
+    "ins_colonia": 0.303,
+    "victima": 0.08800000000000001,
+    "dejo_comprar_en_linea": 0.23,
+    "dejo_salir_noche": 0.43700000000000006,
+    "dejo_tarjeta": 0.21899999999999997,
+    "confia_vecinos": 0.6779999999999999,
+    "confia_policia_municipal": 0.536,
+    "confia_ministerio_publico": 0.634
+   },
+   "4_alto": {
+    "n_muestra": 34,
+    "fuente": "zona nacional × razón del lugar",
+    "ins_colonia": 0.18034064570671549,
+    "victima": 0.1406578953422774,
+    "dejo_comprar_en_linea": 0.24659974538457416,
+    "dejo_salir_noche": 0.38638040630929904,
+    "dejo_tarjeta": 0.19019888318809705,
+    "confia_vecinos": 0.7716008910093329,
+    "confia_policia_municipal": 0.557,
+    "confia_ministerio_publico": 0.478
+   }
+  }
+ },
+ "resolucion_zona": {
+  "1_bajo": {
+   "n_delitos": 3712,
+   "denuncio": 0.077,
+   "carpeta": 0.7020000000000001,
+   "nada": 0.41600000000000004,
+   "resuelto": 0.131,
+   "tramite_mas_4h": 0.281,
+   "trato_malo": 0.466,
+   "no_denuncio_tiempo_o_desconfianza": 0.5
+  },
+  "2_medio_bajo": {
+   "n_delitos": 16687,
+   "denuncio": 0.083,
+   "carpeta": 0.727,
+   "nada": 0.366,
+   "resuelto": 0.13699999999999998,
+   "tramite_mas_4h": 0.36200000000000004,
+   "trato_malo": 0.41600000000000004,
+   "no_denuncio_tiempo_o_desconfianza": 0.59
+  },
+  "3_medio_alto": {
+   "n_delitos": 11965,
+   "denuncio": 0.084,
+   "carpeta": 0.7509999999999999,
+   "nada": 0.373,
+   "resuelto": 0.115,
+   "tramite_mas_4h": 0.34700000000000003,
+   "trato_malo": 0.47,
+   "no_denuncio_tiempo_o_desconfianza": 0.611
+  },
+  "4_alto": {
+   "n_delitos": 7835,
+   "denuncio": 0.091,
+   "carpeta": 0.7609999999999999,
+   "nada": 0.41100000000000003,
+   "resuelto": 0.14800000000000002,
+   "tramite_mas_4h": 0.309,
+   "trato_malo": 0.442,
+   "no_denuncio_tiempo_o_desconfianza": 0.652
+  },
+  "nacional": {
+   "n_delitos": 40199,
+   "denuncio": 0.084,
+   "carpeta": 0.7390000000000001,
+   "nada": 0.381,
+   "resuelto": 0.132,
+   "tramite_mas_4h": 0.341,
+   "trato_malo": 0.441,
+   "no_denuncio_tiempo_o_desconfianza": 0.6
+  }
+ },
+ "canales": {
+  "cdmx": {
+   "1_bajo": {
+    "18-29": {
+     "n_muestra": 1858,
+     "tv": 0.7659999999999999,
+     "radio": 0.302,
+     "tv_paga": 0.237,
+     "streaming_hogar": 0.11199999999999999,
+     "internet": 0.91,
+     "whatsapp": 0.843,
+     "facebook": 0.8240000000000001,
+     "youtube": 0.317,
+     "tiktok": 0.271,
+     "instagram": 0.32899999999999996,
+     "messenger": 0.285,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "30-59": {
+     "n_muestra": 3919,
+     "tv": 0.7879999999999999,
+     "radio": 0.361,
+     "tv_paga": 0.256,
+     "streaming_hogar": 0.095,
+     "internet": 0.682,
+     "whatsapp": 0.608,
+     "facebook": 0.516,
+     "youtube": 0.204,
+     "tiktok": 0.099,
+     "instagram": 0.068,
+     "messenger": 0.157,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "60+": {
+     "n_muestra": 1753,
+     "tv": 0.715,
+     "radio": 0.377,
+     "tv_paga": 0.242,
+     "streaming_hogar": 0.037000000000000005,
+     "internet": 0.22399999999999998,
+     "whatsapp": 0.17,
+     "facebook": 0.102,
+     "youtube": 0.053,
+     "tiktok": 0.013999999999999999,
+     "instagram": 0.003,
+     "messenger": 0.013999999999999999,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "18+": {
+     "n_muestra": 23,
+     "tv": 1,
+     "radio": 0.27699999999999997,
+     "tv_paga": 0.22899999999999998,
+     "streaming_hogar": 0.292,
+     "internet": 0.961,
+     "whatsapp": 0.9159999999999999,
+     "facebook": 0.77,
+     "youtube": 0.022000000000000002,
+     "tiktok": 0.086,
+     "instagram": 0.245,
+     "messenger": 0.111
+    }
+   },
+   "2_medio_bajo": {
+    "18-29": {
+     "n_muestra": 5176,
+     "tv": 0.9259999999999999,
+     "radio": 0.332,
+     "tv_paga": 0.32899999999999996,
+     "streaming_hogar": 0.307,
+     "internet": 0.971,
+     "whatsapp": 0.889,
+     "facebook": 0.885,
+     "youtube": 0.345,
+     "tiktok": 0.365,
+     "instagram": 0.536,
+     "messenger": 0.315,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "30-59": {
+     "n_muestra": 177,
+     "tv": 0.95,
+     "radio": 0.415,
+     "tv_paga": 0.345,
+     "streaming_hogar": 0.401,
+     "internet": 0.92,
+     "whatsapp": 0.882,
+     "facebook": 0.764,
+     "youtube": 0.21600000000000003,
+     "tiktok": 0.162,
+     "instagram": 0.23,
+     "messenger": 0.126
+    },
+    "60+": {
+     "n_muestra": 105,
+     "tv": 0.9670000000000001,
+     "radio": 0.568,
+     "tv_paga": 0.249,
+     "streaming_hogar": 0.359,
+     "internet": 0.43200000000000005,
+     "whatsapp": 0.308,
+     "facebook": 0.11900000000000001,
+     "youtube": 0.10300000000000001,
+     "tiktok": 0,
+     "instagram": 0.011000000000000001,
+     "messenger": 0.013999999999999999
+    },
+    "18+": {
+     "n_muestra": 357,
+     "tv": 0.9590000000000001,
+     "radio": 0.444,
+     "tv_paga": 0.29600000000000004,
+     "streaming_hogar": 0.392,
+     "internet": 0.8190000000000001,
+     "whatsapp": 0.7390000000000001,
+     "facebook": 0.63,
+     "youtube": 0.193,
+     "tiktok": 0.185,
+     "instagram": 0.278,
+     "messenger": 0.113
+    }
+   },
+   "3_medio_alto": {
+    "18-29": {
+     "n_muestra": 115,
+     "tv": 0.978,
+     "radio": 0.349,
+     "tv_paga": 0.40700000000000003,
+     "streaming_hogar": 0.494,
+     "internet": 1,
+     "whatsapp": 0.865,
+     "facebook": 0.787,
+     "youtube": 0.212,
+     "tiktok": 0.366,
+     "instagram": 0.613,
+     "messenger": 0.23399999999999999
+    },
+    "30-59": {
+     "n_muestra": 337,
+     "tv": 0.958,
+     "radio": 0.48200000000000004,
+     "tv_paga": 0.462,
+     "streaming_hogar": 0.515,
+     "internet": 0.941,
+     "whatsapp": 0.845,
+     "facebook": 0.721,
+     "youtube": 0.205,
+     "tiktok": 0.19699999999999998,
+     "instagram": 0.311,
+     "messenger": 0.102
+    },
+    "60+": {
+     "n_muestra": 219,
+     "tv": 0.951,
+     "radio": 0.527,
+     "tv_paga": 0.38,
+     "streaming_hogar": 0.345,
+     "internet": 0.578,
+     "whatsapp": 0.488,
+     "facebook": 0.257,
+     "youtube": 0.124,
+     "tiktok": 0.027000000000000003,
+     "instagram": 0.032,
+     "messenger": 0.017
+    },
+    "18+": {
+     "n_muestra": 671,
+     "tv": 0.96,
+     "radio": 0.467,
+     "tv_paga": 0.428,
+     "streaming_hogar": 0.46399999999999997,
+     "internet": 0.853,
+     "whatsapp": 0.7509999999999999,
+     "facebook": 0.607,
+     "youtube": 0.184,
+     "tiktok": 0.184,
+     "instagram": 0.295,
+     "messenger": 0.105
+    }
+   },
+   "4_alto": {
+    "18-29": {
+     "n_muestra": 1144,
+     "tv": 0.9640000000000001,
+     "radio": 0.336,
+     "tv_paga": 0.47700000000000004,
+     "streaming_hogar": 0.743,
+     "internet": 0.99,
+     "whatsapp": 0.878,
+     "facebook": 0.846,
+     "youtube": 0.45899999999999996,
+     "tiktok": 0.455,
+     "instagram": 0.7709999999999999,
+     "messenger": 0.27699999999999997,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "30-59": {
+     "n_muestra": 342,
+     "tv": 0.977,
+     "radio": 0.40399999999999997,
+     "tv_paga": 0.539,
+     "streaming_hogar": 0.737,
+     "internet": 0.9790000000000001,
+     "whatsapp": 0.8059999999999999,
+     "facebook": 0.753,
+     "youtube": 0.209,
+     "tiktok": 0.188,
+     "instagram": 0.518,
+     "messenger": 0.16699999999999998
+    },
+    "60+": {
+     "n_muestra": 221,
+     "tv": 0.9470000000000001,
+     "radio": 0.494,
+     "tv_paga": 0.57,
+     "streaming_hogar": 0.635,
+     "internet": 0.774,
+     "whatsapp": 0.654,
+     "facebook": 0.36,
+     "youtube": 0.21,
+     "tiktok": 0.066,
+     "instagram": 0.13,
+     "messenger": 0.061
+    },
+    "18+": {
+     "n_muestra": 642,
+     "tv": 0.965,
+     "radio": 0.439,
+     "tv_paga": 0.551,
+     "streaming_hogar": 0.716,
+     "internet": 0.914,
+     "whatsapp": 0.762,
+     "facebook": 0.62,
+     "youtube": 0.225,
+     "tiktok": 0.182,
+     "instagram": 0.431,
+     "messenger": 0.14
+    }
+   },
+   "todas": {
+    "18-29": {
+     "n_muestra": 273,
+     "tv": 0.973,
+     "radio": 0.38299999999999995,
+     "tv_paga": 0.39,
+     "streaming_hogar": 0.539,
+     "internet": 1,
+     "whatsapp": 0.868,
+     "facebook": 0.805,
+     "youtube": 0.24,
+     "tiktok": 0.387,
+     "instagram": 0.664,
+     "messenger": 0.213
+    },
+    "30-59": {
+     "n_muestra": 873,
+     "tv": 0.963,
+     "radio": 0.435,
+     "tv_paga": 0.45,
+     "streaming_hogar": 0.551,
+     "internet": 0.948,
+     "whatsapp": 0.8440000000000001,
+     "facebook": 0.743,
+     "youtube": 0.205,
+     "tiktok": 0.184,
+     "instagram": 0.35200000000000004,
+     "messenger": 0.128
+    },
+    "60+": {
+     "n_muestra": 547,
+     "tv": 0.953,
+     "radio": 0.524,
+     "tv_paga": 0.42100000000000004,
+     "streaming_hogar": 0.456,
+     "internet": 0.618,
+     "whatsapp": 0.507,
+     "facebook": 0.263,
+     "youtube": 0.15,
+     "tiktok": 0.035,
+     "instagram": 0.063,
+     "messenger": 0.032
+    },
+    "18+": {
+     "n_muestra": 1693,
+     "tv": 0.9620000000000001,
+     "radio": 0.45,
+     "tv_paga": 0.43,
+     "streaming_hogar": 0.522,
+     "internet": 0.865,
+     "whatsapp": 0.754,
+     "facebook": 0.62,
+     "youtube": 0.19699999999999998,
+     "tiktok": 0.182,
+     "instagram": 0.33299999999999996,
+     "messenger": 0.11800000000000001
+    }
+   }
+  },
+  "ciudad_grande": {
+   "1_bajo": {
+    "18-29": {
+     "n_muestra": 298,
+     "tv": 0.904,
+     "radio": 0.20800000000000002,
+     "tv_paga": 0.248,
+     "streaming_hogar": 0.271,
+     "internet": 0.97,
+     "whatsapp": 0.9009999999999999,
+     "facebook": 0.899,
+     "youtube": 0.27,
+     "tiktok": 0.293,
+     "instagram": 0.48700000000000004,
+     "messenger": 0.23199999999999998
+    },
+    "30-59": {
+     "n_muestra": 512,
+     "tv": 0.8859999999999999,
+     "radio": 0.39,
+     "tv_paga": 0.315,
+     "streaming_hogar": 0.23800000000000002,
+     "internet": 0.8340000000000001,
+     "whatsapp": 0.765,
+     "facebook": 0.695,
+     "youtube": 0.361,
+     "tiktok": 0.166,
+     "instagram": 0.126,
+     "messenger": 0.248
+    },
+    "60+": {
+     "n_muestra": 159,
+     "tv": 0.9109999999999999,
+     "radio": 0.43799999999999994,
+     "tv_paga": 0.233,
+     "streaming_hogar": 0.11199999999999999,
+     "internet": 0.609,
+     "whatsapp": 0.5379999999999999,
+     "facebook": 0.355,
+     "youtube": 0.098,
+     "tiktok": 0.028999999999999998,
+     "instagram": 0.011000000000000001,
+     "messenger": 0.034
+    },
+    "18+": {
+     "n_muestra": 969,
+     "tv": 0.895,
+     "radio": 0.341,
+     "tv_paga": 0.28300000000000003,
+     "streaming_hogar": 0.23,
+     "internet": 0.843,
+     "whatsapp": 0.775,
+     "facebook": 0.7090000000000001,
+     "youtube": 0.29600000000000004,
+     "tiktok": 0.185,
+     "instagram": 0.22,
+     "messenger": 0.213
+    }
+   },
+   "2_medio_bajo": {
+    "18-29": {
+     "n_muestra": 2031,
+     "tv": 0.9259999999999999,
+     "radio": 0.311,
+     "tv_paga": 0.345,
+     "streaming_hogar": 0.39399999999999996,
+     "internet": 0.985,
+     "whatsapp": 0.8859999999999999,
+     "facebook": 0.9009999999999999,
+     "youtube": 0.415,
+     "tiktok": 0.415,
+     "instagram": 0.586,
+     "messenger": 0.368
+    },
+    "30-59": {
+     "n_muestra": 4367,
+     "tv": 0.946,
+     "radio": 0.391,
+     "tv_paga": 0.337,
+     "streaming_hogar": 0.345,
+     "internet": 0.9059999999999999,
+     "whatsapp": 0.812,
+     "facebook": 0.75,
+     "youtube": 0.33299999999999996,
+     "tiktok": 0.2,
+     "instagram": 0.203,
+     "messenger": 0.262
+    },
+    "60+": {
+     "n_muestra": 1769,
+     "tv": 0.9420000000000001,
+     "radio": 0.48700000000000004,
+     "tv_paga": 0.305,
+     "streaming_hogar": 0.213,
+     "internet": 0.484,
+     "whatsapp": 0.386,
+     "facebook": 0.267,
+     "youtube": 0.145,
+     "tiktok": 0.034,
+     "instagram": 0.017,
+     "messenger": 0.10099999999999999
+    },
+    "18+": {
+     "n_muestra": 8167,
+     "tv": 0.94,
+     "radio": 0.387,
+     "tv_paga": 0.33299999999999996,
+     "streaming_hogar": 0.33399999999999996,
+     "internet": 0.8490000000000001,
+     "whatsapp": 0.753,
+     "facebook": 0.7020000000000001,
+     "youtube": 0.32,
+     "tiktok": 0.228,
+     "instagram": 0.273,
+     "messenger": 0.261
+    }
+   },
+   "3_medio_alto": {
+    "18-29": {
+     "n_muestra": 1775,
+     "tv": 0.95,
+     "radio": 0.32299999999999995,
+     "tv_paga": 0.441,
+     "streaming_hogar": 0.573,
+     "internet": 0.9790000000000001,
+     "whatsapp": 0.877,
+     "facebook": 0.885,
+     "youtube": 0.439,
+     "tiktok": 0.42700000000000005,
+     "instagram": 0.708,
+     "messenger": 0.34
+    },
+    "30-59": {
+     "n_muestra": 4204,
+     "tv": 0.9620000000000001,
+     "radio": 0.40299999999999997,
+     "tv_paga": 0.456,
+     "streaming_hogar": 0.49700000000000005,
+     "internet": 0.95,
+     "whatsapp": 0.848,
+     "facebook": 0.802,
+     "youtube": 0.345,
+     "tiktok": 0.218,
+     "instagram": 0.322,
+     "messenger": 0.25
+    },
+    "60+": {
+     "n_muestra": 2105,
+     "tv": 0.975,
+     "radio": 0.536,
+     "tv_paga": 0.426,
+     "streaming_hogar": 0.335,
+     "internet": 0.623,
+     "whatsapp": 0.503,
+     "facebook": 0.349,
+     "youtube": 0.193,
+     "tiktok": 0.05,
+     "instagram": 0.052000000000000005,
+     "messenger": 0.1
+    },
+    "18+": {
+     "n_muestra": 8084,
+     "tv": 0.9620000000000001,
+     "radio": 0.414,
+     "tv_paga": 0.445,
+     "streaming_hogar": 0.478,
+     "internet": 0.882,
+     "whatsapp": 0.7759999999999999,
+     "facebook": 0.718,
+     "youtube": 0.33299999999999996,
+     "tiktok": 0.23,
+     "instagram": 0.353,
+     "messenger": 0.237
+    }
+   },
+   "4_alto": {
+    "18-29": {
+     "n_muestra": 936,
+     "tv": 0.9690000000000001,
+     "radio": 0.322,
+     "tv_paga": 0.474,
+     "streaming_hogar": 0.723,
+     "internet": 0.986,
+     "whatsapp": 0.88,
+     "facebook": 0.852,
+     "youtube": 0.485,
+     "tiktok": 0.47,
+     "instagram": 0.7759999999999999,
+     "messenger": 0.297
+    },
+    "30-59": {
+     "n_muestra": 2646,
+     "tv": 0.972,
+     "radio": 0.36200000000000004,
+     "tv_paga": 0.524,
+     "streaming_hogar": 0.746,
+     "internet": 0.977,
+     "whatsapp": 0.8320000000000001,
+     "facebook": 0.81,
+     "youtube": 0.377,
+     "tiktok": 0.248,
+     "instagram": 0.47600000000000003,
+     "messenger": 0.239
+    },
+    "60+": {
+     "n_muestra": 1419,
+     "tv": 0.976,
+     "radio": 0.512,
+     "tv_paga": 0.603,
+     "streaming_hogar": 0.521,
+     "internet": 0.792,
+     "whatsapp": 0.664,
+     "facebook": 0.456,
+     "youtube": 0.256,
+     "tiktok": 0.062,
+     "instagram": 0.128,
+     "messenger": 0.10800000000000001
+    },
+    "18+": {
+     "n_muestra": 5001,
+     "tv": 0.972,
+     "radio": 0.391,
+     "tv_paga": 0.5329999999999999,
+     "streaming_hogar": 0.6859999999999999,
+     "internet": 0.934,
+     "whatsapp": 0.8009999999999999,
+     "facebook": 0.731,
+     "youtube": 0.37,
+     "tiktok": 0.249,
+     "instagram": 0.45299999999999996,
+     "messenger": 0.21899999999999997
+    }
+   },
+   "todas": {
+    "18-29": {
+     "n_muestra": 5040,
+     "tv": 0.941,
+     "radio": 0.312,
+     "tv_paga": 0.396,
+     "streaming_hogar": 0.508,
+     "internet": 0.983,
+     "whatsapp": 0.883,
+     "facebook": 0.887,
+     "youtube": 0.429,
+     "tiktok": 0.424,
+     "instagram": 0.6559999999999999,
+     "messenger": 0.34
+    },
+    "30-59": {
+     "n_muestra": 11729,
+     "tv": 0.955,
+     "radio": 0.389,
+     "tv_paga": 0.41700000000000004,
+     "streaming_hogar": 0.48,
+     "internet": 0.934,
+     "whatsapp": 0.8270000000000001,
+     "facebook": 0.779,
+     "youtube": 0.348,
+     "tiktok": 0.215,
+     "instagram": 0.3,
+     "messenger": 0.252
+    },
+    "60+": {
+     "n_muestra": 5452,
+     "tv": 0.9620000000000001,
+     "radio": 0.51,
+     "tv_paga": 0.423,
+     "streaming_hogar": 0.33299999999999996,
+     "internet": 0.616,
+     "whatsapp": 0.503,
+     "facebook": 0.34700000000000003,
+     "youtube": 0.19,
+     "tiktok": 0.047,
+     "instagram": 0.057999999999999996,
+     "messenger": 0.10099999999999999
+    },
+    "18+": {
+     "n_muestra": 22221,
+     "tv": 0.953,
+     "radio": 0.395,
+     "tv_paga": 0.413,
+     "streaming_hogar": 0.456,
+     "internet": 0.879,
+     "whatsapp": 0.772,
+     "facebook": 0.7140000000000001,
+     "youtube": 0.335,
+     "tiktok": 0.23199999999999998,
+     "instagram": 0.33799999999999997,
+     "messenger": 0.242
+    }
+   }
+  },
+  "ciudad_chica": {
+   "1_bajo": {
+    "18-29": {
+     "n_muestra": 544,
+     "tv": 0.8240000000000001,
+     "radio": 0.285,
+     "tv_paga": 0.273,
+     "streaming_hogar": 0.168,
+     "internet": 0.924,
+     "whatsapp": 0.873,
+     "facebook": 0.871,
+     "youtube": 0.35,
+     "tiktok": 0.29,
+     "instagram": 0.397,
+     "messenger": 0.28800000000000003
+    },
+    "30-59": {
+     "n_muestra": 1129,
+     "tv": 0.8490000000000001,
+     "radio": 0.375,
+     "tv_paga": 0.289,
+     "streaming_hogar": 0.12300000000000001,
+     "internet": 0.7440000000000001,
+     "whatsapp": 0.655,
+     "facebook": 0.594,
+     "youtube": 0.20800000000000002,
+     "tiktok": 0.096,
+     "instagram": 0.09,
+     "messenger": 0.162
+    },
+    "60+": {
+     "n_muestra": 474,
+     "tv": 0.733,
+     "radio": 0.385,
+     "tv_paga": 0.242,
+     "streaming_hogar": 0.055999999999999994,
+     "internet": 0.237,
+     "whatsapp": 0.15,
+     "facebook": 0.10400000000000001,
+     "youtube": 0.063,
+     "tiktok": 0.024,
+     "instagram": 0.009000000000000001,
+     "messenger": 0.021
+    },
+    "18+": {
+     "n_muestra": 2147,
+     "tv": 0.823,
+     "radio": 0.35,
+     "tv_paga": 0.27699999999999997,
+     "streaming_hogar": 0.126,
+     "internet": 0.7170000000000001,
+     "whatsapp": 0.639,
+     "facebook": 0.597,
+     "youtube": 0.22699999999999998,
+     "tiktok": 0.141,
+     "instagram": 0.166,
+     "messenger": 0.17600000000000002
+    }
+   },
+   "2_medio_bajo": {
+    "18-29": {
+     "n_muestra": 1943,
+     "tv": 0.937,
+     "radio": 0.344,
+     "tv_paga": 0.35700000000000004,
+     "streaming_hogar": 0.285,
+     "internet": 0.9670000000000001,
+     "whatsapp": 0.899,
+     "facebook": 0.89,
+     "youtube": 0.32899999999999996,
+     "tiktok": 0.33899999999999997,
+     "instagram": 0.52,
+     "messenger": 0.28800000000000003
+    },
+    "30-59": {
+     "n_muestra": 4479,
+     "tv": 0.922,
+     "radio": 0.39299999999999996,
+     "tv_paga": 0.34600000000000003,
+     "streaming_hogar": 0.24600000000000002,
+     "internet": 0.882,
+     "whatsapp": 0.7909999999999999,
+     "facebook": 0.7070000000000001,
+     "youtube": 0.243,
+     "tiktok": 0.147,
+     "instagram": 0.149,
+     "messenger": 0.2
+    },
+    "60+": {
+     "n_muestra": 2181,
+     "tv": 0.915,
+     "radio": 0.47700000000000004,
+     "tv_paga": 0.402,
+     "streaming_hogar": 0.145,
+     "internet": 0.457,
+     "whatsapp": 0.365,
+     "facebook": 0.248,
+     "youtube": 0.107,
+     "tiktok": 0.021,
+     "instagram": 0.034,
+     "messenger": 0.057
+    },
+    "18+": {
+     "n_muestra": 8603,
+     "tv": 0.925,
+     "radio": 0.395,
+     "tv_paga": 0.359,
+     "streaming_hogar": 0.23800000000000002,
+     "internet": 0.8270000000000001,
+     "whatsapp": 0.742,
+     "facebook": 0.6729999999999999,
+     "youtube": 0.242,
+     "tiktok": 0.177,
+     "instagram": 0.231,
+     "messenger": 0.198
+    }
+   },
+   "3_medio_alto": {
+    "18-29": {
+     "n_muestra": 621,
+     "tv": 0.961,
+     "radio": 0.332,
+     "tv_paga": 0.41200000000000003,
+     "streaming_hogar": 0.586,
+     "internet": 0.981,
+     "whatsapp": 0.894,
+     "facebook": 0.8859999999999999,
+     "youtube": 0.381,
+     "tiktok": 0.401,
+     "instagram": 0.726,
+     "messenger": 0.261
+    },
+    "30-59": {
+     "n_muestra": 1649,
+     "tv": 0.955,
+     "radio": 0.415,
+     "tv_paga": 0.451,
+     "streaming_hogar": 0.48200000000000004,
+     "internet": 0.937,
+     "whatsapp": 0.848,
+     "facebook": 0.805,
+     "youtube": 0.258,
+     "tiktok": 0.19399999999999998,
+     "instagram": 0.3,
+     "messenger": 0.175
+    },
+    "60+": {
+     "n_muestra": 829,
+     "tv": 0.9690000000000001,
+     "radio": 0.532,
+     "tv_paga": 0.504,
+     "streaming_hogar": 0.322,
+     "internet": 0.593,
+     "whatsapp": 0.47,
+     "facebook": 0.302,
+     "youtube": 0.157,
+     "tiktok": 0.04,
+     "instagram": 0.047,
+     "messenger": 0.07400000000000001
+    },
+    "18+": {
+     "n_muestra": 3099,
+     "tv": 0.9590000000000001,
+     "radio": 0.41700000000000004,
+     "tv_paga": 0.452,
+     "streaming_hogar": 0.47700000000000004,
+     "internet": 0.882,
+     "whatsapp": 0.7879999999999999,
+     "facebook": 0.7290000000000001,
+     "youtube": 0.268,
+     "tiktok": 0.214,
+     "instagram": 0.354,
+     "messenger": 0.17600000000000002
+    }
+   },
+   "4_alto": {
+    "18-29": {
+     "n_muestra": 114,
+     "tv": 0.938,
+     "radio": 0.289,
+     "tv_paga": 0.392,
+     "streaming_hogar": 0.7609999999999999,
+     "internet": 1,
+     "whatsapp": 0.895,
+     "facebook": 0.955,
+     "youtube": 0.48200000000000004,
+     "tiktok": 0.41700000000000004,
+     "instagram": 0.7240000000000001,
+     "messenger": 0.2
+    },
+    "30-59": {
+     "n_muestra": 317,
+     "tv": 0.985,
+     "radio": 0.304,
+     "tv_paga": 0.586,
+     "streaming_hogar": 0.746,
+     "internet": 0.997,
+     "whatsapp": 0.912,
+     "facebook": 0.8170000000000001,
+     "youtube": 0.36700000000000005,
+     "tiktok": 0.306,
+     "instagram": 0.557,
+     "messenger": 0.153
+    },
+    "60+": {
+     "n_muestra": 1746,
+     "tv": 0.9690000000000001,
+     "radio": 0.512,
+     "tv_paga": 0.596,
+     "streaming_hogar": 0.5489999999999999,
+     "internet": 0.789,
+     "whatsapp": 0.6659999999999999,
+     "facebook": 0.43200000000000005,
+     "youtube": 0.244,
+     "tiktok": 0.067,
+     "instagram": 0.125,
+     "messenger": 0.09300000000000001,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "18+": {
+     "n_muestra": 522,
+     "tv": 0.975,
+     "radio": 0.335,
+     "tv_paga": 0.545,
+     "streaming_hogar": 0.7170000000000001,
+     "internet": 0.978,
+     "whatsapp": 0.89,
+     "facebook": 0.813,
+     "youtube": 0.38299999999999995,
+     "tiktok": 0.313,
+     "instagram": 0.54,
+     "messenger": 0.153
+    }
+   },
+   "todas": {
+    "18-29": {
+     "n_muestra": 3222,
+     "tv": 0.924,
+     "radio": 0.331,
+     "tv_paga": 0.35600000000000004,
+     "streaming_hogar": 0.33899999999999997,
+     "internet": 0.9640000000000001,
+     "whatsapp": 0.894,
+     "facebook": 0.889,
+     "youtube": 0.34700000000000003,
+     "tiktok": 0.345,
+     "instagram": 0.546,
+     "messenger": 0.28
+    },
+    "30-59": {
+     "n_muestra": 7574,
+     "tv": 0.922,
+     "radio": 0.391,
+     "tv_paga": 0.37200000000000005,
+     "streaming_hogar": 0.304,
+     "internet": 0.879,
+     "whatsapp": 0.79,
+     "facebook": 0.7170000000000001,
+     "youtube": 0.248,
+     "tiktok": 0.157,
+     "instagram": 0.193,
+     "messenger": 0.187
+    },
+    "60+": {
+     "n_muestra": 3575,
+     "tv": 0.9059999999999999,
+     "radio": 0.48100000000000004,
+     "tv_paga": 0.41,
+     "streaming_hogar": 0.18100000000000002,
+     "internet": 0.469,
+     "whatsapp": 0.371,
+     "facebook": 0.249,
+     "youtube": 0.11699999999999999,
+     "tiktok": 0.027999999999999997,
+     "instagram": 0.034,
+     "messenger": 0.055999999999999994
+    },
+    "18+": {
+     "n_muestra": 14371,
+     "tv": 0.92,
+     "radio": 0.391,
+     "tv_paga": 0.374,
+     "streaming_hogar": 0.29100000000000004,
+     "internet": 0.8290000000000001,
+     "whatsapp": 0.743,
+     "facebook": 0.679,
+     "youtube": 0.251,
+     "tiktok": 0.185,
+     "instagram": 0.26,
+     "messenger": 0.18899999999999997
+    }
+   }
+  },
+  "rural": {
+   "1_bajo": {
+    "18-29": {
+     "n_muestra": 1012,
+     "tv": 0.711,
+     "radio": 0.325,
+     "tv_paga": 0.21600000000000003,
+     "streaming_hogar": 0.057,
+     "internet": 0.8909999999999999,
+     "whatsapp": 0.8170000000000001,
+     "facebook": 0.787,
+     "youtube": 0.313,
+     "tiktok": 0.261,
+     "instagram": 0.264,
+     "messenger": 0.295
+    },
+    "30-59": {
+     "n_muestra": 2261,
+     "tv": 0.74,
+     "radio": 0.353,
+     "tv_paga": 0.23399999999999999,
+     "streaming_hogar": 0.055,
+     "internet": 0.625,
+     "whatsapp": 0.556,
+     "facebook": 0.447,
+     "youtube": 0.179,
+     "tiktok": 0.08900000000000001,
+     "instagram": 0.048,
+     "messenger": 0.14
+    },
+    "60+": {
+     "n_muestra": 1118,
+     "tv": 0.687,
+     "radio": 0.368,
+     "tv_paga": 0.24100000000000002,
+     "streaming_hogar": 0.02,
+     "internet": 0.175,
+     "whatsapp": 0.13699999999999998,
+     "facebook": 0.075,
+     "youtube": 0.045,
+     "tiktok": 0.008,
+     "instagram": 0,
+     "messenger": 0.01
+    },
+    "18+": {
+     "n_muestra": 4391,
+     "tv": 0.722,
+     "radio": 0.349,
+     "tv_paga": 0.231,
+     "streaming_hogar": 0.048,
+     "internet": 0.602,
+     "whatsapp": 0.5379999999999999,
+     "facebook": 0.46,
+     "youtube": 0.187,
+     "tiktok": 0.11699999999999999,
+     "instagram": 0.095,
+     "messenger": 0.154
+    }
+   },
+   "2_medio_bajo": {
+    "18-29": {
+     "n_muestra": 1127,
+     "tv": 0.895,
+     "radio": 0.335,
+     "tv_paga": 0.264,
+     "streaming_hogar": 0.17300000000000001,
+     "internet": 0.945,
+     "whatsapp": 0.8759999999999999,
+     "facebook": 0.851,
+     "youtube": 0.27399999999999997,
+     "tiktok": 0.316,
+     "instagram": 0.45799999999999996,
+     "messenger": 0.298
+    },
+    "30-59": {
+     "n_muestra": 2813,
+     "tv": 0.92,
+     "radio": 0.374,
+     "tv_paga": 0.298,
+     "streaming_hogar": 0.151,
+     "internet": 0.8140000000000001,
+     "whatsapp": 0.7090000000000001,
+     "facebook": 0.598,
+     "youtube": 0.226,
+     "tiktok": 0.124,
+     "instagram": 0.11,
+     "messenger": 0.188
+    },
+    "60+": {
+     "n_muestra": 1684,
+     "tv": 0.89,
+     "radio": 0.415,
+     "tv_paga": 0.315,
+     "streaming_hogar": 0.094,
+     "internet": 0.287,
+     "whatsapp": 0.217,
+     "facebook": 0.141,
+     "youtube": 0.073,
+     "tiktok": 0.018000000000000002,
+     "instagram": 0.008,
+     "messenger": 0.035
+    },
+    "18+": {
+     "n_muestra": 5624,
+     "tv": 0.907,
+     "radio": 0.375,
+     "tv_paga": 0.294,
+     "streaming_hogar": 0.14300000000000002,
+     "internet": 0.7190000000000001,
+     "whatsapp": 0.631,
+     "facebook": 0.5479999999999999,
+     "youtube": 0.201,
+     "tiktok": 0.14400000000000002,
+     "instagram": 0.16699999999999998,
+     "messenger": 0.177
+    }
+   },
+   "3_medio_alto": {
+    "18-29": {
+     "n_muestra": 2537,
+     "tv": 0.956,
+     "radio": 0.32799999999999996,
+     "tv_paga": 0.42700000000000005,
+     "streaming_hogar": 0.563,
+     "internet": 0.982,
+     "whatsapp": 0.88,
+     "facebook": 0.873,
+     "youtube": 0.397,
+     "tiktok": 0.413,
+     "instagram": 0.7020000000000001,
+     "messenger": 0.307,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "30-59": {
+     "n_muestra": 6285,
+     "tv": 0.958,
+     "radio": 0.41700000000000004,
+     "tv_paga": 0.455,
+     "streaming_hogar": 0.494,
+     "internet": 0.945,
+     "whatsapp": 0.848,
+     "facebook": 0.7909999999999999,
+     "youtube": 0.302,
+     "tiktok": 0.20800000000000002,
+     "instagram": 0.315,
+     "messenger": 0.209,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "60+": {
+     "n_muestra": 3198,
+     "tv": 0.9690000000000001,
+     "radio": 0.5329999999999999,
+     "tv_paga": 0.434,
+     "streaming_hogar": 0.33299999999999996,
+     "internet": 0.608,
+     "whatsapp": 0.49200000000000005,
+     "facebook": 0.322,
+     "youtube": 0.17300000000000001,
+     "tiktok": 0.044000000000000004,
+     "instagram": 0.047,
+     "messenger": 0.08,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "18+": {
+     "n_muestra": 166,
+     "tv": 0.903,
+     "radio": 0.39299999999999996,
+     "tv_paga": 0.35200000000000004,
+     "streaming_hogar": 0.32,
+     "internet": 0.861,
+     "whatsapp": 0.753,
+     "facebook": 0.667,
+     "youtube": 0.28,
+     "tiktok": 0.23199999999999998,
+     "instagram": 0.39,
+     "messenger": 0.23800000000000002
+    }
+   },
+   "4_alto": {
+    "18-29": {
+     "n_muestra": 1144,
+     "tv": 0.9640000000000001,
+     "radio": 0.336,
+     "tv_paga": 0.47700000000000004,
+     "streaming_hogar": 0.743,
+     "internet": 0.99,
+     "whatsapp": 0.878,
+     "facebook": 0.846,
+     "youtube": 0.45899999999999996,
+     "tiktok": 0.455,
+     "instagram": 0.7709999999999999,
+     "messenger": 0.27699999999999997,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "30-59": {
+     "n_muestra": 3352,
+     "tv": 0.973,
+     "radio": 0.368,
+     "tv_paga": 0.531,
+     "streaming_hogar": 0.7390000000000001,
+     "internet": 0.975,
+     "whatsapp": 0.835,
+     "facebook": 0.8,
+     "youtube": 0.34299999999999997,
+     "tiktok": 0.247,
+     "instagram": 0.488,
+     "messenger": 0.217,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "60+": {
+     "n_muestra": 1746,
+     "tv": 0.9690000000000001,
+     "radio": 0.512,
+     "tv_paga": 0.596,
+     "streaming_hogar": 0.5489999999999999,
+     "internet": 0.789,
+     "whatsapp": 0.6659999999999999,
+     "facebook": 0.43200000000000005,
+     "youtube": 0.244,
+     "tiktok": 0.067,
+     "instagram": 0.125,
+     "messenger": 0.09300000000000001,
+     "fuente": "zona nacional (celda chica)"
+    },
+    "18+": {
+     "n_muestra": 77,
+     "tv": 0.938,
+     "radio": 0.473,
+     "tv_paga": 0.462,
+     "streaming_hogar": 0.62,
+     "internet": 0.8490000000000001,
+     "whatsapp": 0.818,
+     "facebook": 0.7759999999999999,
+     "youtube": 0.319,
+     "tiktok": 0.33799999999999997,
+     "instagram": 0.359,
+     "messenger": 0.261
+    }
+   },
+   "todas": {
+    "18-29": {
+     "n_muestra": 2180,
+     "tv": 0.8059999999999999,
+     "radio": 0.32899999999999996,
+     "tv_paga": 0.24100000000000002,
+     "streaming_hogar": 0.121,
+     "internet": 0.92,
+     "whatsapp": 0.848,
+     "facebook": 0.821,
+     "youtube": 0.297,
+     "tiktok": 0.292,
+     "instagram": 0.369,
+     "messenger": 0.299
+    },
+    "30-59": {
+     "n_muestra": 5216,
+     "tv": 0.8390000000000001,
+     "radio": 0.368,
+     "tv_paga": 0.273,
+     "streaming_hogar": 0.121,
+     "internet": 0.73,
+     "whatsapp": 0.643,
+     "facebook": 0.535,
+     "youtube": 0.207,
+     "tiktok": 0.114,
+     "instagram": 0.09,
+     "messenger": 0.168
+    },
+    "60+": {
+     "n_muestra": 2862,
+     "tv": 0.804,
+     "radio": 0.396,
+     "tv_paga": 0.28600000000000003,
+     "streaming_hogar": 0.066,
+     "internet": 0.245,
+     "whatsapp": 0.187,
+     "facebook": 0.115,
+     "youtube": 0.062,
+     "tiktok": 0.015,
+     "instagram": 0.005,
+     "messenger": 0.025
+    },
+    "18+": {
+     "n_muestra": 10258,
+     "tv": 0.823,
+     "radio": 0.365,
+     "tv_paga": 0.268,
+     "streaming_hogar": 0.109,
+     "internet": 0.67,
+     "whatsapp": 0.593,
+     "facebook": 0.513,
+     "youtube": 0.19699999999999998,
+     "tiktok": 0.136,
+     "instagram": 0.14,
+     "messenger": 0.16899999999999998
+    }
+   }
+  },
+  "nacional": {
+   "1_bajo": {
+    "18-29": {
+     "n_muestra": 1858,
+     "tv": 0.7659999999999999,
+     "radio": 0.302,
+     "tv_paga": 0.237,
+     "streaming_hogar": 0.11199999999999999,
+     "internet": 0.91,
+     "whatsapp": 0.843,
+     "facebook": 0.8240000000000001,
+     "youtube": 0.317,
+     "tiktok": 0.271,
+     "instagram": 0.32899999999999996,
+     "messenger": 0.285
+    },
+    "30-59": {
+     "n_muestra": 3919,
+     "tv": 0.7879999999999999,
+     "radio": 0.361,
+     "tv_paga": 0.256,
+     "streaming_hogar": 0.095,
+     "internet": 0.682,
+     "whatsapp": 0.608,
+     "facebook": 0.516,
+     "youtube": 0.204,
+     "tiktok": 0.099,
+     "instagram": 0.068,
+     "messenger": 0.157
+    },
+    "60+": {
+     "n_muestra": 1753,
+     "tv": 0.715,
+     "radio": 0.377,
+     "tv_paga": 0.242,
+     "streaming_hogar": 0.037000000000000005,
+     "internet": 0.22399999999999998,
+     "whatsapp": 0.17,
+     "facebook": 0.102,
+     "youtube": 0.053,
+     "tiktok": 0.013999999999999999,
+     "instagram": 0.003,
+     "messenger": 0.013999999999999999
+    },
+    "18+": {
+     "n_muestra": 7530,
+     "tv": 0.768,
+     "radio": 0.348,
+     "tv_paga": 0.248,
+     "streaming_hogar": 0.08900000000000001,
+     "internet": 0.66,
+     "whatsapp": 0.591,
+     "facebook": 0.524,
+     "youtube": 0.207,
+     "tiktok": 0.13,
+     "instagram": 0.127,
+     "messenger": 0.166
+    }
+   },
+   "2_medio_bajo": {
+    "18-29": {
+     "n_muestra": 5176,
+     "tv": 0.9259999999999999,
+     "radio": 0.332,
+     "tv_paga": 0.32899999999999996,
+     "streaming_hogar": 0.307,
+     "internet": 0.971,
+     "whatsapp": 0.889,
+     "facebook": 0.885,
+     "youtube": 0.345,
+     "tiktok": 0.365,
+     "instagram": 0.536,
+     "messenger": 0.315
+    },
+    "30-59": {
+     "n_muestra": 11836,
+     "tv": 0.9309999999999999,
+     "radio": 0.389,
+     "tv_paga": 0.332,
+     "streaming_hogar": 0.266,
+     "internet": 0.8759999999999999,
+     "whatsapp": 0.7829999999999999,
+     "facebook": 0.7,
+     "youtube": 0.27,
+     "tiktok": 0.161,
+     "instagram": 0.163,
+     "messenger": 0.21600000000000003
+    },
+    "60+": {
+     "n_muestra": 5739,
+     "tv": 0.92,
+     "radio": 0.46799999999999997,
+     "tv_paga": 0.33799999999999997,
+     "streaming_hogar": 0.165,
+     "internet": 0.418,
+     "whatsapp": 0.32799999999999996,
+     "facebook": 0.218,
+     "youtube": 0.11,
+     "tiktok": 0.023,
+     "instagram": 0.02,
+     "messenger": 0.063
+    },
+    "18+": {
+     "n_muestra": 22751,
+     "tv": 0.9279999999999999,
+     "radio": 0.39,
+     "tv_paga": 0.332,
+     "streaming_hogar": 0.257,
+     "internet": 0.809,
+     "whatsapp": 0.72,
+     "facebook": 0.652,
+     "youtube": 0.258,
+     "tiktok": 0.188,
+     "instagram": 0.233,
+     "messenger": 0.212
+    }
+   },
+   "3_medio_alto": {
+    "18-29": {
+     "n_muestra": 2537,
+     "tv": 0.956,
+     "radio": 0.32799999999999996,
+     "tv_paga": 0.42700000000000005,
+     "streaming_hogar": 0.563,
+     "internet": 0.982,
+     "whatsapp": 0.88,
+     "facebook": 0.873,
+     "youtube": 0.397,
+     "tiktok": 0.413,
+     "instagram": 0.7020000000000001,
+     "messenger": 0.307
+    },
+    "30-59": {
+     "n_muestra": 6285,
+     "tv": 0.958,
+     "radio": 0.41700000000000004,
+     "tv_paga": 0.455,
+     "streaming_hogar": 0.494,
+     "internet": 0.945,
+     "whatsapp": 0.848,
+     "facebook": 0.7909999999999999,
+     "youtube": 0.302,
+     "tiktok": 0.20800000000000002,
+     "instagram": 0.315,
+     "messenger": 0.209
+    },
+    "60+": {
+     "n_muestra": 3198,
+     "tv": 0.9690000000000001,
+     "radio": 0.5329999999999999,
+     "tv_paga": 0.434,
+     "streaming_hogar": 0.33299999999999996,
+     "internet": 0.608,
+     "whatsapp": 0.49200000000000005,
+     "facebook": 0.322,
+     "youtube": 0.17300000000000001,
+     "tiktok": 0.044000000000000004,
+     "instagram": 0.047,
+     "messenger": 0.08
+    },
+    "18+": {
+     "n_muestra": 12020,
+     "tv": 0.96,
+     "radio": 0.42200000000000004,
+     "tv_paga": 0.444,
+     "streaming_hogar": 0.474,
+     "internet": 0.878,
+     "whatsapp": 0.775,
+     "facebook": 0.705,
+     "youtube": 0.295,
+     "tiktok": 0.22,
+     "instagram": 0.34600000000000003,
+     "messenger": 0.203
+    }
+   },
+   "4_alto": {
+    "18-29": {
+     "n_muestra": 1144,
+     "tv": 0.9640000000000001,
+     "radio": 0.336,
+     "tv_paga": 0.47700000000000004,
+     "streaming_hogar": 0.743,
+     "internet": 0.99,
+     "whatsapp": 0.878,
+     "facebook": 0.846,
+     "youtube": 0.45899999999999996,
+     "tiktok": 0.455,
+     "instagram": 0.7709999999999999,
+     "messenger": 0.27699999999999997
+    },
+    "30-59": {
+     "n_muestra": 3352,
+     "tv": 0.973,
+     "radio": 0.368,
+     "tv_paga": 0.531,
+     "streaming_hogar": 0.7390000000000001,
+     "internet": 0.975,
+     "whatsapp": 0.835,
+     "facebook": 0.8,
+     "youtube": 0.34299999999999997,
+     "tiktok": 0.247,
+     "instagram": 0.488,
+     "messenger": 0.217
+    },
+    "60+": {
+     "n_muestra": 1746,
+     "tv": 0.9690000000000001,
+     "radio": 0.512,
+     "tv_paga": 0.596,
+     "streaming_hogar": 0.5489999999999999,
+     "internet": 0.789,
+     "whatsapp": 0.6659999999999999,
+     "facebook": 0.43200000000000005,
+     "youtube": 0.244,
+     "tiktok": 0.067,
+     "instagram": 0.125,
+     "messenger": 0.09300000000000001
+    },
+    "18+": {
+     "n_muestra": 6242,
+     "tv": 0.97,
+     "radio": 0.397,
+     "tv_paga": 0.536,
+     "streaming_hogar": 0.693,
+     "internet": 0.932,
+     "whatsapp": 0.802,
+     "facebook": 0.718,
+     "youtube": 0.341,
+     "tiktok": 0.244,
+     "instagram": 0.45399999999999996,
+     "messenger": 0.198
+    }
+   },
+   "todas": {
+    "18-29": {
+     "n_muestra": 10715,
+     "tv": 0.91,
+     "radio": 0.326,
+     "tv_paga": 0.35100000000000003,
+     "streaming_hogar": 0.376,
+     "internet": 0.965,
+     "whatsapp": 0.878,
+     "facebook": 0.868,
+     "youtube": 0.364,
+     "tiktok": 0.369,
+     "instagram": 0.563,
+     "messenger": 0.304
+    },
+    "30-59": {
+     "n_muestra": 25392,
+     "tv": 0.9209999999999999,
+     "radio": 0.38799999999999996,
+     "tv_paga": 0.376,
+     "streaming_hogar": 0.358,
+     "internet": 0.8759999999999999,
+     "whatsapp": 0.779,
+     "facebook": 0.706,
+     "youtube": 0.27699999999999997,
+     "tiktok": 0.174,
+     "instagram": 0.228,
+     "messenger": 0.205
+    },
+    "60+": {
+     "n_muestra": 12436,
+     "tv": 0.912,
+     "radio": 0.479,
+     "tv_paga": 0.389,
+     "streaming_hogar": 0.249,
+     "internet": 0.49700000000000005,
+     "whatsapp": 0.4,
+     "facebook": 0.262,
+     "youtube": 0.139,
+     "tiktok": 0.034,
+     "instagram": 0.040999999999999995,
+     "messenger": 0.065
+    },
+    "18+": {
+     "n_muestra": 48543,
+     "tv": 0.9159999999999999,
+     "radio": 0.392,
+     "tv_paga": 0.37200000000000005,
+     "streaming_hogar": 0.34,
+     "internet": 0.8190000000000001,
+     "whatsapp": 0.7240000000000001,
+     "facebook": 0.654,
+     "youtube": 0.27,
+     "tiktok": 0.19399999999999998,
+     "instagram": 0.273,
+     "messenger": 0.201
+    }
+   }
+  }
+ },
+ "fuentes_sha256": {
+  "enigh2024_zona_por_decil.csv": "1349366467745fc387394c372ee89912ee71e4bbf179fd800ed4ec0c41228cd2",
+  "enigh2024_zona_servicios.csv": "f0b6ab657e5378674ed8d3fd5e073e73162cd9b37a138db0936021e9145bcc92",
+  "enigh2024_casos_raros.csv": "4059fa5019a462c92a4a8660dceecae698c8e48f9c8398328b434709943877a7",
+  "envipe2026_zona.csv": "b6fdade48b431c696626ce31fb76cd4f2394fe897b7a48c21e192968de2c3288",
+  "envipe2026_resolucion_zona.csv": "86d4c51469843c48fa40bba535fdbde5e9f4139a2833d2b81f4d80a5378709a8",
+  "endutih2024_canales.csv": "4f996f79cc3ca725dcd598fd666440f9d476e17db4746f2cb0f1dc0d85233e8f",
+  "envipe2026_inseguridad_por_lugar.csv": "bb72aa93bd554f9a5d3b274acb8632294d8eec0630759138fd643a3a68db5416"
+ }
+}

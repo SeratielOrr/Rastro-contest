@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-03983",
+ "ids": [
+  "MIN-0419-03983"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "f52673fd8276fd36074d88abbf77f7bee4193fb0f691dd7186e4e525a127eb3e",
+ "bytes_prompt": 2139,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 21.268,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 1398,
+    "output": 94,
+    "reasoning": 674,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0005237999999999999,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-03983\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.65, \"reason\": \"Le interesan el ahorro y los ejemplos concretos; la oferta encaja con su aprendizaje, aunque su baja curiosidad la frena a compartir. Comentaría con interés.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-03983",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.65,
+   "reason": "Le interesan el ahorro y los ejemplos concretos; la oferta encaja con su aprendizaje, aunque su baja curiosidad la frena a compartir. Comentaría con interés."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

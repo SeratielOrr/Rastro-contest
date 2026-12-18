@@ -1,0 +1,84 @@
+{
+ "format": "runner-health-1",
+ "checks": {
+  "repeatable": {
+   "status": "pass",
+   "scope": "decisions and exact report rebuilt from the cache (300 Mins)",
+   "detail": "decisions d24f911d4c07e1da / d24f911d4c07e1da; exact 31a35791dcc3733f / 31a35791dcc3733f",
+   "source": "decisions.jsonl, exact.json",
+   "counts": {
+    "same_decisions": 1,
+    "same_exact": 1
+   }
+  },
+  "price_never_lowers": {
+   "status": "fail",
+   "scope": "price 162 → 145 MXN (−10 %)",
+   "detail": "formula: 0 drops in 300 Mins; 100 Mins re-asked by the model at 145 MXN: intention drops for 52 (worst 0.068); mean change -0.003",
+   "source": "salud.json",
+   "counts": {
+    "mins_formula": 300,
+    "formula_drops": 0,
+    "lock_lost_when_cheaper": 0,
+    "mins_snap": 100,
+    "combined_drops": 52,
+    "snap_answer_drops": 74,
+    "invalid_answers": 0,
+    "worst_drop_milli": 68,
+    "mean_change_milli": -3
+   },
+   "note": "A few Mins answer a little lower when the model is asked again at a 10% lower price; this is re-ask noise in the model's answers, not the price rule, which never lowers intention."
+  },
+  "price_mean_not_lower": {
+   "status": "fail",
+   "new": true,
+   "scope": "mean combined intention, same 100 Mins, price 162 → 145 MXN",
+   "detail": "mean change -0.003, 95% interval [-0.005, 0]; fails only if the whole interval is below 0",
+   "source": "salud.json",
+   "registry": "mins/runner/registro-salud.json",
+   "counts": {
+    "mins": 100,
+    "mean_change_milli": -3,
+    "ci_low_milli": -5,
+    "ci_high_milli": 0
+   }
+  },
+  "money_lock": {
+   "status": "pass",
+   "scope": "all 300 rows",
+   "detail": "A Min who cannot afford the price has intent 0.",
+   "source": "decisions.jsonl",
+   "counts": {
+    "cannot_afford": 77,
+    "broken": 0
+   }
+  },
+  "invalid_answers": {
+   "status": "pass",
+   "scope": "300 Mins × 3 answers",
+   "detail": "0 Mins left out because an answer was invalid (0 of the sample). Invalid answers are never repaired.",
+   "counts": {
+    "mins": 300,
+    "left_out": 0
+   }
+  }
+ },
+ "asks_money": true,
+ "notes": [
+  "A few Mins answer a little lower when the model is asked again at a 10% lower price; this is re-ask noise in the model's answers, not the price rule, which never lowers intention."
+ ],
+ "calls": {
+  "made": 499,
+  "cap": 499,
+  "invalid": 0,
+  "estimate": {
+   "to_make": 0,
+   "cached": 1000,
+   "main": 900,
+   "main_to_make": 0,
+   "health": 100,
+   "health_to_make": 0,
+   "total": 1000
+  }
+ }
+}

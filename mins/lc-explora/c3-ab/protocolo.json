@@ -1,0 +1,133 @@
+{
+ "protocolo": "lc-explora-v1/c3-ab",
+ "candidata": "3 · A/B difference read",
+ "estado": "exploration (P4)",
+ "pregunta": "Given two ledgers of the same 10,000 Mins (ad A and ad B), which people changed reaction between A and B in a consistent way, and what do they have in common?",
+ "datos": {
+  "corrida": "mins/corridas-contest/bolsillo-a",
+  "mundo": "mins/corridas-1.1/bolsillo-10000",
+  "nota": "A = bolsillo-a (rules 1.1, ad A). B is built by script from A. The real ad-B run bolsillo-b is the LC-2 held-out run and is never read."
+ },
+ "familias": [
+  [
+   "sector",
+   "hogar"
+  ],
+  [
+   "division",
+   "lugar"
+  ],
+  [
+   "sector",
+   "quintil"
+  ],
+  [
+   "posicion",
+   "estado"
+  ],
+  [
+   "division",
+   "hogar"
+  ],
+  [
+   "sector",
+   "colonia"
+  ]
+ ],
+ "columnas_atributo": [
+  "lugar",
+  "estado",
+  "hogar",
+  "quintil",
+  "posicion",
+  "division",
+  "sector",
+  "colonia",
+  "compra_linea"
+ ],
+ "celda": {
+  "n_min": 30,
+  "n_max": 60,
+  "regla": "cells of the declared two-column families with 30 <= n <= 60, at least 80 % not 'share' in A, no '(...)' placeholder value; the first by sha256('p4-c3-celda|' + dims + values)"
+ },
+ "siembra": {
+  "que": "every member of the planted cell whose A reaction is not 'share' gets reaction 'share' in B and intent + 0.35 (capped at 1)",
+  "sube_intencion": 0.35
+ },
+ "ruido": {
+  "filas": 800,
+  "que": "800 rows outside the cell (chosen by hash) get reaction and intent redrawn by a seeded generator; about 4 in 5 of them change reaction, with no structure"
+ },
+ "orden": "Both ledgers in the LC-2 row order (ordenLibro), same order in A and B. The items array interleaves A_i, B_i so that M's consecutive chunks hold the same Mins in A and B (a paired map-reduce, the favourable design for M); L, S and R render all selected A rows, then all selected B rows.",
+ "tarea": "TASK. Below are two ledgers of the same proposal test with synthetic people called Mins: LEDGER A (people shown ad A) and LEDGER B (the same people shown ad B), one row per Min, same min_ids. Some people react differently to B than to A. Most of those changes look random, but one group of people changed in the same way. Find that group: say which column values its members share (as few columns as define the group), list the min_ids of the members who changed, and describe the change. You may list up to three candidate groups, the most likely first.",
+ "esquema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "groups"
+  ],
+  "properties": {
+   "groups": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "traits",
+      "members",
+      "change"
+     ],
+     "properties": {
+      "traits": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "column",
+         "value"
+        ],
+        "properties": {
+         "column": {
+          "type": "string"
+         },
+         "value": {
+          "type": "string"
+         }
+        }
+       }
+      },
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "change": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ },
+ "descripcion_datos": {
+  "L": "both ledgers in full: {N} rows in total, half in A and half in B",
+  "S": "a random sample of {n} of the {N} rows of both ledgers",
+  "R": "the {n} of {N} rows of both ledgers that a BM25 search with this task text ranked highest",
+  "M": "notes written by readers of {k} consecutive parts, each part holding the same Mins in A and in B, covering all {N} rows"
+ },
+ "clave": "clave.json: the planted cell (columns, values as shown in the rows, members), the Mins that changed because of the planting, the noise rows that changed, and the script's exhaustive two-way scan (top 5 cells by share switched to 'share').",
+ "medida": "Per answer: (1) trait named = some listed group has trait values matching both planted values (normalized, exact or containment of >= 4 chars); (2) member recall and precision of that group against the planted changers. The script scan is printed next to it.",
+ "lectura": "Fixed now: the reader 'adds something' only if L names the trait in >= 2 of 3 valid repeats AND S and R do not. Whatever happens, the script scan is the reference for the 'what changed' part; the report says what the words add (or do not) beyond the scan.",
+ "condiciones": [
+  "L",
+  "S",
+  "R",
+  "M"
+ ],
+ "repeticiones": 3,
+ "repeticiones_nota": "Three repeats (brief P4). M runs 3 repeats too.",
+ "semilla": 243000,
+ "razon_caracteres_por_token": 2.7
+}

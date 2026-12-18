@@ -1,0 +1,48 @@
+{
+ "name": "sector-read",
+ "prompt_version": "sector-read-v3",
+ "run": "bolsillo-a-1.1c",
+ "model": "subq-savant-1.4",
+ "model_returned": "subq-savant-1.4",
+ "account_label": "SubQ 3",
+ "fingerprint": "d33c2069d6c29a0107da6af954083743445f78129fe514c8ed3ca65cb96be39f",
+ "sha256_request": "a0442a3200354b0f9ac5a303d6e5d49e3a9d5f253e46537ea3828b694a36325c",
+ "sha256_input": "888d910c1ea8f7971d0971a55f7545c930b68c3402f324a6d5e2308c12f1bf0f",
+ "sha256_response": "3e7c78fa63acbe6ff7d80a263ef4fb3d1e969ad33df86f530a7c0a93bcfc1224",
+ "input_chars": 2265748,
+ "rows": 10000,
+ "usage": {
+  "prompt_tokens": 862586,
+  "completion_tokens": 13819,
+  "total_tokens": 876405,
+  "prompt_tokens_details": {
+   "cached_tokens": 862464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11786
+  }
+ },
+ "reasoning_effort": "medium",
+ "finish_reason": "stop",
+ "status": "ok",
+ "attempts": [
+  {
+   "n": 0,
+   "started": "2026-12-14T03:48:05.425Z",
+   "seconds": 112.834,
+   "http": 200,
+   "error": null,
+   "usage": {
+    "prompt_tokens": 862586,
+    "completion_tokens": 13819,
+    "total_tokens": 876405,
+    "prompt_tokens_details": {
+     "cached_tokens": 862464
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11786
+    }
+   }
+  }
+ ]
+}

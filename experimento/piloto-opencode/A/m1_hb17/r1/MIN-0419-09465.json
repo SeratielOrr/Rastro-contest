@@ -1,0 +1,67 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-09465",
+ "ids": [
+  "MIN-0419-09465"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "3eabf19876396ece7e1df11bf61f1ca251175241a16d4e744430212f80bc5b01",
+ "bytes_prompt": 2125,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 57.883,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 753,
+    "output": 84,
+    "reasoning": 459,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00035319999999999997,
+   "errores": [],
+   "texto": "{\"min_id\":\"MIN-0419-09465\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.12,\"reason\":\"Escéptica y celosa de su autonomía: el mensaje no explica qué aporta la app ni cómo protege sus datos; pediría una explicación breve antes de probar.\"}",
+   "llamada_valida": false,
+   "motivo": "no_arreglo"
+  },
+  {
+   "intento": 2,
+   "segundos": 63.485,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 753,
+    "output": 90,
+    "reasoning": 614,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00043369999999999997,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-09465\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Le interesa la educación financiera, pero su escepticismo y su valor por la privacidad la hacen dudar de una app que registra gastos.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 1,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-09465",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le interesa la educación financiera, pero su escepticismo y su valor por la privacidad la hacen dudar de una app que registra gastos."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

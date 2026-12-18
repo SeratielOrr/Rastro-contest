@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "7c57a1430da91a215e497d4fe6993a55467528a9e68e34438f3dd2427350976c",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "MIN-0419-00428",
+ "ids": [
+  "MIN-0419-00428"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "a3772cebab08fc639d9a40cb2f3365a860e9702f9784144360b39133a03fe765",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "866259da49593d37165d892727730a4c18194309ddb2948c948199b0462dd692",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:13.604Z",
+   "segundos": 1.669,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 206,
+    "total_tokens": 773,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 137
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 567,
+  "completion_tokens": 206,
+  "total_tokens": 773,
+  "reasoning_tokens": 137,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Le intriga el gancho de probar un presupuesto de ejemplo, pero su escepticismo y baja apertura lo llevan a leer y verificar detalles antes de arriesgar 149 MXN, sin comentar.",
+ "texto": "{\"min_id\": \"MIN-0419-00428\", \"reason\": \"Le intriga el gancho de probar un presupuesto de ejemplo, pero su escepticismo y baja apertura lo llevan a leer y verificar detalles antes de arriesgar 149 MXN, sin comentar.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl609b7_fxvzc2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 567,
+  "completion_tokens": 206,
+  "total_tokens": 773,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 137
+  }
+ }
+}

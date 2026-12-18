@@ -1,0 +1,450 @@
+{
+ "envipe": {
+  "phi_media": 0.326,
+  "prevalencia": {
+   "dejo_salir_noche": 44.7,
+   "dejo_efectivo": 43.1,
+   "dejo_tarjeta": 24.4,
+   "dejo_centros_comerciales": 16.1,
+   "dejo_comprar_en_linea": 24.6,
+   "dejo_banca_electronica": 12
+  }
+ },
+ "mins_1_1": {
+  "phi_media": 0.423,
+  "mae_vs_envipe": 0.116,
+  "prevalencia": {
+   "dejo_salir_noche": 43.8,
+   "dejo_efectivo": 43.2,
+   "dejo_tarjeta": 25.2,
+   "dejo_centros_comerciales": 16.9,
+   "dejo_comprar_en_linea": 25.5,
+   "dejo_banca_electronica": 13
+  },
+  "por_par": {
+   "dejo_salir_noche|dejo_efectivo": 0.532,
+   "dejo_salir_noche|dejo_tarjeta": 0.463,
+   "dejo_salir_noche|dejo_centros_comerciales": 0.409,
+   "dejo_salir_noche|dejo_comprar_en_linea": 0.465,
+   "dejo_salir_noche|dejo_banca_electronica": 0.359,
+   "dejo_efectivo|dejo_tarjeta": 0.465,
+   "dejo_efectivo|dejo_centros_comerciales": 0.405,
+   "dejo_efectivo|dejo_comprar_en_linea": 0.483,
+   "dejo_efectivo|dejo_banca_electronica": 0.357,
+   "dejo_tarjeta|dejo_centros_comerciales": 0.41,
+   "dejo_tarjeta|dejo_comprar_en_linea": 0.469,
+   "dejo_tarjeta|dejo_banca_electronica": 0.37,
+   "dejo_centros_comerciales|dejo_comprar_en_linea": 0.408,
+   "dejo_centros_comerciales|dejo_banca_electronica": 0.382,
+   "dejo_comprar_en_linea|dejo_banca_electronica": 0.368
+  }
+ },
+ "rejilla": {
+  "m=0": {
+   "phi_media": 0.01,
+   "mae_vs_envipe": 0.316,
+   "prevalencia": {
+    "dejo_salir_noche": 45.9,
+    "dejo_efectivo": 45.8,
+    "dejo_tarjeta": 34.4,
+    "dejo_centros_comerciales": 28.6,
+    "dejo_comprar_en_linea": 35,
+    "dejo_banca_electronica": 23.8
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.03,
+    "dejo_salir_noche|dejo_tarjeta": 0.014,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.006,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.02,
+    "dejo_salir_noche|dejo_banca_electronica": -0.007,
+    "dejo_efectivo|dejo_tarjeta": 0.018,
+    "dejo_efectivo|dejo_centros_comerciales": -0.003,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.032,
+    "dejo_efectivo|dejo_banca_electronica": 0.004,
+    "dejo_tarjeta|dejo_centros_comerciales": -0.005,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.01,
+    "dejo_tarjeta|dejo_banca_electronica": -0.003,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": -0.006,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.03,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.007
+   }
+  },
+  "m=0 exacta": {
+   "phi_media": 0.038,
+   "mae_vs_envipe": 0.288,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.4,
+    "dejo_tarjeta": 24.8,
+    "dejo_centros_comerciales": 16.1,
+    "dejo_comprar_en_linea": 24.5,
+    "dejo_banca_electronica": 12.2
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.082,
+    "dejo_salir_noche|dejo_tarjeta": 0.057,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.04,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.056,
+    "dejo_salir_noche|dejo_banca_electronica": 0.022,
+    "dejo_efectivo|dejo_tarjeta": 0.057,
+    "dejo_efectivo|dejo_centros_comerciales": 0.023,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.051,
+    "dejo_efectivo|dejo_banca_electronica": 0.025,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.03,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.033,
+    "dejo_tarjeta|dejo_banca_electronica": 0.015,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.008,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.039,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.025
+   }
+  },
+  "m=0.2": {
+   "phi_media": 0.049,
+   "mae_vs_envipe": 0.277,
+   "prevalencia": {
+    "dejo_salir_noche": 44.8,
+    "dejo_efectivo": 44.2,
+    "dejo_tarjeta": 30.4,
+    "dejo_centros_comerciales": 22.3,
+    "dejo_comprar_en_linea": 31.1,
+    "dejo_banca_electronica": 18
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.056,
+    "dejo_salir_noche|dejo_tarjeta": 0.047,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.051,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.05,
+    "dejo_salir_noche|dejo_banca_electronica": 0.029,
+    "dejo_efectivo|dejo_tarjeta": 0.058,
+    "dejo_efectivo|dejo_centros_comerciales": 0.033,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.062,
+    "dejo_efectivo|dejo_banca_electronica": 0.04,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.045,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.051,
+    "dejo_tarjeta|dejo_banca_electronica": 0.044,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.035,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.078,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.052
+   }
+  },
+  "m=0.2 exacta": {
+   "phi_media": 0.064,
+   "mae_vs_envipe": 0.262,
+   "prevalencia": {
+    "dejo_salir_noche": 42.9,
+    "dejo_efectivo": 42.1,
+    "dejo_tarjeta": 24.4,
+    "dejo_centros_comerciales": 16.5,
+    "dejo_comprar_en_linea": 24.8,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.09,
+    "dejo_salir_noche|dejo_tarjeta": 0.075,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.064,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.068,
+    "dejo_salir_noche|dejo_banca_electronica": 0.047,
+    "dejo_efectivo|dejo_tarjeta": 0.081,
+    "dejo_efectivo|dejo_centros_comerciales": 0.052,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.08,
+    "dejo_efectivo|dejo_banca_electronica": 0.05,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.059,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.065,
+    "dejo_tarjeta|dejo_banca_electronica": 0.051,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.049,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.077,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.052
+   }
+  },
+  "m=0.3": {
+   "phi_media": 0.106,
+   "mae_vs_envipe": 0.22,
+   "prevalencia": {
+    "dejo_salir_noche": 44.2,
+    "dejo_efectivo": 44,
+    "dejo_tarjeta": 27.4,
+    "dejo_centros_comerciales": 19.2,
+    "dejo_comprar_en_linea": 28.2,
+    "dejo_banca_electronica": 14.8
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.098,
+    "dejo_salir_noche|dejo_tarjeta": 0.103,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.107,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.103,
+    "dejo_salir_noche|dejo_banca_electronica": 0.085,
+    "dejo_efectivo|dejo_tarjeta": 0.117,
+    "dejo_efectivo|dejo_centros_comerciales": 0.102,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.11,
+    "dejo_efectivo|dejo_banca_electronica": 0.089,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.113,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.114,
+    "dejo_tarjeta|dejo_banca_electronica": 0.104,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.093,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.134,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.112
+   }
+  },
+  "m=0.3 exacta": {
+   "phi_media": 0.115,
+   "mae_vs_envipe": 0.211,
+   "prevalencia": {
+    "dejo_salir_noche": 43,
+    "dejo_efectivo": 42.3,
+    "dejo_tarjeta": 24.6,
+    "dejo_centros_comerciales": 16.3,
+    "dejo_comprar_en_linea": 24.5,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.126,
+    "dejo_salir_noche|dejo_tarjeta": 0.121,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.112,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.104,
+    "dejo_salir_noche|dejo_banca_electronica": 0.096,
+    "dejo_efectivo|dejo_tarjeta": 0.127,
+    "dejo_efectivo|dejo_centros_comerciales": 0.113,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.126,
+    "dejo_efectivo|dejo_banca_electronica": 0.095,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.115,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.12,
+    "dejo_tarjeta|dejo_banca_electronica": 0.104,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.106,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.148,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.116
+   }
+  },
+  "m=0.4": {
+   "phi_media": 0.193,
+   "mae_vs_envipe": 0.133,
+   "prevalencia": {
+    "dejo_salir_noche": 43.6,
+    "dejo_efectivo": 43.3,
+    "dejo_tarjeta": 25,
+    "dejo_centros_comerciales": 17.2,
+    "dejo_comprar_en_linea": 25.4,
+    "dejo_banca_electronica": 12.9
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.202,
+    "dejo_salir_noche|dejo_tarjeta": 0.192,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.198,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.201,
+    "dejo_salir_noche|dejo_banca_electronica": 0.165,
+    "dejo_efectivo|dejo_tarjeta": 0.207,
+    "dejo_efectivo|dejo_centros_comerciales": 0.182,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.202,
+    "dejo_efectivo|dejo_banca_electronica": 0.165,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.195,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.211,
+    "dejo_tarjeta|dejo_banca_electronica": 0.189,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.185,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.212,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.188
+   }
+  },
+  "m=0.4 exacta": {
+   "phi_media": 0.196,
+   "mae_vs_envipe": 0.13,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.7,
+    "dejo_tarjeta": 24.1,
+    "dejo_centros_comerciales": 16.6,
+    "dejo_comprar_en_linea": 24.6,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.212,
+    "dejo_salir_noche|dejo_tarjeta": 0.199,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.201,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.207,
+    "dejo_salir_noche|dejo_banca_electronica": 0.168,
+    "dejo_efectivo|dejo_tarjeta": 0.207,
+    "dejo_efectivo|dejo_centros_comerciales": 0.19,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.204,
+    "dejo_efectivo|dejo_banca_electronica": 0.167,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.19,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.212,
+    "dejo_tarjeta|dejo_banca_electronica": 0.186,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.186,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.217,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.192
+   }
+  },
+  "m=0.5": {
+   "phi_media": 0.299,
+   "mae_vs_envipe": 0.065,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.6,
+    "dejo_tarjeta": 24.3,
+    "dejo_centros_comerciales": 16.3,
+    "dejo_comprar_en_linea": 24.3,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.364,
+    "dejo_salir_noche|dejo_tarjeta": 0.33,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.306,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.324,
+    "dejo_salir_noche|dejo_banca_electronica": 0.261,
+    "dejo_efectivo|dejo_tarjeta": 0.331,
+    "dejo_efectivo|dejo_centros_comerciales": 0.291,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.336,
+    "dejo_efectivo|dejo_banca_electronica": 0.261,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.276,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.321,
+    "dejo_tarjeta|dejo_banca_electronica": 0.267,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.277,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.278,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.26
+   }
+  },
+  "m=0.5 exacta": {
+   "phi_media": 0.299,
+   "mae_vs_envipe": 0.065,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.6,
+    "dejo_tarjeta": 24.3,
+    "dejo_centros_comerciales": 16.3,
+    "dejo_comprar_en_linea": 24.3,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.364,
+    "dejo_salir_noche|dejo_tarjeta": 0.33,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.306,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.324,
+    "dejo_salir_noche|dejo_banca_electronica": 0.261,
+    "dejo_efectivo|dejo_tarjeta": 0.331,
+    "dejo_efectivo|dejo_centros_comerciales": 0.291,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.336,
+    "dejo_efectivo|dejo_banca_electronica": 0.261,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.276,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.321,
+    "dejo_tarjeta|dejo_banca_electronica": 0.267,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.277,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.278,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.26
+   }
+  },
+  "m=0.6": {
+   "phi_media": 0.425,
+   "mae_vs_envipe": 0.118,
+   "prevalencia": {
+    "dejo_salir_noche": 43.8,
+    "dejo_efectivo": 43.2,
+    "dejo_tarjeta": 25.5,
+    "dejo_centros_comerciales": 16.9,
+    "dejo_comprar_en_linea": 25.4,
+    "dejo_banca_electronica": 13
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.537,
+    "dejo_salir_noche|dejo_tarjeta": 0.465,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.41,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.464,
+    "dejo_salir_noche|dejo_banca_electronica": 0.36,
+    "dejo_efectivo|dejo_tarjeta": 0.476,
+    "dejo_efectivo|dejo_centros_comerciales": 0.405,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.483,
+    "dejo_efectivo|dejo_banca_electronica": 0.357,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.408,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.475,
+    "dejo_tarjeta|dejo_banca_electronica": 0.376,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.406,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.382,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.37
+   }
+  },
+  "m=0.6 exacta": {
+   "phi_media": 0.417,
+   "mae_vs_envipe": 0.112,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.6,
+    "dejo_tarjeta": 24.4,
+    "dejo_centros_comerciales": 16.2,
+    "dejo_comprar_en_linea": 24.5,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.527,
+    "dejo_salir_noche|dejo_tarjeta": 0.455,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.401,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.454,
+    "dejo_salir_noche|dejo_banca_electronica": 0.351,
+    "dejo_efectivo|dejo_tarjeta": 0.464,
+    "dejo_efectivo|dejo_centros_comerciales": 0.397,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.477,
+    "dejo_efectivo|dejo_banca_electronica": 0.353,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.399,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.465,
+    "dejo_tarjeta|dejo_banca_electronica": 0.369,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.404,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.372,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.368
+   }
+  },
+  "m=0.7": {
+   "phi_media": 0.563,
+   "mae_vs_envipe": 0.237,
+   "prevalencia": {
+    "dejo_salir_noche": 44.4,
+    "dejo_efectivo": 43.8,
+    "dejo_tarjeta": 27.8,
+    "dejo_centros_comerciales": 19.1,
+    "dejo_comprar_en_linea": 27.8,
+    "dejo_banca_electronica": 15.2
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.688,
+    "dejo_salir_noche|dejo_tarjeta": 0.606,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.515,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.606,
+    "dejo_salir_noche|dejo_banca_electronica": 0.454,
+    "dejo_efectivo|dejo_tarjeta": 0.613,
+    "dejo_efectivo|dejo_centros_comerciales": 0.504,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.62,
+    "dejo_efectivo|dejo_banca_electronica": 0.453,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.571,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.648,
+    "dejo_tarjeta|dejo_banca_electronica": 0.54,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.568,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.528,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.531
+   }
+  },
+  "m=0.7 exacta": {
+   "phi_media": 0.532,
+   "mae_vs_envipe": 0.206,
+   "prevalencia": {
+    "dejo_salir_noche": 43.2,
+    "dejo_efectivo": 42.4,
+    "dejo_tarjeta": 24.4,
+    "dejo_centros_comerciales": 16.3,
+    "dejo_comprar_en_linea": 24.3,
+    "dejo_banca_electronica": 12.5
+   },
+   "por_par": {
+    "dejo_salir_noche|dejo_efectivo": 0.69,
+    "dejo_salir_noche|dejo_tarjeta": 0.58,
+    "dejo_salir_noche|dejo_centros_comerciales": 0.475,
+    "dejo_salir_noche|dejo_comprar_en_linea": 0.571,
+    "dejo_salir_noche|dejo_banca_electronica": 0.413,
+    "dejo_efectivo|dejo_tarjeta": 0.583,
+    "dejo_efectivo|dejo_centros_comerciales": 0.478,
+    "dejo_efectivo|dejo_comprar_en_linea": 0.586,
+    "dejo_efectivo|dejo_banca_electronica": 0.413,
+    "dejo_tarjeta|dejo_centros_comerciales": 0.536,
+    "dejo_tarjeta|dejo_comprar_en_linea": 0.616,
+    "dejo_tarjeta|dejo_banca_electronica": 0.505,
+    "dejo_centros_comerciales|dejo_comprar_en_linea": 0.54,
+    "dejo_centros_comerciales|dejo_banca_electronica": 0.499,
+    "dejo_comprar_en_linea|dejo_banca_electronica": 0.497
+   }
+  }
+ }
+}

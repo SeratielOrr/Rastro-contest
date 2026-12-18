@@ -1,0 +1,48 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-02568",
+ "ids": [
+  "MIN-0419-02568"
+ ],
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "d716218c9d597efe9d66f7aa44bd584db8f502fe38b44d24820ea6b700a95055",
+ "bytes_prompt": 2123,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 15.388,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 753,
+    "output": 78,
+    "reasoning": 711,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.0004762,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-02568\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.52,\"reason\":\"Le interesa practicar con un ejemplo concreto y la oferta cabe en su presupuesto, pero su escepticismo lo frena; no comparte.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-02568",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.52,
+   "reason": "Le interesa practicar con un ejemplo concreto y la oferta cabe en su presupuesto, pero su escepticismo lo frena; no comparte."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

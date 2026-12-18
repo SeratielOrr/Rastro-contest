@@ -1,0 +1,28 @@
+# Arreglos del modelo: los 10 puntos antes de publicar
+
+Orden de Alan (16-dic): «que haga los 10 arreglos Savant». Lista de origen: la crítica del modelo §6, con las pruebas en §3–5. Sin push ni publicación.
+
+Rama de trabajo: `c/arreglos`, desde `contest` en `c5f2879d`. Un commit por grupo de arreglos, y fusión en `contest` al quedar todo verde. Durante el trabajo, el coordinador pidió además el arreglo 4b (Report y Report completo con la misma verdad).
+
+| # | Arreglo | Estado | Commit | Prueba |
+|---|---|---|---|---|
+| 1 | Simular una idea propia en un clon nuevo (Fórmula, Quick, Full) | Hecho | `50e5e571` | Los 7 archivos de personas de `mins/corridas-1.1c/bolsillo-10000/` viajan en git (la copia limpia los conserva: `exportar-limpio.mjs`); el runner dice qué falta y dónde; la llave ausente se explica; una estimación fallida muestra su mensaje, no «NaN% hit rate»; «Report ready» solo sale si el trabajo actual terminó. En el clon nuevo: idea propia cargada, propuesta a mano guardada, estimación Fórmula con 0 llamadas, corrida Fórmula de 300 Mins terminada y su informe. `tests/start.mjs` (helpers) 9/9 y `tests/jobs-web.mjs` 2/2. |
+| 2 | Release `data-v1` con `rastro-mins-archive.tar.gz` | Hecho (preparado; el release no se crea) | `2d3f363e` | `release/ARCHIVE.md` de la copia trae el nombre, el sha256 `446bf73d…`, los pasos para restaurar y el comando exacto `gh release create data-v1 …` para que lo suba Alan al publicar; `release/SHA256SUMS.txt` y `scripts/fetch-archive.mjs` se generan con la copia. En un clon nuevo con el archivo restaurado (`node scripts/fetch-archive.mjs`) pasan `npm test`, `test:web`, `proof:check`, `lc2:check` y `probe.mjs --n 10000` (todo en 0). |
+| 3 | «Reproduce and test» del README, separado por datos | Hecho | `4340a803`, `ff682055` | Sin archivo, en un clon nuevo: `npm run check`, `city:verify`, `campaign:check`, `claims-check` y su `--self-test`, todo en 0. Con el archivo: `npm test`, `test:web`, `proof:check`, `lc2:check`, `probe --n 10000`, todo en 0. `probe`, `lc2:check` y `proof:check` nombran el archivo que falta en vez de un ENOENT seco. |
+| 4 | Quitar la frase falsa de las «dos afirmaciones retenidas» | Hecho | `4340a803` | `README.md:68` y `README.contest.md:68` dicen 36 de 36, las dos de enlace incluidas, nada retenido; C30 sale de `CLAIMS.json`; `claims-check` ok (31 afirmaciones, 32 números mapeados, 0 prohibidas). |
+| 4b | Report y Report completo deben coincidir | Hecho | `88a86f07` | El informe completo guardado se generó cuando el bundle no traía `project/` y marcaba 34 de 36 (C31 y C32 retenidas). Regenerado con `node scripts/informe.mjs --html bolsillo-a-1.1c`: 36 de 36, 0 retenidas. `report-check` sobre la sala: 36 de 36, `link` 2 de 2. |
+| 5 | `/` abre `/start` | Hecho | `92ba1a21`, `92100cf7` | Raíz: 302 a `/start` (conserva la query); la Historia sigue en `/story`. Prueba en `tests/shell.mjs` y `tests/server/http.test.ts`. |
+| 6 | Savant proof: primero el resultado válido | Hecho | `92ba1a21` | Las corridas se ordenan por validez: lc2-v2 (Tier A, válida) primero y lc2-v1.1 (Tier B, no válida) visible debajo. `tests/proof2.mjs` 16/16. |
+| 7 | Borrar los 13 PNG de `demo/` y corregir el mapa | Hecho | `d4b4035b` (PNG y derechos), `4340a803` (fila del mapa) | `demo/` ya no existe; las capturas vigentes están en `docs/contest/screens/`. `rights.json` y `RIGHTS.md` marcan `demo-captures` como excluido y el video como pendiente de D4; `rights-check` 0 errores. |
+| 8 | `{quien}` en la Historia y la cita de línea del proyecto | Hecho | `5ba1a61f` | `t()` llena los marcadores después de traducir también en los patrones; el detector de i18n marca cualquier plantilla sin llenar. `/api/runs/:id/project?file=landing.md&line=9` responde 200 con el archivo y su línea, 400 en traversal y 404 si no existe (`tests/bundle.test.ts`). |
+| 9 | Sacar `GATES.md` y `STATUS.md` del export público | Hecho | `d4b4035b` | `rights.json` los marca internos; la copia limpia exportada no los tiene (verificado en `C:\Github\Rastro-contest`). |
+| 10 | Post: `PUBLIC_REPO_URL` como único marcador | Hecho | `52b2d69a` | `POST-X.md` dice que solo hay que sustituir `PUBLIC_REPO_URL` y comprobar el enlace sin sesión; no queda otro marcador. |
+
+No hecho (opcionales que quedaban al final, sin tiempo o sin valor): español suelto de la interfaz inglesa, «Tour hb17», versión de Node en el README. No se bajó ningún umbral ni se borró ninguna prueba.
+
+## Cierre
+
+- Head de `contest` con los arreglos: `88a86f07`. `verify-all` GREEN sobre ese head (vitest 483, test:web 107, test:shell 25, test:start 17, las seis salas, bundles, proof, lc2, derechos, claims y brand-scan). Este informe se comitea encima.
+- Copia limpia: `C:\Github\Rastro-contest`, commit `b764c8f` (exportación `31a537b` desde `c/arreglos` + procedencia sincronizada), sin remoto. `git ls-files`: 5,208 archivos.
+- Archivo de release: `release/rastro-mins-archive.tar.gz`, 100.8 MB, sha256 `446bf73dcadec63d2e5886a300d2affcda71a7e46d031bc76c3e24d537fdbac5`, 42,969 archivos dentro. El release `data-v1` no se crea porque el repo aún no es público.
+- Clon nuevo de la copia en `%TEMP%`: `npm ci --ignore-scripts` y `npm start`; las seis salas en 200; `/` redirige a `/start`; Historia con 17 eventos; informe corto y completo 36 de 36, 0 retenidas; cita del proyecto `landing.md:9`; idea propia en Fórmula (300 Mins, 0 llamadas) con su informe; `test:start` 17 de 17 en Chrome sin ventana; los comandos del README en 0 con y sin el archivo de datos. La carpeta temporal se borró al terminar.

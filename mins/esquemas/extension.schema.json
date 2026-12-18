@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Extensión de Mins (reglas 0.3)",
+ "type": "object",
+ "required": [
+  "tipo",
+  "id"
+ ],
+ "properties": {
+  "tipo": {
+   "enum": [
+    "variable",
+    "lente",
+    "receta",
+    "hogar"
+   ]
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9-]{1,39}$"
+  },
+  "version_reglas": {
+   "const": "0.3"
+  },
+  "capa": {
+   "enum": [
+    "genotipo",
+    "fenotipo",
+    "hogar"
+   ]
+  },
+  "sorteo": {
+   "type": "object",
+   "properties": {
+    "forma": {
+     "enum": [
+      "uniforme",
+      "categoria"
+     ]
+    },
+    "clave": {
+     "type": "string",
+     "pattern": "^ext\\."
+    }
+   }
+  },
+  "influye_en": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "destino",
+     "forma"
+    ],
+    "properties": {
+     "forma": {
+      "enum": [
+       "ajuste",
+       "multiplicador",
+       "ponderada",
+       "tabla_edad",
+       "categoria"
+      ]
+     }
+    }
+   }
+  },
+  "pruebas": {
+   "type": "array"
+  },
+  "filtro": {
+   "type": "object"
+  },
+  "cambios": {
+   "type": "array"
+  }
+ },
+ "x-nota": "Las extensiones son datos: nunca se evalúan como código. Las cinco formas permitidas están en influye_en.forma."
+}

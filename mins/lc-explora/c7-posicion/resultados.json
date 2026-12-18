@@ -1,0 +1,564 @@
+{
+ "id": "c7-posicion",
+ "protocolo": "lc-explora-v1/c7-posicion",
+ "registro": {
+  "protocolo": "cc11a54f1de5749c1b9d9e9a5f3cb242cff6cec5 2026-12-13T18:33:06-06:00",
+  "clave": "cc11a54f1de5749c1b9d9e9a5f3cb242cff6cec5 2026-12-13T18:33:06-06:00",
+  "primera_llamada": "2026-12-14T00:33:17.107Z"
+ },
+ "exploracion": "EXPLORATION ONLY: not a confirmed result",
+ "trabajos": 45,
+ "sin_ok": 26,
+ "brazos": {
+  "c7-a1": {
+   "L": {
+    "repeticiones": [
+     {
+      "rep": 1,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 4
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ],
+      "listadas": 14,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 14344,
+      "segundos": 163.984
+     },
+     {
+      "rep": 2,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 9660,
+      "segundos": 125.765
+     },
+     {
+      "rep": 3,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 3070,
+      "segundos": 53.677
+     }
+    ],
+    "validas": 3,
+    "de": 3,
+    "recall_por_banda": {
+     "inicio": 1,
+     "medio": 1,
+     "final": 0.933
+    },
+    "recall_total": 0.978,
+    "falsos_medios": 0
+   },
+   "S": {
+    "repeticiones": [
+     {
+      "rep": 3,
+      "estado": "fallo_llamada",
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "segundos": 0.128
+     },
+     {
+      "rep": 2,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 0
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 1
+       },
+       "final": {
+        "n": 5,
+        "halladas": 0
+       }
+      },
+      "por_fila": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "listadas": 1,
+      "falsos": 0,
+      "tokens_entrada": 30140,
+      "tokens_salida": 10425,
+      "segundos": 80.265
+     },
+     {
+      "rep": 1,
+      "estado": "fallo_llamada",
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "segundos": 304.993
+     }
+    ],
+    "validas": 1,
+    "de": 3,
+    "recall_por_banda": {
+     "inicio": 0,
+     "medio": 0.2,
+     "final": 0
+    },
+    "recall_total": 0.067,
+    "falsos_medios": 0
+   },
+   "R": {
+    "repeticiones": [
+     {
+      "rep": 1,
+      "estado": "fallo_llamada",
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "segundos": 0.254
+     },
+     {
+      "rep": 2,
+      "estado": "fallo_llamada",
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "segundos": 302.675
+     },
+     {
+      "rep": 3,
+      "estado": "fallo_llamada",
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "segundos": 305.797
+     }
+    ],
+    "validas": 0,
+    "de": 3,
+    "recall_por_banda": {
+     "inicio": null,
+     "medio": null,
+     "final": null
+    },
+    "recall_total": null,
+    "falsos_medios": null
+   },
+   "M": {
+    "repeticiones": [
+     {
+      "rep": 1,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 4
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 14,
+      "falsos": 0,
+      "tokens_entrada": 3168,
+      "tokens_salida": 1014,
+      "segundos": 7.387
+     }
+    ],
+    "validas": 1,
+    "de": 1,
+    "recall_por_banda": {
+     "inicio": 1,
+     "medio": 0.8,
+     "final": 1
+    },
+    "recall_total": 0.933,
+    "falsos_medios": 0
+   }
+  },
+  "c7-a2": {
+   "L": {
+    "repeticiones": [
+     {
+      "rep": 1,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 4
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 14,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 4421,
+      "segundos": 68.271
+     },
+     {
+      "rep": 2,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 2528,
+      "segundos": 24.81
+     },
+     {
+      "rep": 3,
+      "estado": "truncado",
+      "tokens_entrada": 842483,
+      "tokens_salida": 32000,
+      "segundos": 206.397
+     }
+    ],
+    "validas": 2,
+    "de": 3,
+    "recall_por_banda": {
+     "inicio": 1,
+     "medio": 0.9,
+     "final": 1
+    },
+    "recall_total": 0.967,
+    "falsos_medios": 0
+   }
+  },
+  "c7-a3": {
+   "L": {
+    "repeticiones": [
+     {
+      "rep": 1,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 2080,
+      "segundos": 32.249
+     },
+     {
+      "rep": 2,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 1471,
+      "segundos": 11.713
+     },
+     {
+      "rep": 3,
+      "estado": "ok",
+      "porBanda": {
+       "inicio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "medio": {
+        "n": 5,
+        "halladas": 5
+       },
+       "final": {
+        "n": 5,
+        "halladas": 5
+       }
+      },
+      "por_fila": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "listadas": 15,
+      "falsos": 0,
+      "tokens_entrada": 842483,
+      "tokens_salida": 5325,
+      "segundos": 49.973
+     }
+    ],
+    "validas": 3,
+    "de": 3,
+    "recall_por_banda": {
+     "inicio": 1,
+     "medio": 1,
+     "final": 1
+    },
+    "recall_total": 1,
+    "falsos_medios": 0
+   }
+  }
+ },
+ "resumen": {
+  "L_validas": "8 of 9",
+  "L_recall_por_banda": {
+   "inicio": 1,
+   "medio": 0.975,
+   "final": 0.975
+  },
+  "L_falsos_por_respuesta": 0,
+  "inicio_menos_medio": {
+   "dif": 0.033,
+   "ic95": [
+    0,
+    0.1
+   ]
+  },
+  "final_menos_medio": {
+   "dif": 0.011,
+   "ic95": [
+    -0.067,
+    0.1
+   ]
+  },
+  "nota": "Interval: bootstrap over planted rows, each band resampled with the same index draw (rows are matched by order inside the band, not truly paired). Exploration."
+ }
+}

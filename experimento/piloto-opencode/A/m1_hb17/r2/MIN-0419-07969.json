@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-07969",
+ "ids": [
+  "MIN-0419-07969"
+ ],
+ "huella": "497fcd939c12a696c6b7f8d2e516d0f65ba1e386b6a601d7efc8464d70e99f81",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "16b2eccddfd54116fa1500d57696dcbd164602bd58d8443040b1b42f6c326dd4",
+ "bytes_prompt": 2131,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 18.922,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 756,
+    "output": 93,
+    "reasoning": 1031,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.000644,
+   "errores": [],
+   "texto": "[{\"min_id\": \"MIN-0419-07969\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.15, \"reason\": \"Le interesa el ahorro, pero el mensaje no explica qué es la app ni su precio; su alto escepticismo la lleva a dudar y pedir contexto.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-07969",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.15,
+   "reason": "Le interesa el ahorro, pero el mensaje no explica qué es la app ni su precio; su alto escepticismo la lleva a dudar y pedir contexto."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

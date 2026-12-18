@@ -1,0 +1,79 @@
+{
+ "id": "savant-B",
+ "nombre": "Bolsillo anuncio B (leído por Savant)",
+ "autor": "subq-savant-1.4",
+ "huella": "c9472ae7f9e9566c065a9eb0e3a0cea6f252339b693018ae2a38592b5dc39aa9",
+ "texto_fuente": "Titular: Prueba un plan de ahorro de 7 días con tus gastos.\nDescripción: Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal. El usuario puede probar un presupuesto de ejemplo antes de pagar.\nPromesa: Aprende a organizar tu dinero con un plan semanal de ahorro.\nPrecio: 149 MXN\nLlamado a la acción: Probar un presupuesto de ejemplo",
+ "ofrece": {
+  "dinero": {
+   "valor": 0.4,
+   "cita": "Aprende a organizar tu dinero con un plan semanal de ahorro.",
+   "cita_literal": true
+  },
+  "tiempo": {
+   "valor": 0.1,
+   "cita": "plan de ahorro de 7 días",
+   "cita_literal": true
+  },
+  "energia": {
+   "valor": 0.3,
+   "cita": "ayuda a registrar gastos",
+   "cita_literal": true
+  },
+  "estatus": {
+   "valor": 0.1,
+   "cita": "educación financiera",
+   "cita_literal": true
+  }
+ },
+ "pide": {
+  "dineroMXN": {
+   "valor": 149,
+   "cita": "149 MXN",
+   "cita_literal": true
+  },
+  "tiempoMin": {
+   "valor": 15,
+   "cita": null,
+   "cita_literal": null
+  },
+  "energia": {
+   "valor": 0.4,
+   "cita": "registrar gastos y practicar un plan de ahorro semanal",
+   "cita_literal": true
+  },
+  "riesgo": {
+   "valor": 0.2,
+   "cita": "puede probar un presupuesto de ejemplo antes de pagar",
+   "cita_literal": true
+  }
+ },
+ "mensaje": {
+  "claridad": {
+   "valor": 0.85,
+   "cita": "Una app de educación financiera que ayuda a registrar gastos y practicar un plan de ahorro semanal.",
+   "cita_literal": true
+  },
+  "prueba": {
+   "valor": 0.9,
+   "cita": "El usuario puede probar un presupuesto de ejemplo antes de pagar.",
+   "cita_literal": true
+  },
+  "presion": {
+   "valor": 0.05,
+   "cita": null,
+   "cita_literal": null
+  },
+  "temas": {
+   "valor": [
+    "educación financiera",
+    "ahorro",
+    "presupuesto",
+    "gastos"
+   ],
+   "cita": null,
+   "cita_literal": null
+  }
+ },
+ "marcados": []
+}

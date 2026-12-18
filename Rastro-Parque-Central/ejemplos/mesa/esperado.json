@@ -1,0 +1,44 @@
+{
+  "description": "Oráculo manual de agregación. Ambas ramas tienen una reexposición de p3. Las etapas ausentes no se imputan.",
+  "both": {
+    "initial": 4,
+    "unique_exposed": 6,
+    "impressions": 7,
+    "ignored_first": 1,
+    "observed_first": 1,
+    "attended_first": 4,
+    "never_public": 3,
+    "initial_headline_reads": 2,
+    "initial_value_reads": 0,
+    "distinct_public_authors": 3,
+    "distinct_sharers": 1,
+    "first_social": 2,
+    "cross_first": 2,
+    "public_messages": 3,
+    "intents": 0,
+    "read_headline": 4,
+    "read_value": 1,
+    "read_solution": 1,
+    "read_price": 0,
+    "read_cta": 0,
+    "price_conditional_intent": null
+  },
+  "A": {
+    "shifts": 1,
+    "positive_final": 1,
+    "negative_final": 2,
+    "neutral_final": 3,
+    "drift_path": [
+      "ae10",
+      "ae13",
+      "ae18"
+    ]
+  },
+  "B": {
+    "shifts": 0,
+    "positive_final": 2,
+    "negative_final": 0,
+    "neutral_final": 4,
+    "drift_path": []
+  }
+}

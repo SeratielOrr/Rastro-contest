@@ -1,0 +1,1799 @@
+{
+  "total_tareas": {
+    "consulta": "total_tareas",
+    "parametros": null,
+    "filas": [
+      {
+        "total": 33
+      }
+    ]
+  },
+  "total_eventos": {
+    "consulta": "total_eventos",
+    "parametros": null,
+    "filas": [
+      {
+        "total": 40
+      }
+    ]
+  },
+  "agenda": {
+    "consulta": "agenda",
+    "parametros": null,
+    "filas": [
+      {
+        "tarea": "G01",
+        "titulo": "Construir y consultar el grafo de diseño",
+        "estado": "verificada",
+        "responsable": "Arquitectura",
+        "salida": "repositorio · Rastro-Parque-Central/omnigraph/, Rastro-Parque-Central/evidencia/omnigraph.json",
+        "evidencia": "evidencia/omnigraph.json",
+        "ficha": "tareas/G01.md"
+      },
+      {
+        "tarea": "G02",
+        "titulo": "Proyectar ejecuciones sin duplicar eventos",
+        "estado": "lista",
+        "responsable": "Persistencia",
+        "salida": "rastro-app · src/graph/writer/, tests/graph/writer/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/G02.md"
+      },
+      {
+        "tarea": "G03",
+        "titulo": "Entregar una vista espacial de solo lectura",
+        "estado": "bloqueada",
+        "responsable": "Consultas y caché",
+        "salida": "rastro-app · src/graph/read/, tests/graph/read/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/G03.md"
+      },
+      {
+        "tarea": "H01",
+        "titulo": "Revisar el primer bloque con contexto independiente",
+        "estado": "verificada",
+        "responsable": "Revisión independiente",
+        "salida": "repositorio · rastro-app/tests/mesa.test.ts, Rastro-Parque-Central/evidencia/revision.md",
+        "evidencia": "evidencia/revision.md",
+        "ficha": "tareas/H01.md"
+      },
+      {
+        "tarea": "H02",
+        "titulo": "Contrastar cada crítica con una lectura rival",
+        "estado": "bloqueada",
+        "responsable": "Evaluación semántica",
+        "salida": "rastro-app · src/critique/, tests/critique/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/H02.md"
+      },
+      {
+        "tarea": "R01",
+        "titulo": "Inicializar el paquete TypeScript con validación local",
+        "estado": "verificada",
+        "responsable": "Integración",
+        "salida": "rastro-app · package.json, src/, tests/, docs/, .gitignore, spec/v1/",
+        "evidencia": "evidencia/pruebas-app.json",
+        "ficha": "tareas/R01.md"
+      },
+      {
+        "tarea": "R02",
+        "titulo": "Validar contratos y reconstruir la mesa de seis",
+        "estado": "verificada",
+        "responsable": "Datos",
+        "salida": "rastro-app · src/contracts/, tests/mesa.test.ts, src/metrics/audience.ts, src/mesa.ts",
+        "evidencia": "evidencia/subq.json",
+        "ficha": "tareas/R02.md"
+      },
+      {
+        "tarea": "R03",
+        "titulo": "Validar el adaptador de Savant con transporte simulado",
+        "estado": "verificada",
+        "responsable": "Integración de modelos",
+        "salida": "rastro-app · src/provider/, tests/provider/, docs/proveedor.md",
+        "evidencia": "evidencia/motor.json",
+        "ficha": "tareas/R03.md"
+      },
+      {
+        "tarea": "R04",
+        "titulo": "Congelar una población y su red",
+        "estado": "verificada",
+        "responsable": "Simulación",
+        "salida": "rastro-app · src/world/, tests/world/",
+        "evidencia": "evidencia/cinco-semillas.json",
+        "ficha": "tareas/R04.md"
+      },
+      {
+        "tarea": "R05",
+        "titulo": "Completar el recorrido de atención y silencio",
+        "estado": "verificada",
+        "responsable": "Motor",
+        "salida": "rastro-app · src/engine/funnel.ts, src/engine/rules.ts, tests/funnel/",
+        "evidencia": "evidencia/motor.json",
+        "ficha": "tareas/R05.md"
+      },
+      {
+        "tarea": "R06",
+        "titulo": "Propagar mensajes sin escribir el desenlace",
+        "estado": "verificada",
+        "responsable": "Redes",
+        "salida": "rastro-app · src/engine/social.ts, src/engine/rounds.ts, tests/social/",
+        "evidencia": "evidencia/motor.json",
+        "ficha": "tareas/R06.md"
+      },
+      {
+        "tarea": "R07",
+        "titulo": "Calcular la comparación A/B y probar A/A",
+        "estado": "verificada",
+        "responsable": "Medición",
+        "salida": "rastro-app · src/metrics/, src/runs/compare.ts, tests/metrics/",
+        "evidencia": "evidencia/cinco-semillas.json",
+        "ficha": "tareas/R07.md"
+      },
+      {
+        "tarea": "R08",
+        "titulo": "Enlazar las voces y la lectura de historia completa",
+        "estado": "lista",
+        "responsable": "Semántica",
+        "salida": "rastro-app · src/provider/, src/reading/, tests/reading/, src/critique/, src/runs/reading.ts",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R08.md"
+      },
+      {
+        "tarea": "R09",
+        "titulo": "Mostrar el recorrido de una frase",
+        "estado": "bloqueada",
+        "responsable": "Interfaz",
+        "salida": "rastro-app · src/web/viewer/, tests/ui/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R09.md"
+      },
+      {
+        "tarea": "R10",
+        "titulo": "Cerrar el recorrido reproducible de extremo a extremo",
+        "estado": "bloqueada",
+        "responsable": "Integración",
+        "salida": "rastro-app · src/runs/, src/cli.ts, tests/e2e/, docs/operacion.md",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R10.md"
+      },
+      {
+        "tarea": "R11",
+        "titulo": "Medir contexto completo frente a recuperación breve",
+        "estado": "bloqueada",
+        "responsable": "Evaluación",
+        "salida": "rastro-app · eval/context/, docs/evaluacion.md",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R11.md"
+      },
+      {
+        "tarea": "R12",
+        "titulo": "Preparar una entrega candidata revisable",
+        "estado": "bloqueada",
+        "responsable": "Producto y calidad",
+        "salida": "rastro-app · README.md, docs/demo/, docs/revision.md",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R12.md"
+      },
+      {
+        "tarea": "R13",
+        "titulo": "Comparar tres formas de crear personalidades",
+        "estado": "condicionada",
+        "responsable": "Modelado",
+        "salida": "rastro-app · src/world/samplers/, eval/population/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R13.md"
+      },
+      {
+        "tarea": "R14",
+        "titulo": "Permitir mercados descritos por el usuario",
+        "estado": "bloqueada",
+        "responsable": "Producto y datos",
+        "salida": "rastro-app · src/world/markets/, src/web/markets/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R14.md"
+      },
+      {
+        "tarea": "R15",
+        "titulo": "Ampliar el recorrido a diez etapas",
+        "estado": "bloqueada",
+        "responsable": "Comportamiento",
+        "salida": "rastro-app · src/engine/journey/, src/web/journey/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R15.md"
+      },
+      {
+        "tarea": "R16",
+        "titulo": "Contrastar imágenes y texto con consentimiento",
+        "estado": "bloqueada",
+        "responsable": "Multimodal",
+        "salida": "rastro-app · src/provider/visual/, tests/visual/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R16.md"
+      },
+      {
+        "tarea": "R17",
+        "titulo": "Ensayar la influencia semántica entre rondas",
+        "estado": "bloqueada",
+        "responsable": "Ciencia de datos",
+        "salida": "rastro-app · src/provider/labels/, src/engine/semantic/, eval/semantic/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R17.md"
+      },
+      {
+        "tarea": "R18",
+        "titulo": "Medir estabilidad y objeciones minoritarias",
+        "estado": "bloqueada",
+        "responsable": "Evaluación",
+        "salida": "rastro-app · eval/replicas/, src/metrics/arguments/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R18.md"
+      },
+      {
+        "tarea": "R19",
+        "titulo": "Probar Umbral como experimento de orden",
+        "estado": "bloqueada",
+        "responsable": "Investigación de producto",
+        "salida": "rastro-app · experiments/umbral/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R19.md"
+      },
+      {
+        "tarea": "R20",
+        "titulo": "Probar Contrapeso con puentes de control",
+        "estado": "bloqueada",
+        "responsable": "Investigación de redes",
+        "salida": "rastro-app · experiments/contrapeso/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R20.md"
+      },
+      {
+        "tarea": "R21",
+        "titulo": "Perfilar 1 000, 10 000 y 100 000 individuos",
+        "estado": "bloqueada",
+        "responsable": "Rendimiento",
+        "salida": "rastro-app · bench/engine/, docs/capacidad.md",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R21.md"
+      },
+      {
+        "tarea": "R22",
+        "titulo": "Contrastar hipótesis con personas voluntarias",
+        "estado": "bloqueada",
+        "responsable": "Investigación con usuarios",
+        "salida": "rastro-app · research/protocolo/, research/agregados/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/R22.md"
+      },
+      {
+        "tarea": "S01",
+        "titulo": "Acotar las voces y mantener la simulación completa",
+        "estado": "lista",
+        "responsable": "Colas y rendimiento",
+        "salida": "rastro-app · src/scheduler/, tests/scheduler/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/S01.md"
+      },
+      {
+        "tarea": "V01",
+        "titulo": "Convertir Parque central en terreno y poses de juego",
+        "estado": "bloqueada",
+        "responsable": "Dirección de arte",
+        "salida": "rastro-app · design/, src/web/art/, tests/art/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/V01.md"
+      },
+      {
+        "tarea": "V02",
+        "titulo": "Resolver zoom, agrupación y recorte",
+        "estado": "bloqueada",
+        "responsable": "Renderizado",
+        "salida": "rastro-app · src/web/world/camera/, src/web/world/layers/, tests/camera/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/V02.md"
+      },
+      {
+        "tarea": "V03",
+        "titulo": "Representar corrillos y abrir el genotipo",
+        "estado": "bloqueada",
+        "responsable": "Interacción",
+        "salida": "rastro-app · src/web/world/groups/, src/web/person/, tests/selection/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/V03.md"
+      },
+      {
+        "tarea": "V04",
+        "titulo": "Separar campaña, escucha y difusión espontánea",
+        "estado": "bloqueada",
+        "responsable": "Mecánica social",
+        "salida": "rastro-app · src/engine/campaign/, src/web/world/promotion/, tests/campaign/",
+        "evidencia": "pendiente",
+        "ficha": "tareas/V04.md"
+      },
+      {
+        "tarea": "V05",
+        "titulo": "Verificar fluidez y accesibilidad del mundo",
+        "estado": "bloqueada",
+        "responsable": "Calidad visual",
+        "salida": "rastro-app · bench/viewport/, tests/a11y/, docs/perfil-visual.md",
+        "evidencia": "pendiente",
+        "ficha": "tareas/V05.md"
+      }
+    ]
+  },
+  "dependencias": {
+    "consulta": "dependencias",
+    "parametros": null,
+    "filas": [
+      {
+        "tarea": "G01",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "G02",
+        "requiere": "G01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "G02",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "G03",
+        "requiere": "G02",
+        "estado": "lista"
+      },
+      {
+        "tarea": "G03",
+        "requiere": "R06",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "H01",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "H02",
+        "requiere": "H01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "H02",
+        "requiere": "R08",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R02",
+        "requiere": "R01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R03",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R04",
+        "requiere": "H01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R04",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R05",
+        "requiere": "R04",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R06",
+        "requiere": "R05",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R07",
+        "requiere": "R06",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R08",
+        "requiere": "R03",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R08",
+        "requiere": "R06",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R09",
+        "requiere": "G01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R09",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R09",
+        "requiere": "R07",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R09",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R10",
+        "requiere": "G02",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R10",
+        "requiere": "R07",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R10",
+        "requiere": "R08",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R11",
+        "requiere": "R07",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R11",
+        "requiere": "R08",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R12",
+        "requiere": "H01",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R12",
+        "requiere": "R09",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R12",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R12",
+        "requiere": "R11",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R13",
+        "requiere": "R07",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R14",
+        "requiere": "R04",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R14",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R15",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R16",
+        "requiere": "R03",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "R16",
+        "requiere": "R15",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R17",
+        "requiere": "H02",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R17",
+        "requiere": "R08",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R17",
+        "requiere": "R13",
+        "estado": "condicionada"
+      },
+      {
+        "tarea": "R18",
+        "requiere": "R11",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R18",
+        "requiere": "R13",
+        "estado": "condicionada"
+      },
+      {
+        "tarea": "R18",
+        "requiere": "R15",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R19",
+        "requiere": "R15",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R19",
+        "requiere": "R18",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R20",
+        "requiere": "R14",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R20",
+        "requiere": "R18",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R21",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R21",
+        "requiere": "R13",
+        "estado": "condicionada"
+      },
+      {
+        "tarea": "R21",
+        "requiere": "S01",
+        "estado": "lista"
+      },
+      {
+        "tarea": "R21",
+        "requiere": "V05",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "R22",
+        "requiere": "R18",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "S01",
+        "requiere": "R03",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "S01",
+        "requiere": "R06",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "V01",
+        "requiere": "R02",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "V01",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V02",
+        "requiere": "G03",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V02",
+        "requiere": "R09",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V02",
+        "requiere": "V01",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V03",
+        "requiere": "R06",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "V03",
+        "requiere": "V02",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V04",
+        "requiere": "R07",
+        "estado": "verificada"
+      },
+      {
+        "tarea": "V04",
+        "requiere": "V03",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V05",
+        "requiere": "R10",
+        "estado": "bloqueada"
+      },
+      {
+        "tarea": "V05",
+        "requiere": "S01",
+        "estado": "lista"
+      },
+      {
+        "tarea": "V05",
+        "requiere": "V04",
+        "estado": "bloqueada"
+      }
+    ]
+  },
+  "disponibles": {
+    "consulta": "disponibles",
+    "parametros": null,
+    "filas": [
+      {
+        "tarea": "G02",
+        "responsable": "Persistencia",
+        "objetivo": "Pasar del lote ejemplo a una proyección repetible, con recuperación ante fallos.",
+        "ficha": "tareas/G02.md"
+      },
+      {
+        "tarea": "R08",
+        "responsable": "Semántica",
+        "objetivo": "Hacer que Savant produzca una interpretación contrastable con los registros originales.",
+        "ficha": "tareas/R08.md"
+      },
+      {
+        "tarea": "S01",
+        "responsable": "Colas y rendimiento",
+        "objetivo": "Usar órdenes compactas para que las personas inactivas no requieran inferencia.",
+        "ficha": "tareas/S01.md"
+      }
+    ]
+  },
+  "decisiones": {
+    "consulta": "decisiones",
+    "parametros": null,
+    "filas": [
+      {
+        "decision": "d-base",
+        "motivo": "El caso manual fija el significado de cada métrica.",
+        "componente": "Contratos y audiencia",
+        "regla": "Separar impresiones y personas. Proteger la identidad de A y B.",
+        "origen": "plan/02-arquitectura.md"
+      },
+      {
+        "decision": "d-camara",
+        "motivo": "Solo se dibuja el espacio visible. Una ficha no escribe eventos.",
+        "componente": "Cámara y visibilidad",
+        "regla": "Mantener identidad y recuentos aunque se agreguen figuras.",
+        "origen": "plan/11-parque-central.md"
+      },
+      {
+        "decision": "d-campana",
+        "motivo": "Una campaña tiene identidad y presupuesto propios.",
+        "componente": "Promoción e intervención",
+        "regla": "Nunca sumar una exposición pagada al alcance orgánico.",
+        "origen": "plan/08-mundo-visual.md"
+      },
+      {
+        "decision": "d-critica",
+        "motivo": "Separar al autor de quien busca la refutación.",
+        "componente": "Evaluación y crítica",
+        "regla": "Descartar afirmaciones sin recorrido público. Conservar la objeción.",
+        "origen": "plan/09-elephant-goldfish.md"
+      },
+      {
+        "decision": "d-grafo",
+        "motivo": "Un escritor por versión y lectura coherente de la ronda.",
+        "componente": "Instantáneas y relaciones",
+        "regla": "Todo resultado tiene mundo, corte y origen comprobables.",
+        "origen": "plan/10-omnigraph.md"
+      },
+      {
+        "decision": "d-sociedad",
+        "motivo": "La semilla y la exposición se fijan antes de comparar.",
+        "componente": "Población y motor",
+        "regla": "Mismos vecinos, mismos destinatarios y memorias independientes.",
+        "origen": "plan/03-sociedad.md"
+      },
+      {
+        "decision": "d-voces",
+        "motivo": "Solo se redactan acciones ya decididas.",
+        "componente": "Lenguaje y colas",
+        "regla": "Nunca crear acciones por haber solicitado una frase.",
+        "origen": "plan/04-subq.md"
+      }
+    ]
+  },
+  "escalas": {
+    "consulta": "escalas",
+    "parametros": null,
+    "filas": [
+      {
+        "nivel": 1,
+        "escala": "Súper macro",
+        "altura": 0,
+        "caso": "10 000 personas · 144 hilos · 3 distritos",
+        "figuras": 0,
+        "recurso": "visual/01-supermacro.png"
+      },
+      {
+        "nivel": 2,
+        "escala": "Macro",
+        "altura": 14,
+        "caso": "240 presentes · 8 corrillos · 3 voces abiertas",
+        "figuras": 8,
+        "recurso": "visual/02-macro.png"
+      },
+      {
+        "nivel": 3,
+        "escala": "Micro",
+        "altura": 36,
+        "caso": "12 en el grupo · 1 voz · 8 oyentes · 3 de paso",
+        "figuras": 12,
+        "recurso": "visual/03-micro.png"
+      },
+      {
+        "nivel": 4,
+        "escala": "Individual",
+        "altura": 72,
+        "caso": "Lía y ocho oyentes visibles · 3 fuera de cuadro",
+        "figuras": 9,
+        "recurso": "visual/04-individual.png"
+      }
+    ]
+  },
+  "mundos": {
+    "consulta": "mundos",
+    "parametros": null,
+    "filas": [
+      {
+        "corrida": "mesa419",
+        "variante": "A",
+        "eventos": 20
+      },
+      {
+        "corrida": "mesa419",
+        "variante": "B",
+        "eventos": 20
+      }
+    ]
+  },
+  "pruebas": {
+    "consulta": "pruebas",
+    "parametros": null,
+    "filas": [
+      {
+        "tarea": "G01",
+        "caso": "mesa419",
+        "revision": "verificada",
+        "archivo": "evidencia/omnigraph.json"
+      },
+      {
+        "tarea": "H01",
+        "caso": "mesa419",
+        "revision": "verificada",
+        "archivo": "evidencia/revision.md"
+      },
+      {
+        "tarea": "R02",
+        "caso": "mesa419",
+        "revision": "verificada",
+        "archivo": "evidencia/subq.json"
+      }
+    ]
+  },
+  "evidencia": {
+    "consulta": "evidencia",
+    "parametros": null,
+    "filas": [
+      {
+        "hallazgo": "manual-1",
+        "origen": "fixture",
+        "hecho": "Otras personas solo reciben las fotos después de sincronizar con internet.",
+        "cita": "ae10",
+        "objecion": "ae18"
+      },
+      {
+        "hallazgo": "manual-1",
+        "origen": "fixture",
+        "hecho": "Otras personas solo reciben las fotos después de sincronizar con internet.",
+        "cita": "ae13",
+        "objecion": "ae18"
+      },
+      {
+        "hallazgo": "manual-1",
+        "origen": "fixture",
+        "hecho": "Otras personas solo reciben las fotos después de sincronizar con internet.",
+        "cita": "ae18",
+        "objecion": "ae18"
+      }
+    ]
+  },
+  "verificar_regla": {
+    "consulta": "verificar_regla",
+    "parametros": {
+      "regla": "conservacion"
+    },
+    "filas": [
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R09",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R09",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R09",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R09",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R21",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R21",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R21",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "R21",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V01",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V01",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V01",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V01",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V02",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V02",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V02",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V02",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V03",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V03",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V03",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V03",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Individual",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V05",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V05",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Micro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V05",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      },
+      {
+        "escala": "Súper macro",
+        "componente": "Cámara y visibilidad",
+        "tarea": "V05",
+        "revision": "pendiente",
+        "prueba": "pendiente"
+      }
+    ]
+  },
+  "desbloquea": {
+    "consulta": "desbloquea",
+    "parametros": {
+      "clave": "R02"
+    },
+    "filas": [
+      {
+        "siguiente": "G01",
+        "estado": "verificada"
+      },
+      {
+        "siguiente": "G02",
+        "estado": "lista"
+      },
+      {
+        "siguiente": "H01",
+        "estado": "verificada"
+      },
+      {
+        "siguiente": "R03",
+        "estado": "verificada"
+      },
+      {
+        "siguiente": "R04",
+        "estado": "verificada"
+      },
+      {
+        "siguiente": "R09",
+        "estado": "bloqueada"
+      },
+      {
+        "siguiente": "V01",
+        "estado": "bloqueada"
+      }
+    ]
+  },
+  "ficha": {
+    "consulta": "ficha",
+    "parametros": {
+      "clave": "p3"
+    },
+    "filas": [
+      {
+        "persona": "p3",
+        "nombre": "Lía",
+        "comunidad": "Fotografía",
+        "nombres": [
+          "soberbia",
+          "avaricia",
+          "lujuria",
+          "ira",
+          "gula",
+          "envidia",
+          "pereza",
+          "humildad",
+          "generosidad",
+          "castidad",
+          "paciencia",
+          "templanza",
+          "caridad",
+          "diligencia"
+        ],
+        "rasgos": [
+          34,
+          66,
+          50,
+          50,
+          34,
+          50,
+          66,
+          50,
+          34,
+          50,
+          34,
+          66,
+          66,
+          50
+        ],
+        "presupuesto": 700
+      }
+    ]
+  },
+  "rectificaciones": {
+    "consulta": "rectificaciones",
+    "parametros": null,
+    "filas": [
+      {
+        "variante": "A",
+        "evento": "ae20",
+        "persona": "p3",
+        "ronda": 4,
+        "referencia": "ae18",
+        "postura": -0.4,
+        "publicado": false
+      }
+    ]
+  },
+  "cronologia_A": {
+    "consulta": "cronologia",
+    "parametros": {
+      "mundo": "mesa419-A"
+    },
+    "filas": [
+      {
+        "secuencia": 1,
+        "evento": "ae01",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 2,
+        "evento": "ae02",
+        "ronda": 1,
+        "persona": "p2",
+        "barrio": "fest",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 3,
+        "evento": "ae03",
+        "ronda": 1,
+        "persona": "p4",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 4,
+        "evento": "ae04",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 5,
+        "evento": "ae05",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 6,
+        "evento": "ae06",
+        "ronda": 1,
+        "persona": "p2",
+        "barrio": "fest",
+        "accion": "observe",
+        "motivo": "no_time",
+        "publicado": false
+      },
+      {
+        "secuencia": 7,
+        "evento": "ae07",
+        "ronda": 1,
+        "persona": "p4",
+        "barrio": "foto",
+        "accion": "ignore",
+        "motivo": "low_fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 8,
+        "evento": "ae08",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 9,
+        "evento": "ae09",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "leave",
+        "motivo": "effort",
+        "publicado": false
+      },
+      {
+        "secuencia": 10,
+        "evento": "ae10",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "comment",
+        "motivo": "interpretation",
+        "publicado": true
+      },
+      {
+        "secuencia": 11,
+        "evento": "ae11",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 12,
+        "evento": "ae12",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 13,
+        "evento": "ae13",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "share",
+        "motivo": "relay",
+        "publicado": true
+      },
+      {
+        "secuencia": 14,
+        "evento": "ae14",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 15,
+        "evento": "ae15",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 16,
+        "evento": "ae16",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 17,
+        "evento": "ae17",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "check",
+        "publicado": false
+      },
+      {
+        "secuencia": 18,
+        "evento": "ae18",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "reply",
+        "motivo": "clarification",
+        "publicado": true
+      },
+      {
+        "secuencia": 19,
+        "evento": "ae19",
+        "ronda": 4,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 20,
+        "evento": "ae20",
+        "ronda": 4,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "shift",
+        "motivo": "revision",
+        "publicado": false
+      }
+    ]
+  },
+  "voces_A": {
+    "consulta": "voces",
+    "parametros": {
+      "mundo": "mesa419-A"
+    },
+    "filas": [
+      {
+        "evento": "ae10",
+        "ronda": 1,
+        "hilo": "ha",
+        "persona": "p1",
+        "parque": "Festivales",
+        "mensaje": "¡Mis amigos verán las fotos aunque no tenga señal!"
+      },
+      {
+        "evento": "ae13",
+        "ronda": 2,
+        "hilo": "ha",
+        "persona": "p3",
+        "parque": "Fotografía",
+        "mensaje": "Sirve para enviar fotos sin red."
+      },
+      {
+        "evento": "ae18",
+        "ronda": 3,
+        "hilo": "ha",
+        "persona": "p5",
+        "parque": "Organización",
+        "mensaje": "Ojo, dice que para compartir hacen falta datos."
+      }
+    ]
+  },
+  "relaciones_A": {
+    "consulta": "relaciones",
+    "parametros": {
+      "mundo": "mesa419-A"
+    },
+    "filas": [
+      {
+        "evento": "ae05",
+        "padre": "ae01",
+        "accion": "read",
+        "ronda": 1
+      },
+      {
+        "evento": "ae06",
+        "padre": "ae02",
+        "accion": "observe",
+        "ronda": 1
+      },
+      {
+        "evento": "ae07",
+        "padre": "ae03",
+        "accion": "ignore",
+        "ronda": 1
+      },
+      {
+        "evento": "ae08",
+        "padre": "ae04",
+        "accion": "read",
+        "ronda": 1
+      },
+      {
+        "evento": "ae09",
+        "padre": "ae08",
+        "accion": "leave",
+        "ronda": 1
+      },
+      {
+        "evento": "ae10",
+        "padre": "ae05",
+        "accion": "comment",
+        "ronda": 1
+      },
+      {
+        "evento": "ae11",
+        "padre": "ae10",
+        "accion": "expose",
+        "ronda": 2
+      },
+      {
+        "evento": "ae12",
+        "padre": "ae11",
+        "accion": "read",
+        "ronda": 2
+      },
+      {
+        "evento": "ae13",
+        "padre": "ae10",
+        "accion": "share",
+        "ronda": 2
+      },
+      {
+        "evento": "ae14",
+        "padre": "ae13",
+        "accion": "expose",
+        "ronda": 3
+      },
+      {
+        "evento": "ae15",
+        "padre": "ae14",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "ae16",
+        "padre": "ae15",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "ae17",
+        "padre": "ae16",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "ae18",
+        "padre": "ae13",
+        "accion": "reply",
+        "ronda": 3
+      },
+      {
+        "evento": "ae19",
+        "padre": "ae18",
+        "accion": "expose",
+        "ronda": 4
+      },
+      {
+        "evento": "ae20",
+        "padre": "ae18",
+        "accion": "shift",
+        "ronda": 4
+      }
+    ]
+  },
+  "cronologia_B": {
+    "consulta": "cronologia",
+    "parametros": {
+      "mundo": "mesa419-B"
+    },
+    "filas": [
+      {
+        "secuencia": 1,
+        "evento": "be01",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 2,
+        "evento": "be02",
+        "ronda": 1,
+        "persona": "p2",
+        "barrio": "fest",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 3,
+        "evento": "be03",
+        "ronda": 1,
+        "persona": "p4",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 4,
+        "evento": "be04",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "expose",
+        "motivo": "direct",
+        "publicado": false
+      },
+      {
+        "secuencia": 5,
+        "evento": "be05",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 6,
+        "evento": "be06",
+        "ronda": 1,
+        "persona": "p2",
+        "barrio": "fest",
+        "accion": "observe",
+        "motivo": "no_time",
+        "publicado": false
+      },
+      {
+        "secuencia": 7,
+        "evento": "be07",
+        "ronda": 1,
+        "persona": "p4",
+        "barrio": "foto",
+        "accion": "ignore",
+        "motivo": "low_fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 8,
+        "evento": "be08",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 9,
+        "evento": "be09",
+        "ronda": 1,
+        "persona": "p6",
+        "barrio": "org",
+        "accion": "leave",
+        "motivo": "effort",
+        "publicado": false
+      },
+      {
+        "secuencia": 10,
+        "evento": "be10",
+        "ronda": 1,
+        "persona": "p1",
+        "barrio": "fest",
+        "accion": "comment",
+        "motivo": "interpretation",
+        "publicado": true
+      },
+      {
+        "secuencia": 11,
+        "evento": "be11",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 12,
+        "evento": "be12",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 13,
+        "evento": "be13",
+        "ronda": 2,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "share",
+        "motivo": "relay",
+        "publicado": true
+      },
+      {
+        "secuencia": 14,
+        "evento": "be14",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 15,
+        "evento": "be15",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 16,
+        "evento": "be16",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "fit",
+        "publicado": false
+      },
+      {
+        "secuencia": 17,
+        "evento": "be17",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "read",
+        "motivo": "check",
+        "publicado": false
+      },
+      {
+        "secuencia": 18,
+        "evento": "be18",
+        "ronda": 3,
+        "persona": "p5",
+        "barrio": "org",
+        "accion": "reply",
+        "motivo": "clarification",
+        "publicado": true
+      },
+      {
+        "secuencia": 19,
+        "evento": "be19",
+        "ronda": 4,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "expose",
+        "motivo": "social",
+        "publicado": false
+      },
+      {
+        "secuencia": 20,
+        "evento": "be20",
+        "ronda": 4,
+        "persona": "p3",
+        "barrio": "foto",
+        "accion": "observe",
+        "motivo": "no_time",
+        "publicado": false
+      }
+    ]
+  },
+  "voces_B": {
+    "consulta": "voces",
+    "parametros": {
+      "mundo": "mesa419-B"
+    },
+    "filas": [
+      {
+        "evento": "be10",
+        "ronda": 1,
+        "hilo": "hb",
+        "persona": "p1",
+        "parque": "Festivales",
+        "mensaje": "Las guardo ahora y al volver la señal se comparten."
+      },
+      {
+        "evento": "be13",
+        "ronda": 2,
+        "hilo": "hb",
+        "persona": "p3",
+        "parque": "Fotografía",
+        "mensaje": "Se suben al volver la red."
+      },
+      {
+        "evento": "be18",
+        "ronda": 3,
+        "hilo": "hb",
+        "persona": "p5",
+        "parque": "Organización",
+        "mensaje": "Sí, los demás las ven al reconectar."
+      }
+    ]
+  },
+  "relaciones_B": {
+    "consulta": "relaciones",
+    "parametros": {
+      "mundo": "mesa419-B"
+    },
+    "filas": [
+      {
+        "evento": "be05",
+        "padre": "be01",
+        "accion": "read",
+        "ronda": 1
+      },
+      {
+        "evento": "be06",
+        "padre": "be02",
+        "accion": "observe",
+        "ronda": 1
+      },
+      {
+        "evento": "be07",
+        "padre": "be03",
+        "accion": "ignore",
+        "ronda": 1
+      },
+      {
+        "evento": "be08",
+        "padre": "be04",
+        "accion": "read",
+        "ronda": 1
+      },
+      {
+        "evento": "be09",
+        "padre": "be08",
+        "accion": "leave",
+        "ronda": 1
+      },
+      {
+        "evento": "be10",
+        "padre": "be05",
+        "accion": "comment",
+        "ronda": 1
+      },
+      {
+        "evento": "be11",
+        "padre": "be10",
+        "accion": "expose",
+        "ronda": 2
+      },
+      {
+        "evento": "be12",
+        "padre": "be11",
+        "accion": "read",
+        "ronda": 2
+      },
+      {
+        "evento": "be13",
+        "padre": "be10",
+        "accion": "share",
+        "ronda": 2
+      },
+      {
+        "evento": "be14",
+        "padre": "be13",
+        "accion": "expose",
+        "ronda": 3
+      },
+      {
+        "evento": "be15",
+        "padre": "be14",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "be16",
+        "padre": "be15",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "be17",
+        "padre": "be16",
+        "accion": "read",
+        "ronda": 3
+      },
+      {
+        "evento": "be18",
+        "padre": "be13",
+        "accion": "reply",
+        "ronda": 3
+      },
+      {
+        "evento": "be19",
+        "padre": "be18",
+        "accion": "expose",
+        "ronda": 4
+      },
+      {
+        "evento": "be20",
+        "padre": "be19",
+        "accion": "observe",
+        "ronda": 4
+      }
+    ]
+  }
+}

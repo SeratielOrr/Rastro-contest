@@ -1,0 +1,70 @@
+{
+ "prueba": "B5.4 placebo P-1 «Bolsillo: una app para anotar tus gastos del día.» frente al anuncio A",
+ "alcance": "Opción (a): la oferta sigue mostrando 149 MXN, así que solo se prueba el hueco promesa_exagerada; se espera que precio se mantenga.",
+ "promesa_exagerada": {
+  "A": 0.284,
+  "placebo": 0.016,
+  "A_menos_placebo": 0.268,
+  "ic95": [
+   0.258,
+   0.277
+  ],
+  "p": 0.0005,
+  "un_tercio_de_A": 0.095,
+  "pasa_tercio": true,
+  "pasa_C3": true
+ },
+ "pasa": true,
+ "precio_informativo": {
+  "A": 0.226,
+  "placebo": 0.252,
+  "A_menos_placebo": -0.026,
+  "ic95": [
+   -0.03,
+   -0.021
+  ],
+  "p": 0.0005
+ },
+ "adopcion": {
+  "A": 0.291,
+  "placebo": 0.291
+ },
+ "huecos": {
+  "ninguno": {
+   "A": 0.045,
+   "placebo": 0.124
+  },
+  "sin_tiempo": {
+   "A": 0.208,
+   "placebo": 0.312
+  },
+  "sin_tarjeta_efectivo": {
+   "A": 0.04,
+   "placebo": 0.039
+  },
+  "ingreso_irregular": {
+   "A": 0.026,
+   "placebo": 0.042
+  },
+  "desconfianza_fraude": {
+   "A": 0.168,
+   "placebo": 0.204
+  },
+  "no_lo_necesita": {
+   "A": 0.002,
+   "placebo": 0.005
+  },
+  "precio": {
+   "A": 0.226,
+   "placebo": 0.252
+  },
+  "promesa_exagerada": {
+   "A": 0.284,
+   "placebo": 0.016
+  },
+  "complicado": {
+   "A": 0.001,
+   "placebo": 0.005
+  }
+ }
+}

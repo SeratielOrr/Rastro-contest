@@ -1,0 +1,213 @@
+{
+ "format": "run-bundle-proposal-1",
+ "source": "rastro-app/src/intake/evidence/r10/idea/proposal.json",
+ "card": {
+  "name": "Tandas",
+  "brief": "The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week.",
+  "price_mxn": 29,
+  "cta": "Probarlo",
+  "promise": "The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week."
+ },
+ "price": {
+  "amount": 29,
+  "currency": "MXN",
+  "mxn": 29,
+  "rate": 1,
+  "asks_money": true,
+  "text": "Free for circles of up to 10 people; 29 MXN a month for larger circles."
+ },
+ "messages": [
+  {
+   "id": "sim_91ebfcdfe8",
+   "kind": "anuncio",
+   "author": "Anuncio patrocinado de Tandas",
+   "text": "the app reminds each person when their weekly payment is due and who receives the pot that week"
+  }
+ ],
+ "quotes": [],
+ "objections": [
+  {
+   "id": "o01",
+   "label": "Only a reminder, no money",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+   }
+  },
+  {
+   "id": "o02",
+   "label": "Fee above ten members",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "larger circles pay 29 MXN a month."
+   }
+  },
+  {
+   "id": "o03",
+   "label": "Cash stays manual",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "people keep paying each other in cash or by bank transfer"
+   }
+  },
+  {
+   "id": "o04",
+   "label": "Organiser does setup",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "The organiser adds members"
+   }
+  },
+  {
+   "id": "o05",
+   "label": "Who owns the record",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "the app only keeps the record."
+   }
+  },
+  {
+   "id": "o06",
+   "label": "Ten-person free cap",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "It is free for circles of up to 10 people"
+   }
+  },
+  {
+   "id": "o07",
+   "label": "Assumes weekly payments",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "when their weekly payment is due"
+   }
+  },
+  {
+   "id": "o08",
+   "label": "Older members need phones",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "Tandas is a phone app"
+   }
+  },
+  {
+   "id": "o09",
+   "label": "Pot handover stays offline",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "who receives the pot that week"
+   }
+  },
+  {
+   "id": "no-need",
+   "label": "Does not need it"
+  },
+  {
+   "id": "none",
+   "label": "None"
+  }
+ ],
+ "changes": [
+  {
+   "id": "k01",
+   "label": "Track, don't just remind",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+   }
+  },
+  {
+   "id": "k02",
+   "label": "Free month for big circles",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "larger circles pay 29 MXN a month."
+   }
+  },
+  {
+   "id": "k03",
+   "label": "One-tap payment log",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "people keep paying each other in cash or by bank transfer"
+   }
+  },
+  {
+   "id": "k04",
+   "label": "Join by invite link",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "The organiser adds members"
+   }
+  },
+  {
+   "id": "k05",
+   "label": "Shared, visible ledger",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "the app only keeps the record."
+   }
+  },
+  {
+   "id": "k06",
+   "label": "Raise the free limit",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "It is free for circles of up to 10 people"
+   }
+  },
+  {
+   "id": "k07",
+   "label": "Any cycle length",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "when their weekly payment is due"
+   }
+  },
+  {
+   "id": "k08",
+   "label": "SMS and call reminders",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "Tandas is a phone app"
+   }
+  },
+  {
+   "id": "k09",
+   "label": "Payout confirmation",
+   "quote": {
+    "file": "idea.md",
+    "line": 1,
+    "text": "who receives the pot that week"
+   }
+  },
+  {
+   "id": "no-change",
+   "label": "No change would help"
+  },
+  {
+   "id": "as-is",
+   "label": "Would try it as it is"
+  }
+ ],
+ "warnings": [
+  "The formula axes (what the offer gives and asks: time, effort, risk, clarity, proof) are Bolsillo's hand-written values with this proposal's price."
+ ]
+}

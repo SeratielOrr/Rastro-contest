@@ -1,0 +1,743 @@
+{
+ "enA": {
+  "0.5": {
+   "orig": {
+    "CA_version": 0.762,
+    "CA_snap_solo_E": 0.77,
+    "CA_indice": 0.632,
+    "n": [
+     93,
+     95,
+     94
+    ]
+   },
+   "rep": {
+    "CA_version": 0.752,
+    "CA_snap_solo_E": 0.769,
+    "CA_indice": 0.574,
+    "n": [
+     97,
+     97,
+     97
+    ]
+   }
+  },
+  "0.6": {
+   "orig": {
+    "CA_version": 0.762,
+    "CA_snap_solo_E": 0.77,
+    "CA_indice": 0.632,
+    "n": [
+     93,
+     95,
+     94
+    ]
+   },
+   "rep": {
+    "CA_version": 0.752,
+    "CA_snap_solo_E": 0.769,
+    "CA_indice": 0.574,
+    "n": [
+     97,
+     97,
+     97
+    ]
+   }
+  },
+  "0.7": {
+   "orig": {
+    "CA_version": 0.734,
+    "CA_snap_solo_E": 0.753,
+    "CA_indice": 0.618,
+    "n": [
+     82,
+     84,
+     83
+    ]
+   },
+   "rep": {
+    "CA_version": 0.797,
+    "CA_snap_solo_E": 0.804,
+    "CA_indice": 0.618,
+    "n": [
+     76,
+     76,
+     76
+    ]
+   }
+  },
+  "0.8": {
+   "orig": {
+    "CA_version": 0.744,
+    "CA_snap_solo_E": 0.769,
+    "CA_indice": 0.626,
+    "n": [
+     83,
+     85,
+     84
+    ]
+   },
+   "rep": {
+    "CA_version": 0.794,
+    "CA_snap_solo_E": 0.801,
+    "CA_indice": 0.608,
+    "n": [
+     74,
+     74,
+     74
+    ]
+   }
+  },
+  "0.9": {
+   "orig": {
+    "CA_version": 0.756,
+    "CA_snap_solo_E": 0.777,
+    "CA_indice": 0.645,
+    "n": [
+     75,
+     76,
+     76
+    ]
+   },
+   "rep": {
+    "CA_version": 0.786,
+    "CA_snap_solo_E": 0.787,
+    "CA_indice": 0.59,
+    "n": [
+     76,
+     76,
+     76
+    ]
+   }
+  }
+ },
+ "nota": "CA_todos y M4_235 se calculan igual para todas las formas, con los mismos Mins (todos los que tienen dato de la forma A del 235) y sin el filtro del candado. La puerta de cada versión usa el umbral de su propio protocolo.",
+ "formas": [
+  {
+   "id": "235-A",
+   "grupo": "primer método (235)",
+   "nombre": "Forma A del 235: Savant, un Min por llamada (es la referencia de CA)",
+   "referencia": true,
+   "orig": {
+    "CA_todos": 1,
+    "CA_todos_ic95": [
+     1,
+     1
+    ],
+    "M4_235": 0.637,
+    "N4": 1.546,
+    "intent_media": 0.348,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 1,
+    "CA_todos_ic95": [
+     1,
+     1
+    ],
+    "M4_235": 0.584,
+    "N4": 1.576,
+    "intent_media": 0.356,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "235-B",
+   "grupo": "primer método (235)",
+   "nombre": "Forma B: Savant, 100 Mins por llamada",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.726,
+    "CA_todos_ic95": [
+     0.666,
+     0.786
+    ],
+    "M4_235": 0.677,
+    "N4": 1.902,
+    "intent_media": 0.256,
+    "n": [
+     98,
+     99,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "235-C",
+   "grupo": "primer método (235)",
+   "nombre": "Forma C: Savant, 10 Mins por llamada",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.73,
+    "CA_todos_ic95": [
+     0.666,
+     0.782
+    ],
+    "M4_235": 0.639,
+    "N4": 2.085,
+    "intent_media": 0.265,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "235-D",
+   "grupo": "primer método (235)",
+   "nombre": "Forma D: Snap con fenotipo + texto de Savant",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.363,
+    "CA_todos_ic95": [
+     0.258,
+     0.464
+    ],
+    "M4_235": 0.754,
+    "N4": 0.977,
+    "intent_media": 0.317,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "235-E",
+   "grupo": "primer método (235)",
+   "nombre": "Forma E: Snap solo con la ficha del 235",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.769,
+    "CA_todos_ic95": [
+     0.709,
+     0.821
+    ],
+    "M4_235": 0.872,
+    "N4": 1.941,
+    "intent_media": 0.517,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.771,
+    "CA_todos_ic95": [
+     0.722,
+     0.834
+    ],
+    "M4_235": 0.811,
+    "N4": 2.043,
+    "intent_media": 0.544,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.2-F",
+   "grupo": "primer método (fase 3, reglas 0.2)",
+   "nombre": "F: fórmula sola",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.359,
+    "CA_todos_ic95": [
+     0.251,
+     0.459
+    ],
+    "M4_235": 0.446,
+    "N4": 1.373,
+    "intent_media": 0.233,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "0.2-G",
+   "grupo": "primer método (fase 3, reglas 0.2)",
+   "nombre": "G: Snap solo con la ficha completa",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.535,
+    "CA_todos_ic95": [
+     0.453,
+     0.613
+    ],
+    "M4_235": 0.713,
+    "N4": 2.148,
+    "intent_media": 0.413,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "0.2-GH",
+   "grupo": "primer método (fase 3, reglas 0.2)",
+   "nombre": "GH (b = 3, P1): primer híbrido que pasó",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.607,
+    "CA_todos_ic95": [
+     0.538,
+     0.681
+    ],
+    "M4_235": 0.776,
+    "N4": 1.895,
+    "intent_media": 0.323,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": null
+  },
+  {
+   "id": "0.3-F+R",
+   "grupo": "primer método (reglas 0.3)",
+   "nombre": "F + R: fórmula en la intención, reacción de Snap (b = 0)",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.366,
+    "CA_todos_ic95": [
+     0.281,
+     0.474
+    ],
+    "M4_235": 0.427,
+    "N4": 1.978,
+    "intent_media": 0.219,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.377,
+    "CA_todos_ic95": [
+     0.281,
+     0.496
+    ],
+    "M4_235": 0.157,
+    "N4": 1.893,
+    "intent_media": 0.202,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.3-GH-P34",
+   "grupo": "intermedias",
+   "nombre": "GH-P34 (b = 2) con reglas 0.3",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.596,
+    "CA_todos_ic95": [
+     0.517,
+     0.686
+    ],
+    "M4_235": 0.727,
+    "N4": 1.978,
+    "intent_media": 0.355,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.645,
+    "CA_todos_ic95": [
+     0.563,
+     0.733
+    ],
+    "M4_235": 0.571,
+    "N4": 1.893,
+    "intent_media": 0.367,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.5-GH-P34",
+   "grupo": "intermedias",
+   "nombre": "GH-P34 (b = 2) con reglas 0.5",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.667,
+    "CA_todos_ic95": [
+     0.572,
+     0.747
+    ],
+    "M4_235": 0.74,
+    "N4": 1.968,
+    "intent_media": 0.381,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.663,
+    "CA_todos_ic95": [
+     0.56,
+     0.745
+    ],
+    "M4_235": 0.694,
+    "N4": 1.917,
+    "intent_media": 0.401,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.6",
+   "grupo": "oficial",
+   "nombre": "GH-P34 (b = 2) con reglas 0.6",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.667,
+    "CA_todos_ic95": [
+     0.572,
+     0.748
+    ],
+    "M4_235": 0.74,
+    "N4": 1.968,
+    "intent_media": 0.381,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.663,
+    "CA_todos_ic95": [
+     0.562,
+     0.744
+    ],
+    "M4_235": 0.694,
+    "N4": 1.917,
+    "intent_media": 0.401,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.7",
+   "grupo": "oficial",
+   "nombre": "GH-P34 (b = 2) con reglas 0.7",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.533,
+    "CA_todos_ic95": [
+     0.445,
+     0.615
+    ],
+    "M4_235": 0.632,
+    "N4": 1.977,
+    "intent_media": 0.329,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.408,
+    "CA_todos_ic95": [
+     0.305,
+     0.509
+    ],
+    "M4_235": 0.368,
+    "N4": 1.901,
+    "intent_media": 0.317,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.8",
+   "grupo": "oficial",
+   "nombre": "GH-P34 (b = 2) con reglas 0.8",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.542,
+    "CA_todos_ic95": [
+     0.449,
+     0.612
+    ],
+    "M4_235": 0.581,
+    "N4": 1.98,
+    "intent_media": 0.333,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.475,
+    "CA_todos_ic95": [
+     0.389,
+     0.583
+    ],
+    "M4_235": 0.421,
+    "N4": 1.923,
+    "intent_media": 0.318,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "id": "0.9",
+   "grupo": "propuesta",
+   "nombre": "GH-P34 (b = 2) con reglas 0.9",
+   "referencia": false,
+   "orig": {
+    "CA_todos": 0.43,
+    "CA_todos_ic95": [
+     0.321,
+     0.53
+    ],
+    "M4_235": 0.471,
+    "N4": 1.963,
+    "intent_media": 0.298,
+    "n": [
+     98,
+     100,
+     99
+    ]
+   },
+   "rep": {
+    "CA_todos": 0.441,
+    "CA_todos_ic95": [
+     0.333,
+     0.547
+    ],
+    "M4_235": 0.493,
+    "N4": 1.9,
+    "intent_media": 0.32,
+    "n": [
+     100,
+     100,
+     100
+    ]
+   }
+  }
+ ],
+ "puerta": {
+  "0.3": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.929,
+    "N4": 1.973,
+    "N6": 0,
+    "M4c": null,
+    "umbral_M4c": null,
+    "A": null,
+    "M4_hogar": 0.783,
+    "M4_235": 0.729
+   },
+   "rep": {
+    "N1": "11 de 12",
+    "N1_min_pct": 0.93,
+    "N4": 1.893,
+    "N6": 0,
+    "M4c": null,
+    "umbral_M4c": null,
+    "A": null,
+    "M4_hogar": 0.607,
+    "M4_235": 0.571
+   }
+  },
+  "0.5": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.905,
+    "N4": 1.963,
+    "N6": 0,
+    "M4c": 0.765,
+    "umbral_M4c": 0.705,
+    "A": 95,
+    "M4_hogar": 0.788,
+    "M4_235": 0.742
+   },
+   "rep": {
+    "N1": "11 de 12",
+    "N1_min_pct": 0.936,
+    "N4": 1.917,
+    "N6": 0,
+    "M4c": 0.704,
+    "umbral_M4c": 0.678,
+    "A": 97,
+    "M4_hogar": 0.717,
+    "M4_235": 0.694
+   }
+  },
+  "0.6": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.905,
+    "N4": 1.963,
+    "N6": 0,
+    "M4c": 0.765,
+    "umbral_M4c": 0.705,
+    "A": 95,
+    "M4_hogar": 0.788,
+    "M4_235": 0.742
+   },
+   "rep": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.936,
+    "N4": 1.917,
+    "N6": 0,
+    "M4c": 0.704,
+    "umbral_M4c": 0.678,
+    "A": 97,
+    "M4_hogar": 0.717,
+    "M4_235": 0.694
+   }
+  },
+  "0.7": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.869,
+    "N4": 1.973,
+    "N6": 0,
+    "M4c": 0.779,
+    "umbral_M4c": 0.714,
+    "A": 84,
+    "M4_hogar": 0.814,
+    "M4_235": 0.635
+   },
+   "rep": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.934,
+    "N4": 1.901,
+    "N6": 0,
+    "M4c": 0.736,
+    "umbral_M4c": 0.718,
+    "A": 76,
+    "M4_hogar": 0.737,
+    "M4_235": 0.368
+   }
+  },
+  "0.8": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.915,
+    "N4": 1.975,
+    "N6": 0,
+    "M4c": 0.741,
+    "umbral_M4c": 0.687,
+    "A": 85,
+    "M4_hogar": 0.773,
+    "M4_235": 0.584
+   },
+   "rep": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.932,
+    "N4": 1.923,
+    "N6": 0,
+    "M4c": 0.675,
+    "umbral_M4c": 0.654,
+    "A": 74,
+    "M4_hogar": 0.73,
+    "M4_235": 0.421
+   }
+  },
+  "0.9": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.907,
+    "N4": 1.959,
+    "N6": 0,
+    "M4c": 0.79,
+    "umbral_M4c": 0.73,
+    "A": 76,
+    "M4_hogar": 0.776,
+    "M4_235": 0.459
+   },
+   "rep": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.932,
+    "N4": 1.9,
+    "N6": 0,
+    "M4c": 0.688,
+    "umbral_M4c": 0.656,
+    "A": 76,
+    "M4_hogar": 0.749,
+    "M4_235": 0.493
+   }
+  },
+  "0.3-F+R": {
+   "orig": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.929,
+    "N4": 1.973,
+    "N6": 0,
+    "M4c": null,
+    "umbral_M4c": null,
+    "A": null,
+    "M4_hogar": 0.489,
+    "M4_235": 0.428
+   },
+   "rep": {
+    "N1": "12 de 12",
+    "N1_min_pct": 0.93,
+    "N4": 1.893,
+    "N6": 0,
+    "M4c": null,
+    "umbral_M4c": null,
+    "A": null,
+    "M4_hogar": 0.213,
+    "M4_235": 0.157
+   }
+  }
+ }
+}

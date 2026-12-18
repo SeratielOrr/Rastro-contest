@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "1ff93beb5f7da271559fafb263af9a81c433508d94928325186158ab8854b9c9",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m1_hb17",
+ "corrida": 1,
+ "llamada": "g04",
+ "ids": [
+  "MIN-0419-00383",
+  "MIN-0419-06099",
+  "MIN-0419-01949",
+  "MIN-0419-09290",
+  "MIN-0419-09837",
+  "MIN-0419-07456",
+  "MIN-0419-03696",
+  "MIN-0419-03692",
+  "MIN-0419-02759",
+  "MIN-0419-03522"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "7e84441d6ce1ab88abc3b6c1686fd4a47f186a4773ae7aa6a157c40946ca6dd4",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:13:26.375Z",
+   "segundos": 33.065,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2505,
+    "completion_tokens": 2644,
+    "total_tokens": 5149,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1860
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2505,
+  "completion_tokens": 2644,
+  "total_tokens": 5149,
+  "reasoning_tokens": 1860,
+  "cached_tokens": 0
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-00383",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.3,
+   "reason": "Le interesa el ejemplo concreto, pero su pereza y la máxima sensibilidad al precio la frenan; solo lo lee."
+  },
+  {
+   "min_id": "MIN-0419-06099",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Baja apertura y curiosidad; el mensaje vago de un contacto no le da un primer paso claro."
+  },
+  {
+   "min_id": "MIN-0419-01949",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.55,
+   "reason": "Alta presión social y baja desconfianza; comenta con interés aunque el precio aún no se decida."
+  },
+  {
+   "min_id": "MIN-0419-09290",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Es curioso y abierto, pero su baja afinidad con la oferta y el precio lo dejan solo mirando."
+  },
+  {
+   "min_id": "MIN-0419-09837",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Escéptico y muy sensible al precio; la publicación no explica qué aporta la herramienta."
+  },
+  {
+   "min_id": "MIN-0419-07456",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Cauteloso, poco curioso y desconfiado; el mensaje no le ofrece nada que pueda comprobar."
+  },
+  {
+   "min_id": "MIN-0419-03696",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.5,
+   "reason": "Le interesan el ahorro y los hábitos y casi no le pesa el precio, pero su curiosidad baja lo deja pasivo."
+  },
+  {
+   "min_id": "MIN-0419-03692",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.05,
+   "reason": "Escepticismo máximo y baja apertura; duda de una propuesta que solo muestra un llamado a la acción."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.4,
+   "reason": "Baja desconfianza y le gustan los detalles; comenta a favor, aunque el precio y el ingreso lo limitan."
+  },
+  {
+   "min_id": "MIN-0419-03522",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Alta afinidad con el ahorro, pero su escepticismo y baja apertura lo llevan a cuestionar antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\": [\n  {\"min_id\": \"MIN-0419-00383\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.3, \"reason\": \"Le interesa el ejemplo concreto, pero su pereza y la máxima sensibilidad al precio la frenan; solo lo lee.\"},\n  {\"min_id\": \"MIN-0419-06099\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Baja apertura y curiosidad; el mensaje vago de un contacto no le da un primer paso claro.\"},\n  {\"min_id\": \"MIN-0419-01949\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.55, \"reason\": \"Alta presión social y baja desconfianza; comenta con interés aunque el precio aún no se decida.\"},\n  {\"min_id\": \"MIN-0419-09290\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.2, \"reason\": \"Es curioso y abierto, pero su baja afinidad con la oferta y el precio lo dejan solo mirando.\"},\n  {\"min_id\": \"MIN-0419-09837\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.1, \"reason\": \"Escéptico y muy sensible al precio; la publicación no explica qué aporta la herramienta.\"},\n  {\"min_id\": \"MIN-0419-07456\", \"reaction\": \"ignore\", \"would_share\": false, \"sentiment\": 0, \"intent\": 0.1, \"reason\": \"Cauteloso, poco curioso y desconfiado; el mensaje no le ofrece nada que pueda comprobar.\"},\n  {\"min_id\": \"MIN-0419-03696\", \"reaction\": \"read_silent\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.5, \"reason\": \"Le interesan el ahorro y los hábitos y casi no le pesa el precio, pero su curiosidad baja lo deja pasivo.\"},\n  {\"min_id\": \"MIN-0419-03692\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.05, \"reason\": \"Escepticismo máximo y baja apertura; duda de una propuesta que solo muestra un llamado a la acción.\"},\n  {\"min_id\": \"MIN-0419-02759\", \"reaction\": \"comment_support\", \"would_share\": false, \"sentiment\": 1, \"intent\": 0.4, \"reason\": \"Baja desconfianza y le gustan los detalles; comenta a favor, aunque el precio y el ingreso lo limitan.\"},\n  {\"min_id\": \"MIN-0419-03522\", \"reaction\": \"comment_critique\", \"would_share\": false, \"sentiment\": -1, \"intent\": 0.25, \"reason\": \"Alta afinidad con el ahorro, pero su escepticismo y baja apertura lo llevan a cuestionar antes de probar.\"}\n]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5hwxe_xl88ih",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2505,
+  "completion_tokens": 2644,
+  "total_tokens": 5149,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1860
+  }
+ }
+}

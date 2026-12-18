@@ -1,0 +1,49 @@
+{
+ "forma": "A",
+ "mensaje": "m1_hb17",
+ "corrida": 2,
+ "llamada": "MIN-0419-06876",
+ "ids": [
+  "MIN-0419-06876"
+ ],
+ "huella": "c72c70f9ad7f274c8b74b142748e7d8437a5de90b5d7e2d627479de3a6d19bf5",
+ "modelo": "subq/subq-savant-1.4",
+ "sha256_prompt": "e201d1b088a865dcdcdde0aaadccaf38792e2f7524af708fbfc242f0278b4a7d",
+ "bytes_prompt": 2145,
+ "intentos": [
+  {
+   "intento": 1,
+   "segundos": 13.966,
+   "exit": 0,
+   "fallo_cliente": null,
+   "finish": "stop",
+   "tokens": {
+    "input": 749,
+    "output": 73,
+    "reasoning": 716,
+    "cache_read": 640,
+    "cache_write": 0
+   },
+   "costoUSD_estimado": 0.00047579999999999996,
+   "errores": [],
+   "texto": "[{\"min_id\":\"MIN-0419-06876\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.08,\"reason\":\"Curiosidad muy baja y el mensaje es vago; no ve un beneficio claro y prefiere una explicación breve antes de probar.\"}]",
+   "llamada_valida": true,
+   "motivo": null
+  }
+ ],
+ "reintentos": 0,
+ "fallo": false,
+ "items": [
+  {
+   "min_id": "MIN-0419-06876",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.08,
+   "reason": "Curiosidad muy baja y el mensaje es vago; no ve un beneficio claro y prefiere una explicación breve antes de probar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": []
+}

@@ -1,0 +1,262 @@
+{
+ "id": "c2-reglas",
+ "protocolo": "lc-explora-v1/c2-reglas",
+ "registro": {
+  "protocolo": "babc140c330faf3acc9e9a3c331a4ba982aca9b7 2026-12-13T18:38:48-06:00",
+  "clave": "babc140c330faf3acc9e9a3c331a4ba982aca9b7 2026-12-13T18:38:48-06:00",
+  "primera_llamada": "2026-12-14T00:38:49.816Z"
+ },
+ "exploracion": "EXPLORATION ONLY: not a confirmed result",
+ "trabajos": 39,
+ "sin_ok": 13,
+ "condiciones": {
+  "L": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0.6363636363636364,
+     "recall_sembradas": 0.8333333333333334,
+     "recall_reales": 0.4,
+     "precision": 1,
+     "dadas": 7,
+     "sobrantes": [],
+     "tokens_entrada": 274259,
+     "tokens_salida": 11436,
+     "segundos": 123.483
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0.09090909090909091,
+     "recall_sembradas": 0.16666666666666666,
+     "recall_reales": 0,
+     "precision": 1,
+     "dadas": 1,
+     "sobrantes": [],
+     "tokens_entrada": 274259,
+     "tokens_salida": 8291,
+     "segundos": 70.332
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.7272727272727273,
+     "recall_sembradas": 0.6666666666666666,
+     "recall_reales": 0.8,
+     "precision": 1,
+     "dadas": 8,
+     "sobrantes": [],
+     "tokens_entrada": 274259,
+     "tokens_salida": 6410,
+     "segundos": 68.281
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0.485,
+   "recall_sembradas": 0.556,
+   "recall_reales": 0.4,
+   "precision": 1
+  },
+  "R": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": 0,
+     "dadas": 3,
+     "sobrantes": [
+      "a_cargo.0",
+      "a_cargo.1",
+      "a_cargo.2"
+     ],
+     "tokens_entrada": 39958,
+     "tokens_salida": 4128,
+     "segundos": 47.446
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": null,
+     "dadas": 0,
+     "sobrantes": [],
+     "tokens_entrada": 39958,
+     "tokens_salida": 2613,
+     "segundos": 36.817
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": null,
+     "dadas": 0,
+     "sobrantes": [],
+     "tokens_entrada": 39958,
+     "tokens_salida": 1235,
+     "segundos": 15.616
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0,
+   "recall_sembradas": 0,
+   "recall_reales": 0,
+   "precision": 0
+  },
+  "S": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": 0,
+     "dadas": 20,
+     "sobrantes": [
+      "multiplicador.empleo",
+      "multiplicador.hogar",
+      "multiplicador.sin_empleo",
+      "multiplicador.estudia",
+      "multiplicador.patron",
+      "triangulo.energia_rasgos.centro",
+      "propuestas_prueba.bolsillo.pide.riesgo",
+      "propuestas_prueba.bolsillo.pide.dineroMXN",
+      "propuestas_prueba.ahorra_tiempo.pide.tiempo",
+      "propuestas_prueba.curso_largo.pide.dineroMXN",
+      "salud.prevalencia.leve",
+      "salud.prevalencia.grave",
+      "salud.efectos.leve",
+      "salud.efectos.grave",
+      "transferencias.hijo_padre",
+      "hogar.pareja.p_mismo_sexo",
+      "hogar.pareja.homogamia",
+      "red.contactos_por_min",
+      "grupos.homofilia",
+      "sensibilidad.precio.peso"
+     ],
+     "tokens_entrada": 33903,
+     "tokens_salida": 2235,
+     "segundos": 48.508
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": 0,
+     "dadas": 1,
+     "sobrantes": [
+      "grupos.homogamia"
+     ],
+     "tokens_entrada": 33646,
+     "tokens_salida": 2183,
+     "segundos": 15.689
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0,
+     "recall_sembradas": 0,
+     "recall_reales": 0,
+     "precision": 0,
+     "dadas": 1,
+     "sobrantes": [
+      "-"
+     ],
+     "tokens_entrada": 33694,
+     "tokens_salida": 1135,
+     "segundos": 19.683
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0,
+   "recall_sembradas": 0,
+   "recall_reales": 0,
+   "precision": 0
+  },
+  "M": {
+   "repeticiones": [
+    {
+     "rep": 1,
+     "estado": "ok",
+     "recall": 0.5454545454545454,
+     "recall_sembradas": 0.16666666666666666,
+     "recall_reales": 1,
+     "precision": 1,
+     "dadas": 6,
+     "sobrantes": [],
+     "tokens_entrada": 6586,
+     "tokens_salida": 4074,
+     "segundos": 84.084
+    },
+    {
+     "rep": 2,
+     "estado": "ok",
+     "recall": 0.5454545454545454,
+     "recall_sembradas": 0.16666666666666666,
+     "recall_reales": 1,
+     "precision": 1,
+     "dadas": 6,
+     "sobrantes": [],
+     "tokens_entrada": 8478,
+     "tokens_salida": 10805,
+     "segundos": 225.171
+    },
+    {
+     "rep": 3,
+     "estado": "ok",
+     "recall": 0.09090909090909091,
+     "recall_sembradas": 0,
+     "recall_reales": 0.2,
+     "precision": 1,
+     "dadas": 1,
+     "sobrantes": [],
+     "tokens_entrada": 6104,
+     "tokens_salida": 1336,
+     "segundos": 30.559
+    }
+   ],
+   "validas": 3,
+   "de": 3,
+   "recall": 0.394,
+   "recall_sembradas": 0.111,
+   "recall_reales": 0.733,
+   "precision": 1
+  }
+ },
+ "resumen": {
+  "L": {
+   "validas": "3/3",
+   "recall": 0.485,
+   "precision": 1
+  },
+  "R": {
+   "validas": "3/3",
+   "recall": 0,
+   "precision": 0
+  },
+  "S": {
+   "validas": "3/3",
+   "recall": 0,
+   "precision": 0
+  },
+  "M": {
+   "validas": "3/3",
+   "recall": 0.394,
+   "precision": 1
+  }
+ },
+ "clave_n": 11
+}

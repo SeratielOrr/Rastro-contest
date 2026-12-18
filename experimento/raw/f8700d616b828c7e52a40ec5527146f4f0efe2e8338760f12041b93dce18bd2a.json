@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "f8700d616b828c7e52a40ec5527146f4f0efe2e8338760f12041b93dce18bd2a",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 2,
+ "llamada": "MIN-0419-06701",
+ "ids": [
+  "MIN-0419-06701"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "412785b6e8d02c9cb1dc02747b7c2acce67c84fa9ea05c86f557506a22b26106",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "dd892612f22f3d256d86994918bc85c6402fcf18f976b4c226091295f2bc8cfe",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:28:10.275Z",
+   "segundos": 2.691,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 175,
+    "total_tokens": 747,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 112
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 572,
+  "completion_tokens": 175,
+  "total_tokens": 747,
+  "reasoning_tokens": 112,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Lee el anuncio con curiosidad, pero el mensaje genérico de «ahorro garantizado» no la impulsa a actuar: prefiere un ejemplo concreto y cuida su gasto.",
+ "texto": "{\"min_id\": \"MIN-0419-06701\", \"reason\": \"Lee el anuncio con curiosidad, pero el mensaje genérico de «ahorro garantizado» no la impulsa a actuar: prefiere un ejemplo concreto y cuida su gasto.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl607j4_lailmf",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 572,
+  "completion_tokens": 175,
+  "total_tokens": 747,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 112
+  }
+ }
+}

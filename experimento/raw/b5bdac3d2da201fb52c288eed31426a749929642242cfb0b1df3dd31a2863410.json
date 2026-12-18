@@ -1,0 +1,76 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "b5bdac3d2da201fb52c288eed31426a749929642242cfb0b1df3dd31a2863410",
+ "condicion": "D",
+ "etapa": "razon",
+ "mensaje": "m2_anuncioA",
+ "corrida": 1,
+ "llamada": "MIN-0419-09446",
+ "ids": [
+  "MIN-0419-09446"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 3",
+ "sha256_sistema": "605f54c002c2d6efe616ddb81d8374016236dea9c6f0a7113c5a9ad3743c89c8",
+ "sha256_usuario": "3b9c245c5585078fb980ac3862bfc0635d983b64c30347a3505c6fdca8f5ff8b",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 3500,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": "2445df87226db58c8348e0ec2761959c5f02d10fb6842d3db99242a75ee8dfcc",
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:27:33.752Z",
+   "segundos": 1.899,
+   "http_status": 200,
+   "cuenta": "SubQ 3",
+   "seed": 235100,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 143,
+    "total_tokens": 712,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 70
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 569,
+  "completion_tokens": 143,
+  "total_tokens": 712,
+  "reasoning_tokens": 70,
+  "cached_tokens": 256
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "reason": "Escéptico y cuidadoso con los detalles: el anuncio promete «ahorro garantizado» sin claridad. Le interesa aprender, pero no paga 149 MXN sin comprobar antes; lo lee y no interactúa.",
+ "texto": "{\"min_id\": \"MIN-0419-09446\", \"reason\": \"Escéptico y cuidadoso con los detalles: el anuncio promete «ahorro garantizado» sin claridad. Le interesa aprender, pero no paga 149 MXN sin comprobar antes; lo lee y no interactúa.\"}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5zeqk_krxu3s",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 569,
+  "completion_tokens": 143,
+  "total_tokens": 712,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 70
+  }
+ }
+}

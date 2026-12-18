@@ -1,0 +1,170 @@
+{
+ "protocolo": "235-v2",
+ "llamada_id": "afbf1543a5d4a724f56bb878a5441c7c5f6ebe12f35f17f7365dff475dd5470d",
+ "condicion": "C",
+ "etapa": "decision",
+ "mensaje": "m3_a22",
+ "corrida": 2,
+ "llamada": "g09",
+ "ids": [
+  "MIN-0419-06305",
+  "MIN-0419-00428",
+  "MIN-0419-09358",
+  "MIN-0419-07566",
+  "MIN-0419-07436",
+  "MIN-0419-01045",
+  "MIN-0419-05857",
+  "MIN-0419-02759",
+  "MIN-0419-09815",
+  "MIN-0419-02478"
+ ],
+ "modelo_pedido": "subq-savant-1.4",
+ "cuenta_etiqueta": "SubQ 2",
+ "sha256_sistema": "9d138cdb6d4ad56156da7cb20d605c742c523b06c1415927afbf0d3700b0051d",
+ "sha256_usuario": "45ff9d8c258e4cbecd788119775895586c23188988c13bfa7538caf49d0d65a0",
+ "sha256_estado_snap": null,
+ "params": {
+  "temperature": 1,
+  "reasoning_effort": "low",
+  "max_tokens": 8000,
+  "response_format": "json_schema"
+ },
+ "response_format": true,
+ "huella_decision": null,
+ "intentos": [
+  {
+   "n": 0,
+   "inicio_iso": "2026-12-13T01:17:14.438Z",
+   "segundos": 19.642,
+   "http_status": 200,
+   "cuenta": "SubQ 2",
+   "seed": 235200,
+   "error": null,
+   "validacion": null,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2535,
+    "completion_tokens": 2343,
+    "total_tokens": 4878,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1643
+    }
+   }
+  }
+ ],
+ "reintentos": 0,
+ "usage_suma_intentos": {
+  "prompt_tokens": 2535,
+  "completion_tokens": 2343,
+  "total_tokens": 4878,
+  "reasoning_tokens": 1643,
+  "cached_tokens": 384
+ },
+ "estado_final": "ok",
+ "motivo": null,
+ "items": [
+  {
+   "min_id": "MIN-0419-06305",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Le interesa aprender, pero su alto escepticismo y la duda del mensaje la frenan; pediría detalles antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-00428",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.25,
+   "reason": "Curioso, pero su baja apertura y el tono escéptico del contacto lo hacen dudar; quizá lo lea sin probar."
+  },
+  {
+   "min_id": "MIN-0419-09358",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.15,
+   "reason": "No ve una propuesta clara para recomendar; el mensaje escéptico no despierta interés y no probaría."
+  },
+  {
+   "min_id": "MIN-0419-07566",
+   "reaction": "ignore",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.1,
+   "reason": "Su curiosidad es mínima y el mensaje no ofrece un ejemplo concreto; probablemente no le presta atención."
+  },
+  {
+   "min_id": "MIN-0419-07436",
+   "reaction": "read_silent",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.2,
+   "reason": "Valora explicaciones breves; el mensaje no le convence ni le molesta, así que lo lee sin actuar."
+  },
+  {
+   "min_id": "MIN-0419-01045",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.2,
+   "reason": "Le interesa aprender, pero su alta sensibilidad al precio y la duda del mensaje la hacen desconfiar antes de probar."
+  },
+  {
+   "min_id": "MIN-0419-05857",
+   "reaction": "comment_support",
+   "would_share": false,
+   "sentiment": 1,
+   "intent": 0.45,
+   "reason": "Abierto y poco escéptico; la posibilidad de probar un presupuesto de ejemplo le parece un primer paso claro."
+  },
+  {
+   "min_id": "MIN-0419-02759",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.25,
+   "reason": "Le atrae practicar, pero su ingreso bajo y alta sensibilidad al precio lo hacen dudar; pediría probar antes de pagar."
+  },
+  {
+   "min_id": "MIN-0419-09815",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": -1,
+   "intent": 0.1,
+   "reason": "Muy escéptica y con poca curiosidad; el mensaje no muestra beneficios concretos y no la impulsa a probar."
+  },
+  {
+   "min_id": "MIN-0419-02478",
+   "reaction": "comment_critique",
+   "would_share": false,
+   "sentiment": 0,
+   "intent": 0.4,
+   "reason": "Le atrae la educación financiera, pero su alto escepticismo exige detalles; el tono del contacto la hace dudar."
+  }
+ ],
+ "faltantes": [],
+ "invalidos": [],
+ "extras": [],
+ "duplicados": [],
+ "texto": "{\"respuestas\":[{\"min_id\":\"MIN-0419-06305\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Le interesa aprender, pero su alto escepticismo y la duda del mensaje la frenan; pediría detalles antes de probar.\"},{\"min_id\":\"MIN-0419-00428\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.25,\"reason\":\"Curioso, pero su baja apertura y el tono escéptico del contacto lo hacen dudar; quizá lo lea sin probar.\"},{\"min_id\":\"MIN-0419-09358\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.15,\"reason\":\"No ve una propuesta clara para recomendar; el mensaje escéptico no despierta interés y no probaría.\"},{\"min_id\":\"MIN-0419-07566\",\"reaction\":\"ignore\",\"would_share\":false,\"sentiment\":0,\"intent\":0.1,\"reason\":\"Su curiosidad es mínima y el mensaje no ofrece un ejemplo concreto; probablemente no le presta atención.\"},{\"min_id\":\"MIN-0419-07436\",\"reaction\":\"read_silent\",\"would_share\":false,\"sentiment\":0,\"intent\":0.2,\"reason\":\"Valora explicaciones breves; el mensaje no le convence ni le molesta, así que lo lee sin actuar.\"},{\"min_id\":\"MIN-0419-01045\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.2,\"reason\":\"Le interesa aprender, pero su alta sensibilidad al precio y la duda del mensaje la hacen desconfiar antes de probar.\"},{\"min_id\":\"MIN-0419-05857\",\"reaction\":\"comment_support\",\"would_share\":false,\"sentiment\":1,\"intent\":0.45,\"reason\":\"Abierto y poco escéptico; la posibilidad de probar un presupuesto de ejemplo le parece un primer paso claro.\"},{\"min_id\":\"MIN-0419-02759\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.25,\"reason\":\"Le atrae practicar, pero su ingreso bajo y alta sensibilidad al precio lo hacen dudar; pediría probar antes de pagar.\"},{\"min_id\":\"MIN-0419-09815\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":-1,\"intent\":0.1,\"reason\":\"Muy escéptica y con poca curiosidad; el mensaje no muestra beneficios concretos y no la impulsa a probar.\"},{\"min_id\":\"MIN-0419-02478\",\"reaction\":\"comment_critique\",\"would_share\":false,\"sentiment\":0,\"intent\":0.4,\"reason\":\"Le atrae la educación financiera, pero su alto escepticismo exige detalles; el tono del contacto la hace dudar.\"}]}",
+ "finish_reason": "stop",
+ "modelo_devuelto": "subq-savant-1.4",
+ "id_respuesta": "chatcmpl-mxl5mijr_zeo6j2",
+ "system_fingerprint": null,
+ "usage_final": {
+  "prompt_tokens": 2535,
+  "completion_tokens": 2343,
+  "total_tokens": 4878,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1643
+  }
+ }
+}

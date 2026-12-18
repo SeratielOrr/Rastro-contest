@@ -1,0 +1,434 @@
+{
+ "version": "proposal-1",
+ "project": {
+  "id": "r10-idea",
+  "files": [
+   {
+    "name": "idea.md",
+    "lines": 1,
+    "bytes": 448,
+    "sha256": "d8d13f71021a33da7808393a37544410166a481e515eb86b3d0b16350baf9bdf"
+   }
+  ],
+  "skipped": [],
+  "tokens_estimate": 140
+ },
+ "reader": {
+  "endpoint": "https://api.subq.ai/v1",
+  "request_hash": "b25de51fed9246fdc7a8d3c2a7455ab1918ae135bf1e173d62e576750bddb1da",
+  "response_hash": "3e00b4d6119cb4f698216b2e17ba4a656e85dc0cb13ec8cf4c397458bf2326a2",
+  "usage": {
+   "input": 755,
+   "output": 7112
+  },
+  "invalid": null,
+  "mode": "replay",
+  "model": "subq-savant-1.4",
+  "read": "full",
+  "left_out": [],
+  "thin": true
+ },
+ "card": {
+  "name": {
+   "text": "Tandas",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "Tandas is a phone app for Mexican families who already save together in a \"tanda\" (a rotating savings circle)."
+   }
+  },
+  "promise": {
+   "text": "The app keeps a tanda organised: it reminds each member when their weekly payment is due and shows who receives the pot that week.",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "the app reminds each person when their weekly payment is due and who receives the pot that week"
+   }
+  },
+  "price": {
+   "text": "Free for circles of up to 10 people; 29 MXN a month for larger circles.",
+   "amount": 29,
+   "currency": "MXN",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "It is free for circles of up to 10 people; larger circles pay 29 MXN a month."
+   }
+  },
+  "asks": {
+   "money": {
+    "text": "29 MXN a month once a circle grows past 10 people.",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "larger circles pay 29 MXN a month."
+    }
+   },
+   "time": {
+    "text": "The organiser sets up the members, and each member checks the weekly reminders.",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "The organiser adds members"
+    }
+   },
+   "data": {
+    "text": "Member names and the weekly payment record.",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "the app only keeps the record."
+    }
+   },
+   "risk": {
+    "text": "The money itself still moves between people, so the app's record depends on members trusting each other.",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "people keep paying each other in cash or by bank transfer"
+    }
+   }
+  },
+  "audience": [
+   {
+    "text": "Mexican families who already save together in a tanda.",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "Mexican families who already save together in a \"tanda\" (a rotating savings circle)"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "text": "Not stated; most likely word of mouth through existing tanda circles and family groups.",
+    "evidence": null
+   }
+  ],
+  "messages": {
+   "A": {
+    "text": "the app reminds each person when their weekly payment is due and who receives the pot that week",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "the app reminds each person when their weekly payment is due and who receives the pot that week"
+    }
+   },
+   "B": {
+    "text": "It is free for circles of up to 10 people",
+    "evidence": {
+     "file": "idea.md",
+     "line": 1,
+     "quote": "It is free for circles of up to 10 people"
+    }
+   }
+  }
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "claim": "It is a phone app for Mexican families who already save in a tanda.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "Tandas is a phone app for Mexican families who already save together in a \"tanda\" (a rotating savings circle)."
+  },
+  {
+   "id": "c02",
+   "claim": "The organiser is the one who adds members to a circle.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "The organiser adds members"
+  },
+  {
+   "id": "c03",
+   "claim": "The app reminds each person when their weekly payment is due.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "the app reminds each person when their weekly payment is due"
+  },
+  {
+   "id": "c04",
+   "claim": "The app shows who receives the pot that week.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "who receives the pot that week"
+  },
+  {
+   "id": "c05",
+   "claim": "Circles of up to 10 people use the app for free.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "It is free for circles of up to 10 people"
+  },
+  {
+   "id": "c06",
+   "claim": "Larger circles pay 29 MXN a month.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "larger circles pay 29 MXN a month."
+  },
+  {
+   "id": "c07",
+   "claim": "The app does not handle payments.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "Payments are not handled by the app"
+  },
+  {
+   "id": "c08",
+   "claim": "Members keep paying each other in cash or by bank transfer.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "people keep paying each other in cash or by bank transfer"
+  },
+  {
+   "id": "c09",
+   "claim": "The app's role is only to keep the record.",
+   "file": "idea.md",
+   "line": 1,
+   "quote": "the app only keeps the record."
+  }
+ ],
+ "contradictions": [],
+ "objections": [
+  {
+   "id": "o01",
+   "label": "Only a reminder, no money",
+   "why": "Families may feel a WhatsApp group already does the reminding, since the app does not move any money.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+   }
+  },
+  {
+   "id": "o02",
+   "label": "Fee above ten members",
+   "why": "The big extended-family circles that most need coordination are exactly the ones that get charged.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "larger circles pay 29 MXN a month."
+   }
+  },
+  {
+   "id": "o03",
+   "label": "Cash stays manual",
+   "why": "People keep paying in cash, so someone still has to chase the money; the app only records it.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "people keep paying each other in cash or by bank transfer"
+   }
+  },
+  {
+   "id": "o04",
+   "label": "Organiser does setup",
+   "why": "The organiser has to enter every member before the app is useful, which is work with no payoff yet.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "The organiser adds members"
+   }
+  },
+  {
+   "id": "o05",
+   "label": "Who owns the record",
+   "why": "Since the app only keeps the record, members may doubt that the record is fair or shared with everyone.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "the app only keeps the record."
+   }
+  },
+  {
+   "id": "o06",
+   "label": "Ten-person free cap",
+   "why": "A common tanda may already have more than 10 people, so the free plan may not fit the circle they have.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "It is free for circles of up to 10 people"
+   }
+  },
+  {
+   "id": "o07",
+   "label": "Assumes weekly payments",
+   "why": "The app is built around weekly payments, while some tandas pay every fortnight or month.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "when their weekly payment is due"
+   }
+  },
+  {
+   "id": "o08",
+   "label": "Older members need phones",
+   "why": "Tanda members often include older relatives who may not use a phone app.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "Tandas is a phone app"
+   }
+  },
+  {
+   "id": "o09",
+   "label": "Pot handover stays offline",
+   "why": "The app names who receives the pot but does not hand it over, so the risky part stays manual.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "who receives the pot that week"
+   }
+  },
+  {
+   "id": "no-need",
+   "label": "Does not need it",
+   "why": "The person does not have the problem this project solves.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "none",
+   "label": "None",
+   "why": "The person has no objection.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "changes": [
+  {
+   "id": "k01",
+   "label": "Track, don't just remind",
+   "why": "Let members log a payment with amount and method, so the app becomes the ledger people act in, not just a reminder.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "Payments are not handled by the app: people keep paying each other in cash or by bank transfer, and the app only keeps the record."
+   }
+  },
+  {
+   "id": "k02",
+   "label": "Free month for big circles",
+   "why": "Let a larger circle try a full cycle free before paying 29 MXN a month.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "larger circles pay 29 MXN a month."
+   }
+  },
+  {
+   "id": "k03",
+   "label": "One-tap payment log",
+   "why": "A member taps once to log a cash or transfer payment, and the rest of the circle sees it.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "people keep paying each other in cash or by bank transfer"
+   }
+  },
+  {
+   "id": "k04",
+   "label": "Join by invite link",
+   "why": "Members add themselves through a link instead of the organiser typing everyone in.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "The organiser adds members"
+   }
+  },
+  {
+   "id": "k05",
+   "label": "Shared, visible ledger",
+   "why": "Every member sees the same record and history, so no one has to trust a single person's copy.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "the app only keeps the record."
+   }
+  },
+  {
+   "id": "k06",
+   "label": "Raise the free limit",
+   "why": "Free up to 20 members, or charge a small flat fee per circle instead of per size.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "It is free for circles of up to 10 people"
+   }
+  },
+  {
+   "id": "k07",
+   "label": "Any cycle length",
+   "why": "Let the circle choose weekly, fortnightly or monthly payments.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "when their weekly payment is due"
+   }
+  },
+  {
+   "id": "k08",
+   "label": "SMS and call reminders",
+   "why": "Members without a smartphone get the reminder by SMS or a call.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "Tandas is a phone app"
+   }
+  },
+  {
+   "id": "k09",
+   "label": "Payout confirmation",
+   "why": "Record when the pot is handed over and let the recipient confirm it, so the biggest trust moment is documented.",
+   "origin": "model",
+   "evidence": {
+    "file": "idea.md",
+    "line": 1,
+    "quote": "who receives the pot that week"
+   }
+  },
+  {
+   "id": "no-change",
+   "label": "No change would help",
+   "why": "Nothing in the offer would make the person try it.",
+   "origin": "generic",
+   "evidence": null
+  },
+  {
+   "id": "as-is",
+   "label": "Would try it as it is",
+   "why": "The person would try it without any change.",
+   "origin": "generic",
+   "evidence": null
+  }
+ ],
+ "verification": {
+  "checked": 37,
+  "verified": 37,
+  "dropped": [],
+  "normalisation": "Whitespace only: every run of whitespace (spaces, tabs, line breaks, no-break spaces) counts as one space, and leading and trailing whitespace is ignored. Letters, case, punctuation and quote marks must match byte for byte. A quote must start on the cited line and may run on for at most 4 more lines."
+ },
+ "warnings": [
+  "Little to read: the project is very short. The catalogues rest on a few sentences, many items share a quote, and most of the card is the reader's own words. Treat them as a generic starting point.",
+  "Possible duplicate objections: o01~o03 (same quote), o01~o05 (same quote).",
+  "Possible duplicate changes: k01~k03 (same quote), k01~k05 (same quote)."
+ ]
+}

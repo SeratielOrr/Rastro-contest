@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#faf9f2">
+ <title>Rastro · Parque central</title>
+ <link rel="icon" href="/art/rastro.svg" type="image/svg+xml">
+ <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces.woff2" crossorigin>
+ <link rel="preload" as="image" href="/art/bg3.png">
+ <link rel="stylesheet" href="/shell.css">
+ <link rel="stylesheet" href="/map.css">
+ <link rel="stylesheet" href="/style.css">
+ <link rel="stylesheet" href="/proof.css">
+ <link rel="stylesheet" href="/market.css">
+ <link rel="stylesheet" href="/lab.css">
+ <link rel="stylesheet" href="/campaign.css">
+ <link rel="stylesheet" href="/campaign-report.css">
+</head>
+<body>
+ <header class="bar">
+   <a class="identity" href="/" aria-label="Rastro, volver al caso guiado"><img src="/art/rastro.svg" alt="">Rastro</a>
+   <button class="pick" data-act="case" aria-label="Elegir caso o crear una simulación"><span><b>Nimbo <i data-i="down"></i></b><small id="mode">Sociedad sintética</small></span></button>
+   <div id="headline" class="headline"></div>
+   <div class="toggle" role="group" aria-label="Cambiar titular"><button data-arm="A">A</button><button data-arm="B">B</button><button data-act="compare"><i data-i="compare"></i> Comparar</button></div>
+   <button id="newCampaign" aria-label="Nueva campaña"><i data-i="plus"></i><span>Campaña</span></button>
+   <button class="go savant" data-act="proof"><i data-i="spark"></i> <span>Prueba Savant</span></button>
+ </header>
+ <main id="scene">
+   <section id="terrain" aria-label="Parque central">
+     <div id="map"></div>
+     <nav class="hud scales" aria-label="Escala del parque">
+      <button data-level="0">Súper macro</button><button data-level="1">Macro</button><button data-level="2">Micro</button><button data-level="3">Individual</button>
+     </nav>
+     <div class="hud location" id="location"></div>
+     <a class="hud cityLink" href="/ciudad" title="Abrir la ciudad isométrica de la campaña Bolsillo (10,000 Mins)">Ciudad de 10,000 Mins →</a>
+     <div class="hud zoom" role="group" aria-label="Acercar o alejar">
+      <button data-act="minus" aria-label="Alejar"><i data-i="minus"></i></button>
+      <button data-act="fit" aria-label="Centrar vista"><i data-i="fit"></i></button>
+      <button data-act="plus" aria-label="Acercar"><i data-i="plus"></i></button>
+     </div>
+     <div class="hud timeline" role="group" aria-label="Reproducción por rondas">
+      <button data-act="prev" aria-label="Ronda anterior"><i data-i="prev"></i></button>
+      <button data-act="play" class="play" aria-label="Reproducir"><i data-i="play"></i></button>
+      <button data-act="next" aria-label="Siguiente ronda"><i data-i="next"></i></button>
+      <span class="rule"></span><span id="clock" aria-live="polite">Ronda 2 de 4</span>
+      <div id="ticks"></div><button data-act="speed" title="Cambiar velocidad">1×</button>
+     </div>
+     <button id="openPanel" data-act="open" class="hud" hidden>Ver detalle <i data-i="arrow"></i></button>
+   </section>
+   <aside id="panel" aria-label="Detalle de la sociedad">
+     <nav class="tabs" aria-label="Información del caso">
+       <button data-tab="thread">Hilo</button><button data-tab="people">Personas</button><button data-tab="data">Datos</button>
+       <button data-act="collapse" aria-label="Ocultar panel" title="Ocultar"><i data-i="close"></i></button>
+     </nav>
+     <div id="detail"></div><div id="foot"></div>
+   </aside>
+ </main>
+ <div id="notice" role="status" hidden></div>
+ <dialog id="sheet" aria-labelledby="sheetTitle"><div class="sheetHead"><div><small id="eyebrow"></small><h2 id="sheetTitle"></h2></div><button data-act="close" aria-label="Cerrar ventana"><i data-i="close"></i></button></div><div id="sheetBody"></div></dialog>
+ <noscript>Activa JavaScript para explorar el parque.</noscript>
+ <script type="module" src="/shell.js"></script>
+ <script type="module" src="/campaign.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+{
+ "tipo": "variable",
+ "id": "deuda",
+ "version_reglas": "0.3",
+ "autor": "ejemplo de la guía",
+ "descripcion": "Parte del ingreso que se va en pagar deudas, de 0 a 0.6.",
+ "capa": "genotipo",
+ "sorteo": {
+  "forma": "uniforme",
+  "clave": "ext.deuda.valor",
+  "rango": [
+   0,
+   0.6
+  ],
+  "probabilidad": {
+   "clave": "ext.deuda.tiene",
+   "segun": "edad",
+   "tabla": [
+    {
+     "hasta": 29,
+     "p": 0.3
+    },
+    {
+     "hasta": 59,
+     "p": 0.5
+    },
+    {
+     "hasta": 999,
+     "p": 0.25
+    }
+   ]
+  }
+ },
+ "influye_en": [
+  {
+   "destino": "fenotipo.disponibleMXN",
+   "forma": "ajuste",
+   "peso": -0.5,
+   "escala": "ref"
+  },
+  {
+   "destino": "fenotipo.teme_riesgo",
+   "forma": "ajuste",
+   "peso": 0.15
+  }
+ ],
+ "pruebas": [
+  {
+   "nombre": "deuda +0.3 → baja el dinero",
+   "cambio": {
+    "op": "sumar",
+    "valor": 0.3,
+    "max": 0.6
+   },
+   "mide": "fenotipo.dinero",
+   "signo": "-"
+  },
+  {
+   "nombre": "deuda +0.3 → sube lo que le cuesta el riesgo en Bolsillo",
+   "cambio": {
+    "op": "sumar",
+    "valor": 0.3,
+    "max": 0.6
+   },
+   "mide": "lectura.bolsillo.cuesta.riesgo",
+   "signo": "+"
+  }
+ ],
+ "fuente": "Ejemplo inventado para la guía. Sin calibrar."
+}

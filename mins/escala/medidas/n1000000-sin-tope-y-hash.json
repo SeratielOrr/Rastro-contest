@@ -1,0 +1,40 @@
+{
+ "n": 1000000,
+ "reglas": "1.1",
+ "sin_tope": true,
+ "max_old_space_MB": 20000,
+ "node": "v24.12.0",
+ "comando": "node mins/escala/probe.mjs --n 1000000 --sin-tope --max-old 20000",
+ "segundos_total": 289.6,
+ "segundos_construccion": 289.6,
+ "memoria_pico_MB": 3452,
+ "fallo": {
+  "etapa": "mundo",
+  "salida": 1,
+  "error": "RangeError: Invalid string length\r\n    at Array.join (<anonymous>)\r\n    at escribirJSONL (mins/escala/salidas/n1000000-sin-tope/raiz/mins/scripts/comun.mjs:32:92)\r\n    at mins/escala/salidas/n1000000-sin-tope/raiz/mins/scripts/mundo.mjs:31:2\r\n\r\nNode.js v24.12.0"
+ },
+ "etapas": [
+  {
+   "id": "mundo",
+   "comando": "MINS_REGLAS=1.1 node --max-old-space-size=20000 --import mins/escala/medidor.mjs mins/scripts/mundo.mjs",
+   "segundos": 289.6,
+   "salida": 1,
+   "senal": null,
+   "memoria_pico_MB": 3452,
+   "heap_final_MB": 3215,
+   "stderr": "RangeError: Invalid string length\r\n    at Array.join (<anonymous>)\r\n    at escribirJSONL (mins/escala/salidas/n1000000-sin-tope/raiz/mins/scripts/comun.mjs:32:92)\r\n    at mins/escala/salidas/n1000000-sin-tope/raiz/mins/scripts/mundo.mjs:31:2\r\n\r\nNode.js v24.12.0",
+   "stdout": ""
+  }
+ ],
+ "bytes_jsonl": 0,
+ "archivos": [
+  {
+   "archivo": "muestra-100/genotipos.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "pruebas": {},
+ "celdas_raras": null,
+ "igual_al_repo": null
+}
