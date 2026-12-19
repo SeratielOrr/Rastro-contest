@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/7fc6ef4a-f230-48fb-bcb9-0991e28f4ba3
+
 # Rastro
 
 **Drop in your project. Watch 10,000 synthetic people react. Savant reads your whole project and every reaction in one request, and the report keeps only claims a script has checked.**
