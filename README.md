@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/7fc6ef4a-f230-48fb-bcb9-0991e28f4ba3
-
 # Rastro
 
 **Drop in your project. Watch 10,000 synthetic people react. Savant reads your whole project and every reaction in one request, and the report keeps only claims a script has checked.**
@@ -14,7 +10,7 @@ It is not reality. It helps you see how complex the networks are.
 
 ## Watch the 1-minute video
 
-[![Rastro in one minute](docs/contest/demo/rastro-commercial-poster.jpg)](docs/contest/demo/rastro-commercial-en.mp4)
+https://github.com/user-attachments/assets/7fc6ef4a-f230-48fb-bcb9-0991e28f4ba3
 
 ![The Report room: exact tables, verified claims, and links to the people behind each claim](docs/contest/ux/r2-run-a/06-report.png)
 
